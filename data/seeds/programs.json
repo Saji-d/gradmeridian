@@ -608,6 +608,27 @@
           "covers": "programme name and degree"
         }
       ]
+    },
+    {
+      "slug": "university-of-oxford-advanced-computer-science",
+      "name": "Advanced Computer Science",
+      "universitySlug": "university-of-oxford",
+      "degree": "MSc",
+      "discipline": "Computer Science",
+      "durationMonths": 12,
+      "credits": null,
+      "language": null,
+      "englishRequirement": "Oxford’s higher English language level applies.",
+      "tuitionNote": null,
+      "deadlineNote": "6 January 2027 at 12:00 UK time for 2027–28 entry.",
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science",
+      "verifiedOn": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science",
+          "covers": "programme name and degree, duration, application dates, English requirements"
+        }
+      ]
     }
   ]
 }
