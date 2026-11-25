@@ -1,0 +1,97 @@
+"use client";
+
+import { useEffect, useState, type ChangeEvent } from "react";
+import type { ZodType } from "zod";
+import { Button } from "@/components/ui/button";
+
+export function downloadFile(name: string, blob: Blob) {
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = name;
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+export function useLocalRecord<T>(key: string, schema: ZodType<T>, empty: T) {
+  const [record, setRecord] = useState<T>();
+  const [status, setStatus] = useState("");
+
+  useEffect(() => {
+    function refresh() {
+      try {
+        const raw = localStorage.getItem(key);
+        setRecord(raw === null ? empty : schema.parse(JSON.parse(raw)));
+        setStatus("");
+      } catch {
+        setRecord(empty);
+        setStatus("Saved data could not be loaded. You can restore a backup or clear the saved data.");
+      }
+    }
+    refresh();
+    function sync(event: StorageEvent) {
+      if (event.key === key || event.key === null) refresh();
+    }
+    window.addEventListener("storage", sync);
+    return () => window.removeEventListener("storage", sync);
+  }, [key, schema, empty]);
+
+  function save(update: (previous: T) => T) {
+    try {
+      const raw = localStorage.getItem(key);
+      const previous = raw === null ? empty : schema.parse(JSON.parse(raw));
+      const next = schema.parse(update(previous));
+      localStorage.setItem(key, JSON.stringify(next));
+      setRecord(next);
+      setStatus("Saved in this browser.");
+      return true;
+    } catch {
+      setStatus("Could not save. Check browser storage and the record limits.");
+      return false;
+    }
+  }
+
+  async function restore(event: ChangeEvent<HTMLInputElement>) {
+    const file = event.currentTarget.files?.[0];
+    event.currentTarget.value = "";
+    if (!file || !window.confirm("Replace existing data in this workspace with this backup?")) return;
+    try {
+      if (file.size > 5_000_000) throw new Error("Backup too large");
+      const next = schema.parse(JSON.parse(await file.text()));
+      localStorage.setItem(key, JSON.stringify(next));
+      setRecord(next);
+      setStatus("Backup restored.");
+    } catch {
+      setStatus("Could not restore this backup. Check its format, size and available storage.");
+    }
+  }
+
+  function clear() {
+    if (!window.confirm("Clear all saved data in this workspace?")) return;
+    try {
+      localStorage.removeItem(key);
+      setRecord(empty);
+      setStatus("Saved data cleared.");
+    } catch {
+      setStatus("Could not clear saved data.");
+    }
+  }
+
+  return { record, status, save, restore, clear };
+}
+
+export function LocalBackup<T>({ storage, name }: { storage: ReturnType<typeof useLocalRecord<T>>; name: string }) {
+  return <>
+    <p role="status">{storage.status}</p>
+    <details className="workspace-panel">
+      <summary>Browser data and backup</summary>
+      <div className="workspace-form">
+        <p>Data stays in this browser. Anyone using this browser profile can access it. Keep your backup private.</p>
+        <Button type="button" variant="outline" onClick={() => downloadFile(name + ".json",
+          new Blob([JSON.stringify(storage.record, null, 2)], { type: "application/json" }))}>Export backup</Button>
+        <label>Import backup<input type="file" accept=".json,application/json" onChange={storage.restore} /></label>
+        <Button type="button" variant="outline" onClick={storage.clear}>Clear saved data</Button>
+      </div>
+    </details>
+  </>;
+}
