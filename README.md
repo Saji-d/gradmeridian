@@ -2,19 +2,19 @@
 
 **Your world of academic opportunities.**
 
-GradMeridian is a local-first foundation for graduate study discovery and IELTS preparation. Funding requirements, deadlines and test resources are scattered across providers and institutions. The project brings reviewed references into one place, preserves the scope of each fact and makes missing information visible.
+GradMeridian is a local-first catalogue for graduate study discovery and IELTS preparation. Funding requirements, deadlines and test resources are scattered across providers and institutions. The project brings reviewed references into one place, preserves the scope of each fact and makes missing information visible.
 
 ## What it covers
 
-- **Study Abroad** covers scholarships, their documented application cycles, and country, university and programme references. The local scholarship list supports text, destination and funding filters.
+- **Study Abroad** covers scholarships, their documented application cycles, and country, university and programme references. Search the scholarship catalogue with shareable filters and sorting, cross-check official sources and compare awards saved in your browser.
 - **IELTS Academy** covers test format, skills, learning resources and external mock references with their published access requirements.
-- **In development** are full explorers, automatic collection, runtime database integration, owner authentication, applications, eligibility matching and IELTS practice progress. The [roadmap](docs/ROADMAP.md) tracks these capabilities.
+- **In development** are university and programme intelligence, automatic collection, owner authentication, applications, eligibility matching and IELTS practice progress. The [roadmap](docs/ROADMAP.md) tracks these capabilities.
 
-Phase 1 uses curated local JSON with no required account, database connection or service key. The PostgreSQL migration and Python worker checks run independently. See [implementation status](docs/IMPLEMENTATION_STATUS.md) and [screenshots](docs/screenshots/).
+Phase 2 runs from curated JSON without accounts or environment variables. A configured Supabase instance can serve the same scholarship catalogue. See the [database setup and import](docs/DEPLOYMENT.md). See [implementation status](docs/IMPLEMENTATION_STATUS.md) and [screenshots](docs/screenshots/).
 
 ## Local development
 
-Use the Node and pnpm versions in `package.json`. The Phase 1 app requires no environment configuration. See [.env.example](.env.example).
+Use the Node and pnpm versions in `package.json`. The default app requires no environment configuration. See [.env.example](.env.example).
 
 ```sh
 pnpm install --frozen-lockfile
@@ -25,7 +25,7 @@ Open the local URL printed by Next.js. Run `pnpm lint`, `pnpm typecheck`, `pnpm 
 
 ## Architecture and repository
 
-Next.js App Router, React and TypeScript share one shell across the two product modules. Tailwind, local UI primitives and Lucide provide interface styling. The database foundation uses PostgreSQL full-text search, historical scholarship cycles and private evidence tracking. Python validates checked-in data. Manual GitHub Actions workers run without application secrets.
+Next.js App Router, React and TypeScript share one shell across the two product modules. Tailwind, local UI primitives and Lucide provide interface styling. PostgreSQL retains scholarship cycles and private source evidence. A transactional import publishes the validated catalogue, with PostgreSQL full-text search in database mode and equivalent prefix matching over the local seed. Python validates checked-in data. Manual GitHub Actions workers run without application secrets.
 
 | Path | Purpose |
 | --- | --- |
@@ -39,4 +39,4 @@ Explore the [system architecture](docs/SYSTEM_ARCHITECTURE.md) or open [architec
 
 ## Hosting, cost and privacy
 
-The local app uses $0 infrastructure. The [deployment design](docs/DEPLOYMENT.md) describes a later path using Vercel Hobby, Supabase Free and bounded GitHub Actions usage, subject to the [free-tier budget](docs/FREE_TIER_BUDGET.md). Owner-only private features will use provisioned authentication and database-enforced ownership. See [security and privacy](docs/SECURITY_AND_PRIVACY.md), [security reporting](SECURITY.md), [contributing](CONTRIBUTING.md) and [license](LICENSE).
+The local app uses $0 infrastructure. The [deployment design](docs/DEPLOYMENT.md) provides an optional hosted path using Vercel Hobby, Supabase Free and bounded GitHub Actions usage, subject to the [free-tier budget](docs/FREE_TIER_BUDGET.md). Owner-only private features will use provisioned authentication and database-enforced ownership. See [security and privacy](docs/SECURITY_AND_PRIVACY.md), [security reporting](SECURITY.md), [contributing](CONTRIBUTING.md) and [license](LICENSE).
