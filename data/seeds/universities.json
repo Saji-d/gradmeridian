@@ -433,6 +433,36 @@
           "covers": "Official funding information"
         }
       ]
+    },
+    {
+      "slug": "university-of-cambridge",
+      "name": "University of Cambridge",
+      "countryCode": "GB",
+      "city": "Cambridge",
+      "website": "https://www.cam.ac.uk/",
+      "admissionsUrl": "https://www.postgraduate.study.cam.ac.uk/courses",
+      "fundingUrl": "https://www.student-funding.cam.ac.uk/fund/gates-cambridge-scholarship-2026",
+      "rorId": null,
+      "rankings": [],
+      "scholarshipSlugs": [
+        "gates-cambridge-international",
+        "cambridge-trust-international-masters"
+      ],
+      "verifiedOn": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://www.cam.ac.uk/",
+          "covers": "Institution identity"
+        },
+        {
+          "url": "https://www.postgraduate.study.cam.ac.uk/courses",
+          "covers": "Official graduate study information"
+        },
+        {
+          "url": "https://www.student-funding.cam.ac.uk/fund/gates-cambridge-scholarship-2026",
+          "covers": "Official funding information"
+        }
+      ]
     }
   ]
 }
