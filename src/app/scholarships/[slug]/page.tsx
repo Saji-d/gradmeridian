@@ -1,44 +1,59 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Facts, Heading, Sources, TextList } from "@/components/editorial";
-import { destination, formatDate, humanize, scholarships } from "@/lib/catalog";
+import { countries, destination, formatDate, humanize, programs, universities } from "@/lib/catalog";
+
+import { BookmarkButton } from "@/components/scholarship-bookmarks";
+import { getScholarships } from "@/lib/scholarship-data";
+import { applicationWindow } from "@/lib/scholarship-search";
 
 type Props = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({ params }: Props) {
-  const { slug } = await params;
+  const [{ slug }, scholarships] = await Promise.all([params, getScholarships()]);
   return { title: scholarships.items.find((item) => item.slug === slug)?.name ?? "Scholarship not found" };
 }
 
 export default async function ScholarshipDetail({ params }: Props) {
-  const { slug } = await params;
+  const [{ slug }, scholarships] = await Promise.all([params, getScholarships()]);
   const item = scholarships.items.find((entry) => entry.slug === slug);
   if (!item) notFound();
 
+  const country = countries.items.find(({ code }) => code === item.countryCode);
+  const relatedUniversities = universities.items.filter(({ countryCode }) => countryCode === item.countryCode);
+  const relatedPrograms = programs.items.filter(({ universitySlug }) => relatedUniversities.some(({ slug }) => slug === universitySlug));
+
   return <div className="detail">
     <Link className="back" href="/scholarships">← Scholarships</Link>
-    <Heading title={item.name} description={item.summary} date={scholarships.verifiedOn} />
+    <Heading title={item.name} description={item.summary} date={item.verifiedOn} />
+    <div className="bookmark-controls">
+      <BookmarkButton slug={item.slug} name={item.name} />
+      <Link href="/compare">Compare saved scholarships</Link>
+    </div>
     <Facts items={[
-      ["Destination", destination(item.countryCode)], ["Provider", item.provider],
+      ["Destination", country ? <Link href={`/countries/${country.slug}`}>{country.name}</Link> : destination(item.countryCode)], ["Provider", item.provider],
       ["Provider type", humanize(item.providerType)], ["Status", humanize(item.status)],
       ["Degree levels", item.degreeLevels.map(humanize).join(", ")],
       ["Fields", item.fields.join(", ") || null],
-      ["Funding", humanize(item.fundingType)],
+      ["Funding", item.fundingType && humanize(item.fundingType)],
       ["Tuition coverage", item.tuitionCoveragePct === null ? null : `${item.tuitionCoveragePct}%`],
     ]} />
     <section className="detail-section"><h2>Funding and benefits</h2>
       <TextList items={item.benefits.map(({ label, detail }) => `${label} — ${detail}`)} />
     </section>
     <section className="detail-section"><h2>Eligibility</h2>
-      <Facts items={[["Bangladesh eligibility", humanize(item.bangladeshEligibility)], ["Language requirements", item.english]]} />
+      <Facts items={[["Bangladesh eligibility", item.bangladeshEligibility && humanize(item.bangladeshEligibility)], ["Language requirements", item.english]]} />
       <TextList items={item.eligibility.map(({ label, detail, mandatory }) => `${label}${mandatory ? " (required)" : ""} — ${detail}`)} />
     </section>
     <section className="detail-section"><h2>Application</h2>
       <Facts items={[
         ["Cycle", item.cycle?.label],
+        ["Application fee", item.applicationFee],
+        ["Application window", applicationWindow(item, new Date().toISOString().slice(0, 10))],
         ["Opens", item.cycle?.opens ? formatDate(item.cycle.opens) : null],
         ["Deadline", item.cycle?.closes ? formatDate(item.cycle.closes) : null],
       ]} />
+      {item.applicationProcedure && <p>{item.applicationProcedure}</p>}
       {item.cycle?.notes && <p>{item.cycle.notes}</p>}
       <p><a href={item.officialUrl}>Official award information</a></p>
       <p>{item.applicationUrl ? <a href={item.applicationUrl}>Official application page</a> : "Application link not verified."}</p>
@@ -46,6 +61,16 @@ export default async function ScholarshipDetail({ params }: Props) {
     </section>
     <section className="detail-section"><h2>Verification gaps</h2>
       {item.missing.length ? <TextList items={item.missing} /> : <p>The catalogue records no additional verification gaps.</p>}
+    </section>
+    {(relatedUniversities.length > 0 || relatedPrograms.length > 0) && <section className="detail-section">
+      <h2>Study in this destination</h2>
+      <p>These catalogue entries are in the same destination. Check the award sources for participating institutions and programmes.</p>
+      <ul>{relatedUniversities.map((entry) => <li key={entry.slug}><Link href={`/universities/${entry.slug}`}>{entry.name}</Link></li>)}
+        {relatedPrograms.map((entry) => <li key={entry.slug}><Link href={`/programs/${entry.slug}`}>{entry.name}</Link></li>)}</ul>
+    </section>}
+    <section className="detail-section">
+      <h2>Verification</h2>
+      <Facts items={[["Latest recorded review", formatDate(item.verifiedOn)], ["Status", humanize(item.status)]]} />
     </section>
     <Sources items={item.sources} />
   </div>;
