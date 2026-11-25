@@ -1,6 +1,6 @@
 # Implementation status
 
-**Phase 7 browser application workspace.** GradMeridian serves 18 reviewed scholarship records from checked-in JSON or a configured Supabase Data API. Both modes share validation, term normalization, filters and display. Database searches use a PostgreSQL full-text index. Hosted setup is an operator step.
+**Phase 8 quality and operations.** The repository bundles 20 reviewed scholarship records. A configured Supabase Data API serves its independently published catalogue, with reviewed JSON available as fallback. Both modes share validation, term normalization, filters and display. Database searches use a PostgreSQL full-text index. Hosted setup is an operator step.
 
 | Area | Current boundary |
 | --- | --- |
@@ -11,7 +11,7 @@
 | Bookmarks and compare | Save awards, universities and programmes in this browser. Compare two or three records of the same type |
 | PostgreSQL | Versioned schema, retained cycles and private evidence. An operator-only transactional RPC imports the scholarship seed. The app reads through the public role |
 | IELTS | Academic study routines, reviewed resources, original practice, local writing and recording, study plans and practice history |
-| Workers | Offline validation and bounded review sync with one cleared scholarship URL. Programme and IELTS links await exact permission. Worker reports are local or private Actions artifacts |
+| Workers | Offline validation and bounded review sync with one cleared scholarship URL. Programme and IELTS links await exact permission. Worker reports include dated quota state and stay local or in private Actions artifacts |
 | Applications | Browser-local application statuses, notes, status history, tasks, reusable document checklist, reminders, JSON backup and CSV and calendar exports |
 | Personalization | Public Profile, Settings and My Matches. Browser storage with versioned JSON import and export and confirmed clearing. Cross-device sync is outside the design |
 
