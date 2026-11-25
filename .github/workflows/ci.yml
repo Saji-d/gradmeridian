@@ -32,7 +32,7 @@ jobs:
       - run: pnpm test
       - run: python3 -m workers --source erasmus-plus
       - run: python3 -m unittest discover -s workers/tests -v
-      - name: Check scholarship and academic migrations and permissions
+      - name: Check catalog and worker migrations and permissions
         run: ./scripts/check-migrations.sh
       - run: pnpm build
       - run: pnpm exec playwright install --with-deps chromium
