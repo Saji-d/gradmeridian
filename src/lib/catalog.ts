@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { academicCatalog } from "./academic-schema";
 import { countryCode, date, record, slug, sources, str, url } from "./catalog-schema";
 import { scholarshipCatalog, type Scholarship } from "./scholarship-schema";
 import scholarshipData from "../../data/seeds/scholarships.json";
@@ -18,17 +19,13 @@ function catalog<T extends z.ZodType>(schema: T, data: unknown) {
 
 export const scholarships = scholarshipCatalog.parse(scholarshipData);
 export const countries = catalog(z.object({
-  ...record, code: countryCode, region: str, overview: str, officialEducationUrl: url, immigrationUrl: url,
+  ...record, code: countryCode, region: str, overview: str.nullable(), officialEducationUrl: url, immigrationUrl: url.nullable(),
 }), countryData);
-export const universities = catalog(z.object({
-  ...record, countryCode, city: str, website: url, admissionsUrl: url, fundingUrl: url, rorId: url,
-  rankings: z.array(z.never()),
-}), universityData);
-export const programs = catalog(z.object({
-  ...record, universitySlug: slug, degree: str, discipline: str, durationMonths: minutes,
-  credits: z.number().positive(), language: str.nullable(), englishRequirement: str.nullable(),
-  tuitionNote: str.nullable(), deadlineNote: str.nullable(), url,
-}), programData);
+export const academics = academicCatalog.parse({
+  verifiedOn: universityData.verifiedOn, universities: universityData.items, programs: programData.items,
+});
+export const universities = { verifiedOn: academics.verifiedOn, items: academics.universities };
+export const programs = { verifiedOn: academics.verifiedOn, items: academics.programs };
 
 const skill = z.enum(["listening", "reading", "writing", "speaking"]);
 const provider = { id: slug, name: str, provider: str, official: z.boolean(), url, variant: str, access: str };
