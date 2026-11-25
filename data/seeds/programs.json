@@ -881,6 +881,27 @@
           "covers": "programme name and degree"
         }
       ]
+    },
+    {
+      "slug": "aalto-university-industrial-engineering-and-management",
+      "name": "Industrial Engineering and Management",
+      "universitySlug": "aalto-university",
+      "degree": "MSc (Technology)",
+      "discipline": "Technology Management",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": null,
+      "tuitionNote": "€17,000 per year for non-EU/EEA citizens.",
+      "deadlineNote": null,
+      "url": "https://www.aalto.fi/en/study-options/industrial-engineering-and-management-master-of-science-technology",
+      "verifiedOn": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://www.aalto.fi/en/study-options/industrial-engineering-and-management-master-of-science-technology",
+          "covers": "programme name and degree, duration, credits, teaching language, tuition"
+        }
+      ]
     }
   ]
 }
