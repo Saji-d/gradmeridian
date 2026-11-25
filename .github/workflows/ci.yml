@@ -30,6 +30,9 @@ jobs:
       - run: pnpm lint
       - run: pnpm typecheck
       - run: pnpm test
+      - run: python3 -m workers --source erasmus-plus
+      - run: python3 -m unittest discover -s workers/tests -v
+      - run: ./scripts/check-migrations.sh
       - run: pnpm build
       - run: pnpm exec playwright install --with-deps chromium
       - run: pnpm test:e2e
