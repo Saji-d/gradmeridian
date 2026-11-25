@@ -91,7 +91,44 @@
       "admissionsUrl": "https://www.kth.se/en/2.985/machine-learning/entry-requirements-machine-learning-1.48539",
       "fundingUrl": "https://www.kth.se/en/2.985/machine-learning/fees-machine-learning-1.909974",
       "rorId": "https://ror.org/026vcq606",
-      "rankings": [],
+      "rankings": [
+        {
+          "provider": "QS",
+          "edition": "World University Rankings",
+          "year": null,
+          "category": null,
+          "rank": null,
+          "url": "https://www.topuniversities.com/universities/kth-royal-institute-technology",
+          "verifiedOn": "2026-11-25",
+          "license": "link-only",
+          "licenseUrl": "https://www.topuniversities.com/terms-conditions",
+          "basis": "Official profile link. Republication permission was not established."
+        },
+        {
+          "provider": "Times Higher Education",
+          "edition": "World University Rankings",
+          "year": null,
+          "category": null,
+          "rank": null,
+          "url": "https://www.timeshighereducation.com/world-university-rankings/kth-royal-institute-technology",
+          "verifiedOn": "2026-11-25",
+          "license": "link-only",
+          "licenseUrl": "https://www.timeshighereducation.com/website-terms-of-use",
+          "basis": "Official profile link. Republication permission was not established."
+        },
+        {
+          "provider": "ShanghaiRanking",
+          "edition": "Academic Ranking of World Universities",
+          "year": null,
+          "category": null,
+          "rank": null,
+          "url": "https://www.shanghairanking.com/universities/kth-royal-institute-of-technology",
+          "verifiedOn": "2026-11-25",
+          "license": "link-only",
+          "licenseUrl": "https://www.shanghairanking.com/about-sr",
+          "basis": "Official profile link. Republication permission was not established."
+        }
+      ],
       "sources": [
         {
           "url": "https://api.ror.org/v2/organizations/026vcq606",
@@ -117,7 +154,9 @@
           "url": "https://www.shanghairanking.com/universities/kth-royal-institute-of-technology",
           "covers": "Official ShanghaiRanking public institution profile link"
         }
-      ]
+      ],
+      "verifiedOn": "2026-11-25",
+      "scholarshipSlugs": []
     },
     {
       "slug": "aalto-university",
