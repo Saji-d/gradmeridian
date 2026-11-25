@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Facts, Heading, Row, Sources, TextList } from "@/components/editorial";
 import { format, humanize, mocks, resources } from "@/lib/catalog";
+import { lessons } from "@/features/ielts/lessons";
 import { skillNav } from "@/lib/navigation";
 
 const aiResourceIds = ["bc-ready", "cam-write-improve", "elsa-speak"];
@@ -25,6 +26,7 @@ export const languageTitles = { vocabulary: "Vocabulary", grammar: "Grammar", pr
 export function IeltsLanguage({ section }: { section: keyof typeof languageTitles }) {
   return <>
     <Heading title={languageTitles[section]} description="Practice with material from the resource library." date={resources.verifiedOn} />
+    <section className="detail-section"><h2>Practice routine</h2><TextList items={lessons[section]} /></section>
     <ResourceList items={resources.items.filter((item) => item.module === section)} />
   </>;
 }
@@ -62,7 +64,7 @@ export function IeltsOverview() {
   </>;
 }
 
-export function IeltsSkill({ skill }: { skill: string }) {
+export function IeltsSkill({ skill }: { skill: "listening" | "reading" | "writing" | "speaking" }) {
   const skillFormat = format.modules.find((item) => item.module === skill);
   if (!skillFormat) return null;
 
@@ -71,6 +73,7 @@ export function IeltsSkill({ skill }: { skill: string }) {
     <section className="detail-section"><h2>Test structure</h2><TextList items={skillFormat.structure} /></section>
     <section className="detail-section"><h2>Question types</h2><TextList items={skillFormat.questionTypes} /></section>
     <section className="detail-section"><h2>Scoring</h2><p>{skillFormat.scoringNotes}</p></section>
+    <section className="detail-section"><h2>Practice routine</h2><TextList items={lessons[skill]} /></section>
     <section className="detail-section"><h2>Practice resources</h2><ResourceList nested items={resources.items.filter((item) => item.module === skill)} /></section>
     <Sources items={format.sources} />
   </>;

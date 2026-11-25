@@ -18,10 +18,10 @@ export const studyWorkspace = [
 ];
 
 export const skillNav = [
-  { href: "/ielts/listening", label: "Listening", icon: Headphones, id: "listening" },
-  { href: "/ielts/reading", label: "Reading", icon: BookOpen, id: "reading" },
-  { href: "/ielts/writing", label: "Writing", icon: PenLine, id: "writing" },
-  { href: "/ielts/speaking", label: "Speaking", icon: Mic, id: "speaking" },
+  { href: "/ielts/listening", label: "Listening", icon: Headphones, id: "listening" as const },
+  { href: "/ielts/reading", label: "Reading", icon: BookOpen, id: "reading" as const },
+  { href: "/ielts/writing", label: "Writing", icon: PenLine, id: "writing" as const },
+  { href: "/ielts/speaking", label: "Speaking", icon: Mic, id: "speaking" as const },
 ];
 
 export const ieltsNav = [
