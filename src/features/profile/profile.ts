@@ -1,0 +1,74 @@
+import { z } from "zod";
+
+const text = z.string().trim().min(1).max(300).regex(/^[^\r\n]+$/);
+const entries = z.array(text).max(30).nullish();
+const country = z.string().trim().toUpperCase().regex(/^[A-Z]{2}$/);
+const countries = z.array(country).max(60).transform((codes) => [...new Set(codes)]);
+const band = z.number().min(0).max(9).multipleOf(0.5).nullish();
+const progress = z.enum(["completed", "pending"]).nullish();
+
+export const preferencesSchema = z.strictObject({
+  includedCountries: countries.default([]),
+  excludedCountries: countries.default([]),
+  prioritizedCountries: countries.default([]),
+});
+
+export const profileSchema = z.strictObject({
+  nationality: country.nullish(),
+  residenceCountry: country.nullish(),
+  educationalBackground: entries,
+  university: text.nullish(),
+  bachelorDegree: text.nullish(),
+  academicDiscipline: text.nullish(),
+  cgpa: z.number().min(0).max(1000).nullish(),
+  gradingScale: z.number().positive().max(1000).nullish(),
+  graduationYear: z.number().int().min(1900).max(2150).nullish(),
+  academicAchievements: entries,
+  employmentHistory: entries,
+  experienceMonths: z.number().int().min(0).max(1200).nullish(),
+  technicalSkills: entries,
+  programmingLanguages: entries,
+  professionalProjects: entries,
+  personalProjects: entries,
+  researchExperience: entries,
+  publications: z.array(z.strictObject({
+    title: text,
+    status: z.enum(["planned", "submitted", "under-review", "accepted", "published"]).nullable(),
+  })).max(30).nullish(),
+  certifications: entries,
+  extracurricularActivities: entries,
+  leadershipActivities: entries,
+  ieltsOverall: band,
+  ieltsListening: band,
+  ieltsReading: band,
+  ieltsWriting: band,
+  ieltsSpeaking: band,
+  englishProficiency: progress,
+  preferredDisciplines: entries,
+  targetIntake: text.nullish(),
+  fundingPreferences: entries,
+  tuitionBudget: z.strictObject({
+    amount: z.number().min(0).max(1e9),
+    currency: z.string().trim().toUpperCase().regex(/^[A-Z]{3}$/),
+  }).nullish(),
+  careerInterests: entries,
+  allDegreesCompletedInBangladesh: z.enum(["yes", "no", "pending"]).nullish(),
+  ugcRecognizedDegree: z.enum(["yes", "no", "pending"]).nullish(),
+  plannedApplicationCountry: country.nullish(),
+  relevantFullTimeExperienceMonths: z.number().int().min(0).max(1200).nullish(),
+  courseBuildsOnPriorStudy: z.enum(["yes", "no", "pending"]).nullish(),
+}).superRefine((profile, context) => {
+  if (profile.cgpa != null && profile.gradingScale != null && profile.cgpa > profile.gradingScale) {
+    context.addIssue({ code: "custom", path: ["cgpa"], message: "CGPA exceeds its original scale." });
+  }
+});
+
+export const profileImportSchema = z.strictObject({
+  version: z.literal(1),
+  profile: profileSchema,
+  preferences: preferencesSchema.optional(),
+});
+
+export type Profile = z.infer<typeof profileSchema>;
+export type Preferences = z.infer<typeof preferencesSchema>;
+export const maxImportBytes = 1024 * 1024;
