@@ -3,12 +3,12 @@
 | Phase | Scope |
 | --- | --- |
 | 1 | Local project and product foundation, reviewed seeds, database and worker skeletons, tooling and documentation |
-| 2 | Scholarship explorer, detail, evidence and search |
-| 3 | University, programme and country browsing and comparisons |
+| 2 | Scholarship explorer, verified evidence, optional database reads, country profiles and browser bookmarks with comparison |
+| 3 | University and programme intelligence, expanded country coverage and country comparisons |
 | 4 | Reviewed automated collection, verification, monitoring and publishing |
 | 5 | Owner profile, deterministic eligibility and explainable alignment |
 | 6 | IELTS practice, mock workflows and study progress |
-| 7 | Saved opportunities, applications, tasks, checklists and reminders |
+| 7 | Account-linked saved opportunities, applications, tasks, checklists and reminders |
 | 8 | Automation, quota optimization and quality assurance |
 | 9 | Owner-approved production deployment on eligible free plans |
 
