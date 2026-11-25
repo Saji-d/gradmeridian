@@ -1,6 +1,6 @@
 # Data collection pipeline
 
-Phase 1 preserves reviewed JSON and runs offline validation. The later pipeline starts with an approved source registry, applies permission checks, limits requests, extracts minimal candidate facts and sends changes through explicit review.
+Phase 4 discovers work from the curated registry and reviewed programme and IELTS links. It checks exact permission, collects bounded evidence and sends changes through explicit human review. Catalog updates remain an owner-operated workflow.
 
 ```mermaid
 flowchart LR
