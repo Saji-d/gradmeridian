@@ -654,6 +654,25 @@
           "covers": "Institution identity, country and official website, and city"
         }
       ]
+    },
+    {
+      "slug": "university-of-vaasa",
+      "name": "University of Vaasa",
+      "countryCode": "FI",
+      "city": null,
+      "website": "https://www.uwasa.fi/",
+      "admissionsUrl": null,
+      "fundingUrl": null,
+      "rorId": null,
+      "rankings": [],
+      "scholarshipSlugs": [],
+      "verifiedOn": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://www.studyinfinland.fi/universities",
+          "covers": "Institution identity, country and official website"
+        }
+      ]
     }
   ]
 }
