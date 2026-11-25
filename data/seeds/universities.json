@@ -463,6 +463,35 @@
           "covers": "Official funding information"
         }
       ]
+    },
+    {
+      "slug": "mbzuai",
+      "name": "Mohamed bin Zayed University of Artificial Intelligence",
+      "countryCode": "AE",
+      "city": null,
+      "website": "https://mbzuai.ac.ae/",
+      "admissionsUrl": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions/",
+      "fundingUrl": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions/",
+      "rorId": null,
+      "rankings": [],
+      "scholarshipSlugs": [
+        "mbzuai-msc-funding"
+      ],
+      "verifiedOn": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://mbzuai.ac.ae/",
+          "covers": "Institution identity"
+        },
+        {
+          "url": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions/",
+          "covers": "Official graduate study information"
+        },
+        {
+          "url": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions/",
+          "covers": "Official funding information"
+        }
+      ]
     }
   ]
 }
