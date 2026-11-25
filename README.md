@@ -10,7 +10,7 @@ GradMeridian is a local-first catalogue for graduate study discovery and IELTS p
 - **IELTS Academy** covers test format, skills, learning resources and external mock references with their published access requirements.
 - **In development** are university and programme intelligence, automatic collection, owner authentication, applications, eligibility matching and IELTS practice progress. The [roadmap](docs/ROADMAP.md) tracks these capabilities.
 
-Phase 2 runs from curated JSON without accounts or environment variables. A configured Supabase instance can serve the same scholarship catalogue. See the [database setup and import](docs/DEPLOYMENT.md). See [implementation status](docs/IMPLEMENTATION_STATUS.md) and [screenshots](docs/screenshots/).
+Phase 3 runs from curated JSON without accounts or environment variables. Explore 25 universities and 39 master’s programmes by destination and discipline, check official ranking profiles, or compare and bookmark records. A configured Supabase instance can serve the same academic and scholarship catalogues. See the [database setup and import](docs/DEPLOYMENT.md). See [implementation status](docs/IMPLEMENTATION_STATUS.md) and [screenshots](docs/screenshots/).
 
 ## Local development
 
