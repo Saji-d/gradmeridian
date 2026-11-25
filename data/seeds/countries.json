@@ -240,6 +240,21 @@
           "covers": "Official study information"
         }
       ]
+    },
+    {
+      "code": "SA",
+      "slug": "saudi-arabia",
+      "name": "Saudi Arabia",
+      "region": "Middle East",
+      "overview": null,
+      "officialEducationUrl": "https://studyinsaudi.moe.gov.sa/",
+      "immigrationUrl": null,
+      "sources": [
+        {
+          "url": "https://studyinsaudi.moe.gov.sa/",
+          "covers": "Official study information"
+        }
+      ]
     }
   ]
 }
