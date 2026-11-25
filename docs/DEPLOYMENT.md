@@ -7,7 +7,7 @@ GradMeridian runs with checked-in data by default. Scholarship and academic cata
 Use Docker, the Node and pnpm versions declared in the project, and the CLI version below. From the repository root, start the local API and PostgreSQL services.
 
 ```bash
-npx --yes supabase@3.4.0 start -x studio,mailpit,realtime,storage-api,imgproxy,edge-runtime,logflare,vector,postgres-meta,supavisor
+npx --yes supabase@3.4.0 start -x studio,mailpit,realtime,storage-api,imgproxy,edge-runtime,logflare,vector,postgres-meta,supavisor,gotrue
 ```
 
 Use the local API URL and secret key from `npx --yes supabase@3.4.0 status`. Enter the key at the prompt in your private shell. The import validates the checked-in scholarship and academic JSON. It publishes each catalogue in a separate transaction. An unchanged re-import leaves the academic snapshot, scholarship rows, linked cycle content and source evidence stable.
@@ -33,7 +33,7 @@ npx --yes supabase@3.4.0 stop
 
 For an existing Phase 2 database, the Phase 3 app can deploy first. Scholarship reads continue through the existing migration, and academic routes use the reviewed JSON while the academic RPC is missing or the snapshot is unpublished. Apply the academic migration before running the importer. The importer publishes scholarships first, so running it before that migration can update scholarships and then exit with an academic RPC error.
 
-1. In the approved Supabase project, enable the Data API with the `public` schema exposed. Leave `catalog_private` out of the exposed schemas. Disable public sign-ups and anonymous Auth sign-ins. Anonymous catalogue requests use the public API role and require no Auth identity.
+1. In the approved Supabase project, enable the Data API with the `public` schema exposed. Leave `catalog_private` out of the exposed schemas. Keep public signups and anonymous sign-ins disabled in Supabase as a defense-in-depth setting. Anonymous catalogue requests use the public API role and require no Auth identity.
 2. From the repository root, sign in with the operator's CLI account and link the project. Enter the project reference and database password when requested by your shell or the CLI. Inspect the dry run and apply all migrations.
 
    ```bash
@@ -62,3 +62,7 @@ See the [Supabase CLI reference](https://supabase.com/docs/reference/cli/introdu
 ## Hosted app setup
 
 Before connecting the repository or uploading content to Vercel, verify that Model Training is disabled in the team's settings. Keep the deployment local if the opt-out cannot be verified. Configure `SUPABASE_URL` and `SUPABASE_PUBLISHABLE_KEY` as server-side app environment variables for the intended Vercel environment and redeploy after changing them. Use the project URL, with no Data API path appended, and its publishable key. Set Preview separately if previews need database access. The app uses the publishable key and the public catalogue policy. Verify response headers, cache behavior and environment separation after deployment. Leave scheduled ingestion disabled. [Vercel environment variables](https://vercel.com/docs/environment-variables), [Vercel terms](https://vercel.com/legal/terms)
+
+## Browser personalization
+
+Phase 5 uses the existing public catalogue and adds no database migration or visitor identity setup. Open Profile, Settings and My Matches in public browsing mode to verify browser-local editing, export, import and clearing.
