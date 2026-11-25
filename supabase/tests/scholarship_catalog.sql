@@ -40,7 +40,8 @@ begin
     raise exception 'Idempotency or normalization failed';
   end if;
 
-  if exists (select from public.scholarship_cycles where label = '2026/27'
+  if exists (select from public.scholarship_cycles where label = '2026/27' and scholarship_id =
+    (select id from public.scholarships where slug = 'phase-two-test')
     and (closes_on is not null or last_verified_at::date is distinct from date '2026-11-25')) then
     raise exception 'Import lost verification date or known null';
   end if;
