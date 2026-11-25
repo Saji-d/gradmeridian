@@ -797,6 +797,27 @@
           "covers": "current programme or concentration name and degree"
         }
       ]
+    },
+    {
+      "slug": "mbzuai-robotics",
+      "name": "Robotics",
+      "universitySlug": "mbzuai",
+      "degree": "MSc",
+      "discipline": "Robotics",
+      "durationMonths": null,
+      "credits": null,
+      "language": null,
+      "englishRequirement": null,
+      "tuitionNote": null,
+      "deadlineNote": null,
+      "url": "https://mbzuai.ac.ae/academics/msc-programs",
+      "verifiedOn": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://mbzuai.ac.ae/academics/msc-programs",
+          "covers": "current programme or concentration name and degree"
+        }
+      ]
     }
   ]
 }
