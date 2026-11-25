@@ -20,7 +20,7 @@ export function proxy(request: NextRequest) {
   headers.set("Content-Security-Policy", policy);
   const response = NextResponse.next({ request: { headers } });
   response.headers.set(dev ? "Content-Security-Policy-Report-Only" : "Content-Security-Policy", policy);
-  if (/^\/(admin|my-matches|applications|documents|calendar|bookmarks|notifications|profile|settings)(\/|$)/.test(request.nextUrl.pathname)) {
+  if (/^\/(admin|my-matches|applications|documents|calendar|bookmarks|compare|notifications|profile|settings)(\/|$)/.test(request.nextUrl.pathname)) {
     response.headers.set("Cache-Control", "private, no-store");
     response.headers.set("X-Robots-Tag", "noindex");
   }
