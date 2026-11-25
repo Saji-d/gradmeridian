@@ -503,6 +503,27 @@
           "covers": "programme name and degree, credits, teaching language"
         }
       ]
+    },
+    {
+      "slug": "eth-zurich-computational-science-and-engineering",
+      "name": "Computational Science and Engineering",
+      "universitySlug": "eth-zurich",
+      "degree": "MSc",
+      "discipline": "Computational Science",
+      "durationMonths": null,
+      "credits": null,
+      "language": null,
+      "englishRequirement": null,
+      "tuitionNote": null,
+      "deadlineNote": null,
+      "url": "https://ethz.ch/en/studies/master/application/profile-requirements.html",
+      "verifiedOn": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://ethz.ch/en/studies/master/application/profile-requirements.html",
+          "covers": "programme name and degree"
+        }
+      ]
     }
   ]
 }
