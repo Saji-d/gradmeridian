@@ -2,45 +2,84 @@ import Link from "next/link";
 import { Search } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Heading, Row } from "@/components/editorial";
-import { countries, destination, filterScholarships, humanize, scholarships } from "@/lib/catalog";
+import { BookmarkButton } from "@/components/scholarship-bookmarks";
+import { destination, formatDate, humanize } from "@/lib/catalog";
+import { getScholarships } from "@/lib/scholarship-data";
+import { applicationWindow, filters, searchScholarships, sorts } from "@/lib/scholarship-search";
 
 export const metadata = { title: "Scholarships" };
 
 export default async function ScholarshipList({ searchParams }: {
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
-  const params = await searchParams;
-  const query = typeof params.q === "string" ? params.q.slice(0, 120) : "";
-  const codes = [...new Set([
-    ...countries.items.map((item) => item.code),
-    ...scholarships.items.map((item) => item.countryCode),
-  ])];
-  codes.sort((a, b) => destination(a).localeCompare(destination(b)));
-  const fundingTypes = [...new Set(scholarships.items.map((item) => item.fundingType))].sort();
-  const country = typeof params.country === "string" && codes.includes(params.country) ? params.country : "";
-  const funding = typeof params.funding === "string" && fundingTypes.includes(params.funding) ? params.funding : "";
-  const items = filterScholarships(query, country, funding);
+  const raw = await searchParams;
+  const today = new Date().toISOString().slice(0, 10);
+  const params = new URLSearchParams();
+  const query = typeof raw.q === "string" ? raw.q.trim().slice(0, 120) : "";
+  const catalog = await getScholarships(query);
+  if (query) params.set("q", query);
+  const sort = typeof raw.sort === "string" && Object.hasOwn(sorts, raw.sort) ? raw.sort : "name";
+  if (sort !== "name") params.set("sort", sort);
+  const facets = filters.map(({ name, label, values, display = (value: string) => value }) => {
+    const options = [...new Set(catalog.items.flatMap((item) => values(item, today))
+      .filter((value): value is string => Boolean(value)))].sort((a, b) => display(a).localeCompare(display(b), "en", { numeric: true }));
+    const selected = raw[name];
+    if (typeof selected === "string" && (options.includes(selected) || name === "country" && /^[A-Z]{2}$/.test(selected))) {
+      params.set(name, selected);
+      if (!options.includes(selected)) options.push(selected);
+    }
+    return { name, label, display, options };
+  });
+  const filtered = params.size > 0;
+  if (typeof raw.page === "string") params.set("page", raw.page);
+  const { total, page, pages, items } = searchScholarships(catalog.items, params, today, catalog.matchedSlugs);
+  function pageLink(number: number) {
+    const next = new URLSearchParams(params);
+    if (number === 1) next.delete("page");
+    else next.set("page", String(number));
+    return next.size ? `/scholarships?${next}` : "/scholarships";
+  }
+
+  const facet = ({ name, label, display, options }: typeof facets[number]) =>
+    <label key={name}>{label}
+      <select name={name} defaultValue={params.get(name) ?? ""}>
+        <option value="">Any</option>
+        {options.map((value) => <option key={value} value={value}>{display(value)}</option>)}
+      </select>
+    </label>;
 
   return <>
-    <Heading title="Scholarships" description="Browse funding opportunities and check the award terms, eligibility and application sources." date={scholarships.verifiedOn} />
-    <form key={JSON.stringify([query, country, funding])} action="/scholarships" method="get" className="filters" aria-label="Filter scholarships">
+    <Heading title="Scholarships" description="Browse funding opportunities and check award terms, eligibility and official application sources." date={catalog.verifiedOn ?? undefined} />
+    <form key={pageLink(1)} action="/scholarships" method="get" className="filters scholarship-filters" aria-label="Filter scholarships">
       <label>Search <input name="q" placeholder="Name, provider or field" defaultValue={query} maxLength={120} /></label>
-      <label>Destination <select name="country" defaultValue={country}>
-        <option value="">All destinations</option>
-        {codes.map((code) => <option key={code} value={code}>{destination(code)}</option>)}
+      {facets.filter(({ name }) => name === "country" || name === "funding").map(facet)}
+      <label>Sort by <select name="sort" defaultValue={sort}>
+        {Object.entries(sorts).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
       </select></label>
-      <label>Funding <select name="funding" defaultValue={funding}>
-        <option value="">All funding types</option>
-        {fundingTypes.map((type) => <option key={type} value={type}>{humanize(type)}</option>)}
-      </select></label>
+      <details className="more-filters" open={facets.some(({ name }) => name !== "country" && name !== "funding" && params.has(name)) || undefined}>
+        <summary>More filters</summary>
+        <div className="filters">{facets.filter(({ name, options }) => name !== "country" && name !== "funding" && options.length).map(facet)}</div>
+        <p className="muted">Check the official sources for programme-specific requirements and dates.</p>
+      </details>
       <Button type="submit"><Search size={16} aria-hidden="true" /> Search</Button>
     </form>
-    <div className="section-heading results"><h2>{items.length} {items.length === 1 ? "scholarship" : "scholarships"}</h2>
-      {(query || country || funding) && <Link href="/scholarships">Clear filters</Link>}
+    <div className="section-heading results"><h2>{total} {total === 1 ? "scholarship" : "scholarships"}</h2>
+      {filtered && <Link href="/scholarships">Clear filters</Link>}
     </div>
     {items.length ? <div className="listing">{items.map((item) => <Row nested key={item.slug} title={item.name}
-      href={`/scholarships/${item.slug}`} meta={`${destination(item.countryCode)} / ${humanize(item.fundingType)} funding`}>
+      href={`/scholarships/${item.slug}`} meta={`${destination(item.countryCode)} / ${item.fundingType ? `${humanize(item.fundingType)} funding` : "Funding category unverified"}`}>
       <p>{item.summary}</p>
-    </Row>)}</div> : <p className="empty">No scholarships match these filters. Try a different search or clear the filters.</p>}
+      <p className="muted">{applicationWindow(item, today)}
+        {item.cycle?.closes && ` · ${formatDate(item.cycle.closes)}`}
+        {item.cycle?.notes && ` · ${item.cycle.notes}`}</p>
+      <BookmarkButton slug={item.slug} name={item.name} />
+    </Row>)}</div> : <p className="empty">{catalog.items.length
+      ? "No scholarships match these filters. Try a different search or clear the filters."
+      : "No scholarships are published in the catalogue yet."}</p>}
+    {pages > 1 && <nav className="pagination" aria-label="Scholarship pages">
+      {page > 1 && <Link href={pageLink(page - 1)} rel="prev">Previous page</Link>}
+      <span>Page {page} of {pages}</span>
+      {page < pages && <Link href={pageLink(page + 1)} rel="next">Next page</Link>}
+    </nav>}
   </>;
 }
