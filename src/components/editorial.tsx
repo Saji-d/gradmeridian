@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import type { ReactNode } from "react";
-import { formatDate } from "@/lib/catalog";
+import { formatDate } from "@/lib/format-date";
 
 export function Verify({ date }: { date: string }) {
   return <p className="verified"><span aria-hidden="true" />Sources checked <time dateTime={date}>{formatDate(date)}</time></p>;
