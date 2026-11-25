@@ -1,5 +1,5 @@
 import {
-  Archive, BookOpen, Building2, CalendarDays, ClipboardCheck, FileText, Globe2,
+  Archive, Bell, BookOpen, Building2, CalendarDays, ClipboardCheck, FileText, Globe2,
   GraduationCap, Headphones, LayoutDashboard, LibraryBig, MapPin, Mic, PenLine, Sparkles, Trophy,
 } from "lucide-react";
 
@@ -14,6 +14,8 @@ export const studyNav = [
 export const studyWorkspace = [
   { href: "/calendar", label: "Calendar", icon: CalendarDays },
   { href: "/applications", label: "Applications", icon: FileText },
+  { href: "/documents", label: "Documents", icon: ClipboardCheck },
+  { href: "/notifications", label: "Reminders", icon: Bell },
   { href: "/bookmarks", label: "Bookmarks", icon: Archive },
 ];
 

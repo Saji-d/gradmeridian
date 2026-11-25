@@ -8,14 +8,13 @@ import type { DiscoveryQuery } from "@/lib/academic-discovery";
 import { countries, destination } from "@/lib/catalog";
 import { getAcademics } from "@/lib/scholarship-data";
 import { Facts } from "@/components/editorial";
+import { ApplicationsWorkspace } from "@/features/applications/workspace";
 import { StudyWorkspace } from "@/features/ielts/study";
 import { skillNav } from "@/lib/navigation";
 
+const applicationTitles = { applications: "Applications", documents: "Documents", calendar: "Calendar", notifications: "Reminders" };
+
 const unavailable = {
-  applications: "Applications",
-  documents: "Documents",
-  calendar: "Calendar",
-  notifications: "Notifications",
   admin: "Administration",
   "admin/sources": "Source administration",
   "admin/workers": "Worker administration",
@@ -48,8 +47,14 @@ function route(segments: string[]) {
     return { title: languageTitles[child], page: <IeltsLanguage section={child} /> };
   }
 
-  const title = hasKey(unavailable, key) ? unavailable[key]
-    : section === "applications" && segments.length === 2 ? "Application details" : undefined;
+  if (segments.length === 1 && hasKey(applicationTitles, section)) {
+    const title = applicationTitles[section];
+    return { title, page: <><Heading title={title} /><ApplicationsWorkspace page={section} /></> };
+  }
+  if (section === "applications" && segments.length === 2) {
+    return { title: "Application details", page: <><Heading title="Application details" /><ApplicationsWorkspace page={section} id={child} /></> };
+  }
+  const title = hasKey(unavailable, key) ? unavailable[key] : undefined;
   if (!title) return null;
 
   return { title, page: <>
