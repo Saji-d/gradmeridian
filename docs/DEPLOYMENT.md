@@ -1,16 +1,16 @@
 # Deployment
 
-GradMeridian runs with checked-in data by default. Phase 2 adds optional scholarship reads from the Supabase Data API. Hosting requires an approved Supabase Free and Vercel Hobby project. Review the [free-tier budget](FREE_TIER_BUDGET.md) and [security requirements](SECURITY_AND_PRIVACY.md) first.
+GradMeridian runs with checked-in data by default. Scholarship and academic catalogue reads can use the Supabase Data API. Hosting requires an approved Supabase Free and Vercel Hobby project. Review the [free-tier budget](FREE_TIER_BUDGET.md) and [security requirements](SECURITY_AND_PRIVACY.md) first.
 
-## Local scholarship database
+## Local catalogue database
 
 Use Docker, the Node and pnpm versions declared in the project, and the CLI version below. From the repository root, start the local API and PostgreSQL services.
 
 ```bash
-npx --yes supabase@3.4.0 start -x studio,mailpit,realtime,storage-api,imgproxy,edge-runtime,logflare,vector,postgres-meta,pooler
+npx --yes supabase@3.4.0 start -x studio,mailpit,realtime,storage-api,imgproxy,edge-runtime,logflare,vector,postgres-meta,supavisor
 ```
 
-Use the local API URL and secret key from `npx --yes supabase@3.4.0 status`. Enter the key at the prompt in your private shell. The import validates the checked-in scholarship JSON and publishes it in one database transaction. An unchanged re-import leaves the published rows, linked cycle content and source evidence stable.
+Use the local API URL and secret key from `npx --yes supabase@3.4.0 status`. Enter the key at the prompt in your private shell. The import validates the checked-in scholarship and academic JSON. It publishes each catalogue in a separate transaction. An unchanged re-import leaves the academic snapshot, scholarship rows, linked cycle content and source evidence stable.
 
 ```bash
 read -rs -p 'Local Supabase secret key: ' gradmeridian_import_key
@@ -19,7 +19,7 @@ SUPABASE_URL=http://127.0.0.1:54321 SUPABASE_SERVICE_ROLE_KEY="$gradmeridian_imp
 unset gradmeridian_import_key
 ```
 
-Use the local publishable key to run the app with the database. Leaving both app variables unset serves the JSON. With both configured, an empty database shows an empty catalogue and a failed request shows a retry state.
+Use the local publishable key to run the app with the database. Leaving both app variables unset serves the JSON. With both configured, scholarship request failures show a retry state. Academic routes use checked-in JSON when their snapshot is unpublished, unreachable or invalid.
 
 ```bash
 read -rs -p 'Local Supabase publishable key: ' gradmeridian_publishable_key
@@ -31,8 +31,10 @@ npx --yes supabase@3.4.0 stop
 
 ## Hosted database setup
 
+For an existing Phase 2 database, the Phase 3 app can deploy first. Scholarship reads continue through the existing migration, and academic routes use the reviewed JSON while the academic RPC is missing or the snapshot is unpublished. Apply the academic migration before running the importer. The importer publishes scholarships first, so running it before that migration can update scholarships and then exit with an academic RPC error.
+
 1. In the approved Supabase project, enable the Data API with the `public` schema exposed. Leave `catalog_private` out of the exposed schemas. Disable public sign-ups and anonymous Auth sign-ins. Anonymous catalogue requests use the public API role and require no Auth identity.
-2. From the repository root, sign in with the operator's CLI account and link the project. Enter the project reference and database password when requested by your shell or the CLI. Inspect the dry run and apply both migrations.
+2. From the repository root, sign in with the operator's CLI account and link the project. Enter the project reference and database password when requested by your shell or the CLI. Inspect the dry run and apply all migrations.
 
    ```bash
    npx --yes supabase@3.4.0 login
@@ -53,7 +55,7 @@ npx --yes supabase@3.4.0 stop
    unset gradmeridian_supabase_url gradmeridian_import_key
    ```
 
-4. Verify the anonymous API call to `/rest/v1/rpc/read_scholarship_catalog` using the project publishable key in the `apikey` header. It should return the expected count of public records. Check the app's scholarship list, a detail route and a destination page. Allow up to five minutes for cached responses to refresh after later imports.
+4. Verify the anonymous API call to `/rest/v1/rpc/read_scholarship_catalog` using the project publishable key in the `apikey` header. It should return the expected count of public records. Check the app's scholarship list, a detail route and a destination page. Also check `/rest/v1/rpc/read_academic_catalog` for the university and programme counts, then open an academic detail page. Allow up to five minutes for cached responses to refresh after later imports.
 
 See the [Supabase CLI reference](https://supabase.com/docs/reference/cli/introduction) and [API key guide](https://supabase.com/docs/guides/getting-started/api-keys).
 
