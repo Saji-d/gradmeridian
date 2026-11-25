@@ -68,7 +68,7 @@ export function Shell({ children }: { children: ReactNode }) {
         <nav aria-label={isIelts ? "IELTS navigation" : "Study Abroad navigation"}>
           <p className="nav-label">{isIelts ? "IELTS Academy" : "Study Abroad"}</p>
           <SidebarLinks items={mainLinks} path={path} />
-          <p className="nav-label secondary-label">{isIelts ? "Practice library" : "My workspace"}</p>
+          <p className="nav-label secondary-label">{isIelts ? "Study and resources" : "My workspace"}</p>
           <SidebarLinks items={otherLinks} path={path} />
           <div className="sidebar-settings"><SidebarLinks items={settings} path={path} /></div>
         </nav>

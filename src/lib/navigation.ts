@@ -1,6 +1,6 @@
 import {
   Archive, Bell, BookOpen, Building2, CalendarDays, ClipboardCheck, FileText, Globe2,
-  GraduationCap, Headphones, LayoutDashboard, LibraryBig, MapPin, Mic, PenLine, Sparkles, Trophy,
+  ChartNoAxesColumn, GraduationCap, Headphones, LayoutDashboard, LibraryBig, MapPin, Mic, PenLine, Sparkles, Trophy,
 } from "lucide-react";
 
 export const studyNav = [
@@ -32,6 +32,8 @@ export const ieltsNav = [
 ];
 
 export const ieltsPractice = [
+  { href: "/ielts/study-plan", label: "Study plan", icon: CalendarDays },
+  { href: "/ielts/progress", label: "Progress", icon: ChartNoAxesColumn },
   { href: "/ielts/resources", label: "Resources", icon: LibraryBig },
   { href: "/ielts/mock-tests", label: "Mock tests", icon: ClipboardCheck },
   { href: "/ielts/ai-tools", label: "AI tools", icon: Sparkles },
