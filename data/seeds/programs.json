@@ -461,6 +461,27 @@
           "covers": "programme name and degree, credits, teaching language"
         }
       ]
+    },
+    {
+      "slug": "eth-zurich-robotics-systems-and-control",
+      "name": "Robotics, Systems and Control",
+      "universitySlug": "eth-zurich",
+      "degree": "MSc",
+      "discipline": "Robotics",
+      "durationMonths": null,
+      "credits": 90,
+      "language": "English",
+      "englishRequirement": null,
+      "tuitionNote": null,
+      "deadlineNote": null,
+      "url": "https://ethz.ch/en/studies/master/degree-programmes/engineering-sciences.html",
+      "verifiedOn": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://ethz.ch/en/studies/master/degree-programmes/engineering-sciences.html",
+          "covers": "programme name and degree, credits, teaching language"
+        }
+      ]
     }
   ]
 }
