@@ -20,10 +20,10 @@ flowchart TD
     A[Shared navigation and dashboard] --> B[Study Abroad]
     A --> C[IELTS Academy]
     B --> D[Scholarships countries universities programmes]
-    B -. Later .-> E[Matching and application management]
+    B --> E[Browser My Matches]
     C --> F[Format skills resources and external mocks]
     C -. Later .-> G[Practice planning and progress]
-    A -. Later owner session .-> H[Profile and administration]
+    A --> H[Browser profile and settings]
 ```
 
 ## Repository layout
@@ -32,33 +32,15 @@ flowchart TD
 
 `data/` stores reviewed seed and source JSON, `workers/` contains offline Python entry points and tests, and `supabase/migrations/` owns versioned SQL. `tests/` contains application tests, `scripts/` local verification commands, `public/` static public assets and `.github/workflows/` CI definitions.
 
-## Authentication and authorization
-
-```mermaid
-sequenceDiagram
-    actor Owner
-    participant App as Next.js server
-    participant Auth as Supabase Auth
-    participant DB as Supabase Data API and RLS
-    Owner->>App: Sign in with provisioned account
-    App->>Auth: Validate credentials and session
-    Auth-->>App: Trusted owner identity
-    Owner->>App: Request private data
-    App->>DB: User-scoped request with JWT
-    DB-->>App: Rows allowed by owner policies
-    App-->>Owner: Private response
-```
-
-## Personal data boundaries
+## Personal data boundary
 
 ```mermaid
 flowchart LR
-    B[Anonymous browser] --> C[Approved catalog and resources]
-    O[Provisioned owner] --> S[Authenticated server boundary]
-    S --> P[(Owner-scoped profile and saved records)]
-    W[Worker with no personal data] --> R[Registry and reviewed public sources]
-    R -. Future controlled publication .-> C
-    M[Migration operator] --> A[(Private provenance and audit)]
+    S[Next.js server] -->|Public catalogue and UTC date| M[Matching in the browser]
+    F[Profile and Settings] -->|Validate and save| L[(Browser local storage)]
+    L --> M
+    M --> R[My Matches]
+    J[Local JSON file] <-->|Import and download| F
 ```
 
-The authentication flow and runtime private routes are design targets. The migration already constrains direct table privileges and RLS, with a local SQL test. See [security and privacy](SECURITY_AND_PRIVACY.md), [deployment](DEPLOYMENT.md) and the [offline architecture walkthrough](architecture.html).
+The public catalogue can come from the Phase 1–4 database or the checked-in seeds. Profile, preferences, imported data and computed matches stay in the visitor’s browser. The browser can export them to a local file or clear them after confirmation. See [security and privacy](SECURITY_AND_PRIVACY.md), [deployment](DEPLOYMENT.md) and the [offline architecture walkthrough](architecture.html).
