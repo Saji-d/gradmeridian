@@ -8,6 +8,7 @@ import type { DiscoveryQuery } from "@/lib/academic-discovery";
 import { countries, destination } from "@/lib/catalog";
 import { getAcademics } from "@/lib/scholarship-data";
 import { Facts } from "@/components/editorial";
+import { StudyWorkspace } from "@/features/ielts/study";
 import { skillNav } from "@/lib/navigation";
 
 const unavailable = {
@@ -15,8 +16,6 @@ const unavailable = {
   documents: "Documents",
   calendar: "Calendar",
   notifications: "Notifications",
-  "ielts/study-plan": "Study plan",
-  "ielts/progress": "IELTS progress",
   admin: "Administration",
   "admin/sources": "Source administration",
   "admin/workers": "Worker administration",
@@ -34,6 +33,11 @@ function route(segments: string[]) {
   const key = segments.join("/");
   if (key === "disciplines") return { title: "Academic disciplines", page: <Disciplines /> };
   if (key === "ielts") return { title: "IELTS Academy", page: <IeltsOverview /> };
+  if (key === "ielts/study-plan" || key === "ielts/progress") {
+    const page = child === "study-plan" ? "plan" : "progress";
+    const title = page === "plan" ? "Study plan" : "IELTS progress";
+    return { title, page: <><Heading title={title} /><StudyWorkspace page={page} /></> };
+  }
   const skill = skillNav.find((entry) => entry.href === `/${key}`);
   if (skill) return { title: skill.label, page: <IeltsSkill skill={skill.id} /> };
   if (section === "ielts" && segments.length === 2 && hasKey(libraryTitles, child)) {
