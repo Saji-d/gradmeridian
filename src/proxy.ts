@@ -10,6 +10,7 @@ export function proxy(request: NextRequest) {
     "connect-src 'self'",
     "img-src 'self' data:",
     "font-src 'self'",
+    "media-src 'self' data:",
     "object-src 'none'",
     "base-uri 'none'",
     "frame-ancestors 'none'",

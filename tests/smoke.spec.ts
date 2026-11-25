@@ -14,7 +14,7 @@ test("browses verified data, filters, theme and IELTS from the production build"
   const nonce = policy?.match(/'nonce-([^']+)'/)?.[1];
   expect(nonce).toBeTruthy();
   expect(await page.locator("head script").first().evaluate((script: HTMLScriptElement) => script.nonce)).toBe(nonce);
-  expect(response?.headers()["permissions-policy"]).toContain("microphone=()");
+  expect(response?.headers()["permissions-policy"]).toContain("microphone=(self)");
   await expect(page.getByRole("heading", { name: "Your world of academic opportunities." })).toBeVisible();
 
   await page.getByRole("button", { name: "Switch color theme" }).click();

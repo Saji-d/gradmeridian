@@ -3,6 +3,8 @@ import { ArrowRight } from "lucide-react";
 import { Facts, Heading, Row, Sources, TextList } from "@/components/editorial";
 import { format, humanize, mocks, resources } from "@/lib/catalog";
 import { lessons } from "@/features/ielts/lessons";
+import { WritingPractice } from "@/features/ielts/writing";
+import { SpeakingPractice } from "@/features/ielts/speaking";
 import { skillNav } from "@/lib/navigation";
 
 const aiResourceIds = ["bc-ready", "cam-write-improve", "elsa-speak"];
@@ -46,6 +48,8 @@ export function IeltsOverview() {
     </div>
     <section className="detail-section"><h2>Study and practice</h2>
       <div className="library-links">
+        <Link href="/ielts/study-plan">Study plan</Link>
+        <Link href="/ielts/progress">Progress</Link>
         <Link href="/ielts/resources">Resource library</Link>
         <Link href="/ielts/mock-tests">Mock tests</Link>
         <Link href="/ielts/ai-tools">AI tools</Link>
@@ -70,6 +74,8 @@ export function IeltsSkill({ skill }: { skill: "listening" | "reading" | "writin
 
   return <>
     <Heading title={humanize(skill)} description="IELTS Academic test format and practice resources." date={format.verifiedOn} />
+    {skill === "writing" && <WritingPractice />}
+    {skill === "speaking" && <SpeakingPractice />}
     <section className="detail-section"><h2>Test structure</h2><TextList items={skillFormat.structure} /></section>
     <section className="detail-section"><h2>Question types</h2><TextList items={skillFormat.questionTypes} /></section>
     <section className="detail-section"><h2>Scoring</h2><p>{skillFormat.scoringNotes}</p></section>
@@ -84,7 +90,7 @@ export const libraryTitles = { resources: "Resource library", "mock-tests": "Moc
 export function IeltsLibrary({ section }: { section: keyof typeof libraryTitles }) {
   if (section === "mock-tests") return <>
     <Heading title={libraryTitles[section]} description="Use the provider links to find practice tests and see what each offers for timing, access and feedback." date={mocks.verifiedOn} />
-    <p className="notice">In-app mock tests and score tracking are not built yet.</p>
+    <p className="notice"><Link href="/ielts/progress">Log results from a practice test</Link></p>
     <div className="listing">{mocks.items.map((item) => <Row key={item.id} external title={item.name}
       href={item.url} meta={`${item.provider} / ${humanize(item.variant)}`}>
       <p>{item.modules.map(humanize).join(", ")}{item.durationMinutes ? ` / ${item.durationMinutes} minutes` : ""}</p>
