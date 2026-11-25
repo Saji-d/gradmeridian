@@ -31,7 +31,7 @@ npx --yes supabase@3.4.0 stop
 
 ## Hosted database setup
 
-For an existing Phase 2 database, the Phase 3 app can deploy first. Scholarship reads continue through the existing migration, and academic routes use the reviewed JSON while the academic RPC is missing or the snapshot is unpublished. Apply the academic migration before running the importer. The importer publishes scholarships first, so running it before that migration can update scholarships and then exit with an academic RPC error.
+The current app releases independently of the cloud catalogue. Apply pending migrations before publishing new reviewed data. The importer publishes the scholarship and academic catalogues in separate transactions. Review the linked project and its backup before running the owner-only commands.
 
 1. In the approved Supabase project, enable the Data API with the `public` schema exposed. Leave `catalog_private` out of the exposed schemas. Keep public signups and anonymous sign-ins disabled in Supabase as a defense-in-depth setting. Anonymous catalogue requests use the public API role and require no Auth identity.
 2. From the repository root, sign in with the operator's CLI account and link the project. Enter the project reference and database password when requested by your shell or the CLI. Inspect the dry run and apply all migrations.
@@ -61,8 +61,20 @@ See the [Supabase CLI reference](https://supabase.com/docs/reference/cli/introdu
 
 ## Hosted app setup
 
-Before connecting the repository or uploading content to Vercel, verify that Model Training is disabled in the team's settings. Keep the deployment local if the opt-out cannot be verified. Configure `SUPABASE_URL` and `SUPABASE_PUBLISHABLE_KEY` as server-side app environment variables for the intended Vercel environment and redeploy after changing them. Use the project URL, with no Data API path appended, and its publishable key. Set Preview separately if previews need database access. The app uses the publishable key and the public catalogue policy. Verify response headers, cache behavior and environment separation after deployment. Leave scheduled ingestion disabled. [Vercel environment variables](https://vercel.com/docs/environment-variables), [Vercel terms](https://vercel.com/legal/terms)
+Before connecting the repository or uploading content to Vercel, verify that Model Training is disabled in the team's settings. Keep the deployment local until the opt-out is confirmed. Configure `SUPABASE_URL` and `SUPABASE_PUBLISHABLE_KEY` as server-side app environment variables for the intended Vercel environment and redeploy after changing them. Use the project URL, with no Data API path appended, and its publishable key. Set Preview separately if previews need database access. The app uses the publishable key and the public catalogue policy. Production deployment follows pushes to the connected main branch. Verify headers, cache behavior and environment separation after each release. [Vercel environment variables](https://vercel.com/docs/environment-variables), [Vercel terms](https://vercel.com/legal/terms)
 
 ## Browser personalization
 
-Phase 5 uses the existing public catalogue and adds no database migration or visitor identity setup. Open Profile, Settings and My Matches in public browsing mode to verify browser-local editing, export, import and clearing.
+The app uses the public catalogue without visitor identities. Open Profile, Settings, My Matches, Bookmarks, Applications and IELTS progress in a temporary browser context to verify editing, export, import and clearing.
+
+## Release verification
+
+Run the full [local checks](TESTING.md) in a copy with no dotenv files, then push the verified release through the connected repository. Watch the CI run for the exact main commit. Once the deployment check succeeds, run the public smoke check.
+
+```bash
+node scripts/smoke-production.mjs
+```
+
+The check sends read-only requests to the live origin. It verifies catalogue search, public and browser-workspace pages, per-response script nonces, privacy headers and three expected 404s. Pass a loopback origin to check a local production build. Use a temporary browser context to verify interactive controls and storage.
+
+The review worker has a weekly schedule and manual dispatch on the default branch. It publishes bounded review evidence and uses the dated operator reading described in the [free-tier budget](FREE_TIER_BUDGET.md). The app serves the published or reviewed local catalogue when the worker is paused. An owner reviews evidence and publishes curated records through the protected import path.
