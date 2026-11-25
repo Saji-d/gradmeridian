@@ -18,9 +18,9 @@ from workers.fetch import digest
 from workers.probe import DEADLINE_SECONDS
 from workers.registry import DATA, load_registry
 from workers.validate import validate
+from workers.usage import usage_status
 
 RUN_SECONDS = 60
-MAX_PROBES = 2
 HISTORY_LIMIT = 12
 QUEUE_LIMIT = 150
 
@@ -90,12 +90,13 @@ def run(state, args, save):
     reviewed = seeds("scholarships")
     now = datetime.now(UTC)
     deadline = time.monotonic() + RUN_SECONDS
+    usage = usage_status(os.environ.get("WORKER_USAGE_SNAPSHOT"), now.date())
     history = state["history"]
     for previous in history:
         if previous["status"] == "running":
             previous["status"] = "interrupted"
     run_info = {"id": str(uuid4()), "started_at": now.isoformat(), "status": "running",
-                "dry_run": args.dry_run, "results": []}
+                "dry_run": args.dry_run, "usage": usage, "results": []}
     history.append(run_info)
     del history[:-HISTORY_LIMIT]
     save()
@@ -103,6 +104,7 @@ def run(state, args, save):
     for key, source, target, approved in discover(registry):
         if args.source and key != args.source:
             continue
+        attempted = False
         checkpoint = state["sources"].setdefault(key, {})
         due = checkpoint.get("next_check")
         approved = approved and source.permission == "allowed" and source.extraction == "html"
@@ -111,13 +113,14 @@ def run(state, args, save):
             result = {"outcome": "manual_review", "reason": "no_exact_approval"}
         elif due and now < datetime.fromisoformat(due) and checkpoint.get("approval") == cache_key:
             result = {"outcome": "deferred", "next_check": due}
-        elif probes >= MAX_PROBES or time.monotonic() >= deadline:
-            result = {"outcome": "deferred", "reason": "run_budget"}
+        elif probes >= usage["max_probes"] or time.monotonic() >= deadline:
+            result = {"outcome": "deferred", "reason": "quota_guard" if probes >= usage["max_probes"] < 2 else "run_budget"}
             if not checkpoint.get("last_success") or now > datetime.fromisoformat(checkpoint["last_success"]) + timedelta(days=source.refresh_days + 7):
                 checkpoint["health"] = "stale_information"
         else:
             if probes:
                 time.sleep(1)
+            attempted = True
             probes += 1
             prior = checkpoint.get("response", {}) if checkpoint.get("approval") == cache_key else {}
             result = probe(source.id, prior, max(0, min(DEADLINE_SECONDS, deadline - time.monotonic())))
@@ -158,7 +161,8 @@ def run(state, args, save):
             if not add_review(state, issue):
                 result["queue_full"] = True
         run_info["results"].append({"source": key, "url": target, **result})
-        save()
+        if attempted:
+            save()
     outcomes = [item["outcome"] for item in run_info["results"]]
     run_info.update(status="review_required" if {"manual_review", "source_unavailable", "fetched"} & set(outcomes)
                     else "completed", finished_at=datetime.now(UTC).isoformat())
@@ -179,7 +183,7 @@ def main():
     if args.resolve and (args.dry_run or args.source):
         parser.error("--resolve only updates the local review queue")
     validate()
-    if args.source and args.source not in load_registry():
+    if args.source and not any(key == args.source for key, *_ in discover(load_registry())):
         parser.error("unknown source ID")
     args.state_dir.mkdir(parents=True, exist_ok=True)
     state_path = args.state_dir / "checkpoint.json"
@@ -209,7 +213,7 @@ def main():
         }, "history": [{k: v for k, v in entry.items() if k != "results"} for entry in state["history"]],
             "review_queue": [dict(item, fingerprint=key) for key, item in state["queue"].items()]})
         print(json.dumps({"status": run_info["status"], "dry_run": args.dry_run,
-                          "sources": len(run_info["results"]), "review_queue": sum(item["state"] == "open" for item in state["queue"].values())}))
+                          "sources": len(run_info["results"]), "usage": run_info["usage"], "review_queue": sum(item["state"] == "open" for item in state["queue"].values())}))
 
 
 if __name__ == "__main__":
