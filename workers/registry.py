@@ -25,6 +25,7 @@ class Source:
     base_url: str
     permission: str
     extraction: str
+    refresh_days: int = 30
 
 
 def load_registry(path=DATA / "sources" / "sources.json"):
@@ -34,7 +35,8 @@ def load_registry(path=DATA / "sources" / "sources.json"):
         for field in ("id", "name", "owner", "type", "trust", "accessRestrictions", "extraction"):
             if not isinstance(record[field], str) or not record[field].strip():
                 raise ValueError(f"Missing registry field: {field}")
-        source = Source(record["id"], record["baseUrl"], record["crawlPermission"], record["extraction"])
+        source = Source(record["id"], record["baseUrl"], record["crawlPermission"],
+                        record["extraction"], record["refreshDays"])
         https_url(source.base_url)
         if (source.id in sources or source.permission not in {"allowed", "unknown", "restricted"}
                 or type(record["refreshDays"]) is not int or record["refreshDays"] <= 0):
