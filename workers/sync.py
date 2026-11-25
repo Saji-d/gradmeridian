@@ -1,0 +1,216 @@
+"""Run a bounded review-only synchronization from the curated catalog."""
+
+import argparse
+import fcntl
+import json
+import os
+import subprocess
+import sys
+import tempfile
+import time
+from datetime import UTC, datetime, timedelta
+from pathlib import Path
+from uuid import uuid4
+
+from workers.approvals import APPROVALS
+from workers.extract import deduplicate
+from workers.fetch import digest
+from workers.probe import DEADLINE_SECONDS
+from workers.registry import DATA, load_registry
+from workers.validate import validate
+
+RUN_SECONDS = 60
+MAX_PROBES = 2
+HISTORY_LIMIT = 12
+QUEUE_LIMIT = 150
+
+
+def seeds(name):
+    return json.loads((DATA / "seeds" / f"{name}.json").read_text())["items"]
+
+
+def discover(registry):
+    for source in registry.values():
+        approval = APPROVALS.get(source.id)
+        if not approval or approval.adapter != "link":
+            yield source.id, source, approval.target if approval else source.base_url, bool(approval)
+    for name in ("programs", "ielts-resources", "ielts-mock-tests"):
+        for item in seeds(name):
+            url = item["url"]
+            match = next(((source, approval) for sid, approval in APPROVALS.items()
+                          if (source := registry.get(sid)) and approval.adapter == "link"
+                          and approval.target == url), (None, None))
+            yield f"{name}:{item.get('slug') or item['id']}", match[0], url, match[1] is not None
+
+
+def probe(source_id, prior, timeout):
+    try:
+        process = subprocess.run(
+            [sys.executable, "-m", "workers.probe", source_id],
+            input=json.dumps(prior), capture_output=True, text=True, timeout=timeout, check=True,
+        )
+    except subprocess.TimeoutExpired as exc:
+        result = {"outcome": "source_unavailable", "reason": "process_deadline"}
+        if exc.stdout and b"\n" in exc.stdout:
+            result["policy"] = json.loads(exc.stdout.split(b"\n", 1)[0])
+        return result
+    except subprocess.CalledProcessError:
+        return {"outcome": "source_unavailable", "reason": "probe_process_failed"}
+    return json.loads(process.stdout.splitlines()[-1])
+
+
+def atomic_json(path, value):
+    with tempfile.NamedTemporaryFile(mode="w", dir=path.parent, delete=False) as stream:
+        temporary = Path(stream.name)
+        try:
+            json.dump(value, stream, indent=2, ensure_ascii=True)
+            stream.write("\n")
+            stream.flush()
+            os.fsync(stream.fileno())
+            os.replace(temporary, path)
+        finally:
+            temporary.unlink(missing_ok=True)
+
+
+def add_review(state, item):
+    key = digest(json.dumps(item, sort_keys=True).encode())
+    queue = state["queue"]
+    if key not in queue and len(queue) >= QUEUE_LIMIT:
+        reviewed = next((fingerprint for fingerprint, entry in queue.items()
+                         if entry["state"] == "reviewed"), None)
+        if reviewed is None:
+            return False
+        del queue[reviewed]
+    queue.setdefault(key, dict(item, state="open"))
+    return True
+
+
+def run(state, args, save):
+    registry = load_registry()
+    reviewed = seeds("scholarships")
+    now = datetime.now(UTC)
+    deadline = time.monotonic() + RUN_SECONDS
+    history = state["history"]
+    for previous in history:
+        if previous["status"] == "running":
+            previous["status"] = "interrupted"
+    run_info = {"id": str(uuid4()), "started_at": now.isoformat(), "status": "running",
+                "dry_run": args.dry_run, "results": []}
+    history.append(run_info)
+    del history[:-HISTORY_LIMIT]
+    save()
+    probes = 0
+    for key, source, target, approved in discover(registry):
+        if args.source and key != args.source:
+            continue
+        checkpoint = state["sources"].setdefault(key, {})
+        due = checkpoint.get("next_check")
+        approved = approved and source.permission == "allowed" and source.extraction == "html"
+        cache_key = digest(repr(APPROVALS[source.id]).encode()) if approved else None
+        if not approved:
+            result = {"outcome": "manual_review", "reason": "no_exact_approval"}
+        elif due and now < datetime.fromisoformat(due) and checkpoint.get("approval") == cache_key:
+            result = {"outcome": "deferred", "next_check": due}
+        elif probes >= MAX_PROBES or time.monotonic() >= deadline:
+            result = {"outcome": "deferred", "reason": "run_budget"}
+            if not checkpoint.get("last_success") or now > datetime.fromisoformat(checkpoint["last_success"]) + timedelta(days=source.refresh_days + 7):
+                checkpoint["health"] = "stale_information"
+        else:
+            if probes:
+                time.sleep(1)
+            probes += 1
+            prior = checkpoint.get("response", {}) if checkpoint.get("approval") == cache_key else {}
+            result = probe(source.id, prior, max(0, min(DEADLINE_SECONDS, deadline - time.monotonic())))
+            checkpoint["approval"] = cache_key
+            if not prior:
+                checkpoint.pop("response", None)
+            outcome = result["outcome"]
+            if outcome in {"fetched", "hash_unchanged", "not_modified"}:
+                if outcome != "not_modified":
+                    validators = {}
+                    for field, header in (("etag", "If-None-Match"), ("modified", "If-Modified-Since")):
+                        if value := result.pop(field):
+                            validators[header] = value
+                    checkpoint["response"] = {"hash": result["hash"], "validators": validators}
+                changed = outcome == "fetched" and "hash" in prior
+                checkpoint.update(health="healthy", failures=0, last_success=now.isoformat())
+                delay = timedelta(days=source.refresh_days)
+                if outcome == "fetched":
+                    result["change"] = "content_changed" if changed else "baseline"
+                    result["candidates"] = deduplicate(result["candidates"], reviewed)
+            else:
+                failures = min(checkpoint.get("failures", 0) + 1, 8)
+                checkpoint.update(health=outcome, failures=failures)
+                delay = timedelta(days=min(30, 2 ** (failures - 1)))
+                if outcome == "manual_review" or result.get("status") in {401, 403, 429}:
+                    delay = max(delay, timedelta(days=7))
+                delay = max(delay, timedelta(seconds=result.get("retry_seconds", 0)))
+            checkpoint.update(last_attempt=now.isoformat(), next_check=(now + delay).isoformat())
+        outcome = result["outcome"]
+        if outcome == "manual_review":
+            checkpoint["health"] = "manual_review"
+        if outcome in {"manual_review", "source_unavailable", "fetched"}:
+            issue = {"source": key, "url": target, "reason": result.get("reason", result.get("change")),
+                     "verification": "source_unavailable" if outcome == "source_unavailable" else "needs_verification"}
+            if "hash" in result:
+                issue["hash"] = result["hash"]
+                issue["candidates"] = result["candidates"]
+            if not add_review(state, issue):
+                result["queue_full"] = True
+        run_info["results"].append({"source": key, "url": target, **result})
+        save()
+    outcomes = [item["outcome"] for item in run_info["results"]]
+    run_info.update(status="review_required" if {"manual_review", "source_unavailable", "fetched"} & set(outcomes)
+                    else "completed", finished_at=datetime.now(UTC).isoformat())
+    run_info["http_attempts_recorded"] = sum(item.get("attempts", 0) for item in run_info["results"])
+    save()
+    return run_info
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--source", help="Limit the run to a registry source ID")
+    parser.add_argument("--dry-run", action="store_true", help="Probe and report without advancing state")
+    parser.add_argument("--state-dir", type=Path, default=Path(".worker-state"))
+    parser.add_argument("--resolve", metavar="FINGERPRINT",
+                        help="Mark a local queue item reviewed without changing the catalog")
+    parser.add_argument("--report", type=Path, default=Path("worker-review.json"))
+    args = parser.parse_args()
+    if args.resolve and (args.dry_run or args.source):
+        parser.error("--resolve only updates the local review queue")
+    validate()
+    if args.source and args.source not in load_registry():
+        parser.error("unknown source ID")
+    args.state_dir.mkdir(parents=True, exist_ok=True)
+    state_path = args.state_dir / "checkpoint.json"
+    if args.report.resolve() == state_path.resolve():
+        parser.error("report and checkpoint must use different paths")
+    with (args.state_dir / "sync.lock").open("a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        state = json.loads(state_path.read_text()) if state_path.exists() else {
+            "sources": {}, "history": [], "queue": {},
+        }
+
+        def save():
+            if not args.dry_run:
+                atomic_json(state_path, state)
+
+        if args.resolve:
+            if args.resolve not in state["queue"]:
+                parser.error("unknown review fingerprint")
+            state["queue"][args.resolve]["state"] = "reviewed"
+            save()
+            print(json.dumps({"reviewed": args.resolve}))
+            return
+        run_info = run(state, args, save)
+        atomic_json(args.report, {"run": run_info, "sources": {
+            key: {field: value for field, value in source.items() if field not in {"response", "approval"}}
+            for key, source in state["sources"].items()
+        }, "history": [{k: v for k, v in entry.items() if k != "results"} for entry in state["history"]],
+            "review_queue": [dict(item, fingerprint=key) for key, item in state["queue"].items()]})
+        print(json.dumps({"status": run_info["status"], "dry_run": args.dry_run,
+                          "sources": len(run_info["results"]), "review_queue": sum(item["state"] == "open" for item in state["queue"].values())}))
+
+
+if __name__ == "__main__":
+    main()
