@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Facts, Heading, Row, Sources, TextList } from "@/components/editorial";
 import { format, humanize, mocks, resources } from "@/lib/catalog";
+import { ObjectivePractice } from "@/features/ielts/objective";
 import { lessons } from "@/features/ielts/lessons";
 import { WritingPractice } from "@/features/ielts/writing";
 import { SpeakingPractice } from "@/features/ielts/speaking";
@@ -36,6 +37,11 @@ export function IeltsLanguage({ section }: { section: keyof typeof languageTitle
 export function IeltsOverview() {
   return <>
     <Heading title="IELTS Academy" description="Understand the Academic test format and prepare with practice material from IELTS providers and other publishers." date={format.verifiedOn} />
+    <section className="detail-section"><h2>Start studying</h2><TextList items={[
+      "Read the Academic test format, then try one Listening or Reading exercise.",
+      "Use a provider practice test to identify which skill needs more time.",
+      "Set a study plan and log the results you want to compare as you practise.",
+    ]} /></section>
     <div className="directory skills">
       {skillNav.map(({ href, label, icon: Icon, id }) => {
         const skillFormat = format.modules.find((item) => item.module === id);
@@ -74,6 +80,7 @@ export function IeltsSkill({ skill }: { skill: "listening" | "reading" | "writin
 
   return <>
     <Heading title={humanize(skill)} description="IELTS Academic test format and practice resources." date={format.verifiedOn} />
+    {(skill === "listening" || skill === "reading") && <ObjectivePractice key={skill} skill={skill} />}
     {skill === "writing" && <WritingPractice />}
     {skill === "speaking" && <SpeakingPractice />}
     <section className="detail-section"><h2>Test structure</h2><TextList items={skillFormat.structure} /></section>
