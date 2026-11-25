@@ -99,10 +99,10 @@ export function IeltsLibrary({ section }: { section: keyof typeof libraryTitles 
     <Heading title={libraryTitles[section]} description="Use the provider links to find practice tests and see what each offers for timing, access and feedback." date={mocks.verifiedOn} />
     <p className="notice"><Link href="/ielts/progress">Log results from a practice test</Link></p>
     <div className="listing">{mocks.items.map((item) => <Row key={item.id} external title={item.name}
-      href={item.url} meta={`${item.provider} / ${humanize(item.variant)}`}>
+      href={item.url} meta={`${item.provider} / ${item.official ? "Official IELTS provider" : "Third-party provider"} / ${humanize(item.variant)}`}>
       <p>{item.modules.map(humanize).join(", ")}{item.durationMinutes ? ` / ${item.durationMinutes} minutes` : ""}</p>
       <p>{accessLabel(item.access, item.registrationRequired)}</p><p>{item.scoring}</p>
-      {item.explanations && <p>{item.explanations}</p>}
+      <p>{item.explanations ?? "Answer explanations unverified."}</p>
     </Row>)}</div>
   </>;
 
