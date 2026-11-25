@@ -220,3 +220,7 @@ h2 { font-size: clamp(1.4rem, 2.2vw, 1.85rem); letter-spacing: -.025em; }
 .match-card ul { list-style: disc; padding-inline-start: 1.25rem; }
 .match-card .facts { margin-block: .8rem; }
 .match-card + .match-card { margin-top: .85rem; }
+
+.workspace-panel audio { width: 100%; max-width: 24rem; }
+.workspace-note { overflow-wrap: anywhere; white-space: pre-wrap; }
+.workspace-panel li > label:has(input[type="checkbox"]) { display: inline-flex; align-items: center; min-height: 44px; gap: .5rem; }
