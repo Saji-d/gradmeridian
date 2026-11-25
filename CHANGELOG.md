@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Added the Phase 2 scholarship explorer with full-text search, evidence-backed filters, sorting, pagination and shareable URLs.
+- Expanded the reviewed master's catalogue to 18 opportunities and added per-award review dates.
+- Added a transactional scholarship seed import, optional Supabase reads and versions of annual cycles and source evidence in PostgreSQL.
+- Added destination scholarship listings, richer application details, browser bookmarks and side-by-side comparison.
+- Added migration and browser coverage for imports, permissions, filter navigation and saved awards.
+
+## 0.1.0 foundation
+
 - Established the Phase 1 local application and reviewed academic and IELTS data foundation.
 - Added PostgreSQL catalog, cycle and provenance schema with RLS and a disposable verification harness.
 - Added offline registry and seed checks, a dry-run fetch skeleton and a manually triggered worker workflow.
