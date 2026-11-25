@@ -46,6 +46,14 @@ def validate(data=DATA):
                     https_url(value)
             if "sources" in required:
                 _evidence(record["sources"])
+            if name in {"universities", "programs"}:
+                date.fromisoformat(record["verifiedOn"])
+            if name == "universities":
+                for ranking in record["rankings"]:
+                    date.fromisoformat(ranking["verifiedOn"])
+                    https_url(ranking["url"])
+                    https_url(ranking["licenseUrl"])
+                    _require(ranking["license"] == "link-only" and ranking["rank"] is None, f"{identifier}: invalid ranking licence")
             if name == "scholarships":
                 date.fromisoformat(record["verifiedOn"])
                 coverage = record.get("tuitionCoveragePct")
@@ -68,6 +76,9 @@ def validate(data=DATA):
     ):
         for record in catalog[name][0]:
             _require(record[field] in catalog[destination][1], f"{name}: unknown {field} {record[field]}")
+    for record in catalog["universities"][0]:
+        _require(set(record["scholarshipSlugs"]) <= catalog["scholarships"][1],
+                 f"{record['slug']}: unknown scholarship slug")
     format_data = json.loads((data / "seeds" / "ielts-format.json").read_text(encoding="utf-8"))
     date.fromisoformat(format_data["verifiedOn"])
     _evidence(format_data["sources"])
