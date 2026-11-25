@@ -1,0 +1,41 @@
+import {
+  Archive, BookOpen, Building2, CalendarDays, ClipboardCheck, FileText, Globe2,
+  GraduationCap, Headphones, LayoutDashboard, LibraryBig, MapPin, Mic, PenLine, Sparkles, Trophy,
+} from "lucide-react";
+
+export const studyNav = [
+  { href: "/", label: "Overview", icon: LayoutDashboard },
+  { href: "/scholarships", label: "Scholarships", icon: Trophy },
+  { href: "/countries", label: "Countries", icon: MapPin },
+  { href: "/universities", label: "Universities", icon: Building2 },
+  { href: "/programs", label: "Programs", icon: GraduationCap },
+];
+
+export const studyWorkspace = [
+  { href: "/calendar", label: "Calendar", icon: CalendarDays },
+  { href: "/applications", label: "Applications", icon: FileText },
+  { href: "/bookmarks", label: "Bookmarks", icon: Archive },
+];
+
+export const skillNav = [
+  { href: "/ielts/listening", label: "Listening", icon: Headphones, id: "listening" },
+  { href: "/ielts/reading", label: "Reading", icon: BookOpen, id: "reading" },
+  { href: "/ielts/writing", label: "Writing", icon: PenLine, id: "writing" },
+  { href: "/ielts/speaking", label: "Speaking", icon: Mic, id: "speaking" },
+];
+
+export const ieltsNav = [
+  { href: "/ielts", label: "Overview", icon: LayoutDashboard },
+  ...skillNav,
+];
+
+export const ieltsPractice = [
+  { href: "/ielts/resources", label: "Resources", icon: LibraryBig },
+  { href: "/ielts/mock-tests", label: "Mock tests", icon: ClipboardCheck },
+  { href: "/ielts/ai-tools", label: "AI tools", icon: Sparkles },
+];
+
+export const modules = [
+  { href: "/", label: "Study Abroad", icon: Globe2 },
+  { href: "/ielts", label: "IELTS Academy", icon: BookOpen },
+];
