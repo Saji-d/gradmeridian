@@ -44,7 +44,7 @@ erDiagram
 - Private provenance links snapshots and field evidence to the award and, when applicable, its cycle. A composite key prevents associating evidence with another award's cycle. Source hashes and short evidence summaries are sufficient for review. Verification attempts and changes retain their own timestamps.
 - Anonymous and authenticated roles can read published catalog tables. Owner-only profiles and bookmarks use the authenticated UUID and indexed ownership keys. The `catalog_private` schema is operator-only. Every table enables RLS. No app role can publish catalog rows.
 - GIN indexes scholarship name and summary for initial full-text search. Browse, deadline and foreign-key indexes support common lookups. Ranking identity preserves publisher, edition and category.
-- Phase 4 adds reviewed ingestion and operational staging. Phase 5 adds structured private profile and matching tables when their runtime policy can be tested. Application tasks, reminders, IELTS study and storage are future schema changes.
+- Phase 4 adds reviewed ingestion and operational staging. Phase 5 stores visitor profiles and computes matches in the browser. The application does not use the legacy profile and bookmark tables. Application tasks, reminders, IELTS study and storage are future schema changes.
 
 See [testing](TESTING.md) for the isolated PostgreSQL check and [security design](SECURITY_AND_PRIVACY.md) for production controls.
 
