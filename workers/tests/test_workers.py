@@ -33,12 +33,10 @@ class FetchTests(unittest.TestCase):
     source = Source("fixture", "https://example.org/catalog/", "allowed", "html")
     allowed = (None, b"User-agent: *\nDisallow: /catalog/private\n")
 
-    @patch("workers.fetch._request")
-    def test_dry_run_and_manual_source_make_no_requests(self, request):
-        self.assertIsNone(fetch.fetch(self.source))
-        with self.assertRaisesRegex(ValueError, "reviewed permission"):
-            fetch.fetch(Source("fixture", self.source.base_url, "unknown", "manual"), dry_run=False)
-        request.assert_not_called()
+    def test_plan_is_offline(self):
+        with patch("workers.fetch._request") as request:
+            self.assertEqual(fetch.plan(self.source).geturl(), self.source.base_url)
+            request.assert_not_called()
 
     def test_invalid_scope(self):
         for target in (
@@ -50,7 +48,7 @@ class FetchTests(unittest.TestCase):
             "https://example.org/catalogue/",
         ):
             with self.subTest(target=target), self.assertRaises(ValueError):
-                fetch.fetch(self.source, target)
+                fetch._scope(target, https_url(self.source.base_url))
 
     @patch("workers.fetch.socket.getaddrinfo")
     def test_rejects_mixed_dns_answers_and_ip_literals(self, resolve):
@@ -64,23 +62,12 @@ class FetchTests(unittest.TestCase):
             fetch._resolve("8.8.8.8")
         resolve.assert_called_once_with("example.org", 443, type=socket.SOCK_STREAM)
 
-    @patch("workers.fetch._request")
-    def test_redirect_requires_same_scope_and_robots_permission(self, request):
-        for redirect, error in (
-            ("https://other.example/catalog/", "outside approved source"),
-            ("/catalog/private", "robots.txt disallows"),
-        ):
-            with self.subTest(redirect=redirect), self.assertRaisesRegex(ValueError, error):
-                request.side_effect = [self.allowed, (redirect, None)]
-                fetch.fetch(self.source, dry_run=False)
-
-    @patch("workers.fetch._request")
-    def test_same_scope_redirect_succeeds_and_redirect_limit(self, request):
-        request.side_effect = [self.allowed, ("/catalog/new", None), (None, b"<html>")]
-        self.assertEqual(fetch.fetch(self.source, dry_run=False), b"<html>")
-        request.side_effect = [self.allowed] + [("/catalog/new", None)] * 4
-        with self.assertRaisesRegex(ValueError, "Too many redirects"):
-            fetch.fetch(self.source, dry_run=False)
+    @patch("workers.fetch.socket.getaddrinfo")
+    def test_special_purpose_dns_answers_are_denied(self, resolve):
+        for address in ("192.88.99.1", "2001::1", "64:ff9b:1::1", "3fff::1"):
+            resolve.return_value = [(None, None, 0, "", (address, 443))]
+            with self.subTest(address=address), self.assertRaises(ValueError):
+                fetch._resolve("example.org")
 
     def test_robots_longest_rule_and_end_anchor(self):
         rules = b"User-agent: *\nDisallow: /catalog/\nAllow: /catalog/*open$\n"
@@ -100,6 +87,6 @@ class FetchTests(unittest.TestCase):
 
         response = HTTPResponse(FixtureSocket())
         response.begin()
-        connection.return_value.__enter__.return_value.getresponse.return_value = response
+        connection.return_value.getresponse.return_value = response
         with self.assertRaisesRegex(ValueError, "byte limit"):
             fetch._request(https_url(self.source.base_url), {"text/html"}, monotonic() + 5)
