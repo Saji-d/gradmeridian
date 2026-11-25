@@ -19,6 +19,7 @@ jobs:
     timeout-minutes: 3
     env:
       PYTHONDONTWRITEBYTECODE: '1'
+      WORKER_USAGE_SNAPSHOT: ${{ vars.WORKER_USAGE_SNAPSHOT }}
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
