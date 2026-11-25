@@ -1,0 +1,1094 @@
+{
+  "verifiedOn": "2026-11-25",
+  "items": [
+    {
+      "slug": "daad-epos",
+      "name": "Development-Related Postgraduate Courses (EPOS)",
+      "provider": "German Academic Exchange Service (DAAD)",
+      "providerType": "public_agency",
+      "countryCode": "DE",
+      "degreeLevels": [
+        "masters",
+        "phd"
+      ],
+      "fields": [
+        "Selected development-related courses"
+      ],
+      "fundingType": "varies",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Stipend",
+          "detail": "€992 per month for graduates as stated in the DAAD listing."
+        },
+        {
+          "label": "Other support",
+          "detail": "Insurance contributions and a travel allowance, subject to award conditions. Rent and family support may apply in some cases."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Work experience",
+          "detail": "At least two years of relevant professional experience after the first degree.",
+          "mandatory": true
+        },
+        {
+          "label": "Course",
+          "detail": "Apply directly to a participating postgraduate course. Doctoral funding is exceptional.",
+          "mandatory": true
+        },
+        {
+          "label": "Academic background",
+          "detail": "Relevant bachelor’s degree, normally four years, with above-average results.",
+          "mandatory": true
+        }
+      ],
+      "english": "English-taught courses require IELTS or TOEFL under course rules. Institutional TOEFL is excluded. German-taught courses have separate requirements.",
+      "documents": [
+        "Signed CV",
+        "Motivation letter",
+        "Employer recommendation",
+        "Employment certificates",
+        "Degree certificates",
+        "Transcripts",
+        "Language evidence"
+      ],
+      "cycle": {
+        "label": "2027/28 course list",
+        "opens": null,
+        "closes": null,
+        "notes": "Each participating course sets its own deadline."
+      },
+      "summary": "DAAD supports selected development-related postgraduate courses in Germany for graduates with relevant professional experience.",
+      "officialUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50076777",
+      "applicationUrl": null,
+      "sources": [
+        {
+          "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50076777",
+          "covers": "Provider, degree scope, selected courses, 2027/28 course list, funding, work experience, documents and direct application."
+        },
+        {
+          "url": "https://static.daad.de/media/daad_de/pdfs_nicht_barrierefrei/in-deutschland-studieren-forschen-lehren/dac_laenderliste_epos.pdf",
+          "covers": "Bangladesh appears on the country list linked by DAAD, but the PDF itself states validity 2024–2025."
+        },
+        {
+          "url": "https://www.daad-bangladesh.org/en/daad-verticals-in-south-asia/daad-scholarships-to-and-from-germany/scholarships-for-germany/",
+          "covers": "EPOS guidance for applicants in Bangladesh."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "Tuition treatment, language score and submission links depend on the course.",
+        "A refreshed country list explicitly valid for the 2027/28 cycle was not verified."
+      ]
+    },
+    {
+      "slug": "erasmus-mundus-joint-masters",
+      "name": "Erasmus Mundus Joint Masters",
+      "provider": "European Commission",
+      "providerType": "intergovernmental",
+      "countryCode": "EU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Participation costs",
+          "detail": "Covered for scholarship holders."
+        },
+        {
+          "label": "Other support",
+          "detail": "Contribution to travel, visa and living costs."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Academic background",
+          "detail": "A bachelor’s degree or recognised equivalent. Final-year undergraduates can apply if they graduate before the master’s starts.",
+          "mandatory": true
+        },
+        {
+          "label": "Application",
+          "detail": "Apply directly to the consortium. Scholarships are competitively awarded.",
+          "mandatory": true
+        }
+      ],
+      "english": "English requirements are set by each consortium.",
+      "documents": [],
+      "cycle": null,
+      "summary": "Competitive scholarships support joint master’s degrees delivered by international university consortia.",
+      "officialUrl": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
+      "applicationUrl": null,
+      "sources": [
+        {
+          "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
+          "covers": "Open worldwide, full scholarships, participation and other cost support, academic entry, typical season and direct application."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "Each consortium publishes its own disciplines, documents, portal and dated intake window."
+      ]
+    },
+    {
+      "slug": "chevening-bangladesh",
+      "name": "Chevening Scholarships",
+      "provider": "Foreign, Commonwealth & Development Office and partners",
+      "providerType": "government",
+      "countryCode": "GB",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [],
+      "fundingType": "full",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Funding",
+          "detail": "Tuition support, monthly stipend, UK travel, arrival and departure allowances, visa application and an allowance for Chevening events."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Work experience",
+          "detail": "At least 2,800 hours after undergraduate completion over at least two years.",
+          "mandatory": true
+        },
+        {
+          "label": "Return commitment",
+          "detail": "Return to the country of award for at least two years.",
+          "mandatory": true
+        },
+        {
+          "label": "University choices",
+          "detail": "Apply to three eligible UK courses and secure an unconditional offer from at least one by the programme deadline.",
+          "mandatory": true
+        }
+      ],
+      "english": "Chevening has no separate English language requirement. Chosen universities set their own requirements.",
+      "documents": [],
+      "cycle": {
+        "label": "2027/28",
+        "opens": null,
+        "closes": null,
+        "notes": "Closed. Official timeline gives August to October 2026 and directs applicants to country pages for exact deadlines."
+      },
+      "summary": "The UK government’s Chevening award funds eligible master’s study and expects scholars to return home after the award.",
+      "officialUrl": "https://www.chevening.org/scholarship/bangladesh/",
+      "applicationUrl": null,
+      "sources": [
+        {
+          "url": "https://www.chevening.org/scholarship/bangladesh/",
+          "covers": "Bangladesh route, official provider and closed cycle."
+        },
+        {
+          "url": "https://www.chevening.org/resource-hub/guidance/eligibility/",
+          "covers": "Residency, work, academic eligibility, course choices, offer and return commitment."
+        },
+        {
+          "url": "https://www.chevening.org/scholarships/who-can-apply/work-experience/",
+          "covers": "Minimum experience period and eligible experience types."
+        },
+        {
+          "url": "https://www.chevening.org/scholarships/application-timeline/",
+          "covers": "Cycle months and offer deadline."
+        },
+        {
+          "url": "https://www.chevening.org/faqs/what-does-a-chevening-scholarship-cover/",
+          "covers": "Funding benefits."
+        },
+        {
+          "url": "https://www.chevening.org/faqs/?chevening_topic=english-language-tests",
+          "covers": "English-language policy."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "Exact Bangladesh opening and closing days, course-specific tuition cap and full document checklist not captured."
+      ]
+    },
+    {
+      "slug": "commonwealth-masters",
+      "name": "Commonwealth Master’s Scholarships",
+      "provider": "Commonwealth Scholarship Commission in the UK",
+      "providerType": "government",
+      "countryCode": "GB",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "CSC development themes"
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Tuition",
+          "detail": "Full approved tuition fees."
+        },
+        {
+          "label": "Living allowance",
+          "detail": "Monthly stipend, with a higher rate for universities in the London metropolitan area."
+        },
+        {
+          "label": "Travel",
+          "detail": "Approved airfare under CSC terms."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Nomination",
+          "detail": "Apply in CSC Central and follow an approved nominator’s process. Nominators may set earlier deadlines.",
+          "mandatory": true
+        },
+        {
+          "label": "Residency and need",
+          "detail": "Permanent residence in an eligible Commonwealth country and inability to afford UK study without the award.",
+          "mandatory": true
+        },
+        {
+          "label": "Academic standard",
+          "detail": "Normally a UK upper second-class equivalent, or a lower second with a relevant postgraduate qualification. The CSC describes a contextualised disability route.",
+          "mandatory": true
+        }
+      ],
+      "english": "The CSC does not require IELTS. University admission requirements apply separately.",
+      "documents": [
+        "Citizenship or refugee-status evidence",
+        "Full higher education transcripts and certified translations where applicable",
+        "References"
+      ],
+      "cycle": {
+        "label": "2027/28",
+        "opens": null,
+        "closes": "2026-10-20",
+        "notes": "Closed at 16:00 BST. Nominator deadlines are separate."
+      },
+      "summary": "Agency-nominated scholarships fund full-time taught UK master’s study under Commonwealth development themes.",
+      "officialUrl": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+      "applicationUrl": null,
+      "sources": [
+        {
+          "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+          "covers": "Bangladesh, benefits, nomination, eligibility, documents, English and closing date."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "Opening day and Bangladesh nominator deadline not verified."
+      ]
+    },
+    {
+      "slug": "maeci-italian-government-grants",
+      "name": "Italian Government Study Grants (MAECI)",
+      "provider": "Ministry of Foreign Affairs and International Cooperation",
+      "providerType": "government",
+      "countryCode": "IT",
+      "degreeLevels": [
+        "masters",
+        "phd"
+      ],
+      "fields": [
+        "Courses at eligible Italian institutions"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Grant",
+          "detail": "The Dhaka Embassy states €1,200 per month for the 2026/27 call."
+        },
+        {
+          "label": "Tuition",
+          "detail": "Fee exemptions depend on the institution. MAECI does not refund tuition or regional fees."
+        },
+        {
+          "label": "Insurance",
+          "detail": "Collective illness and accident cover during the grant, with exclusions."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Study location",
+          "detail": "Study at a state or legally recognised institution in Italy.",
+          "mandatory": true
+        }
+      ],
+      "english": "The 2026/27 call generally requires CEFR B2 in the language of instruction, with specified evidence alternatives.",
+      "documents": [],
+      "cycle": {
+        "label": "2026/27",
+        "opens": null,
+        "closes": "2026-03-26",
+        "notes": "Closed. The ministry specifies 14:00 Italian time."
+      },
+      "summary": "Italy’s foreign ministry funds study and research in Italy. Applicants should check whether the host university waives tuition.",
+      "officialUrl": "https://ambdhaka.esteri.it/en/news/dall_ambasciata/2026/03/italian-government-study-grants-for-foreign-and-italian-students-residing-abroad-a-y-2026-2027/",
+      "applicationUrl": "https://studyinitaly.esteri.it/",
+      "sources": [
+        {
+          "url": "https://ambdhaka.esteri.it/en/news/dall_ambasciata/2026/03/italian-government-study-grants-for-foreign-and-italian-students-residing-abroad-a-y-2026-2027/",
+          "covers": "Bangladesh call, master’s route, stipend and closing date."
+        },
+        {
+          "url": "https://www.esteri.it/en/servizi-opportunita/opportunita/borse-di-studio/per-cittadini-stranieri/borsestudio_stranieri/",
+          "covers": "Provider, cycle, application portal and closing time."
+        },
+        {
+          "url": "https://ambastana.esteri.it/wp-content/uploads/2026/05/Bando-26-27-ENG.pdf",
+          "covers": "2026/27 national call, language requirements and articles 9 and 10 on fees and insurance."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "Opening day, next call and complete document checklist not captured."
+      ]
+    },
+    {
+      "slug": "stipendium-hungaricum",
+      "name": "Stipendium Hungaricum",
+      "provider": "Tempus Public Foundation",
+      "providerType": "public_agency",
+      "countryCode": "HU",
+      "degreeLevels": [
+        "bachelors",
+        "masters",
+        "phd"
+      ],
+      "fields": [
+        "All available full-degree master’s fields for Bangladesh"
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Tuition",
+          "detail": "Tuition-free study."
+        },
+        {
+          "label": "Living support",
+          "detail": "HUF 43,700 per month at master’s level, dormitory placement or an accommodation contribution, and medical insurance. The call says support may fall short of total living costs."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Sending partner",
+          "detail": "Bangladesh’s Secondary and Higher Education Division handles the sending-partner route. Nomination is required.",
+          "mandatory": true
+        }
+      ],
+      "english": "Provide proof of language proficiency according to the host institution’s requirements.",
+      "documents": [
+        "Motivation letter",
+        "Language evidence",
+        "Degree certificate and transcript",
+        "Identification document"
+      ],
+      "cycle": {
+        "label": "2026/27",
+        "opens": null,
+        "closes": "2026-01-15",
+        "notes": "Closed at 14:00 CET. The Bangladesh partner page lists the same deadline as the foundation."
+      },
+      "summary": "Hungary funds tuition and provides a living contribution. Bangladesh’s sending-partner listing covers full master’s degrees across available fields.",
+      "officialUrl": "https://stipendiumhungaricum.hu/apply/",
+      "applicationUrl": "https://apply.stipendiumhungaricum.hu/",
+      "sources": [
+        {
+          "url": "https://stipendiumhungaricum.hu/apply/",
+          "covers": "Application steps, degree scope and application link."
+        },
+        {
+          "url": "https://stipendiumhungaricum.hu/partners/?partner=bangladesh",
+          "covers": "Bangladesh nomination authority, subject scope and deadline alignment."
+        },
+        {
+          "url": "https://stipendiumhungaricum.hu/news/application-is-on-for-the-2026-2027-stipendium-hungaricum-scholarship/",
+          "covers": "Cycle and exact deadline."
+        },
+        {
+          "url": "https://stipendiumhungaricum.hu/wp-content/uploads/2025/10/BA_MA_OTM_Call_for_Applications_2026_27.pdf",
+          "covers": "Call, funding, living-cost caveat, language evidence, nomination and documents."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "A 2027/28 call and exact prior opening day were not verified."
+      ]
+    },
+    {
+      "slug": "mext-research-bangladesh",
+      "name": "Japanese Government (MEXT) Scholarship for Research Students",
+      "provider": "Ministry of Education, Culture, Sports, Science and Technology (MEXT)",
+      "providerType": "government",
+      "countryCode": "JP",
+      "degreeLevels": [
+        "masters",
+        "phd"
+      ],
+      "fields": [
+        "Prior university subject or a related field"
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Tuition",
+          "detail": "University tuition and matriculation waived. An entrance exam fee can be owed if admission or progression fails."
+        },
+        {
+          "label": "Stipend",
+          "detail": "¥144,000 per month for regular master’s or professional degree students, subject to budget changes."
+        },
+        {
+          "label": "Travel",
+          "detail": "Economy airfare under the award’s travel rules."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Citizenship",
+          "detail": "Bangladeshi citizenship for the local embassy route.",
+          "mandatory": true
+        },
+        {
+          "label": "Age",
+          "detail": "For 2027, normally born on or after 2 April 1992.",
+          "mandatory": true
+        },
+        {
+          "label": "Field",
+          "detail": "Proposed field must match prior university study or be related.",
+          "mandatory": true
+        }
+      ],
+      "english": "Bangladesh embassy screening includes written English and Japanese exams.",
+      "documents": [
+        "Application form",
+        "Placement preference form",
+        "Field of study and research plan",
+        "Academic transcripts",
+        "Graduation or degree certificate",
+        "Academic recommendation",
+        "Medical certificate"
+      ],
+      "cycle": {
+        "label": "2027 Embassy recommendation",
+        "opens": null,
+        "closes": null,
+        "notes": "Closed for research students. Initial submission is to Bangladesh’s Ministry of Education."
+      },
+      "summary": "Japan’s research-student scholarship can fund a master’s degree. Progression from non-degree status requires admission and an approved award extension.",
+      "officialUrl": "https://www.bd.emb-japan.go.jp/itpr_ja/00_000706.html",
+      "applicationUrl": null,
+      "sources": [
+        {
+          "url": "https://www.bd.emb-japan.go.jp/itpr_ja/00_000706.html",
+          "covers": "Bangladesh citizenship, local route, screening and closed 2027 cycle."
+        },
+        {
+          "url": "https://www.bd.emb-japan.go.jp/files/101020577.pdf",
+          "covers": "Graduate degree pathways, eligibility, funding, documents and progression rules."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "Bangladesh opening and closing days and a dedicated submission URL were not verified."
+      ]
+    },
+    {
+      "slug": "global-korea-scholarship-graduate",
+      "name": "Global Korea Scholarship for Graduate Degrees",
+      "provider": "National Institute for International Education (NIIED)",
+      "providerType": "public_agency",
+      "countryCode": "KR",
+      "degreeLevels": [
+        "masters",
+        "phd"
+      ],
+      "fields": [
+        "Departments listed by participating universities"
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Funding",
+          "detail": "Tuition, airfare, Korean language training and study allowances."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Route",
+          "detail": "Apply through the embassy of the country of citizenship or directly to a designated university.",
+          "mandatory": true
+        },
+        {
+          "label": "General graduate criteria",
+          "detail": "Study in Korea lists non-Korean citizenship for applicants and their parents, age under 40, a qualifying previous degree and an 80% academic benchmark. Use the dated guidelines for exceptions and grade equivalents.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [
+        "Birth certificate",
+        "Family relationship certificate",
+        "Education certificates",
+        "E-apostille or acceptable authentication where required"
+      ],
+      "cycle": {
+        "label": "2026 Bangladesh Embassy Track",
+        "opens": "2026-02-12",
+        "closes": "2026-02-25",
+        "notes": "Closed. University Track deadlines are institution-specific."
+      },
+      "summary": "South Korea funds graduate degrees through embassy and university routes. Bangladesh’s embassy published its own 2026 submission and authentication rules.",
+      "officialUrl": "https://overseas.mofa.go.kr/bd-en/brd/m_2124/view.do?seq=760090",
+      "applicationUrl": "https://www.studyinkorea.go.kr/",
+      "sources": [
+        {
+          "url": "https://overseas.mofa.go.kr/bd-en/brd/m_2124/view.do?seq=760090",
+          "covers": "Bangladesh Embassy Track eligibility, dates, documents and submission portal."
+        },
+        {
+          "url": "https://www.studyinkorea.go.kr/ko/notice/scholarshipsRead.do?bbsId=BBSMSTR_000000000461&boardSort=3&nttId=4420",
+          "covers": "NIIED call, both tracks and revised guidelines."
+        },
+        {
+          "url": "https://www.studyinkorea.go.kr/public/v3/download/gks_graduate_user_guide.pdf",
+          "covers": "Graduate application guide and benefits."
+        },
+        {
+          "url": "https://overseas.mofa.go.kr/ir-en/brd/m_11371/view.do?seq=759786",
+          "covers": "Central 2026 guidelines and scope of eligible fields, as relayed by a Korean embassy."
+        },
+        {
+          "url": "https://cdn.studyinkorea.go.kr/ko/plan/scholarship.do",
+          "covers": "General GKS graduate eligibility and scholarship benefits."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "2027 graduate call, programme English requirements, exact tuition share and allowance amounts not verified."
+      ]
+    },
+    {
+      "slug": "turkiye-scholarships-graduate",
+      "name": "Türkiye Scholarships — Graduate Scholarship Programme",
+      "provider": "Türkiye Scholarships",
+      "providerType": "government",
+      "countryCode": "TR",
+      "degreeLevels": [
+        "masters",
+        "phd"
+      ],
+      "fields": [
+        "Engineering",
+        "Natural sciences",
+        "Social sciences",
+        "Humanities"
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Funding",
+          "detail": "Tuition, a master’s stipend of TRY 9,500 per month as listed, accommodation, health insurance, flight support and a year of Turkish language study."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Citizenship",
+          "detail": "Open to citizens of all countries, subject to exclusions such as Turkish citizenship.",
+          "mandatory": true
+        },
+        {
+          "label": "Master’s academic threshold",
+          "detail": "At least 75% academic achievement for graduate candidates.",
+          "mandatory": true
+        },
+        {
+          "label": "Age",
+          "detail": "Under 30 for master’s applicants.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2026 graduate call",
+        "opens": "2026-01-10",
+        "closes": "2026-02-20",
+        "notes": "Closed. The general calendar lists this month/day window annually. A dated 2027 call was not verified."
+      },
+      "summary": "Türkiye’s government scholarship combines funding with placement in a participating university and department.",
+      "officialUrl": "https://turkiyeburslari.gov.tr/fulltimeprograms",
+      "applicationUrl": null,
+      "sources": [
+        {
+          "url": "https://turkiyeburslari.gov.tr/fulltimeprograms",
+          "covers": "Degree scope, academic fields, placement, funding and annual application window."
+        },
+        {
+          "url": "https://www.turkiyeburslari.gov.tr/scholarshipsprograms",
+          "covers": "Nationality, academic and age rules."
+        },
+        {
+          "url": "https://turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2026-applications-121",
+          "covers": "Dated 2026 call and international eligibility."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "Exact new-cycle dates, official direct application link, English and document requirements not verified."
+      ]
+    },
+    {
+      "slug": "france-excellence-eiffel",
+      "name": "France Excellence Eiffel Scholarship",
+      "provider": "French Ministry for Europe and Foreign Affairs, administered by Campus France",
+      "providerType": "government",
+      "countryCode": "FR",
+      "degreeLevels": [
+        "masters",
+        "phd"
+      ],
+      "fields": [
+        "Mathematics and digital",
+        "Engineering",
+        "Biology and health",
+        "Ecological transition",
+        "History, French language and civilization",
+        "Law and political science",
+        "Economics and management"
+      ],
+      "fundingType": "varies",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Living allowance",
+          "detail": "€1,200 per month for master’s scholars."
+        },
+        {
+          "label": "Tuition",
+          "detail": "Eiffel does not pay course fees. Qualifying national diplomas or accredited engineering degrees at certain public institutions carry a separate exemption."
+        },
+        {
+          "label": "Services",
+          "detail": "Travel and other direct services under Campus France rules."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Nomination",
+          "detail": "A French higher education institution submits the application.",
+          "mandatory": true
+        },
+        {
+          "label": "Age",
+          "detail": "Up to age 29 at master’s level, subject to call rules.",
+          "mandatory": true
+        },
+        {
+          "label": "Nationality",
+          "detail": "For international candidates.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 institutional campaign",
+        "opens": null,
+        "closes": "2027-01-06",
+        "notes": "Campus France deadline for institutions. The call opened in October 2026. Institutions set their own earlier deadlines."
+      },
+      "summary": "France’s Eiffel award provides a living stipend through institutional nomination. Tuition treatment depends on the course and institution.",
+      "officialUrl": "https://www.roumanie.campusfrance.org/appel-a-candidatures-france-excellence-eiffel-2027",
+      "applicationUrl": null,
+      "sources": [
+        {
+          "url": "https://www.roumanie.campusfrance.org/appel-a-candidatures-france-excellence-eiffel-2027",
+          "covers": "2027 institutional campaign, nomination route and closing date."
+        },
+        {
+          "url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+          "covers": "Sponsor, degree scope, international applicants, age ceiling and timeline."
+        },
+        {
+          "url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-implementation",
+          "covers": "Allowance, direct services and tuition exemption."
+        },
+        {
+          "url": "https://www.uruguay.campusfrance.org/convocatoria-a-candidaturas-eiffel-2027",
+          "covers": "2027 subject areas and funding terms."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "Exact opening day, institution-level dates, English criteria and supporting documents not captured."
+      ]
+    },
+    {
+      "slug": "eth-zurich-esop",
+      "name": "Excellence Scholarship & Opportunity Programme (ESOP)",
+      "provider": "ETH Zurich",
+      "providerType": "university",
+      "countryCode": "CH",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Tuition",
+          "detail": "Tuition fee waiver for the regular programme duration."
+        },
+        {
+          "label": "Stipend",
+          "detail": "CHF 13,500 per semester from autumn 2027. The page lists CHF 12,000 per semester for the earlier rate."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Academic standing",
+          "detail": "Very good bachelor’s results, in the top 10% or equivalent.",
+          "mandatory": true
+        },
+        {
+          "label": "Prior master’s",
+          "detail": "Applicants already enrolled in a master’s at ETH or who already hold a master’s are ineligible.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [
+        "Master’s admission documents",
+        "Master’s thesis pre-proposal",
+        "Two professor references if the degree programme does not already require references"
+      ],
+      "cycle": {
+        "label": "Autumn 2027 entry",
+        "opens": "2026-11-01",
+        "closes": "2026-11-30",
+        "notes": "Apply within the first ETH master’s application window. Confirm the deadline time with ETH before submitting."
+      },
+      "summary": "ETH Zurich covers tuition and living costs for selected master’s applicants with strong bachelor’s results and a thesis pre-proposal.",
+      "officialUrl": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html/",
+      "applicationUrl": null,
+      "sources": [
+        {
+          "url": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html/",
+          "covers": "Award, academic criteria, master’s application route, documents, date window and revised stipend."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "No separate Bangladesh rule or universal English score verified. Use the chosen course’s international admissions rules."
+      ]
+    },
+    {
+      "slug": "australia-awards-bangladesh",
+      "name": "Australia Awards Scholarships in Bangladesh",
+      "provider": "Australian Department of Foreign Affairs and Trade",
+      "providerType": "government",
+      "countryCode": "AU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Computer science and AI",
+        "Data and cloud",
+        "Robotics",
+        "ICT",
+        "Engineering",
+        "Public policy",
+        "Environment",
+        "Health",
+        "Other Bangladesh priorities"
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Funding",
+          "detail": "Full tuition, return flights, establishment allowance, contribution to living expenses and overseas student health cover. Approved fieldwork can be funded."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Citizenship and residency",
+          "detail": "Be a Bangladeshi citizen residing in and applying from Bangladesh.",
+          "mandatory": true
+        },
+        {
+          "label": "Employment",
+          "detail": "Applicant must come from a listed target employment group.",
+          "mandatory": true
+        },
+        {
+          "label": "Qualification",
+          "detail": "Tertiary qualification equivalent to an Australian bachelor’s degree.",
+          "mandatory": true
+        },
+        {
+          "label": "Experience preference",
+          "detail": "Preference for courses building on prior study and five years of relevant, consistent full-time work.",
+          "mandatory": false
+        }
+      ],
+      "english": "IELTS Academic 6.5 overall, each band at least 6.0, or equivalent TOEFL or PTE. Scores must be valid on 1 January 2027. Eligible applicants from specified groups can be considered at 6.0 overall with each band at least 5.5, then must meet general DFAT and university requirements to receive the award.",
+      "documents": [
+        "English test certificate",
+        "Prescribed CV",
+        "Relevant documents from the policy handbook and Bangladesh intake profile"
+      ],
+      "cycle": {
+        "label": "2027 entry",
+        "opens": "2026-02-01",
+        "closes": "2026-04-30",
+        "notes": "Closed. Opening 09:00 AEDT and closing 14:00 AEST. Apply through OASIS."
+      },
+      "summary": "Australia Awards supports Bangladesh applicants in target employment groups for coursework or research master’s study in national priority areas.",
+      "officialUrl": "https://www.dfat.gov.au/people-to-people/australia-awards/participating-countries/bangladesh-information-for-intake",
+      "applicationUrl": null,
+      "sources": [
+        {
+          "url": "https://www.dfat.gov.au/people-to-people/australia-awards/participating-countries/bangladesh-information-for-intake",
+          "covers": "Official 2027 intake landing page."
+        },
+        {
+          "url": "https://www.dfat.gov.au/sites/default/files/australia-awards-bangladesh-information-for-intake.pdf",
+          "covers": "2027 country-specific degree levels, fields, funding, requirements, English, supporting documents and dates."
+        },
+        {
+          "url": "https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships-opening-and-closing-dates",
+          "covers": "Cross-check Bangladesh opening and closing dates."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "A newer Bangladesh intake profile was not verified."
+      ]
+    },
+    {
+      "slug": "mbzuai-msc-funding",
+      "name": "MBZUAI MSc Funding",
+      "provider": "Mohamed bin Zayed University of Artificial Intelligence",
+      "providerType": "university",
+      "countryCode": "AE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Artificial intelligence",
+        "Computational biology"
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Tuition",
+          "detail": "Full tuition for eligible funded MSc students. The fee-paying applied AI master’s is excluded."
+        },
+        {
+          "label": "International student support",
+          "detail": "AED 15,500 monthly stipend, annual return airfare, health insurance and visa support where eligible."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Academic background",
+          "detail": "Recognised STEM degree and a programme-specific minimum CGPA of 3.0 or 3.5 out of 4.0.",
+          "mandatory": true
+        },
+        {
+          "label": "Selection",
+          "detail": "Funding depends on merit, research fit and university requirements. A complete admissions application is considered for funding.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [
+        "CV",
+        "Bachelor’s transcript and degree certificate or expected graduation letter",
+        "Statement of purpose",
+        "Referee recommendations"
+      ],
+      "cycle": {
+        "label": "Fall 2027 — MSc Artificial Intelligence",
+        "opens": "2026-10-12",
+        "closes": "2026-12-15",
+        "notes": "AI deadline is 17:00 GST. Computational Biology opens 30 September 2026 and closes 22 January 2027 at 17:00 GST. Other programmes may differ."
+      },
+      "summary": "MBZUAI funds eligible research MSc students through graduate admissions. The Master in Applied Artificial Intelligence is fee-paying.",
+      "officialUrl": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions/",
+      "applicationUrl": null,
+      "sources": [
+        {
+          "url": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions/",
+          "covers": "Degree, stipend, funding terms, fees, requirements, documents and programme-specific dates."
+        },
+        {
+          "url": "https://mbzuai.ac.ae/admissions/fees-funding-and-scholarships/faqs",
+          "covers": "International funding terms and automatic consideration."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "Programme-specific English and application fees not captured here."
+      ]
+    },
+    {
+      "slug": "kaust-fellowship",
+      "name": "KAUST Fellowship",
+      "provider": "King Abdullah University of Science and Technology",
+      "providerType": "university",
+      "countryCode": "SA",
+      "degreeLevels": [
+        "masters",
+        "phd"
+      ],
+      "fields": [
+        "Computer science",
+        "Science and engineering"
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Tuition",
+          "detail": "Full tuition and bench fees."
+        },
+        {
+          "label": "MS stipend",
+          "detail": "Monthly payments totalling USD 20,000 per year."
+        },
+        {
+          "label": "Other support",
+          "detail": "Base housing, health insurance and relocation support. Partnership or external sponsorship arrangements can differ."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Admission",
+          "detail": "Automatic consideration through KAUST graduate admissions, subject to partnership and sponsorship exceptions.",
+          "mandatory": true
+        }
+      ],
+      "english": "KAUST Admissions currently lists IELTS Academic 7.0 overall with at least 6.5 in each section. The general university overview lists 6.5 overall. Use the dedicated Admissions requirements for the current international MS application and see its named test alternatives and exemptions.",
+      "documents": [
+        "Official transcript and certified English translation where applicable",
+        "CV",
+        "Statement of purpose",
+        "References",
+        "Passport",
+        "English language evidence unless exempt"
+      ],
+      "cycle": {
+        "label": "Fall 2027 — Round 2",
+        "opens": "2026-09-28",
+        "closes": "2027-01-03",
+        "notes": "Dates are tentative. Spring 2027 is PhD-only."
+      },
+      "summary": "KAUST generally awards its fellowship with graduate admission, covering tuition, a stipend, base housing, insurance and relocation.",
+      "officialUrl": "https://admissions.kaust.edu.sa/fees-funding",
+      "applicationUrl": null,
+      "sources": [
+        {
+          "url": "https://admissions.kaust.edu.sa/fees-funding",
+          "covers": "Fellowship, stipend, tuition and other benefits."
+        },
+        {
+          "url": "https://admissions.kaust.edu.sa/info-and-contact/faqs",
+          "covers": "Global applicant pool, automatic fellowship, exceptions and English waiver rules."
+        },
+        {
+          "url": "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines",
+          "covers": "2027 entry, eligible degrees and Round 2 dates."
+        },
+        {
+          "url": "https://www.kaust.edu.sa/en/study/applying-to-kaust/",
+          "covers": "General university overview with a conflicting, lower IELTS threshold."
+        },
+        {
+          "url": "https://admissions.kaust.edu.sa/how-to-apply/entry-requirements",
+          "covers": "Current MS entry requirements, accepted English tests, exemptions and documents."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "Direct submission portal not captured. The general university overview conflicts with the dedicated Admissions requirements on English scores."
+      ]
+    },
+    {
+      "slug": "oxford-clarendon",
+      "name": "Clarendon Scholarships",
+      "provider": "University of Oxford",
+      "providerType": "university",
+      "countryCode": "GB",
+      "degreeLevels": [
+        "masters",
+        "phd"
+      ],
+      "fields": [
+        "All subject areas"
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Course fees",
+          "detail": "Full course fees for the period of fee liability, including overseas fees."
+        },
+        {
+          "label": "Living support",
+          "detail": "Full-time awardees receive a living grant. Part-time awards follow different support rules."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "University deadline",
+          "detail": "Apply for an eligible new Oxford course by its December or January funding deadline.",
+          "mandatory": true
+        }
+      ],
+      "english": "Check the Oxford course’s admission requirements.",
+      "documents": [],
+      "cycle": null,
+      "summary": "Oxford automatically considers eligible graduate applicants for Clarendon funding when they meet the course’s funding deadline.",
+      "officialUrl": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants",
+      "applicationUrl": null,
+      "sources": [
+        {
+          "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants",
+          "covers": "Worldwide eligibility, eligible degrees and fields, fee and living support, automatic consideration and course deadline rules."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "Exact course deadline and admissions documents depend on the course. Clarendon has no separate form or documents."
+      ]
+    }
+  ]
+}
