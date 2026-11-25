@@ -41,3 +41,9 @@ Use conditional requests, hashes and per-source cursors. Commit validated upsert
 ## Free alternatives
 
 Local Next.js plus local Supabase/Postgres and manually run workers is the full-featured fallback on existing hardware. Cloudflare Workers Free with OpenNext is a hosted candidate, subject to an app-specific compatibility and CPU check against its documented 100,000 requests/day and 10 ms CPU per invocation. A static Cloudflare deployment with public snapshots can retain browsing during migration. A local scheduler replaces Actions when the owner’s computer is available. [Workers pricing](https://developers.cloudflare.com/workers/platform/pricing/), [Cloudflare Next.js guide](https://developers.cloudflare.com/workers/framework-guides/web-apps/nextjs/), [Supabase local development](https://supabase.com/docs/guides/local-development)
+
+## Review worker meter
+
+Read current usage from the project or account dashboards. Use the highest percentage across the applicable free-tier meters, including separate cached and uncached egress. Record the date and percentage together as `YYYY-MM-DD:percentage` in the non-secret repository variable `WORKER_USAGE_SNAPSHOT`.
+
+`python3 -m workers.usage` reports the guard state using the same variable. At 50% it warns, at 70% it allows one network probe per review run, and at 80% it pauses probes. An invalid reading, a future date or a reading older than 14 days also pauses probes. With no configured reading, reports show `unmeasured` and retain the existing maximum of two approved probes. These checks use operator-entered dashboard readings. The scheduled job can still run and publish its offline review report. Use `WORKER_SCHEDULE_PAUSED=true` to pause the scheduled job itself.
