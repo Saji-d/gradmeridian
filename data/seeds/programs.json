@@ -545,6 +545,27 @@
           "covers": "programme name and degree"
         }
       ]
+    },
+    {
+      "slug": "university-of-oxford-mathematics-and-foundations-of-computer-science",
+      "name": "Mathematics and Foundations of Computer Science",
+      "universitySlug": "university-of-oxford",
+      "degree": "MSc",
+      "discipline": "Computer Science",
+      "durationMonths": null,
+      "credits": null,
+      "language": null,
+      "englishRequirement": null,
+      "tuitionNote": null,
+      "deadlineNote": null,
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/departments/computer-science",
+      "verifiedOn": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://www.ox.ac.uk/admissions/graduate/courses/departments/computer-science",
+          "covers": "programme name and degree"
+        }
+      ]
     }
   ]
 }
