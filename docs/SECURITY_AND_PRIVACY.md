@@ -1,6 +1,6 @@
 # GradMeridian security and privacy
 
-The app is public. Visitors use Phase 5 without signup or sign-in. The server serves approved catalogue records. The browser owns the profile data and computes matches locally.
+The app is public. Visitors use the app without signup or sign-in. The server serves approved catalogue records. The browser owns profile, application, checklist, shortlist and IELTS records and computes matches locally.
 
 ## Browser data lifecycle
 
@@ -10,7 +10,7 @@ The app is public. Visitors use Phase 5 without signup or sign-in. The server se
 
 ## Catalogue access
 
-The app uses a publishable key for optional server-side catalogue reads. RLS and least-privilege grants limit the public role to published data and allowed RPCs. Drafts, evidence and worker review records stay in the operator schema. Phase 5 adds no database tables and has no path into the legacy owner-scoped tables. Keep public and anonymous Supabase signups disabled as defense in depth. Keep migration and import credentials separate from the runtime. [Database schema](DATABASE_SCHEMA.md)
+The app uses a publishable key for optional server-side catalogue reads. RLS and least-privilege grants limit the public role to published data and allowed RPCs. Drafts, evidence and worker review records stay in the operator schema. The browser workspaces have no server persistence and no path into the legacy owner-scoped tables. Keep public and anonymous Supabase signups disabled as defense in depth. Keep migration and import credentials separate from the runtime. [Database schema](DATABASE_SCHEMA.md)
 
 ## Fetching and rendering source material
 
