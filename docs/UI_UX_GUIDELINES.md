@@ -15,4 +15,4 @@ Use the semantic tokens in `src/app/globals.css`. The light palette pairs an off
 
 - Display dates and source links with the records they support. Unknown fields display “Not verified” alongside any recorded caveats. Treat dated application cycles as historical when their closing dates pass.
 - Show empty results with a recovery action. Use an accessible loading status, a retry for rendering errors and a return link for missing pages.
-- Explain unavailable Phase 1 features where users would expect to use them. The public catalogue includes all available verified destinations. Future country exclusions belong to profile preferences.
+- Explain unavailable Phase 1 features where users would expect to use them. The public catalogue includes all available verified destinations. Country exclusions are optional browser-local preferences and apply only to My Matches.
