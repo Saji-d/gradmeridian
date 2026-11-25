@@ -1,9 +1,12 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Facts, Heading, Row, Sources } from "@/components/editorial";
-import { countries, destination, humanize, programs, universities } from "@/lib/catalog";
+import { countries, destination, humanize } from "@/lib/catalog";
 
-import { getScholarships } from "@/lib/scholarship-data";
+import { getAcademics, getScholarships } from "@/lib/scholarship-data";
+import { AcademicDiscovery } from "./academic-discovery";
+import { BookmarkButton } from "./scholarship-bookmarks";
+import type { DiscoveryQuery } from "@/lib/academic-discovery";
 import { scholarshipRegion } from "@/lib/scholarship-text";
 
 export const studyTitles = { countries: "Countries", universities: "Universities", programs: "Programs" };
@@ -14,32 +17,35 @@ const descriptions = {
   universities: "Explore institution profiles with links to postgraduate admissions and funding.",
   programs: "Find postgraduate degrees with details on teaching language, tuition and entry requirements.",
 };
-const collections = { countries, universities, programs };
-
-export function studyTitle(section: Section, slug?: string) {
-  return slug ? collections[section].items.find((item) => item.slug === slug)?.name : studyTitles[section];
-}
-
-export async function StudyCatalog({ section, slug }: { section: Section; slug?: string }) {
-  const { verifiedOn, items } = collections[section];
-  const awards = section === "countries" ? (await getScholarships()).items : [];
+export async function StudyCatalog({ section, slug, query }: { section: Section; slug?: string; query?: DiscoveryQuery }) {
+  const catalogue = await getAcademics();
+  const academicCodes = [...new Set(catalogue.universities.map(({ countryCode }) => countryCode))];
+  const extraCodes = academicCodes.filter((code) => !countries.items.some((country) => country.code === code));
+  const countryItems = [...countries.items, ...extraCodes.map((code) => ({
+    slug: code.toLowerCase(), code, name: destination(code), region: null, overview: null,
+    officialEducationUrl: null, immigrationUrl: null, sources: [],
+  }))];
+  const { verifiedOn, items } = section === "countries"
+    ? { verifiedOn: countries.verifiedOn, items: countryItems }
+    : { verifiedOn: catalogue.verifiedOn, items: catalogue[section] };
+  const awards = section === "countries" || slug ? (await getScholarships()).items : [];
+  if (!slug && section !== "countries") return <>
+    <Heading title={studyTitles[section]} description={descriptions[section]} date={verifiedOn} />
+    <AcademicDiscovery catalogue={catalogue} kind={section} query={query} />
+  </>;
   const destinationAwards = (code: string) => awards.filter((award) => award.countryCode === code);
 
   const additionalDestinations = [...new Set(awards.map(({ countryCode }) => countryCode))]
-    .filter((code) => !countries.items.some((country) => country.code === code))
+    .filter((code) => !countryItems.some((country) => country.code === code))
     .sort((a, b) => destination(a).localeCompare(destination(b)));
 
   if (!slug) return <>
     <Heading title={studyTitles[section]} description={descriptions[section]} date={verifiedOn} />
-    {items.length ? <div className="listing">{items.map((item) => {
-      const meta = "region" in item ? item.region
-        : "city" in item ? `${item.city}, ${destination(item.countryCode)}`
-        : `${item.degree} / ${universities.items.find((university) => university.slug === item.universitySlug)?.name ?? "Institution unverified"}`;
-      return <Row key={item.slug} title={item.name} href={`/${section}/${item.slug}`} meta={meta}>
-        {"overview" in item && <><p>{item.overview}</p>
-          <p>{destinationAwards(item.code).length} scholarships in the catalogue</p></>}
-      </Row>;
-    })}</div> : <p className="empty">No verified records are available yet.</p>}
+    <div className="listing">{countryItems.map((item) =>
+      <Row key={item.slug} title={item.name} href={`/countries/${item.slug}`} meta={item.region ?? undefined}>
+        {item.overview && <p>{item.overview}</p>}
+        <p>{destinationAwards(item.code).length} scholarships in the catalogue</p>
+      </Row>)}</div>
     {additionalDestinations.length > 0 && <section className="detail-section">
       <h2>More scholarship destinations</h2>
       <div className="listing">{additionalDestinations.map((code) => <Row nested key={code}
@@ -52,16 +58,20 @@ export async function StudyCatalog({ section, slug }: { section: Section; slug?:
   const item = items.find((entry) => entry.slug === slug);
   if (!item) notFound();
   const university = "universitySlug" in item
-    ? universities.items.find((entry) => entry.slug === item.universitySlug) : undefined;
-  const country = "countryCode" in item ? countries.items.find((entry) => entry.code === item.countryCode) : undefined;
+    ? catalogue.universities.find((entry) => entry.slug === item.universitySlug) : undefined;
+  const country = "countryCode" in item ? countryItems.find((entry) => entry.code === item.countryCode) : undefined;
+
+  const associated = ("scholarshipSlugs" in item ? item : university)?.scholarshipSlugs ?? [];
+  const linkedAwards = awards.filter((award) => associated.includes(award.slug));
 
   return <div className="detail">
     <Link className="back" href={`/${section}`}>← {studyTitles[section]}</Link>
-    <Heading title={item.name} date={verifiedOn} />
+    <Heading title={item.name} date={"verifiedOn" in item ? item.verifiedOn : verifiedOn} />
+    {section !== "countries" && <BookmarkButton kind={section} slug={item.slug} name={item.name} />}
     {"region" in item && <>
       <p className="lede">{item.overview}</p>
-      <Facts items={[["Region", item.region], ["Education", <a key="education" href={item.officialEducationUrl}>Official education guidance</a>],
-        ["Student immigration", <a key="immigration" href={item.immigrationUrl}>Official student visa guidance</a>]]} />
+      <Facts items={[["Region", item.region], ["Education", item.officialEducationUrl && <a key="education" href={item.officialEducationUrl}>Official education guidance</a>],
+        ["Student immigration", item.immigrationUrl && <a key="immigration" href={item.immigrationUrl}>Official student visa guidance</a>]]} />
       <section className="detail-section">
         <h2>Scholarships in {item.name}</h2>
         {destinationAwards(item.code).length ? <div className="listing">{destinationAwards(item.code).map((award) =>
@@ -72,10 +82,11 @@ export async function StudyCatalog({ section, slug }: { section: Section; slug?:
       </section>
       <section className="detail-section">
         <h2>Universities and programmes</h2>
-        {universities.items.some(({ countryCode }) => countryCode === item.code) ? <ul>
-          {universities.items.filter(({ countryCode }) => countryCode === item.code).map((university) => <li key={university.slug}>
+        <p><Link href={`/universities?country=${item.code}`}>Browse universities</Link> · <Link href={`/programs?country=${item.code}`}>Browse programmes</Link></p>
+        {catalogue.universities.some(({ countryCode }) => countryCode === item.code) ? <ul>
+          {catalogue.universities.filter(({ countryCode }) => countryCode === item.code).map((university) => <li key={university.slug}>
             <Link href={`/universities/${university.slug}`}>{university.name}</Link>
-            {programs.items.filter(({ universitySlug }) => universitySlug === university.slug).map((program) =>
+            {catalogue.programs.filter(({ universitySlug }) => universitySlug === university.slug).map((program) =>
               <div key={program.slug}><Link href={`/programs/${program.slug}`}>{program.name}</Link></div>)}
           </li>)}
         </ul> : <p>No university profiles are available for this destination yet.</p>}
@@ -83,21 +94,45 @@ export async function StudyCatalog({ section, slug }: { section: Section; slug?:
       <p className="linked-action"><Link href={`/scholarships?country=${item.code}`}>Explore scholarships for this destination</Link></p>
     </>}
     {"city" in item && <Facts items={[
-      ["Location", country ? <Link key="country" href={`/countries/${country.slug}`}>{item.city}, {country.name}</Link> : `${item.city}, ${destination(item.countryCode)}`],
+      ["Location", country ? <Link key="country" href={`/countries/${country.slug}`}>{[item.city, country.name].filter(Boolean).join(", ")}</Link> : `${[item.city, destination(item.countryCode)].filter(Boolean).join(", ")}`],
       ["Official site", <a key="site" href={item.website}>University website</a>],
-      ["Admissions", <a key="admissions" href={item.admissionsUrl}>Admissions guidance</a>],
-      ["Funding", <a key="funding" href={item.fundingUrl}>Funding guidance</a>],
-      ["Research Organization Registry", <a key="ror" href={item.rorId}>ROR record</a>],
-      ["Rankings", "No verified rankings in the catalogue"],
+      ["Admissions", item.admissionsUrl && <a key="admissions" href={item.admissionsUrl}>Admissions guidance</a>],
+      ["Funding", item.fundingUrl && <a key="funding" href={item.fundingUrl}>Funding guidance</a>],
+      ["Research Organization Registry", item.rorId && <a key="ror" href={item.rorId}>ROR record</a>],
+
     ]} />}
     {"degree" in item && <Facts items={[
       ["University", university && <Link key="university" href={`/universities/${university.slug}`}>{university.name}</Link>],
       ["Degree", item.degree], ["Discipline", item.discipline],
-      ["Duration", item.durationMonths === null ? null : `${item.durationMonths} months`], ["Credits", item.credits],
+      ["Duration", item.durationMonths === null ? null : `${item.durationMonths} months`], ["Credits (institution’s scale)", item.credits],
       ["Teaching language", item.language], ["English requirements", item.englishRequirement],
       ["Tuition", item.tuitionNote], ["Deadline", item.deadlineNote],
       ["Program page", <a key="program" href={item.url}>Official program page</a>],
     ]} />}
-    <Sources items={item.sources} />
+    {"rankings" in item && <>
+      <section className="detail-section">
+        <h2>Ranking profiles</h2>
+        {item.rankings.length ? <ul>{item.rankings.map((ranking) =>
+          <li key={ranking.url}><a href={ranking.url}>{ranking.provider} · {ranking.edition}</a>
+            {ranking.year && ` · ${ranking.year}`}{ranking.category && ` · ${ranking.category}`}
+            <p>{ranking.basis} <a href={ranking.licenseUrl}>Reuse terms</a> · Reviewed {ranking.verifiedOn}</p>
+          </li>)}</ul> : <p>No reviewed ranking profiles are listed.</p>}
+      </section>
+      <section className="detail-section">
+        <h2>Master’s programmes</h2>
+        <div className="listing">{catalogue.programs.filter((program) => program.universitySlug === item.slug).map((program) =>
+          <Row nested key={program.slug} href={`/programs/${program.slug}`} title={program.name} meta={program.discipline} />)}</div>
+        {!catalogue.programs.some((program) => program.universitySlug === item.slug) && <p>No programmes are listed for this university.</p>}
+      </section>
+    </>}
+    {section !== "countries" && <section className="detail-section">
+      <h2>University scholarships</h2>
+      {"universitySlug" in item && linkedAwards.length > 0 && <p>These awards are linked to the university. Check the award page for eligible programmes.</p>}
+      {linkedAwards.length ? <ul>{linkedAwards.map((award) =>
+        <li key={award.slug}><Link href={`/scholarships/${award.slug}`}>{award.name}</Link></li>)}</ul>
+        : <p>No linked awards in the catalogue.</p>}
+      {"universitySlug" in item && university?.fundingUrl && <p><a href={university.fundingUrl}>Official university funding guidance</a></p>}
+    </section>}
+    {item.sources.length > 0 && <Sources items={item.sources} />}
   </div>;
 }
