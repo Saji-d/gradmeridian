@@ -1,6 +1,6 @@
 # Implementation status
 
-**Phase 5 browser-only personalization.** GradMeridian serves 18 reviewed scholarship records from checked-in JSON or a configured Supabase Data API. Both modes share validation, term normalization, filters and display. Database searches use a PostgreSQL full-text index. Hosted setup is an operator step.
+**Phase 6 IELTS Academy.** GradMeridian serves 18 reviewed scholarship records from checked-in JSON or a configured Supabase Data API. Both modes share validation, term normalization, filters and display. Database searches use a PostgreSQL full-text index. Hosted setup is an operator step.
 
 | Area | Current boundary |
 | --- | --- |
@@ -10,10 +10,10 @@
 | Academic explorer | 25 universities, 39 master’s programmes, 24 discipline categories, provider profile links and explicit institution-level scholarship links |
 | Bookmarks and compare | Save awards, universities and programmes in this browser. Compare two or three records of the same type |
 | PostgreSQL | Versioned schema, retained cycles and private evidence. An operator-only transactional RPC imports the scholarship seed. The app reads through the public role |
-| IELTS | Academic test format and skill pages, reviewed resources and external mock references |
+| IELTS | Academic study routines, reviewed resources, original practice, local writing and recording, study plans and practice history |
 | Workers | Offline validation and bounded review sync with one cleared scholarship URL. Programme and IELTS links await exact permission. Worker reports are local or private Actions artifacts |
 | Personalization | Public Profile, Settings and My Matches. Browser storage with versioned JSON import and export and confirmed clearing. Cross-device sync is outside the design |
 
 Search supports the structured facts in the reviewed seeds. Coverage percentages compare tuition only. Deadline status and sorting use recorded calendar dates, with scope and certainty explained alongside each date. Additional filters for comparable grades, English thresholds and waivers, research, fees across all programmes, programme-level award eligibility and personal alignment depend on more comparable source data. Country cost comparisons and post-study work guidance need separately sourced data. Previous cycles are retained in PostgreSQL. The public detail shows the currently published cycle and its latest recorded review.
 
-See [Phase 5 verification](PHASE5_REVIEW.md), [Phase 4 verification](PHASE4_REVIEW.md), [Phase 3 verification](PHASE3_REVIEW.md), [Phase 2 verification](PHASE2_REVIEW.md), the [roadmap](ROADMAP.md) and [testing](TESTING.md).
+See [Phase 6 verification](PHASE6_REVIEW.md), [Phase 5 verification](PHASE5_REVIEW.md), [Phase 4 verification](PHASE4_REVIEW.md), [Phase 3 verification](PHASE3_REVIEW.md), [Phase 2 verification](PHASE2_REVIEW.md), the [roadmap](ROADMAP.md) and [testing](TESTING.md).
