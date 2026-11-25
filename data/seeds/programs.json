@@ -650,6 +650,27 @@
           "covers": "programme name and degree"
         }
       ]
+    },
+    {
+      "slug": "university-of-cambridge-machine-learning-and-machine-intelligence",
+      "name": "Machine Learning and Machine Intelligence",
+      "universitySlug": "university-of-cambridge",
+      "degree": "MPhil",
+      "discipline": "Machine Learning",
+      "durationMonths": 11,
+      "credits": null,
+      "language": null,
+      "englishRequirement": null,
+      "tuitionNote": null,
+      "deadlineNote": "8 December 2026 for Michaelmas 2027.",
+      "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/egegmpmsl",
+      "verifiedOn": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/egegmpmsl",
+          "covers": "programme name and degree, duration, application dates"
+        }
+      ]
     }
   ]
 }
