@@ -27,4 +27,5 @@ for migration in supabase/migrations/*.sql; do
   apply "$migration"
 done
 apply supabase/tests/rls.sql
+apply supabase/tests/scholarship_catalog.sql
 echo "PostgreSQL migration and RLS checks passed"
