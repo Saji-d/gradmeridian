@@ -1,10 +1,10 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Facts, Heading, Sources, TextList } from "@/components/editorial";
-import { countries, destination, formatDate, humanize, programs, universities } from "@/lib/catalog";
+import { countries, destination, formatDate, humanize } from "@/lib/catalog";
 
 import { BookmarkButton } from "@/components/scholarship-bookmarks";
-import { getScholarships } from "@/lib/scholarship-data";
+import { getAcademics, getScholarships } from "@/lib/scholarship-data";
 import { applicationWindow } from "@/lib/scholarship-search";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -20,8 +20,10 @@ export default async function ScholarshipDetail({ params }: Props) {
   if (!item) notFound();
 
   const country = countries.items.find(({ code }) => code === item.countryCode);
-  const relatedUniversities = universities.items.filter(({ countryCode }) => countryCode === item.countryCode);
-  const relatedPrograms = programs.items.filter(({ universitySlug }) => relatedUniversities.some(({ slug }) => slug === universitySlug));
+  const { universities, programs } = await getAcademics();
+  const linkedUniversities = universities.filter((entry) => entry.scholarshipSlugs.includes(slug));
+  const relatedUniversities = universities.filter(({ countryCode }) => countryCode === item.countryCode);
+  const relatedPrograms = programs.filter(({ universitySlug }) => relatedUniversities.some(({ slug }) => slug === universitySlug));
 
   return <div className="detail">
     <Link className="back" href="/scholarships">← Scholarships</Link>
@@ -62,6 +64,10 @@ export default async function ScholarshipDetail({ params }: Props) {
     <section className="detail-section"><h2>Verification gaps</h2>
       {item.missing.length ? <TextList items={item.missing} /> : <p>The catalogue records no additional verification gaps.</p>}
     </section>
+    {linkedUniversities.length > 0 && <section className="detail-section">
+      <h2>Linked universities</h2>
+      <ul>{linkedUniversities.map((entry) => <li key={entry.slug}><Link href={`/universities/${entry.slug}`}>{entry.name}</Link></li>)}</ul>
+    </section>}
     {(relatedUniversities.length > 0 || relatedPrograms.length > 0) && <section className="detail-section">
       <h2>Study in this destination</h2>
       <p>These catalogue entries are in the same destination. Check the award sources for participating institutions and programmes.</p>
