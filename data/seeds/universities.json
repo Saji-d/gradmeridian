@@ -578,6 +578,25 @@
           "covers": "Institution identity, country and official website, and city"
         }
       ]
+    },
+    {
+      "slug": "lund-university",
+      "name": "Lund University",
+      "countryCode": "SE",
+      "city": "Lund",
+      "website": "https://www.lunduniversity.lu.se/",
+      "admissionsUrl": null,
+      "fundingUrl": null,
+      "rorId": null,
+      "rankings": [],
+      "scholarshipSlugs": [],
+      "verifiedOn": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://www.universityadmissions.se/en/find-out-more/swedish-universities/",
+          "covers": "Institution identity, country and official website, and city"
+        }
+      ]
     }
   ]
 }
