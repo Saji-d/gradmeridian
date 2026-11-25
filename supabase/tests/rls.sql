@@ -7,21 +7,22 @@ insert into public.scholarship_providers (name, provider_type)
   values ('Fixture Provider', 'fixture');
 insert into public.scholarships (slug, provider_id, name, official_url)
   select 'fixture', id, 'Fixture Scholarship', 'https://example.org'
-  from public.scholarship_providers;
+  from public.scholarship_providers where name = 'Fixture Provider';
 insert into public.scholarship_cycles (scholarship_id, label, verification_status)
   select scholarships.id, label, 'officially_sourced'
-  from public.scholarships cross join (values ('Cycle A'), ('Cycle B')) as cycles(label);
+  from public.scholarships cross join (values ('Cycle A'), ('Cycle B')) as cycles(label)
+  where scholarships.slug = 'fixture';
 
 set local role authenticated;
 select set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-000000000002', true);
 insert into public.profiles (user_id) values (auth.uid());
 insert into public.bookmarks (user_id, scholarship_id)
-  select auth.uid(), id from public.scholarships;
+  select auth.uid(), id from public.scholarships where slug = 'fixture';
 
 select set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-000000000001', true);
 insert into public.profiles (user_id) values (auth.uid());
 insert into public.bookmarks (user_id, scholarship_id)
-  select auth.uid(), id from public.scholarships;
+  select auth.uid(), id from public.scholarships where slug = 'fixture';
 do $$
 begin
   if (select count(*) from public.profiles) <> 1
@@ -45,7 +46,8 @@ end $$;
 set local role anon;
 do $$
 begin
-  if (select count(*) from public.scholarship_cycles) <> 2 then
+  if (select count(*) from public.scholarship_cycles c join public.scholarships s
+      on s.id = c.scholarship_id where s.slug = 'fixture') <> 2 then
     raise exception 'Public catalog or cycle history unavailable';
   end if;
   if has_table_privilege('public.profiles', 'SELECT')
