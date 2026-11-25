@@ -28,4 +28,5 @@ for migration in supabase/migrations/*.sql; do
 done
 apply supabase/tests/rls.sql
 apply supabase/tests/scholarship_catalog.sql
+apply supabase/tests/academic_catalog.sql
 echo "PostgreSQL migration and RLS checks passed"
