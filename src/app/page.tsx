@@ -1,12 +1,14 @@
 import Link from "next/link";
 import { ArrowRight, Building2, CalendarDays, GraduationCap, MapPin, Trophy } from "lucide-react";
 import { Verify } from "@/components/editorial";
-import { destination, formatDate, scholarships, upcomingDeadlines } from "@/lib/catalog";
+import { destination, formatDate, upcomingDeadlines } from "@/lib/catalog";
+import { getScholarships } from "@/lib/scholarship-data";
 import { buttonVariants } from "@/components/ui/button";
 
-export default function Dashboard() {
+export default async function Dashboard() {
+  const scholarships = await getScholarships();
   const today = new Date().toISOString().slice(0, 10);
-  const deadlines = upcomingDeadlines(today).slice(0, 3);
+  const deadlines = upcomingDeadlines(today, scholarships.items).slice(0, 3);
   return <>
     <section className="hero">
       <div className="hero-copy">
@@ -47,7 +49,7 @@ export default function Dashboard() {
             <span>{destination(item.countryCode)}</span>
             <small>{item.cycle?.notes}</small>
           </Link>) : <p className="empty">No upcoming dates are recorded in the scholarship catalogue.</p>}
-          <Verify date={scholarships.verifiedOn} />
+          {scholarships.verifiedOn && <Verify date={scholarships.verifiedOn} />}
         </div>
       </section>
     </div>
