@@ -42,6 +42,7 @@ export function useLocalRecord<T>(key: string, schema: ZodType<T>, empty: T) {
       const previous = raw === null ? empty : schema.parse(JSON.parse(raw));
       const next = schema.parse(update(previous));
       localStorage.setItem(key, JSON.stringify(next));
+      window.dispatchEvent(new StorageEvent("storage", { key }));
       setRecord(next);
       setStatus("Saved in this browser.");
       return true;
@@ -59,6 +60,7 @@ export function useLocalRecord<T>(key: string, schema: ZodType<T>, empty: T) {
       if (file.size > 5_000_000) throw new Error("Backup too large");
       const next = schema.parse(JSON.parse(await file.text()));
       localStorage.setItem(key, JSON.stringify(next));
+      window.dispatchEvent(new StorageEvent("storage", { key }));
       setRecord(next);
       setStatus("Backup restored.");
     } catch {
@@ -70,6 +72,7 @@ export function useLocalRecord<T>(key: string, schema: ZodType<T>, empty: T) {
     if (!window.confirm("Clear all saved data in this workspace?")) return;
     try {
       localStorage.removeItem(key);
+      window.dispatchEvent(new StorageEvent("storage", { key }));
       setRecord(empty);
       setStatus("Saved data cleared.");
     } catch {
