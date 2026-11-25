@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { ChevronDown, Moon, Settings, Sun, UserRound } from "lucide-react";
+import { ChevronDown, Moon, Settings, Target, Sun, UserRound } from "lucide-react";
 import type { ReactNode } from "react";
 import { ieltsNav, ieltsPractice, modules, studyNav, studyWorkspace } from "@/lib/navigation";
 
@@ -38,6 +38,7 @@ export function Shell({ children }: { children: ReactNode }) {
   const mainLinks = isIelts ? ieltsNav : studyNav;
   const otherLinks = isIelts ? ieltsPractice : studyWorkspace;
   const settings = [
+    { href: "/my-matches", label: "My Matches", icon: Target },
     { href: "/profile", label: "Profile", icon: UserRound },
     { href: "/settings", label: "Settings", icon: Settings },
   ];
