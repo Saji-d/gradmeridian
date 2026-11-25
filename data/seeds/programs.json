@@ -440,6 +440,27 @@
           "covers": "programme name and degree, credits, teaching language"
         }
       ]
+    },
+    {
+      "slug": "eth-zurich-electrical-engineering-and-information-technology",
+      "name": "Electrical Engineering and Information Technology",
+      "universitySlug": "eth-zurich",
+      "degree": "MSc",
+      "discipline": "Information Technology",
+      "durationMonths": null,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": null,
+      "tuitionNote": null,
+      "deadlineNote": null,
+      "url": "https://ethz.ch/en/studies/master/degree-programmes/engineering-sciences.html",
+      "verifiedOn": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://ethz.ch/en/studies/master/degree-programmes/engineering-sciences.html",
+          "covers": "programme name and degree, credits, teaching language"
+        }
+      ]
     }
   ]
 }
