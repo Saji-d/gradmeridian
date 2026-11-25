@@ -1,0 +1,369 @@
+{
+  "verifiedOn": "2026-11-25",
+  "items": [
+    {
+      "slug": "university-of-bonn-computer-science-msc",
+      "name": "Computer Science",
+      "universitySlug": "university-of-bonn",
+      "degree": "MSc",
+      "discipline": "Computer Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "For applicants who completed both secondary education and bachelor’s study outside Europe, IELTS Academic 7.0 is one accepted proof.",
+      "tuitionNote": "The institute states there is no tuition fee. A semester contribution is payable.",
+      "deadlineNote": null,
+      "url": "https://www.informatik.uni-bonn.de/en/studies/master-programs/master-computer-science/msc-cs",
+      "sources": [
+        {
+          "url": "https://www.informatik.uni-bonn.de/en/studies/master-programs/master-computer-science/msc-cs",
+          "covers": "Programme, research orientation, English, full-time duration and ECTS credits"
+        },
+        {
+          "url": "https://www.informatik.uni-bonn.de/en/studies/master-programs/master-program-application",
+          "covers": "English testing requirements by educational background"
+        },
+        {
+          "url": "https://www.informatik.uni-bonn.de/en/studies/faqs/faq-admission",
+          "covers": "Tuition and semester contribution"
+        }
+      ]
+    },
+    {
+      "slug": "university-of-bonn-cyber-security-msc",
+      "name": "Cyber Security",
+      "universitySlug": "university-of-bonn",
+      "degree": "MSc",
+      "discipline": "Cybersecurity",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English and German (English-only route available)",
+      "englishRequirement": "For applicants who completed both secondary education and bachelor’s study outside Europe, IELTS Academic 7.0 is one accepted proof.",
+      "tuitionNote": "The institute states there is no tuition fee. A semester contribution is payable.",
+      "deadlineNote": null,
+      "url": "https://www.informatik.uni-bonn.de/en/studies/master-programs/master-cyber-security/msc-cysec",
+      "sources": [
+        {
+          "url": "https://www.informatik.uni-bonn.de/en/studies/master-programs/master-cyber-security/msc-cysec",
+          "covers": "Programme, MSc award, 120 ECTS, full-time duration and English-only option"
+        },
+        {
+          "url": "https://www.informatik.uni-bonn.de/en/studies/master-programs/master-program-application",
+          "covers": "English testing requirements by educational background"
+        },
+        {
+          "url": "https://www.informatik.uni-bonn.de/en/studies/faqs/faq-admission",
+          "covers": "Tuition and semester contribution"
+        }
+      ]
+    },
+    {
+      "slug": "saarland-university-computer-science-msc",
+      "name": "Computer Science",
+      "universitySlug": "saarland-university",
+      "degree": "MSc",
+      "discipline": "Computer Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "CEFR C1. A medium-of-instruction statement is insufficient.",
+      "tuitionNote": "Tuition is listed as not applicable. Budget separately for the semester fee.",
+      "deadlineNote": null,
+      "url": "https://www.uni-saarland.de/en/study/programmes/master/informatics.html",
+      "sources": [
+        {
+          "url": "https://www.uni-saarland.de/en/study/programmes/master/informatics.html",
+          "covers": "Programme, duration, CP credits, teaching language, English requirement and tuition as stated in the university catalogue"
+        },
+        {
+          "url": "https://saarland-informatics-campus.de/studium-studies/computer-science-msc/",
+          "covers": "English requirement and semester fee in lieu of tuition"
+        }
+      ]
+    },
+    {
+      "slug": "university-of-edinburgh-artificial-intelligence-msc",
+      "name": "Artificial Intelligence",
+      "universitySlug": "university-of-edinburgh",
+      "degree": "MSc",
+      "discipline": "Artificial Intelligence",
+      "durationMonths": 12,
+      "credits": 180,
+      "language": null,
+      "englishRequirement": "2027 entry lists IELTS Academic 7.0 overall, with 6.5 in three components and 6.0 in the fourth.",
+      "tuitionNote": null,
+      "deadlineNote": "For September 2027 entry, the programme lists 31 March 2027 as the application deadline.",
+      "url": "https://study.ed.ac.uk/programmes/postgraduate-taught/107-artificial-intelligence",
+      "sources": [
+        {
+          "url": "https://study.ed.ac.uk/programmes/postgraduate-taught/107-artificial-intelligence",
+          "covers": "Programme, full-time duration, 2027 IELTS Academic threshold and deadline in official indexed text"
+        },
+        {
+          "url": "https://informatics.ed.ac.uk/taught-students/msc-students/taught-msc-handbook-202526/degree-programmes-and-courses/artificial",
+          "covers": "2025–26 handbook confirms the 180 UK credit-point structure"
+        },
+        {
+          "url": "https://www.drps.ed.ac.uk/26-27/dpt/ptmscaintl1f.htm",
+          "covers": "2026–27 full-time degree table, 60 dissertation credits, 20 project proposal credits and 100 optional credits"
+        }
+      ]
+    },
+    {
+      "slug": "kth-royal-institute-of-technology-machine-learning-msc",
+      "name": "Machine Learning",
+      "universitySlug": "kth-royal-institute-of-technology",
+      "degree": "MSc",
+      "discipline": "Machine Learning",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "KTH lists IELTS 6.5 overall as one way to meet the English requirement.",
+      "tuitionNote": "SEK 385,000 for the full programme for non-EU/EEA/Swiss citizens who are liable for tuition.",
+      "deadlineNote": "Apply by 15 January 2027 for the August 2027 intake.",
+      "url": "https://www.kth.se/en/studies/master/machine-learning",
+      "sources": [
+        {
+          "url": "https://www.kth.se/en/studies/master/machine-learning",
+          "covers": "Programme, degree, campus, full-time duration, ECTS credits, language and intake deadline"
+        },
+        {
+          "url": "https://www.kth.se/en/2.985/machine-learning/entry-requirements-machine-learning-1.48539",
+          "covers": "Programme English evidence"
+        },
+        {
+          "url": "https://www.kth.se/en/2.985/machine-learning/fees-machine-learning-1.909974",
+          "covers": "Full programme tuition and fee liability"
+        }
+      ]
+    },
+    {
+      "slug": "aalto-university-machine-learning-data-science-ai-msc",
+      "name": "Machine Learning, Data Science and Artificial Intelligence",
+      "universitySlug": "aalto-university",
+      "degree": "MSc (Technology)",
+      "discipline": "Machine Learning",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "IELTS Academic 6.5 overall with writing 6.0 is one accepted option.",
+      "tuitionNote": "EUR 17,000 per academic year for fee-liable students. Tuition waivers are available on a competitive basis.",
+      "deadlineNote": "The autumn 2027 application period runs from 7 December 2026 to 5 January 2027.",
+      "url": "https://www.aalto.fi/en/study-options/machine-learning-data-science-and-artificial-intelligence-master-of-science-technology",
+      "sources": [
+        {
+          "url": "https://www.aalto.fi/en/study-options/machine-learning-data-science-and-artificial-intelligence-master-of-science-technology",
+          "covers": "Major in Computer, Communication and Information Sciences, degree, duration, ECTS credits, language, tuition, waiver and application dates"
+        },
+        {
+          "url": "https://www.aalto.fi/en/admission-services/language-requirements-in-masters-admissions",
+          "covers": "IELTS Academic minimum scores for the 2027 admissions cycle"
+        }
+      ]
+    },
+    {
+      "slug": "university-of-helsinki-computer-science-msc",
+      "name": "Computer Science",
+      "universitySlug": "university-of-helsinki",
+      "degree": "MSc",
+      "discipline": "Computer Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "Finnish, English, Swedish",
+      "englishRequirement": "For the English route, IELTS Academic 6.5 overall with at least 6.0 in each component is one accepted option.",
+      "tuitionNote": "The programme lists EUR 15,000 per year for fee-liable non-EU/EEA students.",
+      "deadlineNote": "The application period is 5–19 January 2027. Confirm the exact closing time in the application portal.",
+      "url": "https://www.helsinki.fi/en/degree-programmes/computer-science-masters-programme",
+      "sources": [
+        {
+          "url": "https://www.helsinki.fi/en/degree-programmes/computer-science-masters-programme",
+          "covers": "Programme, duration, ECTS credits, languages, tuition and application dates"
+        },
+        {
+          "url": "https://www.helsinki.fi/en/degree-programmes/computer-science-masters-programme/studying",
+          "covers": "MSc award and study structure"
+        },
+        {
+          "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-international-masters-programmes/proving-your-english-language-skills-international-masters-programmes",
+          "covers": "IELTS Academic threshold for this international programme"
+        },
+        {
+          "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-international-masters-programmes/how-apply",
+          "covers": "Autumn 2027 application dates and official admissions schedule"
+        }
+      ]
+    },
+    {
+      "slug": "politecnico-di-milano-computer-science-and-engineering-msc",
+      "name": "Computer Science and Engineering",
+      "universitySlug": "politecnico-di-milano",
+      "degree": "Laurea Magistrale (MSc equivalent)",
+      "discipline": "Computer Engineering",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "For 2027/28, IELTS Academic 6.0 is one accepted option for applicants with foreign qualifications. The university also lists exemptions.",
+      "tuitionNote": null,
+      "deadlineNote": "For September 2027 engineering entry, the second call closes 25 February 2027. Separate calls and scholarship dates apply.",
+      "url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/computer-science-and-engineering",
+      "sources": [
+        {
+          "url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/computer-science-and-engineering",
+          "covers": "Programme, Milan Leonardo campus, English, duration and local credit total"
+        },
+        {
+          "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/application/list-of-documents-required-by-the-admissions-office",
+          "covers": "2027/28 English requirements for applicants with foreign qualifications"
+        },
+        {
+          "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/deadlines",
+          "covers": "September 2027 engineering application calls"
+        }
+      ]
+    },
+    {
+      "slug": "delft-university-of-technology-computer-science-msc",
+      "name": "Computer Science",
+      "universitySlug": "delft-university-of-technology",
+      "degree": "MSc",
+      "discipline": "Computer Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": null,
+      "tuitionNote": null,
+      "deadlineNote": null,
+      "url": "https://www.tudelft.nl/onderwijs/opleidingen/masters/cs/msc-computer-science",
+      "sources": [
+        {
+          "url": "https://www.tudelft.nl/onderwijs/opleidingen/masters/cs/msc-computer-science",
+          "covers": "Programme, MSc award, English language of instruction, 24 months and 120 EC"
+        },
+        {
+          "url": "https://www.tudelft.nl/onderwijs/opleidingen/masters/cs/msc-computer-science/admission-and-application/",
+          "covers": "Official admission and application guidance"
+        }
+      ]
+    },
+    {
+      "slug": "university-of-british-columbia-computer-science-msc",
+      "name": "Computer Science",
+      "universitySlug": "university-of-british-columbia",
+      "degree": "MSc",
+      "discipline": "Computer Science",
+      "durationMonths": null,
+      "credits": 30,
+      "language": "English",
+      "englishRequirement": "Where an English test is required, IELTS Academic 7.0 overall and 6.5 in each component is accepted.",
+      "tuitionNote": null,
+      "deadlineNote": "The application deadline is 15 December 2026 for September 2027 entry. Transcript and referee deadlines are separate.",
+      "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-computer-science",
+      "sources": [
+        {
+          "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-computer-science",
+          "covers": "Vancouver MSc programme, English-language test requirements and intake dates"
+        },
+        {
+          "url": "https://www.cs.ubc.ca/students/grad/prospective-grads/grad-programs/full-time-masters-programs",
+          "covers": "30 UBC credits across the thesis and essay options"
+        },
+        {
+          "url": "https://vancouver.calendar.ubc.ca/faculties-colleges-and-schools/faculty-graduate-and-postdoctoral-studies/english-language-proficiency-standards-and-gre-requirements",
+          "covers": "Graduate study in English at UBC Vancouver"
+        }
+      ]
+    },
+    {
+      "slug": "university-of-melbourne-computer-science-masters",
+      "name": "Master of Computer Science",
+      "universitySlug": "university-of-melbourne",
+      "degree": "Master of Computer Science",
+      "discipline": "Computer Science",
+      "durationMonths": 24,
+      "credits": 200,
+      "language": null,
+      "englishRequirement": "IELTS Academic 6.5 overall with 6.0 in every component is one accepted option.",
+      "tuitionNote": null,
+      "deadlineNote": null,
+      "url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-computer-science",
+      "sources": [
+        {
+          "url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-computer-science",
+          "covers": "Degree, Parkville campus and full-time duration"
+        },
+        {
+          "url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-computer-science/structure/",
+          "covers": "200 University of Melbourne credit points and research project"
+        },
+        {
+          "url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-computer-science/entry-requirements",
+          "covers": "IELTS Academic threshold and eligible alternatives"
+        }
+      ]
+    },
+    {
+      "slug": "university-of-tsukuba-computer-science-meng",
+      "name": "Computer Science (English Program)",
+      "universitySlug": "university-of-tsukuba",
+      "degree": "Master of Engineering",
+      "discipline": "Computer Science",
+      "durationMonths": null,
+      "credits": 30,
+      "language": "English pathway",
+      "englishRequirement": "The graduate admissions guide lists IELTS Academic taken on paper or at a test centre, TOEFL and TOEIC options. Check the applicable selection route and its exemptions.",
+      "tuitionNote": "The university announced a revised international tuition schedule for students enrolling from 1 April 2027.",
+      "deadlineNote": null,
+      "url": "https://www.cs.tsukuba.ac.jp/cs-p-curriculum/cse-en/",
+      "sources": [
+        {
+          "url": "https://www.cs.tsukuba.ac.jp/cs-p-curriculum/cse-en/",
+          "covers": "English route through the ordinary Computer Science master’s programme"
+        },
+        {
+          "url": "https://cs.tsukuba.ac.jp/cs-p-curriculum/index-en/",
+          "covers": "Master of Engineering award and English pathway"
+        },
+        {
+          "url": "https://eng.ap-graduate.tsukuba.ac.jp/wp-content/print/sie/first_all/printall.php",
+          "covers": "2027 route-specific English evidence and admissions procedures"
+        },
+        {
+          "url": "https://www.tsukuba.ac.jp/en/admissions/fees-tuition/",
+          "covers": "Effective date of international tuition revision"
+        },
+        {
+          "url": "https://www.tsukuba.ac.jp/en/academics/g-courses-handbook/2026/pdf/26ALDae.pdf",
+          "covers": "2026 programme handbook, 30 local credits and Master of Engineering completion requirements"
+        }
+      ]
+    },
+    {
+      "slug": "kaist-school-of-computing-masters",
+      "name": "School of Computing Master’s Program",
+      "universitySlug": "kaist",
+      "degree": "Master’s",
+      "discipline": "Computer Science",
+      "durationMonths": null,
+      "credits": 33,
+      "language": "English for international students",
+      "englishRequirement": "KAIST lists IELTS Academic 6.5 as one accepted test for international graduate applicants.",
+      "tuitionNote": null,
+      "deadlineNote": null,
+      "url": "https://cs.kaist.ac.kr/content?menu=156",
+      "sources": [
+        {
+          "url": "https://cs.kaist.ac.kr/content?menu=156",
+          "covers": "School of Computing master’s curriculum and minimum 33 KAIST credits"
+        },
+        {
+          "url": "https://admission.kaist.ac.kr/intl-graduate/Discover/ExplorePrograms",
+          "covers": "Daejeon graduate programme listing"
+        },
+        {
+          "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/Eligibility",
+          "covers": "English medium for international students and IELTS Academic minimum"
+        }
+      ]
+    }
+  ]
+}
