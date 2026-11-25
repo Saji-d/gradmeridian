@@ -350,6 +350,19 @@
       "crawlPermission": "unknown",
       "refreshDays": 30,
       "extraction": "manual"
+    },
+    {
+      "id": "maastricht-university-funding",
+      "name": "Maastricht University scholarship pages",
+      "owner": "Maastricht University",
+      "countryCode": "NL",
+      "type": "university_funding",
+      "baseUrl": "https://www.maastrichtuniversity.nl/",
+      "trust": "official_provider",
+      "accessRestrictions": "Use the official award listing for manual verification. Automated-use terms and crawl access have not been approved.",
+      "crawlPermission": "unknown",
+      "refreshDays": 30,
+      "extraction": "manual"
     }
   ]
 }

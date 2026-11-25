@@ -1386,6 +1386,96 @@
         "A living allowance is unverified. Dates, English requirements and documents depend on the course."
       ],
       "verifiedOn": "2026-11-25"
+    },
+    {
+      "slug": "maastricht-nl-high-potential",
+      "name": "Maastricht University NL-High Potential Scholarship",
+      "provider": "Maastricht University",
+      "providerType": "university",
+      "countryCode": "NL",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Participating Maastricht University master’s programmes"
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Tuition",
+          "detail": "Tuition fees are paid for the supported programme."
+        },
+        {
+          "label": "Living expenses",
+          "detail": "The provider lists €20,150 over 13 months for a one-year programme or €38,750 over 25 months for a two-year programme for 2027/28."
+        },
+        {
+          "label": "Other support",
+          "detail": "The published award includes insurance, visa costs and pre-academic training. Air tickets remain the candidate’s expense."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Nationality and residence",
+          "detail": "The scheme has non-EU/EEA nationality, dual-nationality and Dutch entry or residence conditions. Switzerland and Surinam are excluded.",
+          "mandatory": true
+        },
+        {
+          "label": "Participating programme",
+          "detail": "Complete an application for an eligible full-time master’s programme by the separate admission deadline.",
+          "mandatory": true
+        },
+        {
+          "label": "Academic record",
+          "detail": "The provider requires a GPA of at least 7.5 out of 10 or a stated equivalent, supported by an official transcript and grading scale.",
+          "mandatory": true
+        },
+        {
+          "label": "Age",
+          "detail": "Applicants may be no older than 35 on 1 September 2027.",
+          "mandatory": true
+        },
+        {
+          "label": "Previous study",
+          "detail": "Applicants must not have participated in a degree-seeking higher education programme in the Netherlands. Exchange study is allowed.",
+          "mandatory": true
+        }
+      ],
+      "english": "Admission and language requirements depend on the participating master’s programme.",
+      "documents": [
+        "Curriculum vitae",
+        "Motivation letter",
+        "Transcript and grading scale",
+        "Statement of financial need",
+        "Reference letter and referee contact details"
+      ],
+      "cycle": {
+        "label": "2027/28 scholarship intake",
+        "opens": "2026-10-01",
+        "closes": "2027-02-01",
+        "notes": "Scholarship closes at 23:59 CET. The complete programme admission file is due separately on 10 December 2026.",
+        "academicYear": "2027/28",
+        "intake": null,
+        "confirmedClosed": false
+      },
+      "summary": "Tuition and living support for selected international candidates applying to participating full-time Maastricht University master’s programmes.",
+      "officialUrl": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+      "applicationUrl": null,
+      "applicationProcedure": "Apply to a participating programme through Studielink, then use your Maastricht University account to submit the scholarship form linked by the provider.",
+      "applicationFee": null,
+      "sources": [
+        {
+          "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+          "covers": "Participating programmes, cycle dates, benefits, eligibility, documents and application procedure."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "English thresholds and any programme admission fee depend on the selected degree."
+      ],
+      "verifiedOn": "2026-11-26"
     }
   ]
 }
