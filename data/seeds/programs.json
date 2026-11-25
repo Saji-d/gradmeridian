@@ -839,6 +839,27 @@
           "covers": "current programme or concentration name and degree"
         }
       ]
+    },
+    {
+      "slug": "aalto-university-human-computer-interaction",
+      "name": "Human-Computer Interaction",
+      "universitySlug": "aalto-university",
+      "degree": "MSc (Technology)",
+      "discipline": "Human-Computer Interaction",
+      "durationMonths": null,
+      "credits": null,
+      "language": null,
+      "englishRequirement": null,
+      "tuitionNote": null,
+      "deadlineNote": null,
+      "url": "https://www.aalto.fi/en/study-options/human-computer-interaction-master-of-science-technology",
+      "verifiedOn": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://www.aalto.fi/en/study-options/human-computer-interaction-master-of-science-technology",
+          "covers": "programme name and degree"
+        }
+      ]
     }
   ]
 }
