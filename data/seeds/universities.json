@@ -375,6 +375,35 @@
       ],
       "verifiedOn": "2026-11-25",
       "scholarshipSlugs": []
+    },
+    {
+      "slug": "eth-zurich",
+      "name": "ETH Zurich",
+      "countryCode": "CH",
+      "city": "Zurich",
+      "website": "https://ethz.ch/en.html",
+      "admissionsUrl": "https://ethz.ch/en/studies/master/degree-programmes/engineering-sciences.html",
+      "fundingUrl": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html/",
+      "rorId": null,
+      "rankings": [],
+      "scholarshipSlugs": [
+        "eth-zurich-esop"
+      ],
+      "verifiedOn": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://ethz.ch/en.html",
+          "covers": "Institution identity"
+        },
+        {
+          "url": "https://ethz.ch/en/studies/master/degree-programmes/engineering-sciences.html",
+          "covers": "Official graduate study information"
+        },
+        {
+          "url": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html/",
+          "covers": "Official funding information"
+        }
+      ]
     }
   ]
 }
