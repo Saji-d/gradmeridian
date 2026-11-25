@@ -27,7 +27,7 @@ test("browses verified data, filters, theme and IELTS from the production build"
 
   await page.getByRole("link", { name: "Explore scholarships" }).click();
   await page.getByRole("textbox", { name: "Search" }).fill("daad");
-  await page.getByLabel("Destination").selectOption("DE");
+  await page.getByRole("combobox", { name: "Destination", exact: true }).selectOption("DE");
   await page.getByRole("button", { name: "Search" }).click();
   await expect(page).toHaveURL(/country=DE/);
   await page.getByRole("link", { name: /Development-Related Postgraduate Courses/ }).click();
@@ -63,7 +63,7 @@ test("keeps mobile navigation operable and administration unavailable", async ({
   await expect(page.getByText("Administration is unavailable in this release.")).toBeVisible();
 });
 
-test("resolves the Phase 1 route map and returns 404 for unknown entries", async ({ request }) => {
+test("resolves the application route map and returns 404 for unknown entries", async ({ request }) => {
   const routes = [
     "/countries", "/countries/germany", "/universities", "/universities/university-of-bonn",
     "/programs", "/programs/university-of-bonn-computer-science-msc",
@@ -86,4 +86,51 @@ test("shows and clears an empty scholarship search", async ({ page }) => {
   await page.getByRole("link", { name: "Clear filters" }).click();
   await expect(page.getByRole("textbox", { name: "Search" })).toHaveValue("");
   await expect(page.getByRole("link", { name: /Development-Related Postgraduate Courses/ })).toBeVisible();
+});
+
+test("shares filter and pagination state and connects country profiles", async ({ page }) => {
+  await page.goto("/scholarships?sort=country&page=2");
+  await expect(page.getByLabel("Sort by")).toHaveValue("country");
+  await expect(page.getByText("Page 2 of 3")).toBeVisible();
+  await page.getByRole("link", { name: "Next page" }).click();
+  await expect(page).toHaveURL(/sort=country&page=3/);
+  await expect(page.getByText("Page 3 of 3")).toBeVisible();
+  await page.getByText("More filters").click();
+  await page.getByLabel("Provider type").selectOption("university");
+  await page.getByRole("button", { name: "Search" }).click();
+  await expect(page).toHaveURL(/type=university/);
+  expect(new URL(page.url()).searchParams.has("page")).toBe(false);
+  await expect(page.getByLabel("Provider type")).toHaveValue("university");
+
+  await page.goto("/countries/germany");
+  await expect(page.getByRole("heading", { name: "Scholarships in Germany" })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Development-Related Postgraduate Courses/ })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Official student visa guidance" })).toBeVisible();
+  await page.getByRole("link", { name: "Explore scholarships for this destination" }).click();
+  await expect(page.getByRole("combobox", { name: "Destination", exact: true })).toHaveValue("DE");
+});
+
+test("keeps bookmarks across reloads and compares saved scholarships", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/scholarships/daad-epos");
+  await page.evaluate(() => localStorage.setItem("gradmeridian.scholarship-bookmarks", "{invalid"));
+  await page.reload();
+  const bookmark = page.getByRole("button", { name: /Bookmark Development-Related/ });
+  await expect(bookmark).toHaveAttribute("aria-pressed", "false");
+  await bookmark.press("Enter");
+  await expect(page.getByRole("button", { name: /Bookmark Development-Related/ })).toHaveAttribute("aria-pressed", "true");
+  await page.goto("/scholarships/eth-zurich-esop");
+  await page.getByRole("button", { name: /Bookmark.*ESOP/ }).click();
+  await page.goto("/bookmarks");
+  await page.reload();
+  await expect(page.getByRole("link", { name: /Development-Related/ })).toBeVisible();
+  await page.getByRole("link", { name: "Compare saved scholarships" }).click();
+  await page.getByRole("checkbox", { name: /Compare Development-Related/ }).check();
+  await page.getByRole("checkbox", { name: /Compare.*ESOP/ }).check();
+  await expect(page.getByRole("table")).toBeVisible();
+  await expect(page.getByRole("rowheader", { name: "Tuition coverage" })).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
+  await page.getByRole("button", { name: /Bookmark.*ESOP/ }).click();
+  await expect(page.getByRole("table")).toHaveCount(0);
+  await expect(page.getByText("Save one more scholarship to compare.")).toBeVisible();
 });
