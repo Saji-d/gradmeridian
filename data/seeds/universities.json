@@ -559,6 +559,25 @@
           "covers": "Institution identity, country and official website"
         }
       ]
+    },
+    {
+      "slug": "lulea-university-of-technology",
+      "name": "Luleå University of Technology",
+      "countryCode": "SE",
+      "city": "Luleå",
+      "website": "https://www.ltu.se/",
+      "admissionsUrl": null,
+      "fundingUrl": null,
+      "rorId": null,
+      "rankings": [],
+      "scholarshipSlugs": [],
+      "verifiedOn": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://www.universityadmissions.se/en/find-out-more/swedish-universities/",
+          "covers": "Institution identity, country and official website, and city"
+        }
+      ]
     }
   ]
 }
