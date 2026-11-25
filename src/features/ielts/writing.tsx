@@ -1,0 +1,47 @@
+"use client";
+
+import { useState } from "react";
+import { Button } from "@/components/ui/button";
+import { LocalBackup } from "@/features/workspace/local-record";
+import { useStudyRecord } from "./study";
+
+const prompts = {
+  task1: "A fictional campus library recorded 240 weekday and 100 weekend visitors in April, 320 weekday and 160 weekend visitors in May, and 290 weekday and 220 weekend visitors in June. Summarise the main features and make relevant comparisons.",
+  task2: "Some universities offer evening courses to make study more accessible. Others prioritise daytime teaching. Discuss both approaches and give your own opinion.",
+};
+
+export function WritingPractice() {
+  const storage = useStudyRecord();
+  const [task, setTask] = useState<keyof typeof prompts>("task1");
+  const { record, save } = storage;
+  if (!record) return <p role="status">Loading browser data…</p>;
+
+  return <section className="detail-section workspace-narrow">
+    <h2>Writing practice</h2>
+    <form key={task + record.drafts[task]} className="workspace-panel workspace-form" onSubmit={(event) => {
+      event.preventDefault();
+      const draft = String(new FormData(event.currentTarget).get("draft"));
+      save((previous) => ({ ...previous, drafts: { ...previous.drafts, [task]: draft } }));
+    }}>
+      <label>Practice task<select value={task} onChange={(event) => {
+        const next = event.target.value as keyof typeof prompts;
+        const field = event.target.form?.elements.namedItem("draft") as HTMLTextAreaElement | null;
+        if (field && field.value !== record.drafts[task] && !window.confirm("Switch tasks and discard unsaved edits?")) return;
+        setTask(next);
+      }}><option value="task1">Academic Task 1</option><option value="task2">Academic Task 2</option></select></label>
+      <p>{prompts[task]}</p>
+      <Draft initial={record.drafts[task]} target={task === "task1" ? 150 : 250} />
+      <Button>Save draft</Button>
+    </form>
+    <LocalBackup storage={storage} name="gradmeridian-ielts" />
+  </section>;
+}
+
+function Draft({ initial, target }: { initial: string; target: number }) {
+  const [text, setText] = useState(initial);
+  const count = text.trim() ? text.trim().split(/\s+/).length : 0;
+  return <>
+    <label>Your draft<textarea rows={12} maxLength={16000} name="draft" value={text} onChange={(event) => setText(event.target.value)} aria-describedby="word-count" /></label>
+    <p id="word-count">{count} words · minimum practice target {target}</p>
+  </>;
+}
