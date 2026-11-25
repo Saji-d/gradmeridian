@@ -671,6 +671,27 @@
           "covers": "programme name and degree, duration, application dates"
         }
       ]
+    },
+    {
+      "slug": "university-of-cambridge-data-intensive-science",
+      "name": "Data Intensive Science",
+      "universitySlug": "university-of-cambridge",
+      "degree": "MPhil",
+      "discipline": "Data Science",
+      "durationMonths": null,
+      "credits": null,
+      "language": null,
+      "englishRequirement": null,
+      "tuitionNote": null,
+      "deadlineNote": null,
+      "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/pcphmpdis",
+      "verifiedOn": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/pcphmpdis",
+          "covers": "programme name and degree"
+        }
+      ]
     }
   ]
 }
