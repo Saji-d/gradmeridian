@@ -1,6 +1,6 @@
 # GradMeridian development instructions
 
-GradMeridian helps students discover international graduate funding and prepare for IELTS. The current scope is Phase 1. Keep infrastructure at $0. Accounts, deployment, paid dependencies, secrets, commits and pushes require explicit owner authorization.
+GradMeridian helps students discover international graduate funding and prepare for IELTS. The current scope is Phase 2. Keep infrastructure at $0. Accounts, deployment, paid dependencies, secrets, commits and pushes require explicit owner authorization.
 
 ## Architecture and organization
 
