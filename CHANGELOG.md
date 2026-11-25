@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Expanded university and master’s programme discovery to 25 universities and 39 programmes, with country and discipline filters.
+- Added browser bookmarks, side-by-side academic comparisons, institution-level scholarship links and reviewed ranking-provider profiles with reuse terms.
+- Added a service-only academic catalogue import and a read-only Supabase snapshot with a checked-in fallback.
+
 - Added the Phase 2 scholarship explorer with full-text search, evidence-backed filters, sorting, pagination and shareable URLs.
 - Expanded the reviewed master's catalogue to 18 opportunities and added per-award review dates.
 - Added a transactional scholarship seed import, optional Supabase reads and versions of annual cycles and source evidence in PostgreSQL.
