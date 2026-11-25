@@ -734,6 +734,27 @@
           "covers": "current programme or concentration name and degree"
         }
       ]
+    },
+    {
+      "slug": "mbzuai-computer-vision",
+      "name": "Artificial Intelligence – Computer Vision",
+      "universitySlug": "mbzuai",
+      "degree": "MSc",
+      "discipline": "Computer Vision",
+      "durationMonths": null,
+      "credits": null,
+      "language": null,
+      "englishRequirement": null,
+      "tuitionNote": null,
+      "deadlineNote": null,
+      "url": "https://mbzuai.ac.ae/academics/msc-programs",
+      "verifiedOn": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://mbzuai.ac.ae/academics/msc-programs",
+          "covers": "current programme or concentration name and degree"
+        }
+      ]
     }
   ]
 }
