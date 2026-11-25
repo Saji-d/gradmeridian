@@ -363,6 +363,19 @@
       "crawlPermission": "unknown",
       "refreshDays": 30,
       "extraction": "manual"
+    },
+    {
+      "id": "ireland-hea-funding",
+      "name": "Higher Education Authority international scholarships",
+      "owner": "Higher Education Authority",
+      "countryCode": "IE",
+      "type": "government_funding",
+      "baseUrl": "https://hea.ie/",
+      "trust": "official_government",
+      "accessRestrictions": "Use the public programme listing and published call documents for manual verification. Automated-use terms and crawl access have not been approved.",
+      "crawlPermission": "unknown",
+      "refreshDays": 30,
+      "extraction": "manual"
     }
   ]
 }
