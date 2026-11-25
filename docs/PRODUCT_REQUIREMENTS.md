@@ -1,10 +1,12 @@
 # Product requirements
 
+[Decision 0004](decisions/0004-browser-only-profile.md) supersedes the authentication and visitor data storage requirements in sections 16 and 29 of the original project specification. Phase 5 uses a public app with browser-only personalization.
+
 GradMeridian helps prospective graduate students discover international study and funding options and prepare for IELTS. Official requirements are distributed across providers, institutions and annual calls. Students need a single place to browse that information with evidence, understand gaps and plan what to verify.
 
 ## Study Abroad
 
-Show countries, universities, programmes and scholarships with official evidence. Preserve annual cycles and their exact scope. Present eligibility, funding, document requirements and deadlines when known. Later phases add saved opportunities, deterministic eligibility evaluation and application tracking.
+Show countries, universities, programmes and scholarships with official evidence. Preserve annual cycles and their exact scope. Present eligibility, funding, document requirements and deadlines when known. Browser bookmarks and My Matches support personal evaluation and saving opportunities. Application tracking remains planned.
 
 ## IELTS Academy
 
