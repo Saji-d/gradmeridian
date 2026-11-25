@@ -1,6 +1,6 @@
 # Implementation status
 
-**Phase 8 quality and operations.** The repository bundles 20 reviewed scholarship records. A configured Supabase Data API serves its independently published catalogue, with reviewed JSON available as fallback. Both modes share validation, term normalization, filters and display. Database searches use a PostgreSQL full-text index. Hosted setup is an operator step.
+**Phase 9 production release.** The repository bundles 20 reviewed scholarship records. A configured Supabase Data API serves its independently published catalogue, with reviewed JSON available as fallback. Both modes share validation, term normalization, filters and display. Database searches use a PostgreSQL full-text index. Hosted setup is an operator step.
 
 | Area | Current boundary |
 | --- | --- |
@@ -17,4 +17,4 @@
 
 Search supports the structured facts in the reviewed seeds. Coverage percentages compare tuition only. Deadline status and sorting use recorded calendar dates, with scope and certainty explained alongside each date. Additional filters for comparable grades, English thresholds and waivers, research, fees across all programmes, programme-level award eligibility and personal alignment depend on more comparable source data. Country cost comparisons and post-study work guidance need separately sourced data. Previous cycles are retained in PostgreSQL. The public detail shows the currently published cycle and its latest recorded review.
 
-See [Phase 8 verification](PHASE8_REVIEW.md), [Phase 7 verification](PHASE7_REVIEW.md), [Phase 6 verification](PHASE6_REVIEW.md), [Phase 5 verification](PHASE5_REVIEW.md), [Phase 4 verification](PHASE4_REVIEW.md), [Phase 3 verification](PHASE3_REVIEW.md), [Phase 2 verification](PHASE2_REVIEW.md), the [roadmap](ROADMAP.md) and [testing](TESTING.md).
+See [production verification](PHASE9_REVIEW.md), [Phase 8 verification](PHASE8_REVIEW.md), [Phase 7 verification](PHASE7_REVIEW.md), [Phase 6 verification](PHASE6_REVIEW.md), [Phase 5 verification](PHASE5_REVIEW.md), [Phase 4 verification](PHASE4_REVIEW.md), [Phase 3 verification](PHASE3_REVIEW.md), [Phase 2 verification](PHASE2_REVIEW.md), the [roadmap](ROADMAP.md) and [testing](TESTING.md).
