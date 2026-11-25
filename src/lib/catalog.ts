@@ -1,4 +1,6 @@
 import { z } from "zod";
+import { countryCode, date, record, slug, sources, str, url } from "./catalog-schema";
+import { scholarshipCatalog, type Scholarship } from "./scholarship-schema";
 import scholarshipData from "../../data/seeds/scholarships.json";
 import countryData from "../../data/seeds/countries.json";
 import universityData from "../../data/seeds/universities.json";
@@ -7,33 +9,14 @@ import formatData from "../../data/seeds/ielts-format.json";
 import resourceData from "../../data/seeds/ielts-resources.json";
 import mockData from "../../data/seeds/ielts-mock-tests.json";
 
-const str = z.string().min(1);
 const texts = z.array(str);
-const url = z.url({ protocol: /^https$/ }).refine((value) => {
-  const parsed = new URL(value);
-  return !parsed.username && !parsed.password;
-});
-const date = z.iso.date();
-const sources = z.array(z.object({ url, covers: str })).min(1);
-const slug = str.regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
-const record = { slug, name: str, sources };
-const detail = { label: str, detail: str };
-const countryCode = str.regex(/^[A-Z]{2}$/);
 const minutes = z.number().int().positive().nullable();
 
 function catalog<T extends z.ZodType>(schema: T, data: unknown) {
   return z.object({ verifiedOn: date, items: z.array(schema) }).parse(data);
 }
 
-export const scholarships = catalog(z.object({
-  ...record, provider: str, providerType: str, countryCode, degreeLevels: texts,
-  fields: texts, fundingType: str, tuitionCoveragePct: z.number().min(0).max(100).nullable(),
-  benefits: z.array(z.object(detail)), bangladeshEligibility: str,
-  eligibility: z.array(z.object({ ...detail, mandatory: z.boolean() })),
-  english: str.nullable(), documents: texts,
-  cycle: z.object({ label: str, opens: date.nullable(), closes: date.nullable(), notes: str }).nullable(),
-  summary: str, officialUrl: url, applicationUrl: url.nullable(), status: str, missing: texts,
-}), scholarshipData);
+export const scholarships = scholarshipCatalog.parse(scholarshipData);
 export const countries = catalog(z.object({
   ...record, code: countryCode, region: str, overview: str, officialEducationUrl: url, immigrationUrl: url,
 }), countryData);
@@ -73,25 +56,11 @@ export function humanize(value: string) {
   return value.charAt(0).toUpperCase() + value.slice(1).replaceAll("_", " ");
 }
 
-export function formatDate(value: string) {
-  return new Intl.DateTimeFormat("en", {
-    dateStyle: "medium", timeZone: "UTC",
-  }).format(new Date(value));
-}
+export { formatDate } from "./format-date";
 
-export function filterScholarships(query: string, country: string, funding: string) {
-  const search = query.trim().toLowerCase();
-  return scholarships.items.filter((item) =>
-    (!country || item.countryCode === country) &&
-    (!funding || item.fundingType === funding) &&
-    [item.name, item.provider, destination(item.countryCode), item.summary, ...item.fields]
-      .some((value) => value.toLowerCase().includes(search)),
-  );
-}
-
-export function upcomingDeadlines(today: string) {
-  return scholarships.items.flatMap((item) => {
+export function upcomingDeadlines(today: string, items: Scholarship[] = scholarships.items) {
+  return items.flatMap((item) => {
     const deadline = item.cycle?.closes;
-    return deadline && deadline >= today ? [{ item, deadline }] : [];
+    return deadline && !item.cycle?.confirmedClosed && deadline >= today ? [{ item, deadline }] : [];
   }).sort((a, b) => a.deadline.localeCompare(b.deadline));
 }
