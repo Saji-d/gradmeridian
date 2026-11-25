@@ -7,11 +7,16 @@ import { Button } from "@/components/ui/button";
 import { Row } from "@/components/editorial";
 
 const storageKey = "gradmeridian.scholarship-bookmarks";
+export type AcademicKind = "universities" | "programs";
+
+function keyFor(kind?: AcademicKind) {
+  return kind ? `gradmeridian.${kind}-bookmarks` : storageKey;
+}
 const changed = "gradmeridian:bookmarks";
 
-function snapshot() {
+function snapshot(kind?: AcademicKind) {
   try {
-    return localStorage.getItem(storageKey) ?? "[]";
+    return localStorage.getItem(keyFor(kind)) ?? "[]";
   } catch {
     return "[]";
   }
@@ -36,18 +41,18 @@ function read(value: string): string[] {
   }
 }
 
-function useBookmarks() {
-  return read(useSyncExternalStore(subscribe, snapshot, () => "[]"));
+export function useBookmarks(kind?: AcademicKind) {
+  return read(useSyncExternalStore(subscribe, () => snapshot(kind), () => "[]"));
 }
 
-export function BookmarkButton({ slug, name }: { slug: string; name?: string }) {
-  const saved = useBookmarks().includes(slug);
+export function BookmarkButton({ slug, name, kind }: { slug: string; name?: string; kind?: AcademicKind }) {
+  const saved = useBookmarks(kind).includes(slug);
   const [error, setError] = useState(false);
   return <div className="bookmark-action">
     <Button type="button" variant="outline" aria-pressed={saved} aria-label={name ? `Bookmark ${name}` : "Bookmark"} onClick={() => {
-      const current = read(snapshot());
+      const current = read(snapshot(kind));
       try {
-        localStorage.setItem(storageKey, JSON.stringify(current.includes(slug)
+        localStorage.setItem(keyFor(kind), JSON.stringify(current.includes(slug)
           ? current.filter((entry) => entry !== slug) : [...current, slug]));
         window.dispatchEvent(new Event(changed));
         setError(false);
