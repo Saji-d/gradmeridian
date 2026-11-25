@@ -597,6 +597,25 @@
           "covers": "Institution identity, country and official website, and city"
         }
       ]
+    },
+    {
+      "slug": "karlstad-university",
+      "name": "Karlstad University",
+      "countryCode": "SE",
+      "city": "Karlstad",
+      "website": "https://www.kau.se/",
+      "admissionsUrl": null,
+      "fundingUrl": null,
+      "rorId": null,
+      "rankings": [],
+      "scholarshipSlugs": [],
+      "verifiedOn": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://www.universityadmissions.se/en/find-out-more/swedish-universities/",
+          "covers": "Institution identity, country and official website, and city"
+        }
+      ]
     }
   ]
 }
