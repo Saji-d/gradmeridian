@@ -1,0 +1,45 @@
+# Database schema
+
+The [foundation migration](../supabase/migrations/20261125000000_foundation.sql) is the source of truth. Its public catalog tables hold reviewed rows. The schema contains no catalog data until an operator imports approved records. Application seeds remain in JSON.
+
+```mermaid
+erDiagram
+    COUNTRIES ||--o{ UNIVERSITIES : covers
+    UNIVERSITIES ||--o{ UNIVERSITY_RANKINGS : ranks
+    UNIVERSITIES ||--o{ PROGRAMS : offers
+    SCHOLARSHIP_PROVIDERS ||--o{ SCHOLARSHIPS : funds
+    SCHOLARSHIPS ||--o{ SCHOLARSHIP_CYCLES : has
+    SCHOLARSHIP_CYCLES ||--o{ SCHOLARSHIP_PROGRAMS : links
+    PROGRAMS ||--o{ SCHOLARSHIP_PROGRAMS : participates
+    SCHOLARSHIP_CYCLES ||--o{ SCHOLARSHIP_REQUIREMENTS : constrains
+    SCHOLARSHIP_CYCLES ||--o{ SCHOLARSHIP_BENEFITS : funds
+    SCHOLARSHIP_CYCLES ||--o{ SCHOLARSHIP_DOCUMENTS : needs
+    SOURCES ||--o{ SOURCE_RECORDS : identifies
+    SOURCE_RECORDS ||--o{ FIELD_EVIDENCE : supports
+    SCHOLARSHIPS ||--o{ FIELD_EVIDENCE : has
+    SCHOLARSHIP_CYCLES o|--o{ FIELD_EVIDENCE : scopes
+    SCHOLARSHIP_CYCLES ||--o{ VERIFICATION_EVENTS : reviewed
+    SOURCE_RECORDS o|--o{ VERIFICATION_EVENTS : substantiates
+    SCHOLARSHIP_CYCLES ||--o{ CHANGE_HISTORY : changes
+    AUTH_USERS ||--o| PROFILES : owns
+    AUTH_USERS ||--o{ BOOKMARKS : saves
+    SCHOLARSHIPS ||--o{ BOOKMARKS : saved
+    IELTS_RESOURCES {
+        text id PK
+        text url
+    }
+    IELTS_MOCK_TESTS {
+        text id PK
+        text url
+    }
+```
+
+- Stable scholarship slugs and provider IDs separate identity from annual calls. A unique scholarship and cycle label preserves previous calls. Multiple programme-specific deadlines belong to their applicable scope. Unknown dates stay null and only a verified time with known time zone belongs in the deadline fields.
+- The country browse catalog is selective. Scholarship destination codes can refer to a country outside that catalog or to a regional award. A scholarship may have no identified cycle.
+- Requirements preserve source wording with nullable mandatory status. Benefits distinguish amount, currency and estimate. Application details can carry structured notes while schema shapes are still being reviewed.
+- Private provenance links snapshots and field evidence to the award and, when applicable, its cycle. A composite key prevents associating evidence with another award's cycle. Source hashes and short evidence summaries are sufficient for review. Verification attempts and changes retain their own timestamps.
+- Anonymous and authenticated roles can read published catalog tables. Owner-only profiles and bookmarks use the authenticated UUID and indexed ownership keys. The `catalog_private` schema is operator-only. Every table enables RLS. No app role can publish catalog rows.
+- GIN indexes scholarship name and summary for initial full-text search. Browse, deadline and foreign-key indexes support common lookups. Ranking identity preserves publisher, edition and category.
+- Phase 4 adds reviewed ingestion and operational staging. Phase 5 adds structured private profile and matching tables when their runtime policy can be tested. Application tasks, reminders, IELTS study and storage are future schema changes.
+
+See [testing](TESTING.md) for the isolated PostgreSQL check and [security design](SECURITY_AND_PRIVACY.md) for production controls.
