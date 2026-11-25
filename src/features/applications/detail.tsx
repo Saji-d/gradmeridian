@@ -1,7 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import type { useLocalRecord } from "@/features/workspace/local-record";
 import { formatDate } from "@/lib/format-date";
@@ -16,13 +16,15 @@ type Props = {
 export function ApplicationDetail({ item, documents, save }: Props) {
   const [error, setError] = useState("");
   const router = useRouter();
+  const titleRef = useRef<HTMLHeadingElement>(null);
+  useEffect(() => { titleRef.current?.focus(); }, [item.id]);
   function update(transform: (previous: Application) => Application) {
     return save((previous) => ({ ...previous, applications: previous.applications.map((entry) =>
       entry.id === item.id ? transform(entry) : entry) }));
   }
 
   return <>
-    <h2 className="workspace-note">{item.name}</h2>
+    <h2 ref={titleRef} tabIndex={-1} className="workspace-note">{item.name}</h2>
     <form key={JSON.stringify(applicationFields.parse(item))} className="workspace-panel workspace-form" onSubmit={(event) => {
       event.preventDefault();
       const result = applicationFields.safeParse(Object.fromEntries(new FormData(event.currentTarget)));
