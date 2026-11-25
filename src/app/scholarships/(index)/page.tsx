@@ -50,6 +50,9 @@ export default async function ScholarshipList({ searchParams }: {
 
   return <>
     <Heading title="Scholarships" description="Browse funding opportunities and check award terms, eligibility and official application sources." date={catalog.verifiedOn ?? undefined} />
+    {catalog.usingSnapshot && <p className="notice" role="status">
+      The online catalogue is unavailable. You’re viewing the reviewed snapshot.
+    </p>}
     <form key={pageLink(1)} action="/scholarships" method="get" className="filters scholarship-filters" aria-label="Filter scholarships">
       <label>Search <input name="q" placeholder="Name, provider or field" defaultValue={query} maxLength={120} /></label>
       {facets.filter(({ name }) => name === "country" || name === "funding").map(facet)}

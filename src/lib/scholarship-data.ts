@@ -30,9 +30,9 @@ function publicEndpoint(rpc: string) {
 }
 
 export const getAcademics = cache(async () => {
-  const endpoint = publicEndpoint("read_academic_catalog");
-  if (!endpoint) return academics;
   try {
+    const endpoint = publicEndpoint("read_academic_catalog");
+    if (!endpoint) return academics;
     const response = await fetch(endpoint.url, {
       headers: endpoint.headers, redirect: "error", signal: AbortSignal.timeout(5000),
       next: { revalidate: 300 },
@@ -45,19 +45,24 @@ export const getAcademics = cache(async () => {
 });
 
 export const getScholarships = cache(async (query = "") => {
-  const endpoint = publicEndpoint("read_scholarship_catalog");
-  if (!endpoint) return scholarships;
-  const { url, headers } = endpoint;
-  const terms = searchWords(query.slice(0, 120));
-  if (terms.length) url.searchParams.set("search_terms", `{${terms.join(",")}}`);
-  const response = await fetch(url, {
-    headers,
-    ...(terms.length ? { cache: "no-store" as const } : { next: { revalidate: 300 } }),
-    redirect: "error",
-    signal: AbortSignal.timeout(5000),
-  });
-  if (!response.ok) throw new Error(`Scholarship data unavailable (HTTP ${response.status}).`);
-  const data = scholarshipCatalog.parse(await response.json());
-  if (terms.length && !data.matchedSlugs) throw new Error("Scholarship search results are unavailable.");
-  return data;
+  try {
+    const endpoint = publicEndpoint("read_scholarship_catalog");
+    if (!endpoint) return { ...scholarships, usingSnapshot: false };
+    const { url, headers } = endpoint;
+    const terms = searchWords(query.slice(0, 120));
+    if (terms.length) url.searchParams.set("search_terms", `{${terms.join(",")}}`);
+    const response = await fetch(url, {
+      headers,
+      ...(terms.length ? { cache: "no-store" as const } : { next: { revalidate: 300 } }),
+      redirect: "error",
+      signal: AbortSignal.timeout(5000),
+    });
+    if (response.ok) {
+      const data = scholarshipCatalog.parse(await response.json());
+      if (!terms.length || data.matchedSlugs) return { ...data, usingSnapshot: false };
+    }
+  } catch {
+    // The reviewed snapshot keeps discovery available during a catalogue outage.
+  }
+  return { ...scholarships, usingSnapshot: true };
 });
