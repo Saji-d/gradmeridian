@@ -1,6 +1,10 @@
 # Database schema
 
-The [foundation migration](../supabase/migrations/20261125000000_foundation.sql) is the source of truth. Its public catalog tables hold reviewed rows. The schema contains no catalog data until an operator imports approved records. Application seeds remain in JSON.
+The [foundation migration](../supabase/migrations/20261125000000_foundation.sql) defines normalized catalog and owner-scoped tables. The [Phase 2 migration](../supabase/migrations/20261125010000_scholarship_catalog.sql) adds the scholarship publication table and a private record of reviewed evidence. Apply both migrations before importing the checked-in scholarship JSON.
+
+The service-role import is a single transaction and serializes concurrent calls. It upserts providers by name, scholarships by slug and cycles by scholarship plus label. Requirements, benefits and documents belong to their cycle. Source evidence retains the award, the optional cycle, the official URL, the review date and the exact coverage summary. An identical import preserves child rows and leaves one copy of each reviewed evidence row. A newer cycle can replace the public snapshot. Earlier cycles and removed snapshot entries can still be read through the public normalized tables. The private evidence log retains earlier reviews and is accessible to database operators.
+
+The public publication table has SELECT-only RLS for anonymous and authenticated roles. A security-invoker read returns a consistent snapshot for the app. The import is a fixed-search-path function and execution is granted only to the service role. The private evidence table is outside the exposed Data API schemas and retains RLS. A GIN index supports PostgreSQL full-text prefix search over normalized award terms. The app uses the same tokenizer for its JSON fallback. Unfiltered public snapshots are cached for five minutes.
 
 ```mermaid
 erDiagram
