@@ -200,3 +200,23 @@ h2 { font-size: clamp(1.4rem, 2.2vw, 1.85rem); letter-spacing: -.025em; }
   .scholarship-filters > label:first-child, .scholarship-filters > label:nth-child(4) { grid-column: 1 / -1; }
   .more-filters .filters label:first-child { grid-column: auto; }
 }
+
+.workspace-narrow { max-width: 46rem; }
+.workspace-panel { padding: 1rem; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); margin-bottom: 1rem; min-width: 0; }
+.workspace-panel legend { padding: 0 .5rem; font: 500 1.35rem var(--serif); }
+.workspace-panel summary { width: fit-content; padding-block: .6rem; font-weight: 650; }
+.workspace-inset { margin-top: .75rem; }
+.workspace-form, .workspace-grid { display: grid; gap: 1rem; }
+.workspace-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+.workspace-form label { display: grid; align-content: start; gap: .3rem; min-width: 0; font-size: .92rem; font-weight: 650; }
+.workspace-form :is(input, textarea, select) { min-height: 44px; width: 100%; padding: .5rem .65rem; border: 1px solid var(--control); border-radius: 6px; background: var(--surface); font-weight: 400; }
+.workspace-form select { appearance: auto; }
+.workspace-form :is(button, input[type="file"]) { justify-self: start; max-width: 100%; }
+.workspace-form small, .workspace-form p { color: var(--subtle); font-weight: 400; }
+.workspace-notice { padding: .75rem 1rem; background: var(--soft); border-radius: 6px; margin-bottom: 1rem; }
+.workspace-links { display: flex; flex-wrap: wrap; gap: .75rem; margin-block: 1rem; }
+.workspace-links a, .match-card a { color: var(--primary); text-decoration: underline; }
+.match-card :is(h3, h4) { font-weight: 700; margin: .55rem 0 .25rem; }
+.match-card ul { list-style: disc; padding-inline-start: 1.25rem; }
+.match-card .facts { margin-block: .8rem; }
+.match-card + .match-card { margin-top: .85rem; }
