@@ -1,48 +1,75 @@
 "use client";
 
 import Link from "next/link";
-import { useState, useSyncExternalStore } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import { Bookmark } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Row } from "@/components/editorial";
+import { LocalBackup, useLocalRecord } from "@/features/workspace/local-record";
+import { z } from "zod";
 
-const storageKey = "gradmeridian.scholarship-bookmarks";
+const storageKey = "gradmeridian-bookmarks-v1";
 export type AcademicKind = "universities" | "programs";
+const kinds = ["scholarships", "universities", "programs"] as const;
+const slug = z.string().max(180).regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+const list = z.array(slug).max(1000);
+const bookmarkSchema = z.object({ version: z.literal(1), scholarships: list, universities: list, programs: list });
+type Bookmarks = z.infer<typeof bookmarkSchema>;
+const empty: Bookmarks = { version: 1, scholarships: [], universities: [], programs: [] };
 
-function keyFor(kind?: AcademicKind) {
-  return kind ? `gradmeridian.${kind}-bookmarks` : storageKey;
+function legacyKey(kind: typeof kinds[number]) {
+  return kind === "scholarships" ? "gradmeridian.scholarship-bookmarks" : `gradmeridian.${kind}-bookmarks`;
 }
-const changed = "gradmeridian:bookmarks";
 
-function snapshot(kind?: AcademicKind) {
+function legacyRead(key: string): string[] {
   try {
-    return localStorage.getItem(keyFor(kind)) ?? "[]";
-  } catch {
-    return "[]";
-  }
-}
-
-function subscribe(callback: () => void) {
-  window.addEventListener("storage", callback);
-  window.addEventListener(changed, callback);
-  return () => {
-    window.removeEventListener("storage", callback);
-    window.removeEventListener(changed, callback);
-  };
-}
-
-function read(value: string): string[] {
-  try {
-    const parsed: unknown = JSON.parse(value);
-    return Array.isArray(parsed) ? [...new Set(parsed.filter((entry): entry is string =>
-      typeof entry === "string" && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(entry)))] : [];
+    const parsed: unknown = JSON.parse(localStorage.getItem(key) ?? "null");
+    return Array.isArray(parsed) ? [...new Set(parsed.filter((value): value is string => slug.safeParse(value).success))] : [];
   } catch {
     return [];
   }
 }
 
+function currentBookmarks() {
+  const value = localStorage.getItem(storageKey);
+  if (value !== null) return bookmarkSchema.parse(JSON.parse(value));
+  return { ...empty, scholarships: legacyRead(legacyKey("scholarships")),
+    universities: legacyRead(legacyKey("universities")), programs: legacyRead(legacyKey("programs")) };
+}
+
+function writeBookmarks(value: Bookmarks) {
+  localStorage.setItem(storageKey, JSON.stringify(bookmarkSchema.parse(value)));
+  for (const kind of kinds) localStorage.removeItem(legacyKey(kind));
+  window.dispatchEvent(new StorageEvent("storage", { key: storageKey }));
+}
+
+function subscribe(callback: () => void) {
+  window.addEventListener("storage", callback);
+  return () => window.removeEventListener("storage", callback);
+}
+
 export function useBookmarks(kind?: AcademicKind) {
-  return read(useSyncExternalStore(subscribe, () => snapshot(kind), () => "[]"));
+  const saved = useSyncExternalStore(subscribe, () => {
+    try { return JSON.stringify(currentBookmarks()[kind ?? "scholarships"]); }
+    catch { return "[]"; }
+  }, () => "[]");
+  return [...new Set(JSON.parse(saved) as string[])];
+}
+
+export function BookmarksBackup() {
+  const storage = useLocalRecord(storageKey, bookmarkSchema, empty);
+  const [warning, setWarning] = useState("");
+  useEffect(() => {
+    function migrate() {
+      try {
+        if (kinds.some((kind) => localStorage.getItem(legacyKey(kind)) !== null)) writeBookmarks(currentBookmarks());
+      } catch {
+        setWarning("Existing bookmarks could not be prepared for backup. Check browser storage before clearing data.");
+      }
+    }
+    migrate();
+  }, []);
+  return warning ? <p role="status">{warning}</p> : storage.record && <LocalBackup storage={storage} name="gradmeridian-bookmarks" />;
 }
 
 export function BookmarkButton({ slug, name, kind }: { slug: string; name?: string; kind?: AcademicKind }) {
@@ -50,11 +77,12 @@ export function BookmarkButton({ slug, name, kind }: { slug: string; name?: stri
   const [error, setError] = useState(false);
   return <div className="bookmark-action">
     <Button type="button" variant="outline" aria-pressed={saved} aria-label={name ? `Bookmark ${name}` : "Bookmark"} onClick={() => {
-      const current = read(snapshot(kind));
       try {
-        localStorage.setItem(keyFor(kind), JSON.stringify(current.includes(slug)
-          ? current.filter((entry) => entry !== slug) : [...current, slug]));
-        window.dispatchEvent(new Event(changed));
+        const current = currentBookmarks();
+        const group = kind ?? "scholarships";
+        const items = current[group];
+        writeBookmarks({ ...current, [group]: items.includes(slug)
+          ? items.filter((entry) => entry !== slug) : [...items, slug] });
         setError(false);
       } catch {
         setError(true);
