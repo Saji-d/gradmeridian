@@ -31,15 +31,15 @@
 <body>
 <main>
   <header>
-    <p>GradMeridian · Phase 1</p>
+    <p>GradMeridian · Phase 5</p>
     <h1>Architecture walkthrough</h1>
-    <p>Follow a page, a scholarship update and a private eligibility request through the system. Phase 1 runs locally from reviewed JSON. Hosted services, automated publishing and eligibility evaluation are later design targets.</p>
+    <p>Follow a public page, a scholarship update and a browser-local eligibility check. GradMeridian runs from reviewed JSON or a configured public catalogue API.</p>
   </header>
   <nav aria-label="Contents">
     <a href="#paths">Request paths</a>
     <a href="#modules">Application</a>
     <a href="#catalog">Data</a>
-    <a href="#owner">Privacy</a>
+    <a href="#privacy">Privacy</a>
     <a href="#hosting">Hosting</a>
   </nav>
 
@@ -51,12 +51,12 @@
         <ol><li>Browser opens a module route.</li><li>Next.js reads reviewed seed data.</li><li>React presents facts with source links.</li></ol>
       </article>
       <article class="path">
-        <h3>Later catalog update</h3>
+        <h3>Reviewed catalog update</h3>
         <ol><li>Worker checks a reviewed source.</li><li>Operator verifies evidence.</li><li>Approved changes preserve prior cycles.</li></ol>
       </article>
       <article class="path">
-        <h3>Later private request</h3>
-        <ol><li>Owner authenticates.</li><li>RLS restricts private records.</li><li>Rules explain outcomes and gaps.</li></ol>
+        <h3>Browser-local matching</h3>
+        <ol><li>The browser loads its saved profile.</li><li>The server supplies the public catalogue.</li><li>The browser evaluates rules and explains gaps.</li></ol>
       </article>
     </div>
   </section>
@@ -69,7 +69,7 @@
     </details>
     <details>
       <summary>How the frontend and server communicate</summary>
-      <p>Next.js App Router hosts React pages and shared layouts. TypeScript and Zod help check data boundaries. Tailwind and local component primitives keep styling consistent. The local server reads committed JSON. When private features arrive, protected handlers will validate requests and use scoped Supabase access.</p>
+      <p>Next.js App Router hosts React pages and shared layouts. TypeScript and Zod help check data boundaries. Tailwind and local component primitives keep styling consistent. The local server reads committed JSON. Profile editing, JSON transfer and matching all run in the browser.</p>
     </details>
   </section>
 
@@ -89,15 +89,15 @@
     </details>
   </section>
 
-  <section id="owner">
-    <h2>Private features</h2>
+  <section id="privacy">
+    <h2>Browser privacy</h2>
     <details>
-      <summary>Identity and data boundaries</summary>
-      <p>Public visitors read approved catalog records. A provisioned account will authenticate through Supabase Auth. User-scoped requests allow PostgreSQL policies to enforce ownership on private rows. Worker jobs process public-source data. Operator review uses a separate database boundary.</p>
+      <summary>Personal data boundaries</summary>
+      <p>Public visitors read approved catalog records. Personal details and preferences stay in versioned browser storage. Anyone using the same browser profile can access them. Workers process public-source data and operator review stays behind a database boundary.</p>
     </details>
     <details>
       <summary>Mandatory eligibility and alignment</summary>
-      <p>Evaluate every documented mandatory condition against known profile data. A failure stays visible and a missing input requires verification. A later alignment measure uses disclosed documented factors only after there is enough evidence. Unknown inputs remain unknown.</p>
+      <p>Evaluate every documented mandatory condition against known profile data. A failure stays visible and a missing input requires verification. Alignment uses documented factors when the required inputs and cycle evidence are available. Unknown inputs remain unknown.</p>
     </details>
   </section>
 
@@ -105,7 +105,7 @@
     <h2>Hosted operation at $0</h2>
     <details>
       <summary>Vercel, Supabase and GitHub Actions</summary>
-      <p>Vercel Hobby is the proposed host for the Next.js app. Supabase Free provides Auth, Postgres and scoped data access. GitHub Actions can run bounded validation and, later, approved refresh jobs. Phase 1 requires only local app dependencies and checked-in seeds.</p>
+      <p>Vercel Hobby is the proposed host for the Next.js app. Supabase Free provides Postgres and scoped public catalogue reads. GitHub Actions can run bounded validation and, later, approved refresh jobs. Local browsing requires only app dependencies and checked-in seeds.</p>
     </details>
     <details>
       <summary>Quota controls and local fallback</summary>
