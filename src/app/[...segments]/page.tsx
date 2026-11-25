@@ -2,7 +2,12 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Heading } from "@/components/editorial";
 import { IeltsLanguage, IeltsLibrary, IeltsOverview, IeltsSkill, languageTitles, libraryTitles } from "@/components/ielts-catalog";
-import { StudyCatalog, studyTitle, studyTitles } from "@/components/study-catalog";
+import { StudyCatalog, studyTitles } from "@/components/study-catalog";
+import { disciplines } from "@/lib/academic-schema";
+import type { DiscoveryQuery } from "@/lib/academic-discovery";
+import { countries, destination } from "@/lib/catalog";
+import { getAcademics } from "@/lib/scholarship-data";
+import { Facts } from "@/components/editorial";
 import { skillNav } from "@/lib/navigation";
 
 const unavailable = {
@@ -30,9 +35,7 @@ function hasKey<T extends object>(object: T, key: PropertyKey): key is keyof T {
 function route(segments: string[]) {
   const [section, child] = segments;
   const key = segments.join("/");
-  if (segments.length <= 2 && hasKey(studyTitles, section)) {
-    return { title: studyTitle(section, child), page: <StudyCatalog section={section} slug={child} /> };
-  }
+  if (key === "disciplines") return { title: "Academic disciplines", page: <Disciplines /> };
   if (key === "ielts") return { title: "IELTS Academy", page: <IeltsOverview /> };
   const skill = skillNav.find((entry) => entry.href === `/${key}`);
   if (skill) return { title: skill.label, page: <IeltsSkill skill={skill.id} /> };
@@ -58,15 +61,45 @@ function route(segments: string[]) {
   </> };
 }
 
-type Props = { params: Promise<{ segments: string[] }> };
+async function Disciplines() {
+  const { programs } = await getAcademics();
+  return <>
+    <Heading title="Academic disciplines" description="Explore subjects and compare programme requirements, duration and costs." />
+    <Facts items={[...disciplines].sort().map((discipline) => {
+      const count = programs.filter((item) => item.discipline === discipline).length;
+      return [discipline, count ? <Link href={`/programs?discipline=${encodeURIComponent(discipline)}`}>
+        {count} {count === 1 ? "programme" : "programmes"}</Link> : "No programmes listed"];
+    })} />
+  </>;
+}
+
+type Props = { params: Promise<{ segments: string[] }>; searchParams: Promise<DiscoveryQuery> };
 
 export async function generateMetadata({ params }: Props) {
-  const result = route((await params).segments);
+  const segments = (await params).segments;
+  const [section, slug] = segments;
+  if (slug && segments.length === 2 && (section === "universities" || section === "programs")) {
+    return { title: (await getAcademics())[section].find((item) => item.slug === slug)?.name ?? "Page not found" };
+  }
+  if (slug && segments.length === 2 && section === "countries") {
+    const code = slug.toUpperCase();
+    const title = countries.items.find((item) => item.slug === slug)?.name
+      ?? ((await getAcademics()).universities.some((item) => item.countryCode === code && slug === code.toLowerCase())
+        ? destination(code) : "Page not found");
+    return { title };
+  }
+  if (segments.length === 1 && hasKey(studyTitles, section)) return { title: studyTitles[section] };
+  const result = route(segments);
   return { title: result?.title ?? "Page not found" };
 }
 
-export default async function CatalogPage({ params }: Props) {
-  const result = route((await params).segments);
+export default async function CatalogPage({ params, searchParams }: Props) {
+  const segments = (await params).segments;
+  const [section, slug] = segments;
+  if (segments.length <= 2 && hasKey(studyTitles, section)) {
+    return <StudyCatalog section={section} slug={slug} query={await searchParams} />;
+  }
+  const result = route(segments);
   if (!result?.title) notFound();
   return result.page;
 }
