@@ -1,10 +1,13 @@
 "use client";
 
+/* eslint-disable @next/next/no-html-link-for-pages -- Native fragment navigation keeps application identifiers in the browser. */
+
 import Link from "next/link";
-import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 import { Button } from "@/components/ui/button";
 import { LocalBackup, downloadFile, useLocalRecord } from "@/features/workspace/local-record";
+import { useStudyRecord } from "@/features/ielts/study";
+import { localDate, schedule } from "@/features/ielts/study-record";
 import { formatDate } from "@/lib/format-date";
 import { ApplicationDetail } from "./detail";
 import { applicationCsv, applicationIcs } from "./exports";
@@ -16,24 +19,27 @@ function useApplications() {
 
 type Page = "applications" | "documents" | "calendar" | "notifications";
 
-export function ApplicationsWorkspace({ page, id }: { page: Page; id?: string }) {
+function subscribeHash(refresh: () => void) {
+  window.addEventListener("hashchange", refresh);
+  return () => window.removeEventListener("hashchange", refresh);
+}
+
+export function ApplicationsWorkspace({ page, id: legacyId }: { page: Page; id?: string }) {
+  const fragment = useSyncExternalStore(subscribeHash, () => window.location.hash.slice(1), () => "");
+  const id = legacyId || (page === "applications" ? fragment : "");
   const storage = useApplications();
   const { record, save } = storage;
   const [filter, setFilter] = useState("");
   const [formError, setFormError] = useState("");
-  const router = useRouter();
   if (!record) return <p role="status">Loading browser data…</p>;
 
-  const events = applicationEvents(record.applications);
+  const events = page === "calendar" || page === "notifications" ? applicationEvents(record.applications) : [];
   const today = new Date();
-  const localDay = (value: Date) =>
-    new Date(value.getTime() - value.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
   const through = new Date(today.getFullYear(), today.getMonth(), today.getDate() + record.reminderDays);
-  const reminders = events.filter(({ date, id }) => {
-    const application = record.applications.find((item) => item.id === id);
-    return date >= localDay(today) && date <= localDay(through)
-      && application && !["Accepted", "Rejected", "Withdrawn"].includes(application.status);
-  });
+  const closed = new Set(record.applications.filter(({ status }) =>
+    ["Accepted", "Rejected", "Withdrawn"].includes(status)).map(({ id }) => id));
+  const reminders = events.filter(({ date, id }) =>
+    date >= localDate(today) && date <= localDate(through) && !closed.has(id));
   const item = record.applications.find((entry) => entry.id === id);
   const visible = record.applications.filter(({ status }) => !filter || status === filter);
 
@@ -41,11 +47,12 @@ export function ApplicationsWorkspace({ page, id }: { page: Page; id?: string })
     <nav className="workspace-links" aria-label="Application workspace">
       {([["Applications", "applications"], ["Documents", "documents"], ["Calendar", "calendar"],
         ["Reminders", "notifications"], ["Shortlists", "bookmarks"]] as const).map(([label, route]) =>
-        <Link key={route} href={`/${route}`} aria-current={page === route && !id ? "page" : undefined}>{label}</Link>)}
+        route === "applications" ? <a key={route} href="/applications" aria-current={page === route && !id ? "page" : undefined}>{label}</a>
+          : <Link key={route} href={`/${route}`} aria-current={page === route ? "page" : undefined}>{label}</Link>)}
     </nav>
     {page === "applications" && (id ? (item
       ? <ApplicationDetail key={item.id} item={item} documents={record.documents} save={save} />
-      : <p className="empty">This application is unavailable in this browser. <Link href="/applications">View applications</Link></p>) : <>
+      : <p className="empty">This application is unavailable in this browser. <a href="/applications">View applications</a></p>) : <>
       <form className="workspace-panel workspace-form" onSubmit={(event) => {
         event.preventDefault();
         const name = String(new FormData(event.currentTarget).get("name")).trim();
@@ -55,7 +62,7 @@ export function ApplicationsWorkspace({ page, id }: { page: Page; id?: string })
         if (save((previous) => ({ ...previous, applications: [...previous.applications, {
           id, name, organization: "", status: "Discovered", deadline: "", interview: "", notes: "", interviewNotes: "",
           required: [], tasks: [], history: [{ status: "Discovered", at: new Date().toISOString() }],
-        }] }))) router.push(`/applications/${id}`);
+        }] }))) window.location.hash = id;
       }}>
         <label>Application name<input name="name" required maxLength={180} /></label>
         {formError && <p role="alert">{formError}</p>}
@@ -69,7 +76,7 @@ export function ApplicationsWorkspace({ page, id }: { page: Page; id?: string })
           </select></label>
           {visible.length === 0 && <p>No applications have this status.</p>}
           <ul className="workspace-event-list">{visible.map(({ id, name, status, deadline }) => <li key={id}>
-            <Link href={`/applications/${id}`}>{name}</Link>
+            <a href={`/applications#${id}`}>{name}</a>
             <small>{status}{deadline && ` · ${formatDate(deadline)}`}</small>
           </li>)}</ul>
           <Button variant="outline" onClick={() => downloadFile("gradmeridian-applications.csv",
@@ -110,6 +117,7 @@ export function ApplicationsWorkspace({ page, id }: { page: Page; id?: string })
         <h2>Upcoming reminders</h2>
         {reminders.length > 0 ? <EventList events={reminders} /> : <p>No active applications or tasks are due in this window.</p>}
       </section>
+      <StudyReminders from={localDate(today)} through={localDate(through)} />
     </>}
     <LocalBackup storage={storage} name="gradmeridian-applications" />
   </div>;
@@ -117,7 +125,23 @@ export function ApplicationsWorkspace({ page, id }: { page: Page; id?: string })
 
 function EventList({ events }: { events: ReturnType<typeof applicationEvents> }) {
   return <ul className="workspace-event-list">{events.map(({ key, date, name, id }) => <li key={key}>
-    <Link href={`/applications/${id}`}>{name}</Link>
+    <a href={`/applications#${id}`}>{name}</a>
     <time dateTime={date}>{formatDate(date)}</time>
   </li>)}</ul>;
+}
+
+function StudyReminders({ from, through }: { from: string; through: string }) {
+  const { record } = useStudyRecord();
+  if (!record?.plan) return null;
+  const days = schedule(record.plan).flat().filter(({ date }) =>
+    date >= from && date <= through && !record.completed.includes(date));
+  return <section className="workspace-panel">
+    <h2>Upcoming IELTS study tasks</h2>
+    {days.length === 0 ? <p>No remaining study tasks are due in this window.</p> : <ul className="workspace-event-list">
+      {days.map(({ date, skill, task }) => <li key={date}>
+        <Link href={task === "Timed mock" ? "/ielts/mock-tests" : `/ielts/${skill}`}>{task} · {skill}</Link>
+        <time dateTime={date}>{formatDate(date)}</time>
+      </li>)}
+    </ul>}
+  </section>;
 }

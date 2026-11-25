@@ -1,7 +1,7 @@
 "use client";
 
-import { useState } from "react";
 import { useRouter } from "next/navigation";
+import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import type { useLocalRecord } from "@/features/workspace/local-record";
 import { formatDate } from "@/lib/format-date";
@@ -22,6 +22,7 @@ export function ApplicationDetail({ item, documents, save }: Props) {
   }
 
   return <>
+    <h2 className="workspace-note">{item.name}</h2>
     <form key={JSON.stringify(applicationFields.parse(item))} className="workspace-panel workspace-form" onSubmit={(event) => {
       event.preventDefault();
       const result = applicationFields.safeParse(Object.fromEntries(new FormData(event.currentTarget)));
@@ -88,7 +89,8 @@ export function ApplicationDetail({ item, documents, save }: Props) {
       <Button variant="outline" onClick={() => {
         if (window.confirm("Delete this application and its notes and tasks?")
           && save((previous) => ({ ...previous, applications: previous.applications.filter(({ id }) => id !== item.id) }))) {
-          router.push("/applications");
+          if (window.location.pathname === "/applications") window.location.hash = "";
+          else router.push("/applications");
         }
       }}>Delete application</Button>
     </section>
