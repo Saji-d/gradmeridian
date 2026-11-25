@@ -1,0 +1,13 @@
+# Keep local-only files out of command line uploads
+.private
+.env*
+!.env.example
+.vercel
+node_modules
+.next
+supabase/.temp
+test-results
+playwright-report
+coverage
+__pycache__
+.venv
