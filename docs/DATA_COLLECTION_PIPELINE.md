@@ -1,0 +1,35 @@
+# Data collection pipeline
+
+Phase 1 preserves reviewed JSON and runs offline validation. The later pipeline starts with an approved source registry, applies permission checks, limits requests, extracts minimal candidate facts and sends changes through explicit review.
+
+```mermaid
+flowchart LR
+    S[Reviewed source registry] --> G{Automation permitted}
+    G -->|Yes| F[Bounded HTTPS and robots checks]
+    G -->|Unknown or restricted| M[Manual verification]
+    F --> E[Extract and normalize candidate facts]
+    M --> E
+    E --> D[Deduplicate provider scholarship and cycle identities]
+    D --> R[Review evidence and conflicts]
+    R --> P[Publish approved changes]
+    P --> H[Record provenance and monitor freshness]
+```
+
+## Scholarship verification lifecycle
+
+```mermaid
+stateDiagram-v2
+    [*] --> Candidate
+    Candidate --> OfficiallySourced: Provider evidence
+    Candidate --> NeedsReview: Missing or ambiguous
+    OfficiallySourced --> Verified: Confirm scope and facts
+    OfficiallySourced --> NeedsReview: Conflicting sources
+    Verified --> Stale: Refresh due or source unavailable
+    Stale --> Verified: Rechecked against official source
+    Stale --> NeedsReview: Changed evidence
+    NeedsReview --> OfficiallySourced: Resolve and document
+    Verified --> Archived: Call superseded
+    Archived --> [*]
+```
+
+Keep the last approved facts available with freshness context when collection fails. Preserve previous cycles and evidence. Record date precision, source timestamp and verification scope. Rate limits and repeated failures should pause the source and prompt manual review. See [worker architecture](WORKER_ARCHITECTURE.md).
