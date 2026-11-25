@@ -1,6 +1,6 @@
 # Database schema
 
-The [foundation migration](../supabase/migrations/20261125000000_foundation.sql) defines normalized catalog and owner-scoped tables. The [Phase 2 migration](../supabase/migrations/20261125010000_scholarship_catalog.sql) adds the scholarship publication table and a private record of reviewed evidence. Apply both migrations before importing the checked-in scholarship JSON.
+The [foundation migration](../supabase/migrations/20261125000000_foundation.sql) defines normalized catalog and owner-scoped tables. The [Phase 2 migration](../supabase/migrations/20261125010000_scholarship_catalog.sql) adds the scholarship publication table and a private record of reviewed evidence. Apply all migrations before importing the checked-in catalogues.
 
 The service-role import is a single transaction and serializes concurrent calls. It upserts providers by name, scholarships by slug and cycles by scholarship plus label. Requirements, benefits and documents belong to their cycle. Source evidence retains the award, the optional cycle, the official URL, the review date and the exact coverage summary. An identical import preserves child rows and leaves one copy of each reviewed evidence row. A newer cycle can replace the public snapshot. Earlier cycles and removed snapshot entries can still be read through the public normalized tables. The private evidence log retains earlier reviews and is accessible to database operators.
 
@@ -47,3 +47,6 @@ erDiagram
 - Phase 4 adds reviewed ingestion and operational staging. Phase 5 adds structured private profile and matching tables when their runtime policy can be tested. Application tasks, reminders, IELTS study and storage are future schema changes.
 
 See [testing](TESTING.md) for the isolated PostgreSQL check and [security design](SECURITY_AND_PRIVACY.md) for production controls.
+
+
+The [Phase 3 migration](../supabase/migrations/20261125020000_academic_catalog.sql) publishes universities, ranking profiles and programmes together as one validated JSON snapshot. The service-only import replaces the singleton only when its payload changes. The public read RPC uses SELECT-only RLS. The current publication accepts link-only ranking records. The app and importer reject rank values, and the snapshot table also rejects rank values in ranking entries. The Phase 1 normalized academic tables remain schema foundations for later ingestion and relationships. The current publication uses the snapshot, so one read obtains both registries consistently. University scholarship links are validated against curated award slugs by the importer.
