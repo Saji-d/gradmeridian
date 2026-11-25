@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GradMeridian architecture</title>
+<style>
+  :root { color-scheme: light; --paper:#faf8f2; --ink:#202c26; --muted:#45574c; --line:#becac0; --green:#234d3b; --wash:#e6eee6; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.65 system-ui,sans-serif; }
+  main { max-width:66rem; margin:auto; padding:clamp(1rem,4vw,4rem); }
+  h1,h2 { font-family:Georgia,serif; line-height:1.12; }
+  h1 { font-size:clamp(2.4rem,7vw,5.6rem); margin:.2em 0; font-weight:normal; }
+  h2 { font-size:1.65rem; margin:2rem 0 .75rem; }
+  header { border-top:.4rem solid var(--green); padding:1.3rem 0; }
+  header p { max-width:46rem; color:var(--muted); }
+  a { color:var(--green); text-underline-offset:.2em; }
+  nav { display:flex; gap:.5rem 1.4rem; flex-wrap:wrap; border-block:1px solid var(--line); padding:.65rem 0; }
+  .paths { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr)); gap:1rem; }
+  .path { background:var(--wash); padding:1rem 1.3rem; border-left:.25rem solid var(--green); }
+  .path h3 { margin:0; }
+  ol { margin:.5rem 0; padding-left:1.2em; }
+  details { border-top:1px solid var(--line); padding:.75rem 0; }
+  details:last-child { border-bottom:1px solid var(--line); }
+  details p { max-width:51rem; margin:.5rem 0; }
+  summary { cursor:pointer; color:var(--green); font-weight:700; }
+  :focus-visible { outline:.15rem solid var(--green); outline-offset:.2rem; }
+  footer { margin-top:2rem; color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p>GradMeridian · Phase 1</p>
+    <h1>Architecture walkthrough</h1>
+    <p>Follow a page, a scholarship update and a private eligibility request through the system. Phase 1 runs locally from reviewed JSON. Hosted services, automated publishing and eligibility evaluation are later design targets.</p>
+  </header>
+  <nav aria-label="Contents">
+    <a href="#paths">Request paths</a>
+    <a href="#modules">Application</a>
+    <a href="#catalog">Data</a>
+    <a href="#owner">Privacy</a>
+    <a href="#hosting">Hosting</a>
+  </nav>
+
+  <section id="paths">
+    <h2>Request paths</h2>
+    <div class="paths">
+      <article class="path">
+        <h3>Local browsing</h3>
+        <ol><li>Browser opens a module route.</li><li>Next.js reads reviewed seed data.</li><li>React presents facts with source links.</li></ol>
+      </article>
+      <article class="path">
+        <h3>Later catalog update</h3>
+        <ol><li>Worker checks a reviewed source.</li><li>Operator verifies evidence.</li><li>Approved changes preserve prior cycles.</li></ol>
+      </article>
+      <article class="path">
+        <h3>Later private request</h3>
+        <ol><li>Owner authenticates.</li><li>RLS restricts private records.</li><li>Rules explain outcomes and gaps.</li></ol>
+      </article>
+    </div>
+  </section>
+
+  <section id="modules">
+    <h2>Application modules</h2>
+    <details open>
+      <summary>Study Abroad and IELTS Academy</summary>
+      <p>Study Abroad presents scholarship, country, university and programme information. IELTS Academy organizes format, skill guidance, resources and external mocks. Shared route layouts provide the module switcher and dashboard.</p>
+    </details>
+    <details>
+      <summary>How the frontend and server communicate</summary>
+      <p>Next.js App Router hosts React pages and shared layouts. TypeScript and Zod help check data boundaries. Tailwind and local component primitives keep styling consistent. The local server reads committed JSON. When private features arrive, protected handlers will validate requests and use scoped Supabase access.</p>
+    </details>
+  </section>
+
+  <section id="catalog">
+    <h2>Catalog and evidence</h2>
+    <details>
+      <summary>Postgres relationships and search</summary>
+      <p>One provider can fund many scholarships. Each scholarship can have several historical cycles, with their own requirements, documents, benefits and programmes. Postgres enforces relationships and unique identities, and supports indexed text search. Drafts and evidence belong behind the operator boundary.</p>
+    </details>
+    <details>
+      <summary>How worker data enters the catalog</summary>
+      <p>Python currently validates the registry and seed references and reports dry-run plans. The bounded fetch skeleton checks HTTPS scope, pins a validated IP, and follows robots and redirect rules. Later jobs will extract and normalize candidates, then submit them for review before publication.</p>
+    </details>
+    <details>
+      <summary>How an award is verified</summary>
+      <p>Reviewers record the official URL, scope and date for material facts. Field-level evidence and source hashes preserve the review trail. Conflicting sources and unavailable dates remain visible for follow-up. A later published call preserves the earlier cycle.</p>
+    </details>
+  </section>
+
+  <section id="owner">
+    <h2>Private features</h2>
+    <details>
+      <summary>Identity and data boundaries</summary>
+      <p>Public visitors read approved catalog records. A provisioned account will authenticate through Supabase Auth. User-scoped requests allow PostgreSQL policies to enforce ownership on private rows. Worker jobs process public-source data. Operator review uses a separate database boundary.</p>
+    </details>
+    <details>
+      <summary>Mandatory eligibility and alignment</summary>
+      <p>Evaluate every documented mandatory condition against known profile data. A failure stays visible and a missing input requires verification. A later alignment measure uses disclosed documented factors only after there is enough evidence. Unknown inputs remain unknown.</p>
+    </details>
+  </section>
+
+  <section id="hosting">
+    <h2>Hosted operation at $0</h2>
+    <details>
+      <summary>Vercel, Supabase and GitHub Actions</summary>
+      <p>Vercel Hobby is the proposed host for the Next.js app. Supabase Free provides Auth, Postgres and scoped data access. GitHub Actions can run bounded validation and, later, approved refresh jobs. Phase 1 requires only local app dependencies and checked-in seeds.</p>
+    </details>
+    <details>
+      <summary>Quota controls and local fallback</summary>
+      <p>Cache reviewed public results, keep data compact and store source evidence rather than page bodies. Review provider usage before increasing work and pause optional collection when budget thresholds are reached. Retain the last verified snapshot and local tools for provider interruptions.</p>
+    </details>
+  </section>
+  <footer><a href="#paths">Back to request paths</a></footer>
+</main>
+</body>
+</html>
