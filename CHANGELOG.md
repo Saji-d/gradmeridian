@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Added original IELTS exercises, writing drafts, consent-based local recording, study plans and practice history.
+- Added browser application tracking, document preparation, shortlists, reminders, validated backups and CSV and calendar downloads.
+- Expanded the bundled scholarship catalogue to 20 reviewed records and retained search during database outages.
+- Added dated quota status and fewer checkpoint writes for the weekly review worker.
+- Added keyboard, responsive, cross-browser and production smoke coverage.
+
 - Expanded university and master’s programme discovery to 25 universities and 39 programmes, with country and discipline filters.
 - Added browser bookmarks, side-by-side academic comparisons, institution-level scholarship links and reviewed ranking-provider profiles with reuse terms.
 - Added a service-only academic catalogue import and a read-only Supabase snapshot with a checked-in fallback.
