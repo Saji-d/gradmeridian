@@ -492,6 +492,35 @@
           "covers": "Official funding information"
         }
       ]
+    },
+    {
+      "slug": "kaust",
+      "name": "King Abdullah University of Science and Technology",
+      "countryCode": "SA",
+      "city": null,
+      "website": "https://www.kaust.edu.sa/en",
+      "admissionsUrl": "https://admissions.kaust.edu.sa/",
+      "fundingUrl": "https://admissions.kaust.edu.sa/fees-funding",
+      "rorId": null,
+      "rankings": [],
+      "scholarshipSlugs": [
+        "kaust-fellowship"
+      ],
+      "verifiedOn": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://www.kaust.edu.sa/en",
+          "covers": "Institution identity"
+        },
+        {
+          "url": "https://admissions.kaust.edu.sa/",
+          "covers": "Official graduate study information"
+        },
+        {
+          "url": "https://admissions.kaust.edu.sa/fees-funding",
+          "covers": "Official funding information"
+        }
+      ]
     }
   ]
 }
