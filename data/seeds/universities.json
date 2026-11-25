@@ -404,6 +404,35 @@
           "covers": "Official funding information"
         }
       ]
+    },
+    {
+      "slug": "university-of-oxford",
+      "name": "University of Oxford",
+      "countryCode": "GB",
+      "city": "Oxford",
+      "website": "https://www.ox.ac.uk/",
+      "admissionsUrl": "https://www.ox.ac.uk/admissions/graduate/courses/departments/computer-science",
+      "fundingUrl": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants",
+      "rorId": null,
+      "rankings": [],
+      "scholarshipSlugs": [
+        "oxford-clarendon"
+      ],
+      "verifiedOn": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://www.ox.ac.uk/",
+          "covers": "Institution identity"
+        },
+        {
+          "url": "https://www.ox.ac.uk/admissions/graduate/courses/departments/computer-science",
+          "covers": "Official graduate study information"
+        },
+        {
+          "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants",
+          "covers": "Official funding information"
+        }
+      ]
     }
   ]
 }
