@@ -11,13 +11,10 @@ import { Facts } from "@/components/editorial";
 import { skillNav } from "@/lib/navigation";
 
 const unavailable = {
-  "my-matches": "My matches",
   applications: "Applications",
   documents: "Documents",
   calendar: "Calendar",
   notifications: "Notifications",
-  profile: "Profile",
-  settings: "Settings",
   "ielts/study-plan": "Study plan",
   "ielts/progress": "IELTS progress",
   admin: "Administration",
@@ -55,7 +52,6 @@ function route(segments: string[]) {
     <Heading title={title} />
     <div className="empty">
       <p>{section === "admin" ? "Administration is unavailable in this release." : "This feature is not built yet."}</p>
-      {key === "profile" && <p>Country exclusions will be a profile preference. The public catalogue shows all available verified records.</p>}
       <Link href={section === "ielts" ? "/ielts" : "/"}>Return to {section === "ielts" ? "IELTS Academy" : "Study Abroad"}</Link>
     </div>
   </> };
