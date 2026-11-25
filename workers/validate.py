@@ -46,6 +46,11 @@ def validate(data=DATA):
                     https_url(value)
             if "sources" in required:
                 _evidence(record["sources"])
+            if name == "scholarships":
+                date.fromisoformat(record["verifiedOn"])
+                coverage = record.get("tuitionCoveragePct")
+                _require(coverage is None or type(coverage) in (int, float) and 0 <= coverage <= 100,
+                         f"{identifier}: invalid tuition coverage")
             if name == "scholarships" and record.get("cycle") is not None:
                 cycle = record["cycle"]
                 _require(isinstance(cycle["label"], str) and cycle["label"].strip(),
@@ -53,9 +58,6 @@ def validate(data=DATA):
                 opens, closes = (date.fromisoformat(cycle[key]) if cycle[key] else None
                                  for key in ("opens", "closes"))
                 _require(not (opens and closes) or opens <= closes, f"{identifier}: invalid cycle dates")
-                coverage = record.get("tuitionCoveragePct")
-                _require(coverage is None or type(coverage) in (int, float) and 0 <= coverage <= 100,
-                         f"{identifier}: invalid tuition coverage")
             if name.startswith("ielts-"):
                 _require(record["access"] in {"free", "free_registration", "freemium"},
                          f"{identifier}: unknown access classification")
