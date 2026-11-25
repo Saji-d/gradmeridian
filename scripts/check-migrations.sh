@@ -29,4 +29,5 @@ done
 apply supabase/tests/rls.sql
 apply supabase/tests/scholarship_catalog.sql
 apply supabase/tests/academic_catalog.sql
+apply supabase/tests/worker_review.sql
 echo "PostgreSQL migration and RLS checks passed"
