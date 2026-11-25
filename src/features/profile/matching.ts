@@ -1,0 +1,192 @@
+import type { Scholarship } from "@/lib/scholarship-schema";
+import type { Preferences, Profile } from "./profile";
+
+export type State = "satisfied" | "not satisfied" | "unknown" | "pending" | "not applicable";
+type Result = { state: State; reason: string };
+type Evidence = { url: string; reviewedOn: string; cycle: string };
+type Rule = {
+  label: string;
+  evidence: Evidence;
+  evaluate: (profile: Profile) => Result;
+};
+type Factor = Rule & { weight: number };
+type Requirement = Result & { label: string; evidence?: Evidence };
+type ReviewedRules = { mandatory: Rule[]; alignment?: Factor[] };
+
+const australia: Evidence = {
+  url: "https://www.dfat.gov.au/sites/default/files/australia-awards-bangladesh-information-for-intake.pdf",
+  reviewedOn: "2026-11-25",
+  cycle: "2027 entry",
+};
+
+// These catalogue snapshots include a Bangladesh-specific route or intake.
+const bangladeshRoutes = new Set([
+  "australia-awards-bangladesh", "chevening-bangladesh", "global-korea-scholarship-graduate",
+  "mext-research-bangladesh", "stipendium-hungaricum",
+]);
+
+const rulebook: Record<string, ReviewedRules> = {
+  "mext-research-bangladesh": {
+    mandatory: [{
+      label: "Citizenship",
+      evidence: {
+        url: "https://www.bd.emb-japan.go.jp/itpr_ja/00_000706.html",
+        reviewedOn: "2026-11-25",
+        cycle: "2027 Embassy recommendation",
+      },
+      evaluate: () => ({ state: "satisfied", reason: "Your citizenship meets the Bangladesh embassy route condition." }),
+    }],
+  },
+  "australia-awards-bangladesh": {
+    mandatory: [
+      {
+        label: "Citizenship and residency",
+        evidence: australia,
+        evaluate: ({ nationality, residenceCountry, plannedApplicationCountry }) => {
+          const countries = [nationality, residenceCountry, plannedApplicationCountry];
+          if (countries.some((code) => code && code !== "BD")) {
+            return { state: "not satisfied", reason: "The Bangladesh intake requires Bangladeshi citizenship, residence and application from Bangladesh." };
+          }
+          return countries.every((code) => code === "BD")
+            ? { state: "satisfied", reason: "All three country details match the Bangladesh intake condition." }
+            : { state: "unknown", reason: "Add your citizenship, residence and planned application country." };
+        },
+      },
+      {
+        label: "Bangladesh University Grants Commission recognition",
+        evidence: australia,
+        evaluate: ({ allDegreesCompletedInBangladesh, ugcRecognizedDegree }) => {
+          if (allDegreesCompletedInBangladesh === "no") {
+            return { state: "not applicable", reason: "This condition applies when all your degrees were completed in Bangladesh." };
+          }
+          if (allDegreesCompletedInBangladesh === "pending" || ugcRecognizedDegree === "pending") {
+            return { state: "pending", reason: "Degree completion or recognition is pending." };
+          }
+          if (!allDegreesCompletedInBangladesh || !ugcRecognizedDegree) {
+            return { state: "unknown", reason: "Record where you completed your degrees and check Bangladesh University Grants Commission recognition." };
+          }
+          return ugcRecognizedDegree === "yes"
+            ? { state: "satisfied", reason: "You reported a degree from a recognized university." }
+            : { state: "not satisfied", reason: "At least one degree must come from a recognized university when all were completed in Bangladesh." };
+        },
+      },
+      {
+        label: "English proficiency",
+        evidence: australia,
+        evaluate: ({ englishProficiency }) =>
+          englishProficiency === "pending"
+            ? { state: "pending", reason: "English proficiency is in progress. Check the official pathways and score validity date." }
+            : { state: "unknown", reason: "Verify the test, validity date, score thresholds and any alternate pathway using the official call." },
+      },
+    ],
+    alignment: [{
+      label: "Experience preference",
+      evidence: australia,
+      weight: 1,
+      evaluate: ({ relevantFullTimeExperienceMonths, courseBuildsOnPriorStudy }) => {
+        if (relevantFullTimeExperienceMonths == null || !courseBuildsOnPriorStudy) {
+          return { state: "unknown", reason: "Record relevant full-time work and whether the course builds on your prior study." };
+        }
+        if (courseBuildsOnPriorStudy === "pending") return { state: "pending", reason: "The proposed course is pending." };
+        return relevantFullTimeExperienceMonths >= 60 && courseBuildsOnPriorStudy === "yes"
+          ? { state: "satisfied", reason: "The proposed course builds on prior study and you reported at least five years of relevant, consistent full-time work." }
+          : { state: "not satisfied", reason: "The combined prior study and five-year experience preference is unmet." };
+      },
+    }],
+  },
+};
+
+export function mandatoryStatus(requirements: Result[]) {
+  if (requirements.some(({ state }) => state === "not satisfied")) return "Mandatory requirement unmet";
+  if (requirements.every(({ state }) => state === "not applicable")) return "Needs verification";
+  if (requirements.some(({ state }) => state === "unknown" || state === "pending")) return "Needs verification";
+  return "Evaluated requirements satisfied";
+}
+
+export function evaluateAlignment(factors: Factor[], profile: Profile) {
+  const results = factors.map(({ label, evidence, weight, evaluate }) => ({ label, evidence, weight, ...evaluate(profile) }));
+  const applicable = results.filter(({ state }) => state !== "not applicable");
+  const total = applicable.reduce((sum, { weight }) => sum + weight, 0);
+  const score = total > 0 && applicable.every(({ state }) => state === "satisfied" || state === "not satisfied")
+    ? Math.round(100 * applicable.reduce((sum, { weight, state }) => sum + (state === "satisfied" ? weight : 0), 0) / total)
+    : null;
+  return { score, results };
+}
+
+function matchesEvidence(award: Scholarship, evidence: Evidence, today: string) {
+  const age = Date.parse(today) - Date.parse(evidence.reviewedOn);
+  return award.cycle?.label === evidence.cycle && award.verifiedOn === evidence.reviewedOn &&
+    age >= 0 && age <= 366 * 86400000;
+}
+
+function evaluate(award: Scholarship, profile: Profile, today: string) {
+  if (bangladeshRoutes.has(award.slug) && profile.nationality !== "BD") {
+    const requirement: Requirement = {
+      label: "Route citizenship",
+      state: profile.nationality ? "not applicable" : "unknown",
+      reason: profile.nationality
+        ? "This catalogue snapshot covers the Bangladesh route."
+        : "Add your citizenship to check whether this route applies.",
+    };
+    return {
+      routeAvailable: false, requirements: [requirement], gaps: profile.nationality ? [] : [requirement],
+      completeness: 0, applicable: profile.nationality ? 0 : 1, alignment: evaluateAlignment([], profile),
+    };
+  }
+  const reviewed = Object.hasOwn(rulebook, award.slug) ? rulebook[award.slug] : undefined;
+  const rules = (reviewed?.mandatory ?? []).filter(({ evidence }) => matchesEvidence(award, evidence, today));
+  const requirements: Requirement[] = rules.map(({ label, evidence, evaluate }) =>
+    ({ label, evidence, ...evaluate(profile) }));
+  for (const { label, detail, mandatory } of award.eligibility) {
+    if (mandatory === false || requirements.some((entry) => entry.label === label)) continue;
+    requirements.push({ label, state: "unknown", reason: detail });
+  }
+  if (award.english && !requirements.some(({ label }) => label === "English proficiency")) {
+    requirements.push({ label: "English proficiency", state: "unknown", reason: award.english });
+  }
+  requirements.push({ label: "Full official criteria", state: "unknown", reason: "Verify the complete current call and any programme or route exceptions." });
+
+  const gaps = requirements.filter(({ state }) => state !== "satisfied" && state !== "not applicable");
+  const applicable = requirements.filter(({ state }) => state !== "not applicable");
+  const completeness = applicable.filter(({ state }) => state === "satisfied" || state === "not satisfied").length;
+  const alignment = evaluateAlignment((reviewed?.alignment ?? [])
+    .filter(({ evidence }) => matchesEvidence(award, evidence, today)), profile);
+  return { routeAvailable: true, requirements, gaps, completeness, applicable: applicable.length, alignment };
+}
+
+export const matchSorts = {
+  alignment: "Highest profile alignment",
+  funding: "Fully funded first",
+  deadline: "Upcoming deadlines",
+  country: "Preferred countries",
+  fields: "Relevant academic fields",
+  gaps: "Fewest unresolved requirements",
+  recent: "Recently reviewed",
+};
+
+export function sortMatches(awards: Scholarship[], profile: Profile, preferences: Preferences, sort: string, today: string) {
+  const disciplines = new Set((profile.preferredDisciplines ?? []).map((field) => field.toLowerCase()));
+  const items = awards.filter(({ countryCode }) =>
+    !preferences.excludedCountries.includes(countryCode) &&
+    (!preferences.includedCountries.length || preferences.includedCountries.includes(countryCode)),
+  ).map((award) => {
+    const rank = preferences.prioritizedCountries.indexOf(award.countryCode);
+    const evaluation = evaluate(award, profile, today);
+    const fields = evaluation.routeAvailable ? award.fields.filter((field) => disciplines.has(field.toLowerCase())) : [];
+    const closed = award.cycle?.confirmedClosed === true || Boolean(award.cycle?.closes && award.cycle.closes < today);
+    const deadline = evaluation.routeAvailable && !closed ? award.cycle?.closes : null;
+    return { award, fields, closed, priority: rank < 0 ? Infinity : rank, deadline, ...evaluation };
+  });
+  type Compare = (a: (typeof items)[number], b: (typeof items)[number]) => number;
+  const compare: Record<keyof typeof matchSorts, Compare> = {
+    alignment: (a, b) => (b.alignment.score ?? -1) - (a.alignment.score ?? -1),
+    funding: (a, b) => Number(b.award.fundingType === "full") - Number(a.award.fundingType === "full"),
+    deadline: (a, b) => (a.deadline ?? "~").localeCompare(b.deadline ?? "~"),
+    country: (a, b) => a.priority - b.priority,
+    fields: (a, b) => b.fields.length - a.fields.length,
+    gaps: (a, b) => a.gaps.length - b.gaps.length,
+    recent: (a, b) => b.award.verifiedOn.localeCompare(a.award.verifiedOn),
+  };
+  const order = Object.hasOwn(compare, sort) ? compare[sort as keyof typeof compare] : compare.alignment;
+  return items.sort((a, b) => order(a, b) || a.award.name.localeCompare(b.award.name) || a.award.slug.localeCompare(b.award.slug));
+}
