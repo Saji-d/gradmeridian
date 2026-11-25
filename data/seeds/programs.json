@@ -902,6 +902,27 @@
           "covers": "programme name and degree, duration, credits, teaching language, tuition"
         }
       ]
+    },
+    {
+      "slug": "kth-royal-institute-of-technology-systems-control-and-robotics",
+      "name": "Systems, Control and Robotics",
+      "universitySlug": "kth-royal-institute-of-technology",
+      "degree": "MSc",
+      "discipline": "Robotics",
+      "durationMonths": null,
+      "credits": null,
+      "language": null,
+      "englishRequirement": null,
+      "tuitionNote": null,
+      "deadlineNote": null,
+      "url": "https://www.kth.se/en/studies/master/programmes/2.1749",
+      "verifiedOn": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://www.kth.se/en/studies/master/programmes/2.1749",
+          "covers": "programme name and degree"
+        }
+      ]
     }
   ]
 }
