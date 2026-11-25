@@ -206,6 +206,25 @@
           "covers": "Official student immigration or visa guidance"
         }
       ]
+    },
+    {
+      "code": "CH",
+      "slug": "switzerland",
+      "name": "Switzerland",
+      "region": "Europe",
+      "overview": null,
+      "officialEducationUrl": "https://www.recognition.swiss/en/info/studying",
+      "immigrationUrl": "https://www.sem.admin.ch/sem/en/home/themen/einreise/faq.faq_9.html",
+      "sources": [
+        {
+          "url": "https://www.recognition.swiss/en/info/studying",
+          "covers": "Official study information"
+        },
+        {
+          "url": "https://www.sem.admin.ch/sem/en/home/themen/einreise/faq.faq_9.html",
+          "covers": "Official entry information"
+        }
+      ]
     }
   ]
 }
