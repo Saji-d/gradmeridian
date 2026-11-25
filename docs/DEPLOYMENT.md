@@ -19,7 +19,7 @@ SUPABASE_URL=http://127.0.0.1:54321 SUPABASE_SERVICE_ROLE_KEY="$gradmeridian_imp
 unset gradmeridian_import_key
 ```
 
-Use the local publishable key to run the app with the database. Leaving both app variables unset serves the JSON. With both configured, scholarship request failures show a retry state. Academic routes use checked-in JSON when their snapshot is unpublished, unreachable or invalid.
+Use the local publishable key to run the app with the database. Leaving both app variables unset serves the JSON. If either configured catalogue fails, the app serves reviewed JSON. Scholarship discovery identifies the snapshot while the configured service is unavailable.
 
 ```bash
 read -rs -p 'Local Supabase publishable key: ' gradmeridian_publishable_key
