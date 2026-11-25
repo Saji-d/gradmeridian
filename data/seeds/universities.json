@@ -181,7 +181,9 @@
           "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
           "covers": "Official scholarships or funding guidance"
         }
-      ]
+      ],
+      "verifiedOn": "2026-11-25",
+      "scholarshipSlugs": []
     },
     {
       "slug": "university-of-helsinki",
