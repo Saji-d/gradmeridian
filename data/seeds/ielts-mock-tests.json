@@ -1,0 +1,253 @@
+{
+  "verifiedOn": "2026-11-25",
+  "items": [
+    {
+      "id": "ready-full",
+      "name": "IELTS Ready full mocks",
+      "provider": "British Council",
+      "official": true,
+      "url": "https://takeielts.britishcouncil.org/prepare/ielts-ready",
+      "modules": [
+        "listening",
+        "reading",
+        "writing",
+        "speaking"
+      ],
+      "durationMinutes": null,
+      "variant": "both",
+      "access": "free_registration",
+      "registrationRequired": true,
+      "scoring": "Provider lists two full free mocks with Reading and Listening scores. Writing and Speaking score upgrades are listed separately.",
+      "explanations": "Model answers included. Item-by-item rationale unverified."
+    },
+    {
+      "id": "ready-25",
+      "name": "IELTS Ready Express Mock",
+      "provider": "British Council",
+      "official": true,
+      "url": "https://takeielts.britishcouncil.org/prepare/ielts-ready",
+      "modules": [
+        "listening",
+        "reading",
+        "writing",
+        "speaking"
+      ],
+      "durationMinutes": 25,
+      "variant": "both",
+      "access": "free_registration",
+      "registrationRequired": true,
+      "scoring": "Estimated scores and automated feedback per provider. Per-skill coverage of scores inside the account was unverified. British Council public pages differ on which short mock is available on the free tier.",
+      "explanations": "Automated feedback advertised."
+    },
+    {
+      "id": "bc-trial",
+      "name": "British Council IELTS Trial Test",
+      "provider": "British Council",
+      "official": true,
+      "url": "https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/ielts-trial-tests",
+      "modules": [
+        "listening",
+        "reading",
+        "writing"
+      ],
+      "durationMinutes": null,
+      "variant": "both",
+      "access": "free_registration",
+      "registrationRequired": true,
+      "scoring": "Practice scores for Listening, Reading and Writing. In-person registration through a participating test centre.",
+      "explanations": null
+    },
+    {
+      "id": "official-speaking",
+      "name": "IELTS Speaking three-part sample interview",
+      "provider": "British Council",
+      "official": true,
+      "url": "https://takeielts.britishcouncil.org/sites/default/files/%5Bdownloads%5D/ielts-speaking-sample-tasks-2023.pdf",
+      "modules": [
+        "speaking"
+      ],
+      "durationMinutes": null,
+      "variant": "both",
+      "access": "free",
+      "registrationRequired": false,
+      "scoring": "Self or partner practice. PDF supplies no personal assessment.",
+      "explanations": null
+    },
+    {
+      "id": "official-writing",
+      "name": "IELTS Academic Writing mock from official prompts",
+      "provider": "IELTS",
+      "official": true,
+      "url": "https://cdn.ielts.org/Sample-tests/ielts-academic-writing-sample-tasks-2023.pdf",
+      "modules": [
+        "writing"
+      ],
+      "durationMinutes": 60,
+      "variant": "academic",
+      "access": "free",
+      "registrationRequired": false,
+      "scoring": "Self-assessment. Choose one Task 1 and one Task 2 and time yourself.",
+      "explanations": "Candidate responses with band scores and examiner comments."
+    },
+    {
+      "id": "buddy-listening",
+      "name": "IELTS buddy Listening Test 1",
+      "provider": "IELTS buddy",
+      "official": false,
+      "url": "https://www.ieltsbuddy.com/ielts-listening-test.html",
+      "modules": [
+        "listening"
+      ],
+      "durationMinutes": null,
+      "variant": "both",
+      "access": "free",
+      "registrationRequired": false,
+      "scoring": "Answer key for self-marking.",
+      "explanations": null
+    },
+    {
+      "id": "buddy-writing-1",
+      "name": "IELTS buddy Academic Writing 1 — line graph and opinion essay",
+      "provider": "IELTS buddy",
+      "official": false,
+      "url": "https://www.ieltsbuddy.com/support-files/ielts-academic-writing-practice-test-1.pdf",
+      "modules": [
+        "writing"
+      ],
+      "durationMinutes": 60,
+      "variant": "academic",
+      "access": "free",
+      "registrationRequired": false,
+      "scoring": "Self-timed prompts. PDF supplies no individual score.",
+      "explanations": null
+    },
+    {
+      "id": "buddy-writing-2",
+      "name": "IELTS buddy Academic Writing 2 — bar chart and advantages/disadvantages essay",
+      "provider": "IELTS buddy",
+      "official": false,
+      "url": "https://www.ieltsbuddy.com/support-files/ielts-academic-writing-practice-test-2.pdf",
+      "modules": [
+        "writing"
+      ],
+      "durationMinutes": 60,
+      "variant": "academic",
+      "access": "free",
+      "registrationRequired": false,
+      "scoring": "Self-timed prompts. PDF supplies no individual score.",
+      "explanations": null
+    },
+    {
+      "id": "buddy-writing-3",
+      "name": "IELTS buddy Academic Writing 3 — pie chart and discussion essay",
+      "provider": "IELTS buddy",
+      "official": false,
+      "url": "https://www.ieltsbuddy.com/support-files/ielts-academic-writing-practice-test-3.pdf",
+      "modules": [
+        "writing"
+      ],
+      "durationMinutes": 60,
+      "variant": "academic",
+      "access": "free",
+      "registrationRequired": false,
+      "scoring": "Self-timed prompts. PDF supplies no individual score.",
+      "explanations": null
+    },
+    {
+      "id": "buddy-writing-4",
+      "name": "IELTS buddy Academic Writing 4 — table and causes/solutions essay",
+      "provider": "IELTS buddy",
+      "official": false,
+      "url": "https://www.ieltsbuddy.com/support-files/ielts-academic-writing-practice-test-4.pdf",
+      "modules": [
+        "writing"
+      ],
+      "durationMinutes": 60,
+      "variant": "academic",
+      "access": "free",
+      "registrationRequired": false,
+      "scoring": "Self-timed prompts. PDF supplies no individual score.",
+      "explanations": null
+    },
+    {
+      "id": "buddy-speaking-event",
+      "name": "IELTS buddy Speaking — Important event",
+      "provider": "IELTS buddy",
+      "official": false,
+      "url": "https://www.ieltsbuddy.com/ielts-speaking-test.html",
+      "modules": [
+        "speaking"
+      ],
+      "durationMinutes": null,
+      "variant": "both",
+      "access": "free",
+      "registrationRequired": false,
+      "scoring": "Self or partner practice.",
+      "explanations": null
+    },
+    {
+      "id": "buddy-speaking-possession",
+      "name": "IELTS buddy Speaking — Important possession",
+      "provider": "IELTS buddy",
+      "official": false,
+      "url": "https://www.ieltsbuddy.com/speaking-test-for-ielts.html",
+      "modules": [
+        "speaking"
+      ],
+      "durationMinutes": null,
+      "variant": "both",
+      "access": "free",
+      "registrationRequired": false,
+      "scoring": "Self or partner practice.",
+      "explanations": null
+    },
+    {
+      "id": "buddy-reading-air",
+      "name": "IELTS buddy Academic Reading passage — Air Rage",
+      "provider": "IELTS buddy",
+      "official": false,
+      "url": "https://www.ieltsbuddy.com/ielts-reading-sample.html",
+      "modules": [
+        "reading"
+      ],
+      "durationMinutes": 20,
+      "variant": "academic",
+      "access": "free",
+      "registrationRequired": false,
+      "scoring": "Self-mark from answers on page.",
+      "explanations": null
+    },
+    {
+      "id": "buddy-reading-wind",
+      "name": "IELTS buddy Academic Reading passage — Wind Power",
+      "provider": "IELTS buddy",
+      "official": false,
+      "url": "https://www.ieltsbuddy.com/ielts-sample-reading.html",
+      "modules": [
+        "reading"
+      ],
+      "durationMinutes": 20,
+      "variant": "academic",
+      "access": "free",
+      "registrationRequired": false,
+      "scoring": "Self-mark from answers on page.",
+      "explanations": null
+    },
+    {
+      "id": "buddy-reading-trade",
+      "name": "IELTS buddy Academic Reading passage — Container Trade",
+      "provider": "IELTS buddy",
+      "official": false,
+      "url": "https://www.ieltsbuddy.com/ielts-reading-example.html",
+      "modules": [
+        "reading"
+      ],
+      "durationMinutes": 20,
+      "variant": "academic",
+      "access": "free",
+      "registrationRequired": false,
+      "scoring": "Self-mark from answers on page.",
+      "explanations": "The test page includes an answer-and-explanation section."
+    }
+  ]
+}
