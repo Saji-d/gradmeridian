@@ -8,9 +8,9 @@ GradMeridian is a local-first catalogue for graduate study discovery and IELTS p
 
 - **Study Abroad** covers scholarships, their documented application cycles, and country, university and programme references. Search the scholarship catalogue with shareable filters and sorting, cross-check official sources and compare awards saved in your browser.
 - **IELTS Academy** covers test format, skills, learning resources and external mock references with their published access requirements.
-- **In development** are university and programme intelligence, automatic collection, owner authentication, applications, eligibility matching and IELTS practice progress. The [roadmap](docs/ROADMAP.md) tracks these capabilities.
+- **In development** are applications and IELTS practice progress. The [roadmap](docs/ROADMAP.md) tracks these capabilities.
 
-Phase 3 runs from curated JSON without accounts or environment variables. Explore 25 universities and 39 master’s programmes by destination and discipline, check official ranking profiles, or compare and bookmark records. A configured Supabase instance can serve the same academic and scholarship catalogues. See the [database setup and import](docs/DEPLOYMENT.md). See [implementation status](docs/IMPLEMENTATION_STATUS.md) and [screenshots](docs/screenshots/).
+GradMeridian runs from curated JSON without accounts or environment variables. Profile, destination preferences and My Matches work in the browser. Import or download versioned profile JSON to move your data between browsers. Explore 25 universities and 39 master’s programmes by destination and discipline, check official ranking profiles, or compare and bookmark records. A configured Supabase instance can serve the same academic and scholarship catalogues. See the [database setup and import](docs/DEPLOYMENT.md). See [implementation status](docs/IMPLEMENTATION_STATUS.md) and [screenshots](docs/screenshots/).
 
 ## Local development
 
@@ -39,4 +39,4 @@ Explore the [system architecture](docs/SYSTEM_ARCHITECTURE.md) or open [architec
 
 ## Hosting, cost and privacy
 
-The local app uses $0 infrastructure. The [deployment design](docs/DEPLOYMENT.md) provides an optional hosted path using Vercel Hobby, Supabase Free and bounded GitHub Actions usage, subject to the [free-tier budget](docs/FREE_TIER_BUDGET.md). Owner-only private features will use provisioned authentication and database-enforced ownership. See [security and privacy](docs/SECURITY_AND_PRIVACY.md), [security reporting](SECURITY.md), [contributing](CONTRIBUTING.md) and [license](LICENSE).
+The local app uses $0 infrastructure. The [deployment design](docs/DEPLOYMENT.md) provides an optional hosted path using Vercel Hobby, Supabase Free and bounded GitHub Actions usage, subject to the [free-tier budget](docs/FREE_TIER_BUDGET.md). The hosted app serves reviewed public data. Profile fields, preferences and matching stay in the visitor’s browser. See [security and privacy](docs/SECURITY_AND_PRIVACY.md), [security reporting](SECURITY.md), [contributing](CONTRIBUTING.md) and [license](LICENSE).
