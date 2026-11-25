@@ -1,0 +1,211 @@
+{
+  "verifiedOn": "2026-11-25",
+  "items": [
+    {
+      "code": "DE",
+      "slug": "germany",
+      "name": "Germany",
+      "region": "Europe",
+      "overview": "Germany offers master’s study at universities and at universities of applied sciences. The latter emphasize practice and links with industry.",
+      "officialEducationUrl": "https://www.daad.de/en/studying-in-germany/universities/",
+      "immigrationUrl": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying",
+      "sources": [
+        {
+          "url": "https://www.daad.de/en/studying-in-germany/universities/",
+          "covers": "Country name and higher-education overview"
+        },
+        {
+          "url": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying",
+          "covers": "Official student immigration or visa guidance"
+        },
+        {
+          "url": "https://www.daad.de/en/studying-in-germany/universities/haw/",
+          "covers": "Higher-education institution or qualification detail"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "slug": "united-kingdom",
+      "name": "United Kingdom",
+      "region": "Europe",
+      "overview": "UK postgraduate study includes taught and research routes. Taught courses typically combine scheduled teaching and independent study.",
+      "officialEducationUrl": "https://study-uk.britishcouncil.org/en/plan-studies/ways-learning/postgraduate",
+      "immigrationUrl": "https://www.gov.uk/student-visa",
+      "sources": [
+        {
+          "url": "https://study-uk.britishcouncil.org/en/plan-studies/ways-learning/postgraduate",
+          "covers": "Country name and higher-education overview"
+        },
+        {
+          "url": "https://www.gov.uk/student-visa",
+          "covers": "Official student immigration or visa guidance"
+        }
+      ]
+    },
+    {
+      "code": "SE",
+      "slug": "sweden",
+      "name": "Sweden",
+      "region": "Europe",
+      "overview": "Swedish higher education has two general master’s qualifications, with one-year and two-year structures.",
+      "officialEducationUrl": "https://www.studera.nu/eng/eng/higher-education-in-sweden/levels-degrees/",
+      "immigrationUrl": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education",
+      "sources": [
+        {
+          "url": "https://www.studera.nu/eng/eng/higher-education-in-sweden/levels-degrees/",
+          "covers": "Country name and higher-education overview"
+        },
+        {
+          "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education",
+          "covers": "Official student immigration or visa guidance"
+        }
+      ]
+    },
+    {
+      "code": "FI",
+      "slug": "finland",
+      "name": "Finland",
+      "region": "Europe",
+      "overview": "Both universities and universities of applied sciences offer master’s degrees. The applied-sciences master’s route also requires relevant work experience.",
+      "officialEducationUrl": "https://www.studyinfinland.fi/admissions/bachelors-and-masters-admissions",
+      "immigrationUrl": "https://migri.fi/en/residence-permit-application-for-studies",
+      "sources": [
+        {
+          "url": "https://www.studyinfinland.fi/admissions/bachelors-and-masters-admissions",
+          "covers": "Country name and higher-education overview"
+        },
+        {
+          "url": "https://migri.fi/en/residence-permit-application-for-studies",
+          "covers": "Official student immigration or visa guidance"
+        },
+        {
+          "url": "https://www.studyinfinland.fi/faq",
+          "covers": "Higher-education institution or qualification detail"
+        }
+      ]
+    },
+    {
+      "code": "IT",
+      "slug": "italy",
+      "name": "Italy",
+      "region": "Europe",
+      "overview": "The Laurea Magistrale is a second-cycle qualification. Universitaly explains how to approach programme selection and pre-enrolment.",
+      "officialEducationUrl": "https://www.universitaly.it/en/first-steps",
+      "immigrationUrl": "https://www.esteri.it/en/ministero/sportello_info/domandefrequenti/studiare-in-italia/",
+      "sources": [
+        {
+          "url": "https://www.universitaly.it/en/first-steps",
+          "covers": "Country name and higher-education overview"
+        },
+        {
+          "url": "https://www.esteri.it/en/ministero/sportello_info/domandefrequenti/studiare-in-italia/",
+          "covers": "Official student immigration or visa guidance"
+        },
+        {
+          "url": "https://www.universitaly.it/it/sistema-italiano-istruzione-superiore",
+          "covers": "Higher-education institution or qualification detail"
+        }
+      ]
+    },
+    {
+      "code": "NL",
+      "slug": "netherlands",
+      "name": "Netherlands",
+      "region": "Europe",
+      "overview": "Dutch master’s degrees are available from research universities and universities of applied sciences. The national study portal describes the different routes.",
+      "officialEducationUrl": "https://www.studyinnl.org/dutch-education/masters",
+      "immigrationUrl": "https://ind.nl/en/residence-permits/study/student-residence-permit-for-university-or-higher-professional-education",
+      "sources": [
+        {
+          "url": "https://www.studyinnl.org/dutch-education/masters",
+          "covers": "Country name and higher-education overview"
+        },
+        {
+          "url": "https://ind.nl/en/residence-permits/study/student-residence-permit-for-university-or-higher-professional-education",
+          "covers": "Official student immigration or visa guidance"
+        }
+      ]
+    },
+    {
+      "code": "CA",
+      "slug": "canada",
+      "name": "Canada",
+      "region": "North America",
+      "overview": "EduCanada describes master’s degrees as graduate study following a bachelor’s degree, usually spanning one or two years.",
+      "officialEducationUrl": "https://www.educanada.ca/study-plan-etudes/graduate-studies-etudes-superieures.aspx?lang=eng",
+      "immigrationUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit.html",
+      "sources": [
+        {
+          "url": "https://www.educanada.ca/study-plan-etudes/graduate-studies-etudes-superieures.aspx?lang=eng",
+          "covers": "Country name and higher-education overview"
+        },
+        {
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit.html",
+          "covers": "Official student immigration or visa guidance"
+        }
+      ]
+    },
+    {
+      "code": "AU",
+      "slug": "australia",
+      "name": "Australia",
+      "region": "Oceania",
+      "overview": "Australian master’s qualifications can be coursework-based, research-based, or combine both approaches.",
+      "officialEducationUrl": "https://www.studyaustralia.gov.au/en/plan-your-studies/universities-and-higher-education/postgraduate-qualifications",
+      "immigrationUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+      "sources": [
+        {
+          "url": "https://www.studyaustralia.gov.au/en/plan-your-studies/universities-and-higher-education/postgraduate-qualifications",
+          "covers": "Country name and higher-education overview"
+        },
+        {
+          "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+          "covers": "Official student immigration or visa guidance"
+        },
+        {
+          "url": "https://www.studyaustralia.gov.au/en/tools-and-resources/tips-and-advice-for-students/understanding-australian-qualifications",
+          "covers": "Higher-education institution or qualification detail"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "slug": "japan",
+      "name": "Japan",
+      "region": "Asia",
+      "overview": "Japanese graduate schools offer master’s degrees, and professional graduate schools cover fields such as public policy and technology management.",
+      "officialEducationUrl": "https://www.studyinjapan.go.jp/en/planning/learn-about-schools/graduate-schools/",
+      "immigrationUrl": "https://www.mofa.go.jp/j_info/visit/visa/long/visa6.html",
+      "sources": [
+        {
+          "url": "https://www.studyinjapan.go.jp/en/planning/learn-about-schools/graduate-schools/",
+          "covers": "Country name and higher-education overview"
+        },
+        {
+          "url": "https://www.mofa.go.jp/j_info/visit/visa/long/visa6.html",
+          "covers": "Official student immigration or visa guidance"
+        }
+      ]
+    },
+    {
+      "code": "KR",
+      "slug": "south-korea",
+      "name": "South Korea",
+      "region": "Asia",
+      "overview": "South Korea has general graduate schools focused on academic research and professional graduate schools geared towards practice.",
+      "officialEducationUrl": "https://www.studyinkorea.go.kr/expo/plan/schoolType.do?tab=graduate-school",
+      "immigrationUrl": "https://www.studyinkorea.go.kr/en/plan/visaAndStay.do",
+      "sources": [
+        {
+          "url": "https://www.studyinkorea.go.kr/expo/plan/schoolType.do?tab=graduate-school",
+          "covers": "Country name and higher-education overview"
+        },
+        {
+          "url": "https://www.studyinkorea.go.kr/en/plan/visaAndStay.do",
+          "covers": "Official student immigration or visa guidance"
+        }
+      ]
+    }
+  ]
+}
