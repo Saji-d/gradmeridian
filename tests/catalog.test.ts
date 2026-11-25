@@ -1,8 +1,10 @@
 import { describe, expect, it } from "vitest";
 import {
-  countries, filterScholarships, format, mocks, programs, resources,
+  countries, format, mocks, programs, resources,
   scholarships, universities, upcomingDeadlines,
 } from "../src/lib/catalog";
+import { applicationWindow, searchScholarships } from "../src/lib/scholarship-search";
+import { scholarshipCatalog } from "../src/lib/scholarship-schema";
 
 describe("verified seed records", () => {
   it("validates catalogues, unique route slugs and program references", () => {
@@ -18,10 +20,24 @@ describe("verified seed records", () => {
     expect(mocks.items.length).toBeGreaterThan(0);
   });
 
-  it("combines text and country filters while including all destinations by default", () => {
-    expect(filterScholarships("", "", "")).toEqual(scholarships.items);
-    expect(filterScholarships("daAd", "DE", "").some(({ slug }) => slug === "daad-epos")).toBe(true);
-    expect(filterScholarships("daad", "KR", "")).toEqual([]);
+  it("searches across full-text fields and combines verified facets", () => {
+    const search = (params: string) =>
+      searchScholarships(scholarships.items, new URLSearchParams(params), "2026-11-25");
+    expect(search("q=daAd+experien&country=DE&work=Required").items.map(({ slug }) => slug)).toEqual(["daad-epos"]);
+    expect(search("q=daad&country=KR").total).toBe(0);
+    expect(search("fee=Fee+documented").items.map(({ slug }) => slug)).toEqual(["mbzuai-msc-funding"]);
+    expect(search("sort=deadline").items[0].slug).toBe("eth-zurich-esop");
+    expect(search("page=999").page).toBe(3);
+    expect(search("page=-4").page).toBe(1);
+    expect(search("country=GB&funding=full").items.every(({ countryCode, fundingType }) =>
+      countryCode === "GB" && fundingType === "full")).toBe(true);
+  });
+
+  it("rejects malformed publications and keeps unconfirmed windows explicit", () => {
+    expect(scholarshipCatalog.safeParse({ ...scholarships, items: [scholarships.items[0], scholarships.items[0]] }).success).toBe(false);
+    const item = (slug: string) => scholarships.items.find((item) => item.slug === slug)!;
+    expect(applicationWindow(item("chevening-bangladesh"), "2026-11-25")).toBe("Recorded cycle closed");
+    expect(applicationWindow(item("gates-cambridge-international"), "2026-11-25")).toBe("Window unconfirmed");
   });
 
   it("includes dated deadlines through the selected day and sorts them chronologically", () => {
