@@ -860,6 +860,27 @@
           "covers": "programme name and degree"
         }
       ]
+    },
+    {
+      "slug": "aalto-university-information-networks",
+      "name": "Information Networks",
+      "universitySlug": "aalto-university",
+      "degree": "MSc (Technology)",
+      "discipline": "Digital Transformation",
+      "durationMonths": null,
+      "credits": null,
+      "language": null,
+      "englishRequirement": null,
+      "tuitionNote": null,
+      "deadlineNote": null,
+      "url": "https://www.aalto.fi/en/study-options/information-networks-master-of-science-technology",
+      "verifiedOn": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://www.aalto.fi/en/study-options/information-networks-master-of-science-technology",
+          "covers": "programme name and degree"
+        }
+      ]
     }
   ]
 }
