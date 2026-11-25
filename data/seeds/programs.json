@@ -776,6 +776,27 @@
           "covers": "current programme or concentration name and degree"
         }
       ]
+    },
+    {
+      "slug": "mbzuai-natural-language-processing",
+      "name": "Artificial Intelligence – Natural Language Processing",
+      "universitySlug": "mbzuai",
+      "degree": "MSc",
+      "discipline": "Natural Language Processing",
+      "durationMonths": null,
+      "credits": null,
+      "language": null,
+      "englishRequirement": null,
+      "tuitionNote": null,
+      "deadlineNote": null,
+      "url": "https://mbzuai.ac.ae/academics/msc-programs",
+      "verifiedOn": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://mbzuai.ac.ae/academics/msc-programs",
+          "covers": "current programme or concentration name and degree"
+        }
+      ]
     }
   ]
 }
