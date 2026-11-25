@@ -58,7 +58,10 @@
         "label": "2027/28 course list",
         "opens": null,
         "closes": null,
-        "notes": "Each participating course sets its own deadline."
+        "notes": "Each participating course sets its own deadline.",
+        "academicYear": null,
+        "intake": null,
+        "confirmedClosed": false
       },
       "summary": "DAAD supports selected development-related postgraduate courses in Germany for graduates with relevant professional experience.",
       "officialUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50076777",
@@ -81,7 +84,10 @@
       "missing": [
         "Tuition treatment, language score and submission links depend on the course.",
         "A refreshed country list explicitly valid for the 2027/28 cycle was not verified."
-      ]
+      ],
+      "verifiedOn": "2026-11-25",
+      "applicationProcedure": null,
+      "applicationFee": null
     },
     {
       "slug": "erasmus-mundus-joint-masters",
@@ -133,7 +139,10 @@
       "status": "officially_sourced",
       "missing": [
         "Each consortium publishes its own disciplines, documents, portal and dated intake window."
-      ]
+      ],
+      "verifiedOn": "2026-11-25",
+      "applicationProcedure": null,
+      "applicationFee": null
     },
     {
       "slug": "chevening-bangladesh",
@@ -177,7 +186,10 @@
         "label": "2027/28",
         "opens": null,
         "closes": null,
-        "notes": "Closed. Official timeline gives August to October 2026 and directs applicants to country pages for exact deadlines."
+        "notes": "Closed. Official timeline gives August to October 2026 and directs applicants to country pages for exact deadlines.",
+        "academicYear": "2027/28",
+        "intake": null,
+        "confirmedClosed": true
       },
       "summary": "The UK government’s Chevening award funds eligible master’s study and expects scholars to return home after the award.",
       "officialUrl": "https://www.chevening.org/scholarship/bangladesh/",
@@ -211,7 +223,10 @@
       "status": "officially_sourced",
       "missing": [
         "Exact Bangladesh opening and closing days, course-specific tuition cap and full document checklist not captured."
-      ]
+      ],
+      "verifiedOn": "2026-11-25",
+      "applicationProcedure": null,
+      "applicationFee": null
     },
     {
       "slug": "commonwealth-masters",
@@ -269,7 +284,10 @@
         "label": "2027/28",
         "opens": null,
         "closes": "2026-10-20",
-        "notes": "Closed at 16:00 BST. Nominator deadlines are separate."
+        "notes": "Closed at 16:00 BST. Nominator deadlines are separate.",
+        "academicYear": "2027/28",
+        "intake": null,
+        "confirmedClosed": true
       },
       "summary": "Agency-nominated scholarships fund full-time taught UK master’s study under Commonwealth development themes.",
       "officialUrl": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
@@ -283,7 +301,10 @@
       "status": "officially_sourced",
       "missing": [
         "Opening day and Bangladesh nominator deadline not verified."
-      ]
+      ],
+      "verifiedOn": "2026-11-25",
+      "applicationProcedure": null,
+      "applicationFee": null
     },
     {
       "slug": "maeci-italian-government-grants",
@@ -328,7 +349,10 @@
         "label": "2026/27",
         "opens": null,
         "closes": "2026-03-26",
-        "notes": "Closed. The ministry specifies 14:00 Italian time."
+        "notes": "Closed. The ministry specifies 14:00 Italian time.",
+        "academicYear": "2026/27",
+        "intake": null,
+        "confirmedClosed": true
       },
       "summary": "Italy’s foreign ministry funds study and research in Italy. Applicants should check whether the host university waives tuition.",
       "officialUrl": "https://ambdhaka.esteri.it/en/news/dall_ambasciata/2026/03/italian-government-study-grants-for-foreign-and-italian-students-residing-abroad-a-y-2026-2027/",
@@ -350,7 +374,10 @@
       "status": "officially_sourced",
       "missing": [
         "Opening day, next call and complete document checklist not captured."
-      ]
+      ],
+      "verifiedOn": "2026-11-25",
+      "applicationProcedure": null,
+      "applicationFee": null
     },
     {
       "slug": "stipendium-hungaricum",
@@ -397,7 +424,10 @@
         "label": "2026/27",
         "opens": null,
         "closes": "2026-01-15",
-        "notes": "Closed at 14:00 CET. The Bangladesh partner page lists the same deadline as the foundation."
+        "notes": "Closed at 14:00 CET. The Bangladesh partner page lists the same deadline as the foundation.",
+        "academicYear": "2026/27",
+        "intake": null,
+        "confirmedClosed": true
       },
       "summary": "Hungary funds tuition and provides a living contribution. Bangladesh’s sending-partner listing covers full master’s degrees across available fields.",
       "officialUrl": "https://stipendiumhungaricum.hu/apply/",
@@ -423,7 +453,10 @@
       "status": "officially_sourced",
       "missing": [
         "A 2027/28 call and exact prior opening day were not verified."
-      ]
+      ],
+      "verifiedOn": "2026-11-25",
+      "applicationProcedure": null,
+      "applicationFee": null
     },
     {
       "slug": "mext-research-bangladesh",
@@ -486,7 +519,10 @@
         "label": "2027 Embassy recommendation",
         "opens": null,
         "closes": null,
-        "notes": "Closed for research students. Initial submission is to Bangladesh’s Ministry of Education."
+        "notes": "Closed for research students. Initial submission is to Bangladesh’s Ministry of Education.",
+        "academicYear": null,
+        "intake": null,
+        "confirmedClosed": true
       },
       "summary": "Japan’s research-student scholarship can fund a master’s degree. Progression from non-degree status requires admission and an approved award extension.",
       "officialUrl": "https://www.bd.emb-japan.go.jp/itpr_ja/00_000706.html",
@@ -504,7 +540,10 @@
       "status": "officially_sourced",
       "missing": [
         "Bangladesh opening and closing days and a dedicated submission URL were not verified."
-      ]
+      ],
+      "verifiedOn": "2026-11-25",
+      "applicationProcedure": "Submit the initial application to Bangladesh’s Ministry of Education for the embassy recommendation route.",
+      "applicationFee": null
     },
     {
       "slug": "global-korea-scholarship-graduate",
@@ -551,7 +590,10 @@
         "label": "2026 Bangladesh Embassy Track",
         "opens": "2026-02-12",
         "closes": "2026-02-25",
-        "notes": "Closed. University Track deadlines are institution-specific."
+        "notes": "Closed. University Track deadlines are institution-specific.",
+        "academicYear": null,
+        "intake": null,
+        "confirmedClosed": true
       },
       "summary": "South Korea funds graduate degrees through embassy and university routes. Bangladesh’s embassy published its own 2026 submission and authentication rules.",
       "officialUrl": "https://overseas.mofa.go.kr/bd-en/brd/m_2124/view.do?seq=760090",
@@ -581,7 +623,10 @@
       "status": "officially_sourced",
       "missing": [
         "2027 graduate call, programme English requirements, exact tuition share and allowance amounts not verified."
-      ]
+      ],
+      "verifiedOn": "2026-11-25",
+      "applicationProcedure": null,
+      "applicationFee": null
     },
     {
       "slug": "turkiye-scholarships-graduate",
@@ -631,7 +676,10 @@
         "label": "2026 graduate call",
         "opens": "2026-01-10",
         "closes": "2026-02-20",
-        "notes": "Closed. The general calendar lists this month/day window annually. A dated 2027 call was not verified."
+        "notes": "Closed. The general calendar lists this month/day window annually. A dated 2027 call was not verified.",
+        "academicYear": null,
+        "intake": null,
+        "confirmedClosed": true
       },
       "summary": "Türkiye’s government scholarship combines funding with placement in a participating university and department.",
       "officialUrl": "https://turkiyeburslari.gov.tr/fulltimeprograms",
@@ -653,7 +701,10 @@
       "status": "officially_sourced",
       "missing": [
         "Exact new-cycle dates, official direct application link, English and document requirements not verified."
-      ]
+      ],
+      "verifiedOn": "2026-11-25",
+      "applicationProcedure": null,
+      "applicationFee": null
     },
     {
       "slug": "france-excellence-eiffel",
@@ -712,17 +763,20 @@
       "documents": [],
       "cycle": {
         "label": "2027 institutional campaign",
-        "opens": null,
+        "opens": "2026-10-02",
         "closes": "2027-01-06",
-        "notes": "Campus France deadline for institutions. The call opened in October 2026. Institutions set their own earlier deadlines."
+        "notes": "Campaign dates apply to French institutions. Their deadlines for candidates may be earlier.",
+        "academicYear": null,
+        "intake": null,
+        "confirmedClosed": false
       },
       "summary": "France’s Eiffel award provides a living stipend through institutional nomination. Tuition treatment depends on the course and institution.",
-      "officialUrl": "https://www.roumanie.campusfrance.org/appel-a-candidatures-france-excellence-eiffel-2027",
+      "officialUrl": "https://www.campusfrance.org/fr/le-programme-de-bourses-france-excellence-eiffel",
       "applicationUrl": null,
       "sources": [
         {
-          "url": "https://www.roumanie.campusfrance.org/appel-a-candidatures-france-excellence-eiffel-2027",
-          "covers": "2027 institutional campaign, nomination route and closing date."
+          "url": "https://www.campusfrance.org/fr/le-programme-de-bourses-france-excellence-eiffel",
+          "covers": "2027 institutional campaign, opening date, closing date and submission route."
         },
         {
           "url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
@@ -735,12 +789,19 @@
         {
           "url": "https://www.uruguay.campusfrance.org/convocatoria-a-candidaturas-eiffel-2027",
           "covers": "2027 subject areas and funding terms."
+        },
+        {
+          "url": "https://www.bolivie.campusfrance.org/system/files/medias/documents/2026-10/reglementation_bourse_eiffel_2027.pdf",
+          "covers": "2027 regulations, master’s stipend, eligibility and fee treatment."
         }
       ],
       "status": "officially_sourced",
       "missing": [
-        "Exact opening day, institution-level dates, English criteria and supporting documents not captured."
-      ]
+        "Institution-level dates, English criteria and supporting documents not captured."
+      ],
+      "verifiedOn": "2026-11-25",
+      "applicationProcedure": "Contact the French institution about nomination and its internal deadline. The institution submits the application to Campus France.",
+      "applicationFee": null
     },
     {
       "slug": "eth-zurich-esop",
@@ -787,7 +848,10 @@
         "label": "Autumn 2027 entry",
         "opens": "2026-11-01",
         "closes": "2026-11-30",
-        "notes": "Apply within the first ETH master’s application window. Confirm the deadline time with ETH before submitting."
+        "notes": "Apply within the first ETH master’s application window. Confirm the deadline time with ETH before submitting.",
+        "academicYear": null,
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
       },
       "summary": "ETH Zurich covers tuition and living costs for selected master’s applicants with strong bachelor’s results and a thesis pre-proposal.",
       "officialUrl": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html/",
@@ -801,7 +865,10 @@
       "status": "officially_sourced",
       "missing": [
         "No separate Bangladesh rule or universal English score verified. Use the chosen course’s international admissions rules."
-      ]
+      ],
+      "verifiedOn": "2026-11-25",
+      "applicationProcedure": null,
+      "applicationFee": null
     },
     {
       "slug": "australia-awards-bangladesh",
@@ -864,7 +931,10 @@
         "label": "2027 entry",
         "opens": "2026-02-01",
         "closes": "2026-04-30",
-        "notes": "Closed. Opening 09:00 AEDT and closing 14:00 AEST. Apply through OASIS."
+        "notes": "Closed. Opening 09:00 AEDT and closing 14:00 AEST. Apply through OASIS.",
+        "academicYear": null,
+        "intake": null,
+        "confirmedClosed": true
       },
       "summary": "Australia Awards supports Bangladesh applicants in target employment groups for coursework or research master’s study in national priority areas.",
       "officialUrl": "https://www.dfat.gov.au/people-to-people/australia-awards/participating-countries/bangladesh-information-for-intake",
@@ -886,7 +956,10 @@
       "status": "officially_sourced",
       "missing": [
         "A newer Bangladesh intake profile was not verified."
-      ]
+      ],
+      "verifiedOn": "2026-11-25",
+      "applicationProcedure": null,
+      "applicationFee": null
     },
     {
       "slug": "mbzuai-msc-funding",
@@ -926,7 +999,7 @@
           "mandatory": true
         }
       ],
-      "english": null,
+      "english": "Valid proof of English proficiency is required at application. Check the chosen programme for accepted scores.",
       "documents": [
         "CV",
         "Bachelor’s transcript and degree certificate or expected graduation letter",
@@ -937,7 +1010,10 @@
         "label": "Fall 2027 — MSc Artificial Intelligence",
         "opens": "2026-10-12",
         "closes": "2026-12-15",
-        "notes": "AI deadline is 17:00 GST. Computational Biology opens 30 September 2026 and closes 22 January 2027 at 17:00 GST. Other programmes may differ."
+        "notes": "AI deadline is 17:00 GST. Computational Biology opens 30 September 2026 and closes 22 January 2027 at 17:00 GST. Other programmes may differ.",
+        "academicYear": null,
+        "intake": "Fall 2027",
+        "confirmedClosed": false
       },
       "summary": "MBZUAI funds eligible research MSc students through graduate admissions. The Master in Applied Artificial Intelligence is fee-paying.",
       "officialUrl": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions/",
@@ -954,8 +1030,11 @@
       ],
       "status": "officially_sourced",
       "missing": [
-        "Programme-specific English and application fees not captured here."
-      ]
+        "Programme-specific English scores are unverified here."
+      ],
+      "verifiedOn": "2026-11-25",
+      "applicationProcedure": null,
+      "applicationFee": "AED 200 after the screening exam. The university lists a waiver for a screening score of at least 75% and reimbursement for applicants who enroll."
     },
     {
       "slug": "kaust-fellowship",
@@ -1008,7 +1087,10 @@
         "label": "Fall 2027 — Round 2",
         "opens": "2026-09-28",
         "closes": "2027-01-03",
-        "notes": "Dates are tentative. Spring 2027 is PhD-only."
+        "notes": "Dates are tentative. Spring 2027 is PhD-only.",
+        "academicYear": null,
+        "intake": "Fall 2027",
+        "confirmedClosed": false
       },
       "summary": "KAUST generally awards its fellowship with graduate admission, covering tuition, a stipend, base housing, insurance and relocation.",
       "officialUrl": "https://admissions.kaust.edu.sa/fees-funding",
@@ -1038,7 +1120,10 @@
       "status": "officially_sourced",
       "missing": [
         "Direct submission portal not captured. The general university overview conflicts with the dedicated Admissions requirements on English scores."
-      ]
+      ],
+      "verifiedOn": "2026-11-25",
+      "applicationProcedure": null,
+      "applicationFee": null
     },
     {
       "slug": "oxford-clarendon",
@@ -1088,7 +1173,219 @@
       "status": "officially_sourced",
       "missing": [
         "Exact course deadline and admissions documents depend on the course. Clarendon has no separate form or documents."
-      ]
+      ],
+      "verifiedOn": "2026-11-25",
+      "applicationProcedure": "Submit the graduate course application by its relevant December or January funding deadline. Eligible applicants are considered automatically without a separate scholarship form.",
+      "applicationFee": null
+    },
+    {
+      "slug": "gates-cambridge-international",
+      "name": "Gates Cambridge (international round)",
+      "provider": "Gates Cambridge Trust",
+      "providerType": "foundation",
+      "countryCode": "GB",
+      "degreeLevels": [
+        "masters",
+        "phd"
+      ],
+      "fields": [],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Tuition",
+          "detail": "Covers the University Composition Fee."
+        },
+        {
+          "label": "Living costs",
+          "detail": "Includes a maintenance stipend."
+        },
+        {
+          "label": "Travel and immigration",
+          "detail": "Covers travel at the beginning and end of study, visa costs and the immigration health surcharge."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Nationality",
+          "detail": "Available to applicants from outside the UK. US citizens resident in the US apply through the US round.",
+          "mandatory": true
+        },
+        {
+          "label": "Course",
+          "detail": "Apply for an eligible Cambridge postgraduate course.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [
+        "Additional Gates Cambridge reference"
+      ],
+      "cycle": {
+        "label": "2027/28",
+        "opens": null,
+        "closes": null,
+        "notes": "Submit the funding section in the Applicant Portal by the funding deadline for the chosen course.",
+        "academicYear": "2027/28",
+        "intake": null,
+        "confirmedClosed": false
+      },
+      "summary": "Full-cost funding for eligible University of Cambridge postgraduate degrees, including selected master’s courses.",
+      "officialUrl": "https://www.student-funding.cam.ac.uk/fund/gates-cambridge-scholarship-2026",
+      "applicationUrl": null,
+      "sources": [
+        {
+          "url": "https://www.student-funding.cam.ac.uk/fund/gates-cambridge-scholarship-2026",
+          "covers": "Award scope and application guidance."
+        },
+        {
+          "url": "https://www.hps.cam.ac.uk/prospective-students/postgraduate/funding",
+          "covers": "International applicant eligibility, funding application questions and additional Gates Cambridge reference."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "English requirements, required documents and dates depend on the chosen course."
+      ],
+      "verifiedOn": "2026-11-25",
+      "applicationProcedure": "Complete the funding section in the Cambridge Applicant Portal and supply a Gates Cambridge reference in addition to the academic references.",
+      "applicationFee": null
+    },
+    {
+      "slug": "ubc-mastercard-foundation-scholars",
+      "name": "Mastercard Foundation Scholars Program at UBC",
+      "provider": "University of British Columbia",
+      "providerType": "university",
+      "countryCode": "CA",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [],
+      "fundingType": null,
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Tuition and study costs",
+          "detail": "The programme lists tuition and books, flights, accommodation, living stipends and health insurance."
+        }
+      ],
+      "bangladeshEligibility": "not_eligible_on_bangladeshi_citizenship_alone",
+      "eligibility": [
+        {
+          "label": "Citizenship or refugee status",
+          "detail": "Applicants must be citizens or refugees of an African country.",
+          "mandatory": true
+        },
+        {
+          "label": "Academic background",
+          "detail": "Applicants must hold a bachelor’s degree, have no previous master’s degree and meet the chosen programme’s entry requirements.",
+          "mandatory": true
+        },
+        {
+          "label": "Age",
+          "detail": "The Winter 2027 call requires applicants to be 35 or younger when applying.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "Winter 2027 intake",
+        "opens": "2026-08-31",
+        "closes": null,
+        "notes": "The opening date refers to the Scholars Program application process. Check the official admissions page for submission instructions.",
+        "academicYear": null,
+        "intake": "Winter 2027",
+        "confirmedClosed": false
+      },
+      "summary": "Funding for eligible master’s study at the University of British Columbia for citizens or refugees of an African country.",
+      "officialUrl": "https://mastercardfdn.scholars.ubc.ca/graduate-admissions/",
+      "applicationUrl": null,
+      "sources": [
+        {
+          "url": "https://mastercardfdn.scholars.ubc.ca/graduate-admissions/",
+          "covers": "Award scope and application guidance."
+        },
+        {
+          "url": "https://mastercardfdn.scholars.ubc.ca/graduate-admissions/graduate-admissions-2/",
+          "covers": "Eligible degrees, citizenship or refugee requirement, academic criteria and the Winter 2027 opening date."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "The current programme page lists covered expenses. Exact amounts, tuition percentage and English requirements were not recorded."
+      ],
+      "verifiedOn": "2026-11-25",
+      "applicationProcedure": null,
+      "applicationFee": null
+    },
+    {
+      "slug": "cambridge-trust-international-masters",
+      "name": "Cambridge Trust Masters Studentship (International Fees)",
+      "provider": "Cambridge Trust",
+      "providerType": "foundation",
+      "countryCode": "GB",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Tuition",
+          "detail": "Covers the international tuition fee. For MASt courses the award also covers the College Fee."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Fee status",
+          "detail": "Applicants must have international fee status.",
+          "mandatory": true
+        },
+        {
+          "label": "Course and degree history",
+          "detail": "Eligible one-year Cambridge courses exclude premium-rate courses and part-time MSt courses. Applicants who already have or are about to obtain a master’s or PhD are ineligible.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027/28",
+        "opens": null,
+        "closes": null,
+        "notes": "The course funding deadline applies.",
+        "academicYear": "2027/28",
+        "intake": null,
+        "confirmedClosed": false
+      },
+      "summary": "Tuition funding for eligible one-year Cambridge master’s courses for applicants with international fee status.",
+      "officialUrl": "https://www.cambridgetrust.org/scholarship/cambridge-masters-studentship-international/",
+      "applicationUrl": null,
+      "applicationProcedure": "Apply to an eligible course by the applicable funding deadline and complete the funding section of the Cambridge Applicant Portal.",
+      "applicationFee": null,
+      "sources": [
+        {
+          "url": "https://www.cambridgetrust.org/scholarship/cambridge-masters-studentship-international/",
+          "covers": "International fee status, course exclusions, prior degrees, tuition funding and course-specific deadlines."
+        },
+        {
+          "url": "https://www.cambridgetrust.org/postgraduate-applicants/",
+          "covers": "Cambridge Trust application process and funding section."
+        },
+        {
+          "url": "https://www.cambridgetrust.org/find-a-scholarship/",
+          "covers": "Award listings for the 2027/28 entry year."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "A living allowance is unverified. Dates, English requirements and documents depend on the course."
+      ],
+      "verifiedOn": "2026-11-25"
     }
   ]
 }
