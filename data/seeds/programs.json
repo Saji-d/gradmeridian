@@ -692,6 +692,27 @@
           "covers": "programme name and degree"
         }
       ]
+    },
+    {
+      "slug": "kaust-computer-science",
+      "name": "Computer Science",
+      "universitySlug": "kaust",
+      "degree": "MS",
+      "discipline": "Computer Science",
+      "durationMonths": null,
+      "credits": null,
+      "language": null,
+      "englishRequirement": null,
+      "tuitionNote": null,
+      "deadlineNote": null,
+      "url": "https://kaust.smartcatalogiq.ca/en/2026-2027/program-guide/division-of-computer-electrical-and-mathematical-science-and-engineering-cemse/computer-science-cs/computer-science-ms-program",
+      "verifiedOn": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://kaust.smartcatalogiq.ca/en/2026-2027/program-guide/division-of-computer-electrical-and-mathematical-science-and-engineering-cemse/computer-science-cs/computer-science-ms-program",
+          "covers": "programme name and degree"
+        }
+      ]
     }
   ]
 }
