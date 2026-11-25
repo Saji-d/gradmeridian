@@ -629,6 +629,27 @@
           "covers": "programme name and degree, duration, application dates, English requirements"
         }
       ]
+    },
+    {
+      "slug": "university-of-oxford-autonomous-robotics",
+      "name": "Autonomous Robotics",
+      "universitySlug": "university-of-oxford",
+      "degree": "MSc",
+      "discipline": "Robotics",
+      "durationMonths": null,
+      "credits": null,
+      "language": null,
+      "englishRequirement": null,
+      "tuitionNote": null,
+      "deadlineNote": null,
+      "url": "https://eng.ox.ac.uk/study/postgraduate/courses",
+      "verifiedOn": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://eng.ox.ac.uk/study/postgraduate/courses",
+          "covers": "programme name and degree"
+        }
+      ]
     }
   ]
 }
