@@ -1,0 +1,188 @@
+{
+  "verifiedOn": "2026-11-25",
+  "sources": [
+    {
+      "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test",
+      "covers": "Overall duration and skill breakdown. Listening and Speaking are shared; Reading and Writing differ by variant."
+    },
+    {
+      "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-listening",
+      "covers": "Official Listening structure, task types, timing and marking basics."
+    },
+    {
+      "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading",
+      "covers": "Official Reading structure, task types, timing and marking basics."
+    },
+    {
+      "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+      "covers": "Official Writing structure, task types, timing and marking basics."
+    },
+    {
+      "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking",
+      "covers": "Official Speaking structure, task types, timing and marking basics."
+    },
+    {
+      "url": "https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail",
+      "covers": "Band labels, rounding, raw-score benchmarks and criteria."
+    },
+    {
+      "url": "https://ielts.org/news-and-insights/updates-to-ielts-test-delivery",
+      "covers": "2026 computer transition, Writing on Paper, accessibility, UKVI SELT and same-mode retake."
+    },
+    {
+      "url": "https://ielts.org/organisations/ielts-for-organisations/verifying-ielts-results/one-skill-retake",
+      "covers": "One Skill Retake eligibility, same assessment and timing, acceptance and result reporting."
+    },
+    {
+      "url": "https://ielts.idp.com/prepare/article-how-computer-delivered-ielts-works",
+      "covers": "Computer Listening review window and answer entry."
+    },
+    {
+      "url": "https://ielts.idp.com/bangladesh/about/which-test-do-i-take/paper-based-ielts//",
+      "covers": "IDP Bangladesh notice about discontinuing all-paper IELTS."
+    },
+    {
+      "url": "https://ielts.idp.com/bangladesh/about/which-test-do-i-take/ielts-writing-on-paper",
+      "covers": "Bangladesh Writing on Paper option and examiner-led Speaking."
+    },
+    {
+      "url": "https://ielts.idp.com/bangladesh/test-centre/ioc-bashundhara",
+      "covers": "Public listing shows Academic Writing on Paper and One Skill Retake at a named centre."
+    },
+    {
+      "url": "https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+      "covers": "Academic sample tasks and confirmation that Writing on Paper shares the Academic format."
+    },
+    {
+      "url": "https://cdn.ielts.org/Guides/ielts-writing-band-descriptors.pdf",
+      "covers": "Writing rubric."
+    },
+    {
+      "url": "https://cdn.ielts.org/ielts-guides/ielts-speaking-band-descriptors.pdf",
+      "covers": "Speaking rubric."
+    }
+  ],
+  "modules": [
+    {
+      "module": "listening",
+      "durationMinutes": 30,
+      "structure": [
+        "About 30 minutes.",
+        "Four recordings played once, with ten questions per part.",
+        "Part 1 is an everyday conversation. Part 2 is an everyday monologue. Part 3 is an education or training conversation. Part 4 is an academic monologue.",
+        "Computer candidates enter answers on screen and have two minutes at the end to review."
+      ],
+      "questionTypes": [
+        "Multiple choice",
+        "Matching",
+        "Plan, map or diagram labelling",
+        "Form, note, table, flow-chart or summary completion",
+        "Sentence completion",
+        "Short answers"
+      ],
+      "scoringNotes": "One mark per correct answer out of 40. Typical raw marks for bands 5, 6, 7 and 8 are 16, 23, 30 and 35. Conversions vary slightly by version."
+    },
+    {
+      "module": "reading",
+      "durationMinutes": 60,
+      "structure": [
+        "Three sections and 40 questions.",
+        "The 60 minutes include recording all answers."
+      ],
+      "questionTypes": [
+        "Multiple choice",
+        "Identifying information (True/False/Not Given)",
+        "Identifying views or claims (Yes/No/Not Given)",
+        "Matching information",
+        "Matching headings",
+        "Matching features",
+        "Matching sentence endings",
+        "Sentence completion",
+        "Summary, note, table or flow-chart completion",
+        "Diagram label completion",
+        "Short answers"
+      ],
+      "scoringNotes": "One mark per correct answer out of 40. Typical Academic raw marks for bands 5, 6, 7 and 8 are 15, 23, 30 and 35. Conversions vary slightly by version."
+    },
+    {
+      "module": "writing",
+      "durationMinutes": 60,
+      "structure": [
+        "Two required tasks.",
+        "Task 1 requires at least 150 words, with about 20 minutes suggested.",
+        "Task 2 requires at least 250 words, with about 40 minutes suggested."
+      ],
+      "questionTypes": [
+        "Task 1 report on visual information such as a graph, table, chart or diagram",
+        "Task 2 essay responding to a point of view, argument or problem"
+      ],
+      "scoringNotes": "Each task has four equally weighted criteria. These are task achievement for Task 1 or task response for Task 2, coherence and cohesion, lexical resource, and grammatical range and accuracy. Task 2 contributes twice as much as Task 1."
+    },
+    {
+      "module": "speaking",
+      "durationMinutes": null,
+      "structure": [
+        "11–14 minutes in total.",
+        "Part 1 covers familiar topics (4–5 minutes).",
+        "Part 2 is a cue-card long turn with one minute to prepare and up to two minutes to speak (3–4 minutes for the part).",
+        "Part 3 is a wider discussion connected to Part 2 (4–5 minutes)."
+      ],
+      "questionTypes": [
+        "Interview on familiar topics",
+        "Individual long turn",
+        "Two-way discussion"
+      ],
+      "scoringNotes": "Four equally weighted criteria across performance are fluency and coherence, lexical resource, grammatical range and accuracy, and pronunciation."
+    }
+  ],
+  "bandScale": [
+    {
+      "band": 9,
+      "label": "Expert"
+    },
+    {
+      "band": 8,
+      "label": "Very good"
+    },
+    {
+      "band": 7,
+      "label": "Good"
+    },
+    {
+      "band": 6,
+      "label": "Competent"
+    },
+    {
+      "band": 5,
+      "label": "Modest"
+    },
+    {
+      "band": 4,
+      "label": "Limited"
+    },
+    {
+      "band": 3,
+      "label": "Extremely limited"
+    },
+    {
+      "band": 2,
+      "label": "Intermittent"
+    },
+    {
+      "band": 1,
+      "label": "Non-user"
+    },
+    {
+      "band": 0,
+      "label": "Did not attempt the test"
+    }
+  ],
+  "notes": [
+    "IELTS publishes a total test time of 2 hours and 45 minutes. The section timings listed by IELTS include an approximate Listening time and a Speaking range.",
+    "The overall band is the mean of the four component bands, rounded to the nearest half band. An average ending in .25 rounds up to the next half band, and one ending in .75 rounds up to the next whole band.",
+    "IELTS announced the end of all-paper standard delivery from mid-2026 with market-specific timelines. In selected markets, Writing on Paper shows the tasks on screen and allows handwritten answers. Skills, test design and interpretation of results are unchanged. The IELTS announcement retains accessibility arrangements and specifies fully digital UKVI SELT delivery.",
+    "IDP’s Bangladesh notice says all-paper IELTS ended after 31 January 2026. IDP’s Bangladesh centre listing shows Academic Writing on Paper sessions with One Skill Retake availability. Availability varies by centre and session.",
+    "Standard One Skill Retake eligibility requires a full IELTS on computer at a centre offering the service. Retake one component once per original test within 60 days. For a Writing on Paper retake, use the same Writing delivery mode as the original. Confirm the receiving institution accepts the retake.",
+    "Official band labels describe performance levels. Mock estimates and AI feedback are practice signals only."
+  ]
+}
