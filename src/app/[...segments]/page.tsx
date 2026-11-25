@@ -6,12 +6,10 @@ import { StudyCatalog, studyTitle, studyTitles } from "@/components/study-catalo
 import { skillNav } from "@/lib/navigation";
 
 const unavailable = {
-  compare: "Compare",
   "my-matches": "My matches",
   applications: "Applications",
   documents: "Documents",
   calendar: "Calendar",
-  bookmarks: "Bookmarks",
   notifications: "Notifications",
   profile: "Profile",
   settings: "Settings",
