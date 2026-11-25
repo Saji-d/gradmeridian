@@ -1,0 +1,317 @@
+{
+  "verifiedOn": "2026-11-25",
+  "items": [
+    {
+      "slug": "university-of-bonn",
+      "name": "University of Bonn",
+      "countryCode": "DE",
+      "city": "Bonn",
+      "website": "https://www.uni-bonn.de",
+      "admissionsUrl": "https://www.informatik.uni-bonn.de/en/studies/master-programs/master-program-application",
+      "fundingUrl": "https://www.uni-bonn.de/en/studying/consultation-and-service/financing-and-support/scholarships",
+      "rorId": "https://ror.org/041nas322",
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://api.ror.org/v2/organizations/041nas322",
+          "covers": "ROR ID and institution identity, city, country and official website"
+        },
+        {
+          "url": "https://www.informatik.uni-bonn.de/en/studies/master-programs/master-program-application",
+          "covers": "Official graduate or programme admissions guidance"
+        },
+        {
+          "url": "https://www.uni-bonn.de/en/studying/consultation-and-service/financing-and-support/scholarships",
+          "covers": "Official scholarships or funding guidance"
+        }
+      ]
+    },
+    {
+      "slug": "saarland-university",
+      "name": "Saarland University",
+      "countryCode": "DE",
+      "city": "Saarbrücken",
+      "website": "https://www.uni-saarland.de/",
+      "admissionsUrl": "https://www.uni-saarland.de/en/study/programmes/master/informatics.html",
+      "fundingUrl": "https://www.uni-saarland.de/en/studies/financing/scholarships.html",
+      "rorId": "https://ror.org/01jdpyv68",
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://api.ror.org/v2/organizations/01jdpyv68",
+          "covers": "ROR ID and institution identity, city, country and official website"
+        },
+        {
+          "url": "https://www.uni-saarland.de/en/study/programmes/master/informatics.html",
+          "covers": "Official graduate or programme admissions guidance"
+        },
+        {
+          "url": "https://www.uni-saarland.de/en/studies/financing/scholarships.html",
+          "covers": "Official scholarships or funding guidance"
+        }
+      ]
+    },
+    {
+      "slug": "university-of-edinburgh",
+      "name": "The University of Edinburgh",
+      "countryCode": "GB",
+      "city": "Edinburgh",
+      "website": "https://www.ed.ac.uk",
+      "admissionsUrl": "https://informatics.ed.ac.uk/study-with-us/our-degrees/postgraduate-taught",
+      "fundingUrl": "https://study.ed.ac.uk/postgraduate/fees-funding/funding-studies/scholarships",
+      "rorId": "https://ror.org/01nrxwf90",
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://api.ror.org/v2/organizations/01nrxwf90",
+          "covers": "ROR ID and institution identity, city, country and official website"
+        },
+        {
+          "url": "https://informatics.ed.ac.uk/study-with-us/our-degrees/postgraduate-taught",
+          "covers": "Official graduate or programme admissions guidance"
+        },
+        {
+          "url": "https://study.ed.ac.uk/postgraduate/fees-funding/funding-studies/scholarships",
+          "covers": "Official scholarships or funding guidance"
+        }
+      ]
+    },
+    {
+      "slug": "kth-royal-institute-of-technology",
+      "name": "KTH Royal Institute of Technology",
+      "countryCode": "SE",
+      "city": "Stockholm",
+      "website": "https://www.kth.se",
+      "admissionsUrl": "https://www.kth.se/en/2.985/machine-learning/entry-requirements-machine-learning-1.48539",
+      "fundingUrl": "https://www.kth.se/en/2.985/machine-learning/fees-machine-learning-1.909974",
+      "rorId": "https://ror.org/026vcq606",
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://api.ror.org/v2/organizations/026vcq606",
+          "covers": "ROR ID and institution identity, city, country and official website"
+        },
+        {
+          "url": "https://www.kth.se/en/2.985/machine-learning/entry-requirements-machine-learning-1.48539",
+          "covers": "Official graduate or programme admissions guidance"
+        },
+        {
+          "url": "https://www.kth.se/en/2.985/machine-learning/fees-machine-learning-1.909974",
+          "covers": "Official scholarships or funding guidance"
+        },
+        {
+          "url": "https://www.topuniversities.com/universities/kth-royal-institute-technology",
+          "covers": "Official QS public institution profile link"
+        },
+        {
+          "url": "https://www.timeshighereducation.com/world-university-rankings/kth-royal-institute-technology",
+          "covers": "Official Times Higher Education public institution profile link"
+        },
+        {
+          "url": "https://www.shanghairanking.com/universities/kth-royal-institute-of-technology",
+          "covers": "Official ShanghaiRanking public institution profile link"
+        }
+      ]
+    },
+    {
+      "slug": "aalto-university",
+      "name": "Aalto University",
+      "countryCode": "FI",
+      "city": "Espoo",
+      "website": "https://www.aalto.fi",
+      "admissionsUrl": "https://www.aalto.fi/en/admission-services/apply-to-masters-programmes?redirectFrom=study-at-aalto%2Fadmission-to-master-of-science-in-technology-architecture-or-landscape-architecture",
+      "fundingUrl": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+      "rorId": "https://ror.org/020hwjq30",
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://api.ror.org/v2/organizations/020hwjq30",
+          "covers": "ROR ID and institution identity, city, country and official website"
+        },
+        {
+          "url": "https://www.aalto.fi/en/admission-services/apply-to-masters-programmes?redirectFrom=study-at-aalto%2Fadmission-to-master-of-science-in-technology-architecture-or-landscape-architecture",
+          "covers": "Official graduate or programme admissions guidance"
+        },
+        {
+          "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+          "covers": "Official scholarships or funding guidance"
+        }
+      ]
+    },
+    {
+      "slug": "university-of-helsinki",
+      "name": "University of Helsinki",
+      "countryCode": "FI",
+      "city": "Helsinki",
+      "website": "https://www.helsinki.fi/",
+      "admissionsUrl": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-international-masters-programmes",
+      "fundingUrl": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+      "rorId": "https://ror.org/040af2s02",
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://api.ror.org/v2/organizations/040af2s02",
+          "covers": "ROR ID and institution identity, city, country and official website"
+        },
+        {
+          "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-international-masters-programmes",
+          "covers": "Official graduate or programme admissions guidance"
+        },
+        {
+          "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+          "covers": "Official scholarships or funding guidance"
+        }
+      ]
+    },
+    {
+      "slug": "politecnico-di-milano",
+      "name": "Politecnico di Milano",
+      "countryCode": "IT",
+      "city": "Milan",
+      "website": "https://polimi.it",
+      "admissionsUrl": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/requirements",
+      "fundingUrl": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships",
+      "rorId": "https://ror.org/01nffqt88",
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://api.ror.org/v2/organizations/01nffqt88",
+          "covers": "ROR ID and institution identity, city, country and official website"
+        },
+        {
+          "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/requirements",
+          "covers": "Official graduate or programme admissions guidance"
+        },
+        {
+          "url": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships",
+          "covers": "Official scholarships or funding guidance"
+        }
+      ]
+    },
+    {
+      "slug": "delft-university-of-technology",
+      "name": "Delft University of Technology",
+      "countryCode": "NL",
+      "city": "Delft",
+      "website": "https://www.tudelft.nl",
+      "admissionsUrl": "https://www.tudelft.nl/onderwijs/opleidingen/masters/cs/msc-computer-science/admission-and-application/",
+      "fundingUrl": "https://www.tudelft.nl/onderwijs/studievoorlichting/praktische-zaken/scholarships",
+      "rorId": "https://ror.org/02e2c7k09",
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://api.ror.org/v2/organizations/02e2c7k09",
+          "covers": "ROR ID and institution identity, city, country and official website"
+        },
+        {
+          "url": "https://www.tudelft.nl/onderwijs/opleidingen/masters/cs/msc-computer-science/admission-and-application/",
+          "covers": "Official graduate or programme admissions guidance"
+        },
+        {
+          "url": "https://www.tudelft.nl/onderwijs/studievoorlichting/praktische-zaken/scholarships",
+          "covers": "Official scholarships or funding guidance"
+        }
+      ]
+    },
+    {
+      "slug": "university-of-british-columbia",
+      "name": "The University of British Columbia",
+      "countryCode": "CA",
+      "city": "Vancouver",
+      "website": "https://www.ubc.ca/",
+      "admissionsUrl": "https://www.cs.ubc.ca/students/grad/admissions",
+      "fundingUrl": "https://www.cs.ubc.ca/students/grad/prospective/funding/financial",
+      "rorId": "https://ror.org/03rmrcq20",
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://api.ror.org/v2/organizations/03rmrcq20",
+          "covers": "ROR ID and institution identity, city, country and official website"
+        },
+        {
+          "url": "https://www.cs.ubc.ca/students/grad/admissions",
+          "covers": "Official graduate or programme admissions guidance"
+        },
+        {
+          "url": "https://www.cs.ubc.ca/students/grad/prospective/funding/financial",
+          "covers": "Official scholarships or funding guidance"
+        }
+      ]
+    },
+    {
+      "slug": "university-of-melbourne",
+      "name": "The University of Melbourne",
+      "countryCode": "AU",
+      "city": "Melbourne",
+      "website": "https://www.unimelb.edu.au",
+      "admissionsUrl": "https://study.unimelb.edu.au/find/courses/graduate/master-of-computer-science/entry-requirements",
+      "fundingUrl": "https://scholarships.unimelb.edu.au/",
+      "rorId": "https://ror.org/01ej9dk98",
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://api.ror.org/v2/organizations/01ej9dk98",
+          "covers": "ROR ID and institution identity, city, country and official website"
+        },
+        {
+          "url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-computer-science/entry-requirements",
+          "covers": "Official graduate or programme admissions guidance"
+        },
+        {
+          "url": "https://scholarships.unimelb.edu.au/",
+          "covers": "Official scholarships or funding guidance"
+        }
+      ]
+    },
+    {
+      "slug": "university-of-tsukuba",
+      "name": "University of Tsukuba",
+      "countryCode": "JP",
+      "city": "Tsukuba",
+      "website": "https://www.tsukuba.ac.jp",
+      "admissionsUrl": "https://eng.ap-graduate.tsukuba.ac.jp/course/sie/",
+      "fundingUrl": "https://www.tsukuba.ac.jp/en/admissions/financial-scholarships/",
+      "rorId": "https://ror.org/02956yf07",
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://api.ror.org/v2/organizations/02956yf07",
+          "covers": "ROR ID and institution identity, city, country and official website"
+        },
+        {
+          "url": "https://eng.ap-graduate.tsukuba.ac.jp/course/sie/",
+          "covers": "Official graduate or programme admissions guidance"
+        },
+        {
+          "url": "https://www.tsukuba.ac.jp/en/admissions/financial-scholarships/",
+          "covers": "Official scholarships or funding guidance"
+        }
+      ]
+    },
+    {
+      "slug": "kaist",
+      "name": "Korea Advanced Institute of Science and Technology (KAIST)",
+      "countryCode": "KR",
+      "city": "Daejeon",
+      "website": "https://www.kaist.ac.kr",
+      "admissionsUrl": "https://admission.kaist.ac.kr/intl-graduate/Admission/Eligibility",
+      "fundingUrl": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship/",
+      "rorId": "https://ror.org/05apxxy63",
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://api.ror.org/v2/organizations/05apxxy63",
+          "covers": "ROR ID and institution identity, city, country and official website"
+        },
+        {
+          "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/Eligibility",
+          "covers": "Official graduate or programme admissions guidance"
+        },
+        {
+          "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship/",
+          "covers": "Official scholarships or funding guidance"
+        }
+      ]
+    }
+  ]
+}
