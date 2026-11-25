@@ -225,6 +225,21 @@
           "covers": "Official entry information"
         }
       ]
+    },
+    {
+      "code": "AE",
+      "slug": "united-arab-emirates",
+      "name": "United Arab Emirates",
+      "region": "Middle East",
+      "overview": null,
+      "officialEducationUrl": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions/",
+      "immigrationUrl": null,
+      "sources": [
+        {
+          "url": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions/",
+          "covers": "Official study information"
+        }
+      ]
     }
   ]
 }
