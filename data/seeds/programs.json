@@ -524,6 +524,27 @@
           "covers": "programme name and degree"
         }
       ]
+    },
+    {
+      "slug": "university-of-oxford-artificial-intelligence-for-business",
+      "name": "Artificial Intelligence for Business",
+      "universitySlug": "university-of-oxford",
+      "degree": "MSc",
+      "discipline": "Artificial Intelligence",
+      "durationMonths": null,
+      "credits": null,
+      "language": null,
+      "englishRequirement": null,
+      "tuitionNote": null,
+      "deadlineNote": null,
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/departments/computer-science",
+      "verifiedOn": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://www.ox.ac.uk/admissions/graduate/courses/departments/computer-science",
+          "covers": "programme name and degree"
+        }
+      ]
     }
   ]
 }
