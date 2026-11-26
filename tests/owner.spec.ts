@@ -375,7 +375,7 @@ test.describe("with the local stack", () => {
 
   const plannerKey = "gradmeridian.budget-planner.v1";
   const travel = (page: Page) => page.getByRole("spinbutton", { name: "Plan 1 Travel for both people amount" });
-  const award = (page: Page) => page.getByRole("combobox", { name: "Plan 1 scholarship" });
+  const award = (page: Page) => page.getByRole("combobox", { name: "Plan 1 scholarship", exact: true });
   const planner = (path: string) => sql(`select jsonb_path_query_first(record, '${path}') #>> '{}' from public.owner_record where key = 'planner'`);
 
   test("protects browser plans before the planner migration", async ({ page }) => {
@@ -401,7 +401,7 @@ test.describe("with the local stack", () => {
     const second = await browser.newContext({ baseURL });
     const laptop = await first.newPage();
     const phone = await second.newPage();
-    const secondAward = (page: Page) => page.getByRole("combobox", { name: "Plan 2 scholarship" });
+    const secondAward = (page: Page) => page.getByRole("combobox", { name: "Plan 2 scholarship", exact: true });
     const currency = (page: Page) => page.getByRole("textbox", { name: "Plan 1 Travel for both people currency" });
     await laptop.goto("/planner");
     await award(laptop).selectOption("chevening-bangladesh");
