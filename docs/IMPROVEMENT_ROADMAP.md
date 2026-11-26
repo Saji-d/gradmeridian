@@ -1,31 +1,28 @@
 # Improvement roadmap
 
-This roadmap sequences the audited Improvement Spec phases A–F. Priorities reflect impact for the owner in Bangladesh and the findings in the [product audit](PRODUCT_AUDIT.md); estimates are relative engineering/research sizes, not time or cost commitments. All work remains subject to the $0 constraint. The product remains account-free; no sign-up or account feature is planned.
+Phases A to F come from the improvement specification. The owner added requirements on 2026-11-26 (see [AGENTS.md](../AGENTS.md#owner-requirements)); they are placed below. Sizes are relative, not time or cost commitments. $0 constraint throughout. One owner account only; no other accounts.
 
-| Phase | Priority | Relative size | Scope and exit focus |
+| Phase | State | Size | Scope and exit focus |
 |---|---|---:|---|
-| **A — Audit and critical fixes** | P0 | M | Consolidate the repository, live, security, data, worker and free-tier findings; address confirmed critical/high-impact correctness issues; run regression and data checks; obtain owner approval for the hosted sign-up setting. Audit consolidation is documented in [Product Audit](PRODUCT_AUDIT.md); fixes are being handled separately and are not claimed here. |
-| **B — UI/UX enhancement** | P1 | L | Refine the design system, navigation and owner-focused dashboard; improve scholarship and university cards/details, mobile layout and resource filtering; verify visual quality and accessibility. Prioritize visible confirmed issues and reduce long-page friction. |
-| **C — Data expansion** | P1 | L | Expand Sweden and Finland first, then Germany, Italy, Japan, South Korea and other priority destinations; improve source registry, programme-specific calls, scholarship completeness, university and master’s programme coverage. Do not import candidate facts until official evidence, cycle status, licensing/access conditions and unknowns are reviewed. |
-| **D — IELTS learning expansion** | P2 | L | Develop structured learning paths, verified individual resources, more mock tests and original exercises, diagnostic assessment, richer practice workspaces, vocabulary revision and study planning. |
-| **E — Personalization and integration** | P2 | L | Improve local profile handling and eligibility explanations, connect IELTS qualifications to scholarship requirements, link catalogue items to the application workspace, and improve funding comparison. Keep visitor data local; optional secure synchronization is out of scope unless the owner explicitly changes the no-accounts decision. |
-| **F — Production hardening** | P0 | M–L | Run comprehensive regression, security, accessibility, performance and data-integrity checks; measure free-tier use from authorized dashboards; resolve deployment risks and verify safe production release. No deploy is authorized by this roadmap. |
+| **A: audit and critical fixes** | Done | M | Audit, confirmed fixes, owner sign-in and private profile. |
+| **B: design and listings** | In progress | L | B1 design system and B3 scholarship list and detail, with the jump list and breadcrumbs (B2). Next: B4 dashboard, B5 university and programme rows, B6 resource filters and long pages. |
+| **E1: owner data everywhere** | Proposed next | M | Store bookmarks, applications, documents, IELTS plans and progress in Supabase under the owner's row-level policies. Import existing browser data once, with approval, and never delete it before the server copy is verified. Sign-out clears the device. Guests keep browser storage. |
+| **E2: eligibility** | Planned | L | Source-backed rules for every award, government, fully funded, Swedish and Finnish first, then CSE and Information Systems programmes. Personal status on listing rows. Temporary manual check for guests. |
+| **C1: spouse, visa and cost evidence** | Planned | L | Per destination from official sources: dependant eligibility, joint application, degree and duration limits, spouse work rights, proof of funds, fees, processing times for Bangladeshis, insurance, accommodation, family allowances, couple living costs, approval statistics with period, category, nationality and sample size. Record unavailability. |
+| **E3: money** | Planned | M | BDT conversion from a free cached source with a manual fallback and dated rates. Compare fees, remaining tuition, two people's travel, housing, living and insurance against stipends and confirmed allowances. Proof of funds shown apart from costs. Spouse suitability in My Matches. |
+| **C2: data expansion** | Planned | L | More awards, programmes and universities, rankings only where reuse is permitted, application fees and refundability. |
+| **D: IELTS learning** | Planned | L | Learning paths, resources, mock tests, diagnostics. |
+| **F: hardening** | Continuous | M | Regression, security, accessibility, performance, data integrity and free-tier measurement before releases. |
 
-## Recommended sequencing
+## Filters that wait for data
 
-1. Finish Phase A critical correctness work and resolve the hosted sign-up decision before broadening exposure or data.
-2. Deliver focused Phase B usability work for browsing on mobile and desktop.
-3. Perform Phase C research in small verified batches, starting with the Nordic candidates and source-access review; preserve unknown values instead of inferring them.
-4. Expand IELTS capabilities in Phase D, then connect the local learning and application experiences in Phase E.
-5. Apply Phase F gates continuously and before any production release; verify current free-tier usage rather than relying on estimates.
+Spouse-friendly destination, spouse work rights, free application, maximum application fee, personal eligibility and two-person budget filters are added only when the data behind them exists (C1, E2, E3). A filter must never treat unknown as yes, free or zero.
 
-## Constraints and decision gates
+## Decision gates
 
-- $0 spend; no paid services or unapproved hosted changes.
-- No accounts, sign-ups or authentication-dependent product scope. Hosted sign-ups were found enabled with zero users; disabling awaits owner approval.
-- Do not add automated source access until permission/robots constraints and individual source approvals are checked.
-- Treat provider rankings as unlicensed for redistribution unless current permission is verified.
-- No large import, redesign, migration or deployment should precede a clean baseline and targeted validation.
-- This roadmap is an ordered proposal, not evidence that phases are complete or approved for execution.
+- The owner approves each phase and each merge to production.
+- No automated source access without permission and robots checks.
+- No large import or migration without a clean baseline and targeted validation.
+- This roadmap is not evidence that a phase is complete.
 
-See [Data Sources](DATA_SOURCES.md) for source handling and [Product Audit](PRODUCT_AUDIT.md) for findings and evidence.
+See [data sources](DATA_SOURCES.md) and the [product audit](PRODUCT_AUDIT.md).
