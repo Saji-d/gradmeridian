@@ -76,8 +76,9 @@ export function StudyWorkspace({ page }: { page: "plan" | "progress" }) {
   }
 
   return <div className="workspace-narrow">
-    <nav className="workspace-links" aria-label="IELTS study workspace">
-      <Link href="/ielts/study-plan">Study plan</Link><Link href="/ielts/progress">Practice history</Link>
+    <nav className="chips tabs" aria-label="IELTS study workspace">
+      <Link className="chip" href="/ielts/study-plan" aria-current={page === "plan" ? "page" : undefined}>Study plan</Link>
+      <Link className="chip" href="/ielts/progress" aria-current={page === "progress" ? "page" : undefined}>Practice history</Link>
     </nav>
     {page === "plan" ? <>
       <form key={JSON.stringify(plan)} onSubmit={savePlan} className="workspace-panel workspace-form">
@@ -96,12 +97,12 @@ export function StudyWorkspace({ page }: { page: "plan" | "progress" }) {
       {priority && <p className="workspace-notice">Based on logged accuracy, spend your next review on {priority}.</p>}
       {plan && schedule(plan).map((days, index) => days.length > 0 && <details key={index} className="workspace-panel" open={index === 0}>
         <summary>Week {index + 1} · {days.filter(({ date }) => completed.includes(date)).length} of {days.length} complete</summary>
-        <ul>{days.map(({ date, skill, task }) => <li key={date}>
+        <ul className="workspace-event-list">{days.map(({ date, skill, task }) => <li key={date}>
           <label><input type="checkbox" checked={completed.includes(date)} onChange={(event) => {
             const checked = event.target.checked;
             save((previous) => ({ ...previous, completed: checked
               ? [...new Set([...previous.completed, date])] : previous.completed.filter((value) => value !== date) }));
-          }} /> {formatDate(date)} · {task} · {plan.minutes} min</label> · <Link href={task === "Timed mock" ? "/ielts/mock-tests" : `/ielts/${skill}`}>{humanize(skill)}</Link>
+          }} /> {formatDate(date)} · {task} · {plan.minutes} min</label> <Link href={task === "Timed mock" ? "/ielts/mock-tests" : `/ielts/${skill}`}>{humanize(skill)}</Link>
         </li>)}</ul>
       </details>)}
       {plan?.exam && plan.exam <= plan.start && <p className="workspace-notice">Use an exam date after your start date to schedule practice.</p>}
@@ -122,7 +123,7 @@ export function StudyWorkspace({ page }: { page: "plan" | "progress" }) {
         <Button>Save session</Button>
       </form>
       <section className="workspace-panel"><h2>Practice by skill</h2>
-        <ul>{totals.map(({ skill, minutes, correct, total }) => <li key={skill}>{humanize(skill)} · {minutes} min
+        <ul className="workspace-event-list">{totals.map(({ skill, minutes, correct, total }) => <li key={skill}>{humanize(skill)} · {minutes} min
           {total > 0 && <> · {correct}/{total} correct <meter min={0} max={total} value={correct} aria-label={`${skill} accuracy`} /></>}</li>)}</ul>
       </section>
       <section className="workspace-panel"><h2>Session history</h2>

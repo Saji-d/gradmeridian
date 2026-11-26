@@ -99,7 +99,7 @@ export function ApplicationDetail({ item, documents, save }: Props) {
     </section>
     <section className="workspace-panel">
       <h2>Status history</h2>
-      <ol>{[...item.history].reverse().map(({ at, status }, index) => <li key={`${at}-${index}`}>
+      <ol className="workspace-event-list">{[...item.history].reverse().map(({ at, status }, index) => <li key={`${at}-${index}`}>
         <time dateTime={at}>{formatDate(dhakaDate(new Date(at)))}</time> · {status}
       </li>)}</ol>
       <Button variant="outline" onClick={() => {
