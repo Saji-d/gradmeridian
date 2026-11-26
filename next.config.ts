@@ -2,6 +2,8 @@ import type { NextConfig } from "next";
 
 const config: NextConfig = {
   poweredByHeader: false,
+  // Server Function arguments carry sign-in details and the private profile.
+  logging: { serverFunctions: false },
   async headers() {
     return [
       {
