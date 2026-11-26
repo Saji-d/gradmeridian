@@ -219,7 +219,52 @@
       }
     },
     "mext-research-bangladesh": {
-      "sourceUrl": "https://www.bd.emb-japan.go.jp/itpr_ja/00_000706.html"
+      "sourceUrl": "https://www.bd.emb-japan.go.jp/itpr_ja/00_000706.html",
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "The 2027 call waives tuition and matriculation fees. Entrance examination fees may be payable if the student cannot advance or gain admission.",
+        "sourceUrl": "https://www.bd.emb-japan.go.jp/files/101020577.pdf",
+        "verifiedOn": "2026-11-27"
+      },
+      "stipend": {
+        "status": "provided",
+        "variants": [
+          {
+            "amount": 143000,
+            "currency": "JPY",
+            "period": "month",
+            "scope": "Preparatory or non-regular status",
+            "sourceUrl": "https://www.bd.emb-japan.go.jp/files/101020577.pdf",
+            "verifiedOn": "2026-11-27"
+          },
+          {
+            "amount": 144000,
+            "currency": "JPY",
+            "period": "month",
+            "scope": "Regular master’s or professional degree",
+            "sourceUrl": "https://www.bd.emb-japan.go.jp/files/101020577.pdf",
+            "verifiedOn": "2026-11-27"
+          },
+          {
+            "amount": 145000,
+            "currency": "JPY",
+            "period": "month",
+            "scope": "Regular doctorate",
+            "sourceUrl": "https://www.bd.emb-japan.go.jp/files/101020577.pdf",
+            "verifiedOn": "2026-11-27"
+          }
+        ],
+        "detail": "The 2027 rates vary by stage and may change with the fiscal budget. Designated regions add JPY 2,000 or 3,000 per month.",
+        "sourceUrl": "https://www.bd.emb-japan.go.jp/files/101020577.pdf",
+        "verifiedOn": "2026-11-27"
+      },
+      "familyAllowance": {
+        "status": "not-included",
+        "detail": "The 2027 application form makes the grantee responsible for dependant expenses and advises students to arrive first and secure housing.",
+        "sourceUrl": "https://www.studyinjapan.go.jp/en/_mt/2026/04/03-2027_Research_Application.pdf",
+        "verifiedOn": "2026-11-27"
+      }
     },
     "global-korea-scholarship-graduate": {
       "sourceUrl": "https://overseas.mofa.go.kr/bd-en/brd/m_2124/view.do?seq=760090",
@@ -375,19 +420,16 @@
       "sourceUrl": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions/",
       "linkedUniversities": {
         "mbzuai": {
-          "sourceUrl": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions/"
+          "status": "fee",
+          "amount": 200,
+          "currency": "AED",
+          "refundability": "conditional",
+          "waiver": "available",
+          "waiverDetails": "At least 75% overall on the screening exam. Reimbursed upon enrolment.",
+          "detail": "AED 200 after the screening exam. MBZUAI waives the fee for an overall screening score of at least 75% and reimburses it upon enrolment.",
+          "sourceUrl": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions/",
+          "verifiedOn": "2026-11-27"
         }
-      },
-      "universityApplicationFee": {
-        "status": "fee",
-        "amount": 200,
-        "currency": "AED",
-        "refundability": "conditional",
-        "waiver": "available",
-        "waiverDetails": "At least 75% overall on the screening exam. Reimbursed upon enrolment.",
-        "detail": "AED 200 after the screening exam. MBZUAI waives the fee for an overall screening score of at least 75% and reimburses it upon enrolment.",
-        "sourceUrl": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions/",
-        "verifiedOn": "2026-11-27"
       },
       "tuitionCoverage": {
         "status": "full",
@@ -483,7 +525,30 @@
       "sourceUrl": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants",
       "linkedUniversities": {
         "university-of-oxford": {
-          "sourceUrl": "https://www.ox.ac.uk/admissions/graduate/application-guide/declaration-and-payment/application-fee"
+          "status": "fee",
+          "variants": [
+            {
+              "amount": 75,
+              "currency": "GBP",
+              "scope": "Taught graduate course",
+              "refundability": "non-refundable",
+              "waiver": "available",
+              "sourceUrl": "https://www.ox.ac.uk/admissions/graduate/application-guide/declaration-and-payment/application-fee",
+              "verifiedOn": "2026-11-27"
+            },
+            {
+              "amount": 20,
+              "currency": "GBP",
+              "scope": "Research graduate course",
+              "refundability": "non-refundable",
+              "waiver": "available",
+              "sourceUrl": "https://www.ox.ac.uk/admissions/graduate/application-guide/declaration-and-payment/application-fee",
+              "verifiedOn": "2026-11-27"
+            }
+          ],
+          "detail": "Oxford charges by course type. Confirm the course classification and any waiver before submitting.",
+          "sourceUrl": "https://www.ox.ac.uk/admissions/graduate/application-guide/declaration-and-payment/application-fee",
+          "verifiedOn": "2026-11-27"
         }
       },
       "scholarshipApplicationFee": {
@@ -503,32 +568,6 @@
         "status": "provided",
         "detail": "Full-time award holders receive an annual grant at least equal to the UKRI minimum doctoral stipend. Oxford lists GBP 20,780 for 2025–26. Confirm the rate for the intended intake.",
         "sourceUrl": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants",
-        "verifiedOn": "2026-11-27"
-      },
-      "universityApplicationFee": {
-        "status": "fee",
-        "variants": [
-          {
-            "amount": 75,
-            "currency": "GBP",
-            "scope": "Taught graduate course",
-            "refundability": "non-refundable",
-            "waiver": "available",
-            "sourceUrl": "https://www.ox.ac.uk/admissions/graduate/application-guide/declaration-and-payment/application-fee",
-            "verifiedOn": "2026-11-27"
-          },
-          {
-            "amount": 20,
-            "currency": "GBP",
-            "scope": "Research graduate course",
-            "refundability": "non-refundable",
-            "waiver": "available",
-            "sourceUrl": "https://www.ox.ac.uk/admissions/graduate/application-guide/declaration-and-payment/application-fee",
-            "verifiedOn": "2026-11-27"
-          }
-        ],
-        "detail": "Oxford charges by course type. Confirm the course classification and any waiver before submitting.",
-        "sourceUrl": "https://www.ox.ac.uk/admissions/graduate/application-guide/declaration-and-payment/application-fee",
         "verifiedOn": "2026-11-27"
       }
     },
