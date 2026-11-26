@@ -76,11 +76,15 @@ def add_review(state, item):
     key = digest(json.dumps(item, sort_keys=True).encode())
     queue = state["queue"]
     if key not in queue and len(queue) >= QUEUE_LIMIT:
-        reviewed = next((fingerprint for fingerprint, entry in queue.items()
-                         if entry["state"] == "reviewed"), None)
-        if reviewed is None:
+        evict = next((fingerprint for fingerprint, entry in queue.items()
+                      if entry["state"] == "reviewed"), None)
+        if evict is None and item.get("reason") != "no_exact_approval":
+            # Unapproved sources are listed in every report; real findings take their place.
+            evict = next((fingerprint for fingerprint, entry in queue.items()
+                          if entry.get("reason") == "no_exact_approval"), None)
+        if evict is None:
             return False
-        del queue[reviewed]
+        del queue[evict]
     queue.setdefault(key, dict(item, state="open"))
     return True
 
@@ -176,8 +180,8 @@ def main():
     parser.add_argument("--source", help="Limit the run to a registry source ID")
     parser.add_argument("--dry-run", action="store_true", help="Probe and report without advancing state")
     parser.add_argument("--state-dir", type=Path, default=Path(".worker-state"))
-    parser.add_argument("--resolve", metavar="FINGERPRINT",
-                        help="Mark a local queue item reviewed without changing the catalog")
+    parser.add_argument("--resolve", metavar="FINGERPRINT", nargs="+",
+                        help="Mark queue items reviewed without changing the catalog")
     parser.add_argument("--report", type=Path, default=Path("worker-review.json"))
     args = parser.parse_args()
     if args.resolve and (args.dry_run or args.source):
@@ -200,20 +204,23 @@ def main():
                 atomic_json(state_path, state)
 
         if args.resolve:
-            if args.resolve not in state["queue"]:
+            if any(fingerprint not in state["queue"] for fingerprint in args.resolve):
                 parser.error("unknown review fingerprint")
-            state["queue"][args.resolve]["state"] = "reviewed"
+            for fingerprint in args.resolve:
+                state["queue"][fingerprint]["state"] = "reviewed"
             save()
             print(json.dumps({"reviewed": args.resolve}))
             return
         run_info = run(state, args, save)
-        atomic_json(args.report, {"run": run_info, "sources": {
+        manual = sum(item["outcome"] == "manual_review" for item in run_info["results"])
+        coverage = {"automated": len(run_info["results"]) - manual, "manual_only": manual}
+        atomic_json(args.report, {"coverage": coverage, "run": run_info, "sources": {
             key: {field: value for field, value in source.items() if field not in {"response", "approval"}}
             for key, source in state["sources"].items()
         }, "history": [{k: v for k, v in entry.items() if k != "results"} for entry in state["history"]],
             "review_queue": [dict(item, fingerprint=key) for key, item in state["queue"].items()]})
         print(json.dumps({"status": run_info["status"], "dry_run": args.dry_run,
-                          "sources": len(run_info["results"]), "usage": run_info["usage"], "review_queue": sum(item["state"] == "open" for item in state["queue"].values())}))
+                          "sources": len(run_info["results"]), "coverage": coverage, "usage": run_info["usage"], "review_queue": sum(item["state"] == "open" for item in state["queue"].values())}))
 
 
 if __name__ == "__main__":
