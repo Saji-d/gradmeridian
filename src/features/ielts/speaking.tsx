@@ -47,6 +47,11 @@ export function SpeakingPractice() {
     setSeconds(duration);
   }
 
+  function resetTimer() {
+    setDeadline(0);
+    setSeconds(0);
+  }
+
   async function startRecording() {
     if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === "undefined") {
       setMessage("Recording is unavailable in this browser. You can still use the timers.");
@@ -72,6 +77,7 @@ export function SpeakingPractice() {
         window.clearTimeout(limit);
         recorder.stream.getTracks().forEach((track) => track.stop());
         if (!active.current) return;
+        resetTimer();
         const audio = new Blob(chunks, { type: recorder.mimeType || chunks[0]?.type });
         if (!audio.size || audio.size > 1_000_000) {
           setMessage("This recording could not be saved. Try a shorter response.");
@@ -108,10 +114,14 @@ export function SpeakingPractice() {
     <h2>Speaking practice</h2>
     <div className="workspace-panel workspace-form">
       <p>{topics[topic]}</p>
-      <Button variant="outline" onClick={() => setTopic((topic + 1) % topics.length)}>Next topic</Button>
+      <Button variant="outline" disabled={microphone !== "idle"} onClick={() => {
+        setTopic((topic + 1) % topics.length);
+        resetTimer();
+      }}>Next topic</Button>
       <div className="workspace-links">
         <Button variant="outline" onClick={() => startTimer(60)}>Prepare for 1 minute</Button>
         <Button variant="outline" onClick={() => startTimer(120)}>Speak for 2 minutes</Button>
+        <Button variant="outline" disabled={!seconds || microphone === "recording"} onClick={resetTimer}>Reset timer</Button>
       </div>
       <p role="timer" aria-label="Seconds remaining">{seconds} seconds remaining</p>
       <p>Record with your microphone and play back the most recent response in this browser.</p>
