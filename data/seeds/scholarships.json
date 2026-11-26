@@ -2028,6 +2028,78 @@
       "verifiedOn": "2026-11-26",
       "applicationProcedure": "Apply to an eligible master's programme through University Admissions. The scholarship form opens for eligible admitted applicants after selection results in early April.",
       "applicationFee": null
+    },
+    {
+      "slug": "aalto-excellence-scholarship-2027",
+      "name": "Aalto University Excellence Scholarship",
+      "provider": "Aalto University",
+      "providerType": "university",
+      "countryCode": "FI",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Aalto English-taught master's programmes in Finland"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Tuition",
+          "detail": "A waiver of the full tuition fee for the normative two-year master’s study period."
+        },
+        {
+          "label": "Living costs",
+          "detail": "Living costs are not covered."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Tuition status",
+          "detail": "Prospective students liable to pay tuition fees may apply; Bangladeshi applicants are generally fee-paying unless exempt under Finnish residence rules.",
+          "mandatory": true
+        },
+        {
+          "label": "Programme application",
+          "detail": "Apply to an eligible Aalto master's programme in the 2027 admission round.",
+          "mandatory": true
+        }
+      ],
+      "english": "Meet the English and programme-specific entry requirements of the selected master's programme.",
+      "documents": [],
+      "cycle": {
+        "label": "Autumn 2027 admission",
+        "opens": "2026-12-07",
+        "closes": "2027-01-05",
+        "notes": "Upcoming. Aalto lists 7 December 2026 at 09:00 to 5 January 2027 at 23:59, UTC+2. The scholarship is requested in the same application form.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false,
+        "closesTime": "23:59",
+        "timeZone": "Europe/Helsinki"
+      },
+      "summary": "Competitive full tuition-fee waiver for fee-paying master’s applicants at Aalto; it does not cover living costs.",
+      "officialUrl": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+      "applicationUrl": "https://studyinfo.fi/",
+      "sources": [
+        {
+          "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+          "covers": "Full tuition waiver, living-cost exclusion, fee-paying scope, application method and duration."
+        },
+        {
+          "url": "https://www.aalto.fi/en/admission-services/apply-to-masters-programmes",
+          "covers": "Autumn 2027 application window, times and UTC+2 offset."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "The number of awards and programme-specific ranking criteria were not verified.",
+        "International joint degree programmes may use their own scholarship schemes."
+      ],
+      "verifiedOn": "2026-11-26",
+      "applicationProcedure": "Choose to apply for the scholarship on the master’s admission application form in Studyinfo during the application period.",
+      "applicationFee": null
     }
   ]
 }
