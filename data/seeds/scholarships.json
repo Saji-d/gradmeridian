@@ -1471,7 +1471,9 @@
         "notes": "Scholarship closes at 23:59 CET. The complete programme admission file is due separately on 10 December 2026.",
         "academicYear": "2027/28",
         "intake": null,
-        "confirmedClosed": false
+        "confirmedClosed": false,
+        "closesTime": "23:59",
+        "timeZone": "Europe/Amsterdam"
       },
       "summary": "Tuition and living support for selected international candidates applying to participating full-time Maastricht University master’s programmes.",
       "officialUrl": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
