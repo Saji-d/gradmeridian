@@ -1,3 +1,4 @@
+import { bookmarkBackup } from "@/components/scholarship-bookmarks";
 import { downloadFile } from "./local-record";
 
 // Everything personal this app keeps in browser storage. The theme choice is not personal.
@@ -14,7 +15,9 @@ const keys = [
 /** Downloads each saved record as its own file, which the matching workspace can restore. Returns the file names. */
 export function backupBrowserData() {
   return keys.flatMap((key) => {
-    const value = localStorage.getItem(key);
+    // The older bookmark keys are covered by the converted bookmark backup.
+    if (key.startsWith("gradmeridian.")) return [];
+    const value = key === "gradmeridian-bookmarks-v1" ? bookmarkBackup() : localStorage.getItem(key);
     if (value === null) return [];
     const name = `${key}.json`;
     downloadFile(name, new Blob([value], { type: "application/json" }));
