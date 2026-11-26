@@ -8,7 +8,7 @@ export type Unsent = { base: unknown; value: unknown };
 export type Found = Unsent & { id: string; name: RecordName };
 type Row = { id: string; name: RecordName; iv: Uint8Array<ArrayBuffer>; data: ArrayBuffer };
 
-const tab = typeof crypto === "undefined" ? "" : crypto.randomUUID();
+export const tab = typeof crypto === "undefined" ? "" : crypto.randomUUID();
 const lockName = (id: string) => `gradmeridian-outbox-${id}`;
 let key: CryptoKey | undefined;
 let held = false;
@@ -19,7 +19,10 @@ export async function unlock(secret: string) {
   if (!navigator.locks) return;
   const bytes = Uint8Array.from(atob(secret), (character) => character.charCodeAt(0));
   key = await crypto.subtle.importKey("raw", bytes, "AES-GCM", false, ["encrypt", "decrypt"]);
-  if (held) return;
+}
+
+export function trackTab() {
+  if (!navigator.locks || held) return;
   held = true;
   // Held for the life of the tab, so another tab does not take over changes this one is still sending.
   void navigator.locks.request(lockName(tab), () => new Promise(() => {}));
@@ -69,7 +72,8 @@ export const forget = (id: string) => next(() => run("readwrite", (store) => sto
 /** How many tabs of this site are signed in and able to hold unsent changes, or null when that cannot be known. */
 export async function openTabs() {
   const held = (await navigator.locks?.query())?.held;
-  return held ? held.filter(({ name }) => name?.startsWith("gradmeridian-outbox-")).length : null;
+  return held ? held.map(({ name }) => name ?? "").filter((name) => name.startsWith(lockName("")))
+    .map((name) => name.slice(lockName("").length)) : null;
 }
 
 /** One tab at a time recovers, so two cannot apply the same abandoned change. */

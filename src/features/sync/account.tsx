@@ -26,24 +26,23 @@ export async function unsentChanges(): Promise<Held> {
   const own = await holding();
   if (typeof BroadcastChannel === "undefined") return own;
   const tabs = await outbox.openTabs().catch(() => null);
+  const outstanding = tabs ? new Set(tabs.filter((tab) => tab !== outbox.tab)) : null;
+  if (outstanding?.size === 0) return own;
   return new Promise((resolve) => {
     const channel = new BroadcastChannel(unsavedKey);
-    const answers: Held[] = [];
+    const answers: Held[] = [own];
     const finish = () => {
       window.clearTimeout(timer);
       channel.close();
-      const all = [own, ...answers];
-      // Where tabs cannot be counted, a silent one cannot be ruled out.
-      const silent = tabs === null || answers.length < tabs;
-      resolve(all.includes("lost") || silent ? "lost" : all.includes("kept") ? "kept" : "none");
+      const silent = outstanding === null || outstanding.size > 0;
+      resolve(answers.includes("lost") || silent ? "lost" : answers.includes("kept") ? "kept" : "none");
     };
-    // Without a tab count, a short wait is all that can be done.
-    const timer = window.setTimeout(finish, tabs === null ? 500 : 3000);
+    const timer = window.setTimeout(finish, outstanding === null ? 500 : 3000);
     channel.addEventListener("message", ({ data }) => {
-      if (data === "ask") return;
-      answers.push(data as Held);
-      // This tab answers through its own listener too, so the count covers it.
-      if (tabs !== null && answers.length >= tabs) finish();
+      if (!data || data === "ask" || data.tab === outbox.tab) return;
+      if (outstanding && !outstanding.delete(data.tab)) return;
+      answers.push(data.state as Held);
+      if (outstanding?.size === 0) finish();
     });
     channel.postMessage("ask");
   });
@@ -62,6 +61,7 @@ export function useAccountMode(): "browser" | store.Phase {
 export function AccountData({ signedIn, children }: { signedIn: boolean; children: ReactNode }) {
   useEffect(() => {
     if (!signedIn) return;
+    outbox.trackTab();
     const leave = () => {
       store.clear();
       window.location.reload();
@@ -88,7 +88,7 @@ export function AccountData({ signedIn, children }: { signedIn: boolean; childre
     try {
       asking = new BroadcastChannel(unsavedKey);
       asking.addEventListener("message", ({ data }) => {
-        if (data === "ask") void holding().then((state) => asking?.postMessage(state));
+        if (data === "ask") void holding().then((state) => asking?.postMessage({ tab: outbox.tab, state }));
       });
     } catch {
       // Without BroadcastChannel only the signing-out tab can be checked.
