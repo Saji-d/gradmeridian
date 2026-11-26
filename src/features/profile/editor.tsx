@@ -3,7 +3,8 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { fieldGroups, profileFromForm } from "./fields";
-import { maxImportBytes, profileImportSchema, profileSchema, type Profile } from "./profile";
+import { useUnsavedWarning } from "@/features/workspace/unsaved";
+import { bangladeshProfile, maxImportBytes, profileImportSchema, profileSchema, type Profile } from "./profile";
 import { useProfileStorage } from "./storage";
 
 export function ProfileEditor() {
@@ -25,7 +26,7 @@ export function ProfileEditor() {
     const saved = save({
       profile: imported.profile,
       ...(imported.preferences && { preferences: imported.preferences }),
-    });
+    }, true);
     setMessage(saved ? "Profile imported." : "Could not import. Browser storage is blocked or full.");
   }
 
@@ -42,23 +43,43 @@ export function ProfileEditor() {
       </div>
     </details>
     {message && <p className="workspace-notice" role="status">{message}</p>}
-    <ProfileForm key={storage.revision} profile={storage.record.profile} onSave={(profile) => {
-      setMessage(save({ profile }) ? "Profile saved." : "Could not save. Browser storage is blocked or full.");
-    }} />
+    <ProfileForm key={storage.revision} profile={storage.record.profile} onSave={(profile) =>
+      save({ profile }) ? "Profile saved." : "Could not save. Browser storage is blocked or full."} />
   </>;
 }
 
-function ProfileForm({ profile, onSave }: { profile: Profile; onSave: (profile: Profile) => void }) {
+function ProfileForm({ profile: saved, onSave }: { profile: Profile; onSave: (profile: Profile) => string }) {
+  const prefilled = !Object.keys(saved).length;
+  const profile: Profile = prefilled ? bangladeshProfile : saved;
   const [nationality, setNationality] = useState(profile.nationality ?? "");
-  const [invalid, setInvalid] = useState(false);
+  const [error, setError] = useState("");
+  const [status, setStatus] = useState("");
+  const [dirty, setDirty] = useState(false);
+  useUnsavedWarning(dirty);
   // A client action keeps native form submission disabled. onSubmit preserves invalid drafts.
-  return <form action={() => {}} onSubmit={(event) => {
+  return <form action={() => {}} noValidate onChange={() => { setDirty(true); setStatus(""); }} onSubmit={(event) => {
     event.preventDefault();
-    const result = profileSchema.safeParse(profileFromForm(new FormData(event.currentTarget)));
-    setInvalid(!result.success);
-    if (result.success) onSave(result.data);
+    const form = event.currentTarget;
+    form.querySelectorAll("[aria-invalid]").forEach((field) => field.removeAttribute("aria-invalid"));
+    const result = profileSchema.safeParse(profileFromForm(new FormData(form)));
+    if (!result.success) {
+      const names = result.error.issues.map(({ path }) => path[0] === "tuitionBudget"
+        ? path[1] === "currency" ? "budgetCurrency" : "budgetAmount" : String(path[0]));
+      const fields = names.flatMap((name) => form.elements.namedItem(name) as HTMLInputElement | null ?? []);
+      fields.forEach((field) => field.setAttribute("aria-invalid", "true"));
+      const labels = [...new Set(fields.map((field) => field.closest("label")?.firstChild?.textContent?.trim()))];
+      setError(`Check the format and ranges of your profile fields${labels.length ? `: ${labels.join(", ")}` : ""}.`);
+      setStatus("");
+      fields[0]?.focus();
+      return;
+    }
+    setError("");
+    const message = onSave(result.data);
+    setStatus(message);
+    setDirty(message !== "Profile saved.");
   }} className="workspace-form" autoComplete="off" spellCheck={false}>
-    {invalid && <p className="workspace-notice" role="alert">Check the format and ranges of your profile fields.</p>}
+    {prefilled && <p className="workspace-notice">Nationality and residence are pre-filled for Bangladesh. Change them if needed;
+      nothing is saved until you press Save profile.</p>}
     {fieldGroups.filter(({ country }) => !country || country === nationality).map(({ title, fields }) => <fieldset key={title} className="workspace-panel">
       <legend>{title}</legend>
       <div className="workspace-grid">
@@ -88,5 +109,7 @@ function ProfileForm({ profile, onSave }: { profile: Profile; onSave: (profile: 
       </div>
     </fieldset>)}
     <Button type="submit">Save profile</Button>
+    {error && <p className="workspace-notice field-error" role="alert">{error}</p>}
+    {status && <p className="workspace-notice" role="status">{status}</p>}
   </form>;
 }
