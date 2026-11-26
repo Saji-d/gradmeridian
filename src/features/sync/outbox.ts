@@ -41,16 +41,17 @@ function run<T>(mode: IDBTransactionMode, work: (store: IDBObjectStore) => IDBRe
   });
 }
 
-// Writes run one after another so an older state never lands over a newer one. A blocked or full store is
-// tolerated: the change is still in memory and the page still warns before closing.
+// Writes run one after another so an older state never lands over a newer one. Each resolves to whether it
+// reached the disk: a blocked or full store must never be reported as a kept change.
 function next(work: () => Promise<unknown>) {
-  queue = queue.then(work).catch(() => {});
-  return queue;
+  const done = queue.then(work).then(() => true, () => false);
+  queue = done;
+  return done;
 }
 
 export function keep(name: RecordName, unsent: Unsent) {
   const secret = key;
-  if (!secret) return queue;
+  if (!secret) return Promise.resolve(false);
   const plain = new TextEncoder().encode(JSON.stringify(unsent));
   return next(async () => {
     const iv = crypto.getRandomValues(new Uint8Array(12));
@@ -61,6 +62,17 @@ export function keep(name: RecordName, unsent: Unsent) {
 
 export const sent = (name: RecordName) => forget(`${tab}:${name}`);
 export const forget = (id: string) => next(() => run("readwrite", (store) => store.delete(id)));
+
+/** How many tabs of this site are signed in and able to hold unsent changes, or null when that cannot be known. */
+export async function openTabs() {
+  const held = (await navigator.locks?.query())?.held;
+  return held ? held.filter(({ name }) => name?.startsWith("gradmeridian-outbox-")).length : null;
+}
+
+/** One tab at a time recovers, so two cannot apply the same abandoned change. */
+export function exclusively<T>(work: () => Promise<T>) {
+  return navigator.locks ? navigator.locks.request("gradmeridian-recovery", work) : work();
+}
 
 /** Unsent changes left by tabs that are gone. */
 export async function abandoned(): Promise<Found[]> {

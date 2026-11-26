@@ -7,10 +7,10 @@ import { emptyRecords, recordNames, recordSchemas, type RecordName, type Stored 
 
 // The signed-in owner's records, held in page memory only. Nothing here touches browser storage.
 type Update = (previous: unknown) => unknown;
-type Entry = { value: unknown; empty: unknown; stored: Stored | null; pending: Update[]; sending: boolean; status: string; unreadable: boolean; failed: boolean };
+type Entry = { value: unknown; empty: unknown; stored: Stored | null; pending: Update[]; sending: boolean; status: string; unreadable: boolean; failed: boolean; durable: boolean };
 export type Phase = "loading" | "account" | "unavailable" | "error";
 
-const fresh = (): Entry => ({ value: undefined, empty: undefined, stored: null, pending: [], sending: false, status: "", unreadable: false, failed: false });
+const fresh = (): Entry => ({ value: undefined, empty: undefined, stored: null, pending: [], sending: false, status: "", unreadable: false, failed: false, durable: true });
 const entries = Object.fromEntries(recordNames.map((name) => [name, fresh()])) as Record<RecordName, Entry>;
 let phase: Phase = "loading";
 let version = 0;
@@ -35,6 +35,13 @@ export const currentPhase = () => phase;
 export const entry = (name: RecordName) => entries[name];
 export const unsaved = () => recordNames.some((name) => entries[name].pending.length > 0);
 export const failed = () => recordNames.some((name) => entries[name].failed);
+/** Whether every unsent change is also on this device's disk, so closing the page cannot lose it. */
+export async function keptOnDevice() {
+  const written = await Promise.all(recordNames.filter((name) => entries[name].pending.length).map((name) => persist(name)));
+  const kept = written.every(Boolean);
+  for (const name of recordNames) entries[name].durable = kept || !entries[name].pending.length;
+  return kept;
+}
 /** Recovered changes that clash with newer saved ones, waiting for the owner to look at them. */
 export const clashes = () => clashed;
 
@@ -45,12 +52,17 @@ export function dismissClashes() {
 }
 
 // The unsent state of a record, or nothing once the account holds it.
-function persist(name: RecordName) {
+async function persist(name: RecordName) {
   const target = entries[name];
-  return target.pending.length
-    ? outbox.keep(name, { base: target.stored?.record ?? emptyRecords[name], value: target.value })
-    : outbox.sent(name);
+  if (!target.pending.length) return outbox.sent(name);
+  const written = await outbox.keep(name, { base: target.stored?.record ?? emptyRecords[name], value: target.value });
+  if (target.durable !== written) {
+    target.durable = written;
+    emit();
+  }
+  return written;
 }
+export const allDurable = () => recordNames.every((name) => !entries[name].pending.length || entries[name].durable);
 
 /** Applies changes left behind by a closed page on top of what the account holds now. */
 async function recover() {
@@ -63,23 +75,28 @@ async function recover() {
       if (entries[name].pending.length) await persist(name);
     }
   }
-  for (const found of await outbox.abandoned()) {
-    const { id, name, base, value } = found;
-    if (handled.has(id) || entries[name].unreadable) continue;
-    handled.add(id);
-    const apply = (previous: unknown) => merge3(base, value, previous ?? emptyRecords[name]).value;
-    const current = entries[name].value ?? emptyRecords[name];
-    const result = merge3(base, value, current);
-    if (canonical(result.value) !== canonical(current) && !change<unknown>(name, undefined, apply)) {
-      // Left in the outbox and offered for download: it no longer fits the saved record.
-      clashed = [...clashed, found];
-      continue;
+  await outbox.exclusively(async () => {
+    for (const found of await outbox.abandoned()) {
+      const { id, name, base, value } = found;
+      if (handled.has(id) || entries[name].unreadable) continue;
+      handled.add(id);
+      let clash = false;
+      // Runs again if another device saves first, so a clash that appears then is still noticed.
+      const apply = (previous: unknown) => {
+        const result = merge3(base, value, previous ?? emptyRecords[name]);
+        clash ||= result.clashes.length > 0;
+        return result.value;
+      };
+      const current = entries[name].value ?? emptyRecords[name];
+      if (canonical(apply(current)) !== canonical(current)) {
+        // The original stays on the device until the account has accepted the change.
+        if (!change<unknown>(name, undefined, apply)) clash = true;
+        else if (!await settled()) continue;
+      }
+      if (clash) clashed = [...clashed, found];
+      else await outbox.forget(id);
     }
-    // Kept until this tab's own copy of the change is on disk.
-    await persist(name);
-    if (result.clashes.length) clashed = [...clashed, found];
-    else await outbox.forget(id);
-  }
+  });
   emit();
 }
 
@@ -99,11 +116,14 @@ function accept(name: RecordName, stored: Stored | null) {
   target.status = parsed.success ? target.status : "This saved data could not be read, so it will not be changed.";
 }
 
-/** Reads every record from the account. Records with unsaved changes are left as they are. */
+/** Reads every record from the account, reporting whether it did. Records with unsaved changes are left as they are. */
 export async function refresh(signedOut?: () => void) {
   if (signedOut) onSignedOut = signedOut;
   const result = await loadRecords().catch(() => ({ state: "error" as const }));
-  if (result.state === "signed-out") return onSignedOut();
+  if (result.state === "signed-out") {
+    onSignedOut();
+    return false;
+  }
   if (result.state === "account") {
     for (const name of recordNames) {
       if (!entries[name].pending.length) accept(name, result.records[name] ?? null);
@@ -114,6 +134,7 @@ export async function refresh(signedOut?: () => void) {
     phase = result.state;
   }
   emit();
+  return result.state === "account";
 }
 
 async function send(name: RecordName) {
