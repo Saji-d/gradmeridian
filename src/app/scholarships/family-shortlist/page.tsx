@@ -22,7 +22,7 @@ export default async function FamilyShortlistPage() {
       <Link className="chip" href="/family">Spouse and visa evidence</Link>
       <Link className="chip" href="/planner">Plan a budget for two</Link>
     </nav>
-    <p className="workspace-notice">Destinations appear in catalogue priority order, then awards by name. Costs are individual monthly benchmarks, The planner can compare more costs once you have quotes.</p>
+    <p className="workspace-notice">Destinations appear in catalogue priority order, then awards by name. Costs are individual monthly benchmarks. Use the planner to add your own quotes.</p>
     <p className="workspace-notice">{payload.rateDate
       ? <>Approximate BDT values use {payload.stale ? "stale " : ""}<a href={payload.sourceUrl}>{payload.sourceName}</a> rates dated {formatDate(payload.rateDate)}. {payload.assumptions.join(" ")}</>
       : "BDT rates are unavailable. Costs are shown in their source currencies."}</p>
