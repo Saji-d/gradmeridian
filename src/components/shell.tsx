@@ -26,7 +26,7 @@ function SidebarLinks({ items, path }: { items: NavItem[]; path: string }) {
   return items.map(({ href, label, icon: Icon }) => {
     const exact = path === href;
     const current = exact || (href !== "/" && href !== "/ielts" && path.startsWith(href + "/"));
-    return <Link key={href} href={href} aria-current={exact ? "page" : current ? "location" : undefined}>
+    return <Link key={href} href={href} prefetch={false} aria-current={exact ? "page" : current ? "location" : undefined}>
       <Icon size={17} aria-hidden="true" /> {label}
     </Link>;
   });
@@ -46,14 +46,14 @@ export function Shell({ children }: { children: ReactNode }) {
   return <>
     <a href="#main" className="skip">Skip to content</a>
     <header className="top">
-      <Link href="/" className="wordmark">
+      <Link href="/" prefetch={false} className="wordmark">
         {/* The fixed-size local SVG needs no optimizer or inline styles. */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/meridian.svg" alt="" width={36} height={36} />
         GradMeridian
       </Link>
       <nav aria-label="Product modules" className="switch">
-        {modules.map(({ href, label, icon: Icon }) => <Link key={href} href={href}
+        {modules.map(({ href, label, icon: Icon }) => <Link key={href} href={href} prefetch={false}
           aria-current={(href === "/ielts") === isIelts ? "location" : undefined}>
           <Icon size={16} aria-hidden="true" /> {label}
         </Link>)}
@@ -75,7 +75,9 @@ export function Shell({ children }: { children: ReactNode }) {
       </aside>
       <details className="mobile-nav" key={path}>
         <summary>{modules[isIelts ? 1 : 0].label} menu <ChevronDown size={17} aria-hidden="true" /></summary>
-        <nav aria-label="Mobile section navigation">
+        <nav aria-label="Mobile section navigation" onClick={(event) => {
+          if ((event.target as Element).closest("a")) event.currentTarget.closest("details")?.removeAttribute("open");
+        }}>
           <SidebarLinks items={[...mainLinks, ...otherLinks, ...settings]} path={path} />
         </nav>
       </details>
