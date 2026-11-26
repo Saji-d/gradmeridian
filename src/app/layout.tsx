@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import { Atkinson_Hyperlegible_Next, Bricolage_Grotesque } from "next/font/google";
-import { headers } from "next/headers";
+import { cookies, headers } from "next/headers";
 import { Shell } from "@/components/shell";
+import { accessCookie, refreshCookie } from "@/features/owner/auth";
+import { AccountData, AccountNotice } from "@/features/sync/account";
 import "./globals.css";
 
 const body = Atkinson_Hyperlegible_Next({ subsets: ["latin", "latin-ext"], variable: "--font-body" });
@@ -17,8 +19,11 @@ const themeScript = "try { const theme = localStorage.getItem('gradmeridian-them
 export default async function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   const policy = (await headers()).get("content-security-policy");
   const nonce = policy?.match(/'nonce-([^']+)'/)?.[1];
+  // Only whether a session exists. Records are fetched after mounting and are never part of the page markup.
+  const jar = await cookies();
+  const signedIn = jar.has(accessCookie) || jar.has(refreshCookie);
   return <html lang="en" className={`${body.variable} ${display.variable}`} suppressHydrationWarning>
     <head><script nonce={nonce} dangerouslySetInnerHTML={{ __html: themeScript }} /></head>
-    <body><Shell>{children}</Shell></body>
+    <body><AccountData signedIn={signedIn}><Shell><AccountNotice />{children}</Shell></AccountData></body>
   </html>;
 }
