@@ -7,6 +7,15 @@ const countries = z.array(country).max(60).transform((codes) => [...new Set(code
 const band = z.number().min(0).max(9).multipleOf(0.5).nullish();
 const progress = z.enum(["completed", "pending"]).nullish();
 
+// Editable starting points for a visitor in Bangladesh. Neither is saved until the visitor saves.
+export const defaultExcludedCountries = ["IN", "PK", "LK", "BT", "NP", "AF"];
+export const bangladeshProfile = { nationality: "BD", residenceCountry: "BD" };
+
+export function isCountryCode(code: string) {
+  return /^[A-Z]{2}$/.test(code) && code !== "ZZ" &&
+    new Intl.DisplayNames(["en"], { type: "region", fallback: "none" }).of(code) !== undefined;
+}
+
 export const preferencesSchema = z.strictObject({
   includedCountries: countries.default([]),
   excludedCountries: countries.default([]),
