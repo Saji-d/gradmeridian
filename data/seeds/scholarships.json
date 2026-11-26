@@ -942,7 +942,9 @@
         "notes": "Closed. Opening 09:00 AEDT and closing 14:00 AEST. Apply through OASIS.",
         "academicYear": null,
         "intake": null,
-        "confirmedClosed": true
+        "confirmedClosed": true,
+        "closesTime": "14:00",
+        "timeZone": "Australia/Sydney"
       },
       "summary": "Australia Awards supports Bangladesh applicants in target employment groups for coursework or research master’s study in national priority areas.",
       "officialUrl": "https://www.dfat.gov.au/people-to-people/australia-awards/participating-countries/bangladesh-information-for-intake",
