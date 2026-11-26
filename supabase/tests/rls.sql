@@ -13,16 +13,24 @@ insert into public.scholarship_cycles (scholarship_id, label, verification_statu
   from public.scholarships cross join (values ('Cycle A'), ('Cycle B')) as cycles(label)
   where scholarships.slug = 'fixture';
 
-set local role authenticated;
-select set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-000000000002', true);
-insert into public.profiles (user_id) values (auth.uid());
-insert into public.bookmarks (user_id, scholarship_id)
-  select auth.uid(), id from public.scholarships where slug = 'fixture';
+do $$
+begin
+  if has_table_privilege('authenticated', 'public.profiles', 'INSERT, UPDATE, DELETE')
+      or has_table_privilege('authenticated', 'public.bookmarks', 'INSERT, UPDATE, DELETE') then
+    raise exception 'Signed-in roles can still write without an account feature';
+  end if;
+end $$;
 
-select set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-000000000001', true);
-insert into public.profiles (user_id) values (auth.uid());
+-- Rows written by the owner of the schema stay isolated between signed-in readers.
+insert into public.profiles (user_id) values
+  ('00000000-0000-0000-0000-000000000001'),
+  ('00000000-0000-0000-0000-000000000002');
 insert into public.bookmarks (user_id, scholarship_id)
-  select auth.uid(), id from public.scholarships where slug = 'fixture';
+  select users.id, scholarships.id from auth.users cross join public.scholarships
+  where scholarships.slug = 'fixture';
+
+set local role authenticated;
+select set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-000000000001', true);
 do $$
 begin
   if (select count(*) from public.profiles) <> 1
@@ -31,16 +39,6 @@ begin
       or exists (select from public.bookmarks where user_id <> auth.uid()) then
     raise exception 'Owner isolation failed';
   end if;
-  update public.profiles set preferences = '{"fixture":true}' where user_id <> auth.uid();
-  if found then raise exception 'Cross-owner update succeeded'; end if;
-  delete from public.bookmarks where user_id <> auth.uid();
-  if found then raise exception 'Cross-owner delete succeeded'; end if;
-  begin
-    update public.profiles set user_id = '00000000-0000-0000-0000-000000000002'
-      where user_id = auth.uid();
-    raise exception 'Changing ownership succeeded';
-  exception when insufficient_privilege then null;
-  end;
 end $$;
 
 set local role anon;
