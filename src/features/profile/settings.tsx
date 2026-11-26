@@ -15,12 +15,12 @@ const destinations = {
 export function ProfileSettings() {
   const storage = useProfileStorage();
   const [message, setMessage] = useState("");
-  if (!storage) return <p>Loading browser settings…</p>;
+  if (!storage) return <p>Loading settings…</p>;
 
   return <>
     <section className="workspace-panel">
       <h2>Destinations</h2>
-      <form key={storage.revision} action={() => {}} onSubmit={(event) => {
+      <form key={storage.revision} action={() => {}} onSubmit={async (event) => {
         event.preventDefault();
         const form = new FormData(event.currentTarget);
         const result = preferencesSchema.safeParse(Object.fromEntries(Object.keys(destinations).map((key) =>
@@ -34,8 +34,8 @@ export function ProfileSettings() {
           setMessage(`Unknown country code: ${[...new Set(unknown)].join(", ")}. Use codes such as DE, SE or FI.`);
           return;
         }
-        setMessage(storage.save({ preferences: result.data })
-          ? "Destination preferences saved." : "Could not save. Browser storage is blocked or full.");
+        setMessage(await storage.save({ preferences: result.data })
+          ? "Destination preferences saved." : `Could not save. ${storage.failure}`);
       }} className="workspace-form workspace-inset" autoComplete="off" spellCheck={false}>
         <p>India, Pakistan, Sri Lanka, Bhutan, Nepal and Afghanistan are excluded by default; edit or clear that list as you wish. An empty inclusion list allows all destinations. Exclusions take priority. Use two-letter country codes separated by commas.</p>
         {(Object.keys(destinations) as (keyof typeof destinations)[]).map((key) =>
@@ -45,7 +45,7 @@ export function ProfileSettings() {
       </form>
     </section>
     <section className="workspace-panel">
-      <h2>Browser data</h2>
+      <h2>{storage.account ? "Account data" : "Browser data"}</h2>
       <div className="workspace-links">
         <Button type="button" variant="outline" onClick={() => {
           const blob = new Blob([storage.backup()], { type: "application/json" });
@@ -56,9 +56,9 @@ export function ProfileSettings() {
           link.click();
           window.setTimeout(() => URL.revokeObjectURL(url), 1000);
         }}>Download JSON</Button>
-        <Button type="button" variant="outline" onClick={() => {
-          if (!window.confirm("Clear all GradMeridian profile details and destination preferences in this browser?")) return;
-          setMessage(storage.clear() ? "Profile and destination preferences cleared." : "Could not clear. Browser storage is blocked.");
+        <Button type="button" variant="outline" onClick={async () => {
+          if (!window.confirm(`Clear all GradMeridian profile details and destination preferences in ${storage.account ? "your account" : "this browser"}?`)) return;
+          setMessage(await storage.clear() ? "Profile and destination preferences cleared." : `Could not clear. ${storage.failure}`);
         }}>Clear profile data</Button>
       </div>
     </section>
