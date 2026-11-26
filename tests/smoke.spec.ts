@@ -91,10 +91,10 @@ test("shows and clears an empty scholarship search", async ({ page }) => {
 test("shares filter and pagination state and connects country profiles", async ({ page }) => {
   await page.goto("/scholarships?sort=country&page=2");
   await expect(page.getByLabel("Sort by")).toHaveValue("country");
-  await expect(page.getByText("Page 2 of 3")).toBeVisible();
+  await expect(page.getByText("Page 2 of 4")).toBeVisible();
   await page.getByRole("link", { name: "Next page" }).click();
   await expect(page).toHaveURL(/sort=country&page=3/);
-  await expect(page.getByText("Page 3 of 3")).toBeVisible();
+  await expect(page.getByText("Page 3 of 4")).toBeVisible();
   await page.getByText("More filters").click();
   await page.getByLabel("Provider type").selectOption("university");
   await page.getByRole("button", { name: "Search" }).click();
@@ -133,4 +133,33 @@ test("keeps bookmarks across reloads and compares saved scholarships", async ({ 
   await page.getByRole("button", { name: /Bookmark.*ESOP/ }).click();
   await expect(page.getByRole("table")).toHaveCount(0);
   await expect(page.getByText("Save one more scholarship to compare.")).toBeVisible();
+});
+
+test("keeps filter controls, mobile menu and unsaved drafts honest", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/programs?country=FI&discipline=Cybersecurity");
+  await page.getByText("Study Abroad menu", { exact: true }).click();
+  const menu = page.getByRole("navigation", { name: "Mobile section navigation" });
+  await menu.getByRole("link", { name: "Programs" }).click();
+  await expect(page).toHaveURL(/\/programs$/);
+  await expect(page.getByLabel("Country")).toHaveValue("");
+  await expect(menu).toBeHidden();
+  await page.getByText("Study Abroad menu", { exact: true }).click();
+  await menu.getByRole("link", { name: "Programs" }).click();
+  await expect(menu).toBeHidden();
+
+  await page.goto("/calendar");
+  const bar = await page.locator(".mobile-nav").boundingBox();
+  expect(bar!.height).toBeLessThan(80);
+
+  await page.goto("/ielts/writing");
+  await page.getByLabel("Your draft").fill("Unsaved words");
+  page.once("dialog", (dialog) => dialog.dismiss());
+  await page.getByText("IELTS Academy menu", { exact: true }).click();
+  await menu.getByRole("link", { name: "Reading" }).click();
+  await expect(page).toHaveURL(/\/ielts\/writing$/);
+  await expect(page.getByLabel("Your draft")).toHaveValue("Unsaved words");
+
+  await page.goto("/scholarships?q=&country=SE&funding=&sort=deadline");
+  await expect(page).toHaveURL(/\/scholarships\?country=SE&sort=deadline$/);
 });
