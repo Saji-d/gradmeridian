@@ -59,3 +59,15 @@ export function applicationEvents(applications: Application[]) {
     })),
   ]).sort((a, b) => a.date.localeCompare(b.date) || a.name.localeCompare(b.name));
 }
+
+/** Upcoming events in the window, plus unfinished past deadlines and tasks. */
+export function dueReminders(applications: Application[], today: string, through: string) {
+  const byId = new Map(applications.map((application) => [application.id, application]));
+  return applicationEvents(applications).filter(({ key, id, date }) => {
+    const status = byId.get(id)!.status;
+    if (["Accepted", "Rejected", "Withdrawn"].includes(status) || date > through) return false;
+    if (date >= today) return true;
+    if (key.endsWith("-interview")) return false;
+    return !(key.endsWith("-deadline") && ["Submitted", "Interview scheduled", "Decision pending"].includes(status));
+  });
+}
