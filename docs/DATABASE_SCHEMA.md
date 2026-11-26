@@ -46,6 +46,8 @@ erDiagram
 - GIN indexes scholarship name and summary for initial full-text search. Browse, deadline and foreign-key indexes support common lookups. Ranking identity preserves publisher, edition and category.
 - Phase 4 adds reviewed ingestion and operational staging. Phase 5 stores visitor profiles and computes matches in the browser. The application does not use the legacy profile and bookmark tables. Application tasks, reminders, IELTS study and storage are future schema changes.
 
+The owner profile migration adds `owner_private.owner` (one operator-designated Auth user id, no API access), `public.is_owner()` and `public.owner_profile` (one JSON record, owner-only row level security). See [decision 0005](decisions/0005-owner-sign-in.md).
+
 See [testing](TESTING.md) for the isolated PostgreSQL check and [security design](SECURITY_AND_PRIVACY.md) for production controls.
 
 
