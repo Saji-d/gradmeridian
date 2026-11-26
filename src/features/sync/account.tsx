@@ -6,6 +6,7 @@ import { signedOutKey } from "@/features/profile/storage";
 import { backupBrowserData } from "@/features/workspace/browser-data";
 import { downloadFile } from "@/features/workspace/local-record";
 import { bookmarkBackup } from "@/components/scholarship-bookmarks";
+import { legacyPlannerSchema } from "../planner/record";
 import { differences, mergeRecords } from "./merge";
 import { recordNames, storageNames, type RecordName } from "./records";
 import * as outbox from "./outbox";
@@ -109,7 +110,7 @@ export function AccountData({ signedIn, children }: { signedIn: boolean; childre
   return <SignedIn.Provider value={signedIn}>{children}</SignedIn.Provider>;
 }
 
-const labels: Record<RecordName, string> = { applications: "applications and documents", bookmarks: "bookmarks", ielts: "IELTS progress" };
+const labels: Record<RecordName, string> = { applications: "applications and documents", bookmarks: "bookmarks", ielts: "IELTS progress", planner: "financial plans" };
 
 function readBrowser(name: RecordName) {
   return name === "bookmarks" ? bookmarkBackup() : localStorage.getItem(storageNames[name]);
@@ -117,7 +118,7 @@ function readBrowser(name: RecordName) {
 
 function waiting() {
   try {
-    return recordNames.filter((name) => readBrowser(name) !== null);
+    return recordNames.filter((name) => store.recordAvailable(name) && readBrowser(name) !== null);
   } catch {
     return [];
   }
@@ -177,7 +178,12 @@ export function AccountNotice() {
       const moving = waiting();
       // What is being moved, exactly as it is now, so a later edit in another tab is not deleted.
       const taken = new Map(moving.map((name) => [name, readBrowser(name)]));
-      const local = Object.fromEntries(moving.map((name) => [name, JSON.parse(readBrowser(name)!) as unknown]));
+      const local = Object.fromEntries(moving.map((name) => {
+        const parsed: unknown = JSON.parse(taken.get(name)!);
+        if (name !== "planner") return [name, parsed];
+        const [first, second] = legacyPlannerSchema.parse(parsed);
+        return [name, { first, second }];
+      }));
       // Every record is checked against its limits before any is sent.
       for (const name of moving) mergeRecords(name, store.entry(name).value, local[name]);
       for (const name of moving) {
@@ -196,6 +202,12 @@ export function AccountNotice() {
         ? `Your account already had its own copy of some items and kept it. This browser has ${kept.join(", ")}, which will exist only in the backup file. `
         : "";
       const files = backupBrowserData();
+      const plannerBackup = taken.get("planner");
+      if (plannerBackup !== undefined && plannerBackup !== null) {
+        const file = `${storageNames.planner}.json`;
+        downloadFile(file, new Blob([plannerBackup], { type: "application/json" }));
+        files.push(file);
+      }
       if (!window.confirm(`${warning || "Your account now holds this data. "}Check your downloads for: ${files.join(", ")}. Remove the copy in this browser?`)) {
         setMessage("Added to your account. The copy in this browser was kept.");
         return;

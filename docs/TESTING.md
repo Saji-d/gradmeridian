@@ -35,6 +35,12 @@ pnpm build && pnpm test:e2e
 
 Import the seed into the local database first, or catalogue pagination checks fail. The test refuses non-loopback addresses. The service key is used by the test process only.
 
+The planner suite checks two signed-in browser contexts, approved import with a verified download, stale revisions, encrypted offline recovery, sign-out and raw HTML privacy. To check the code against a local stack with only migrations through `20261128000000` applied, run this focused case against the production build before applying the planner migration locally.
+
+```bash
+OWNER_TEST_BEFORE_PLANNER_MIGRATION=1 pnpm test:e2e tests/owner.spec.ts -g 'protects browser plans before'
+```
+
 ## Cross-browser workspace checks
 
 Install Firefox with `pnpm exec playwright install firefox` and run this focused suite against a production build in the isolated copy.

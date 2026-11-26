@@ -1,5 +1,6 @@
 "use client";
 
+import { mergePlannerRecovery, plannerSchema } from "../planner/record";
 import { deviceKey, loadRecords, saveRecord } from "./actions";
 import { canonical, merge3 } from "./merge3";
 import * as outbox from "./outbox";
@@ -14,6 +15,7 @@ const fresh = (): Entry => ({ value: undefined, empty: undefined, stored: null, 
 const entries = Object.fromEntries(recordNames.map((name) => [name, fresh()])) as Record<RecordName, Entry>;
 let phase: Phase = "loading";
 let version = 0;
+let plannerAvailable = false;
 let onSignedOut = () => {};
 let unlocked = false;
 let recovering: Promise<void> | undefined;
@@ -33,6 +35,7 @@ export function subscribe(listener: () => void) {
 }
 export const snapshot = () => version;
 export const currentPhase = () => phase;
+export const recordAvailable = (name: RecordName) => name !== "planner" || plannerAvailable;
 export const entry = (name: RecordName) => entries[name];
 export const unsaved = () => recordNames.some((name) => entries[name].pending.length > 0);
 export const failed = () => recordNames.some((name) => entries[name].failed);
@@ -79,13 +82,15 @@ async function recover() {
   await outbox.exclusively(async () => {
     for (const found of await outbox.abandoned()) {
       const { id, name, base, value } = found;
-      if (handled.has(id) || entries[name].unreadable) continue;
+      if (handled.has(id) || !recordAvailable(name) || entries[name].unreadable) continue;
       handled.add(id);
       let clash = false;
       const before = rejected;
       // Runs again if another device saves first, so a clash that appears then is still noticed.
       const apply = (previous: unknown) => {
-        const result = merge3(base, value, previous ?? emptyRecords[name]);
+        const result = name === "planner"
+          ? mergePlannerRecovery(plannerSchema.parse(base), plannerSchema.parse(value), plannerSchema.parse(previous ?? emptyRecords.planner))
+          : merge3(base, value, previous ?? emptyRecords[name]);
         clash ||= result.clashes.length > 0;
         return result.value;
       };
@@ -127,6 +132,7 @@ export async function refresh(signedOut?: () => void) {
     return false;
   }
   if (result.state === "account") {
+    plannerAvailable = result.plannerAvailable;
     for (const name of recordNames) {
       if (!entries[name].pending.length) accept(name, result.records[name] ?? null);
     }
@@ -186,7 +192,7 @@ async function send(name: RecordName) {
 
 export function change<T>(name: RecordName, empty: T, update: (previous: T) => T) {
   const target = entries[name];
-  if (phase !== "account" || target.unreadable) return false;
+  if (phase !== "account" || !recordAvailable(name) || target.unreadable) return false;
   try {
     target.value = recordSchemas[name].parse(update((target.value ?? empty) as T));
   } catch {
@@ -230,5 +236,6 @@ export function clear() {
   handled.clear();
   for (const name of recordNames) entries[name] = fresh();
   phase = "loading";
+  plannerAvailable = false;
   emit();
 }

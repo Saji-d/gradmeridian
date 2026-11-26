@@ -1,4 +1,5 @@
 import { expect, test } from "vitest";
+import { emptyPlanner, mergePlannerRecovery } from "../src/features/planner/record";
 import { differences, mergeRecords } from "../src/features/sync/merge";
 
 const study = { version: 1, completed: [], sessions: [], drafts: { task1: "", task2: "" } };
@@ -26,4 +27,21 @@ test("names whatever the browser holds that the account did not take", () => {
   const browser = { ...study, drafts: { task1: "browser draft", task2: "second" } };
   expect(differences("ielts", mergeRecords("ielts", account, browser), browser)).toEqual(["a different writing draft for Task 1"]);
   expect(differences("ielts", mergeRecords("ielts", undefined, browser), browser)).toEqual([]);
+});
+
+test("imports an empty planner slot and reports a differing occupied slot", () => {
+  const account = { first: { ...emptyPlanner.first, awardSlug: "account-award" }, second: emptyPlanner.second };
+  const browser = { first: { ...emptyPlanner.first, awardSlug: "browser-award" },
+    second: { ...emptyPlanner.second, awardSlug: "other-award" } };
+  const merged = mergeRecords("planner", account, browser);
+  expect(merged).toEqual({ first: account.first, second: browser.second });
+  expect(differences("planner", merged, browser)).toEqual(["a different version of Plan 1"]);
+});
+
+test("keeps edits scoped to their scholarship when recovering planner changes", () => {
+  const base = { ...emptyPlanner, first: { ...emptyPlanner.first, awardSlug: "original-award" } };
+  const mine = { ...base, first: { ...base.first, months: "12" }, second: { ...base.second, months: "24" } };
+  const theirs = { ...base, first: { ...base.first, awardSlug: "new-award" } };
+  expect(mergePlannerRecovery(base, mine, theirs))
+    .toEqual({ value: { first: theirs.first, second: mine.second }, clashes: ["first"] });
 });
