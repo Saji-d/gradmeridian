@@ -212,6 +212,34 @@ test.describe("with the local stack", () => {
     });
   }
 
+  test("removes browser data at sign-out only after a backup is approved", async ({ page }) => {
+    const stored = () => page.evaluate(() =>
+      ["gradmeridian-applications-v1", "gradmeridian-ielts-v1", "gradmeridian-theme"].map((key) => localStorage.getItem(key)));
+    await signIn(page, owner.email);
+    await expect(page).toHaveURL(/\/profile$/);
+    await page.goto("/owner");
+    await page.evaluate(() => {
+      localStorage.setItem("gradmeridian-applications-v1", "{\"fictional\":1}");
+      localStorage.setItem("gradmeridian-ielts-v1", "{\"fictional\":2}");
+      localStorage.setItem("gradmeridian-theme", "dark");
+    });
+    const remove = page.getByLabel(/then remove this data/);
+    await expect(remove).not.toBeChecked();
+    await remove.check();
+    page.once("dialog", (dialog) => dialog.dismiss());
+    await page.getByRole("button", { name: "Sign out" }).click();
+    await expect(page.getByText("Nothing was removed. You are still signed in.")).toBeVisible();
+    expect(await stored()).toEqual(["{\"fictional\":1}", "{\"fictional\":2}", "dark"]);
+
+    const downloads: string[] = [];
+    page.on("download", (download) => downloads.push(download.suggestedFilename()));
+    page.once("dialog", (dialog) => dialog.accept());
+    await page.getByRole("button", { name: "Sign out" }).click();
+    await expect(page.getByRole("button", { name: "Sign in" })).toBeVisible();
+    expect(await stored()).toEqual([null, null, "dark"]);
+    expect(downloads).toEqual(["gradmeridian-applications-v1.json", "gradmeridian-ielts-v1.json"]);
+  });
+
   test("changes the password while signed in", async ({ page }) => {
     const changed = `${password}-changed`;
     await signIn(page, owner.email);
