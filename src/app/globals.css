@@ -299,6 +299,20 @@ a.month[aria-current] { background: var(--primary); border-color: var(--primary)
 .key-facts dt { color: var(--subtle); font-size: .8rem; }
 .key-facts dd { font-weight: 700; font-size: .94rem; overflow-wrap: anywhere; }
 .key-facts dd.unknown { font-weight: 400; color: var(--subtle); }
+.funding-evidence { display: block; margin-top: .15rem; color: var(--subtle); font-size: .75rem; line-height: 1.4; overflow-wrap: anywhere; }
+.funding-evidence a { color: var(--primary); text-decoration: underline; text-underline-offset: .15em; }
+.funding-summary { grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); }
+.funding-details { margin-top: .75rem; padding-top: .75rem; border-top: 1px solid var(--line); }
+.funding-details h4 { margin: .55rem 0 .3rem; font-weight: 700; }
+.funding-details dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: .65rem 1rem; }
+.funding-details dt { color: var(--subtle); font-size: .8rem; }
+.funding-details dd { font-weight: 700; overflow-wrap: anywhere; }
+.funding-details dd.unknown { font-weight: 400; color: var(--subtle); }
+.funding-details p { max-width: 76ch; margin: .2rem 0; font-size: .88rem; overflow-wrap: anywhere; }
+.funding-fee-variants, .funding-money-variants { margin: .35rem 0; padding-inline-start: 1.2rem; }
+.funding-fee-variants li, .funding-money-variants li { margin: .35rem 0; overflow-wrap: anywhere; }
+.funding-disclosure { margin-top: .5rem; }
+.funding-disclosure summary { width: fit-content; min-height: 44px; align-content: center; color: var(--primary); font-weight: 700; }
 .award details { margin-top: .5rem; }
 .award summary { width: fit-content; min-height: 44px; align-content: center; color: var(--primary); font-weight: 700; font-size: .9rem; }
 .award details p { max-width: 76ch; font-size: .93rem; margin-bottom: .5rem; }

@@ -4,6 +4,7 @@ import { applicationWindow, deadlineMonth, deadlineOrder, deadlinePassed, monthN
 import type { Scholarship } from "./scholarship-schema";
 
 import { eligibilityLabel, scholarshipRegion, scholarshipSearchText, searchWords } from "./scholarship-text";
+import { confirmedTuitionStatus, fundingFor, hasNoApplicationFee } from "./scholarship-funding";
 
 type Filter = { name: string; label: string; values: (item: Scholarship, now: Date) => (string | null | undefined)[]; display?: (value: string) => string };
 export const filters: Filter[] = [
@@ -12,6 +13,9 @@ export const filters: Filter[] = [
   { name: "provider", label: "Provider", values: (item) => [item.provider] },
   { name: "type", label: "Provider type", values: (item) => [item.providerType], display: humanize },
   { name: "funding", label: "Funding", values: (item) => [item.fundingType], display: humanize },
+  { name: "coverage", label: "Verified tuition coverage", values: (item) =>
+    [confirmedTuitionStatus(fundingFor(item.slug, item.officialUrl))],
+  display: (value) => ({ full: "Full tuition", partial: "Partial tuition", variable: "Varies by award", none: "No tuition coverage" })[value] ?? value },
   { name: "tuition", label: "Tuition covered", values: (item) => [item.tuitionCoveragePct?.toString()], display: (value) => `${value}%` },
   { name: "degree", label: "Degree level", values: (item) => item.degreeLevels, display: humanize },
   { name: "field", label: "Discipline", values: (item) => item.fields },
@@ -21,7 +25,9 @@ export const filters: Filter[] = [
   { name: "intake", label: "Intake", values: (item) => [item.cycle?.intake] },
   { name: "work", label: "Work experience", values: (item) => item.eligibility
     .filter(({ label, mandatory }) => label === "Work experience" && mandatory === true).map(() => "Required") },
-  { name: "fee", label: "Application fee", values: (item) => [item.applicationFee ? "Fee documented" : null] },
+  { name: "noappfee", label: "Application fee", values: (item) =>
+    [hasNoApplicationFee(fundingFor(item.slug, item.officialUrl)) ? "none" : null],
+  display: () => "No application fee (confirmed)" },
   { name: "bangladesh", label: "Bangladesh eligibility", values: (item) => [item.bangladeshEligibility], display: eligibilityLabel },
   { name: "spouse", label: "Spouse visa", values: (item) => [spouseCanJoin(item.countryCode) ? "join" : null], display: () => "Spouse can come" },
   { name: "spousework", label: "Spouse work", values: (item) => [spouseCanWork(item.countryCode) ? "work" : null], display: () => "Spouse can work" },

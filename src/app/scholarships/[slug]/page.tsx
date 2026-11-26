@@ -10,6 +10,8 @@ import { FamilyDetails, FamilySummary } from "@/components/family-details";
 import { familyFor } from "@/lib/family";
 import { buttonVariants } from "@/components/ui/button";
 import { applicationWindow, countdown, describeDeadline, shortDeadline, windowLabels } from "@/lib/deadline";
+import { fundingForDisplay, tuitionText } from "@/lib/scholarship-funding";
+import { ScholarshipFundingDetails, ScholarshipFundingSummary } from "@/components/scholarship-funding";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -31,6 +33,8 @@ export default async function ScholarshipDetail({ params }: Props) {
 
   const now = new Date();
   const spouse = familyFor(item.countryCode);
+  const funding = fundingForDisplay(item.slug, item.officialUrl, item.tuitionCoveragePct, item.verifiedOn);
+  const linkedUniversityNames = Object.fromEntries(linkedUniversities.map(({ slug, name }) => [slug, name]));
 
   const sections = [["funding", "Funding"], ["eligibility", "Eligibility"], ["application", "Application and documents"],
     ["family", "Spouse, visa and costs"], ["gaps", "Verification gaps"], ["verification", "Verification"]];
@@ -49,10 +53,15 @@ export default async function ScholarshipDetail({ params }: Props) {
       ["Degree levels", item.degreeLevels.map(humanize).join(", ")],
       ["Fields", item.fields.join(", ") || null],
       ["Funding", item.fundingType && humanize(item.fundingType)],
-      ["Tuition coverage", item.tuitionCoveragePct === null ? null : `${item.tuitionCoveragePct}%`],
+      ["Tuition coverage", tuitionText(funding)],
     ]} />
     <section className="detail-section" id="funding"><h2>Funding and benefits</h2>
       <TextList items={item.benefits.map(({ label, detail }) => `${label} — ${detail}`)} />
+      <ScholarshipFundingSummary record={funding} />
+      <details className="funding-disclosure">
+        <summary>Funding and application fee evidence</summary>
+        <ScholarshipFundingDetails record={funding} universityNames={linkedUniversityNames} />
+      </details>
     </section>
     <section className="detail-section" id="eligibility"><h2>Eligibility</h2>
       <Facts items={[["Bangladesh eligibility", item.bangladeshEligibility && humanize(item.bangladeshEligibility)], ["Language requirements", item.english]]} />
@@ -61,7 +70,6 @@ export default async function ScholarshipDetail({ params }: Props) {
     <section className="detail-section" id="application"><h2>Application</h2>
       <Facts items={[
         ["Cycle", item.cycle?.label],
-        ["Application fee", item.applicationFee],
         ["Application window", windowLabels[applicationWindow(item, now)] ?? applicationWindow(item, now)],
         ["Opens", item.cycle?.opens ? formatDate(item.cycle.opens) : null],
         ["Deadline", describeDeadline(item.cycle)],

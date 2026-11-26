@@ -65,6 +65,8 @@ export default async function ScholarshipList({ searchParams }: {
     ["window", "Upcoming deadline", "Deadline ahead"],
     ["bangladesh", "eligible", "Open to Bangladeshis"],
     ["tuition", "100", "All tuition covered"],
+    ["coverage", "full", "Verified full tuition"],
+    ["noappfee", "none", "No application fee"],
     ["spouse", "join", "Spouse can come"],
     ["spousework", "work", "Spouse can work"],
   ].filter(([name, value]) => facets.find((entry) => entry.name === name)?.options.includes(value));
@@ -127,7 +129,7 @@ export default async function ScholarshipList({ searchParams }: {
       <li key={name}><Link className="chip" prefetch={false} href={withFilter(name, null)}>
         <span className="sr-only">Remove filter </span>{text} <X size={14} aria-hidden="true" /></Link></li>)}</ul>}
     {items.length ? <div className="awards">{items.map((item) => <ScholarshipCard key={item.slug} item={item} now={now}
-      universities={universities.filter((entry) => entry.scholarshipSlugs.includes(item.slug)).map((entry) => entry.name)} />)}</div>
+      universities={universities.filter((entry) => entry.scholarshipSlugs.includes(item.slug)).map(({ slug, name }) => ({ slug, name }))} />)}</div>
       : <p className="empty">{catalog.items.length
         ? "No scholarships match these filters. Try a different search or clear the filters."
         : "No scholarships are published in the catalogue yet."}</p>}
