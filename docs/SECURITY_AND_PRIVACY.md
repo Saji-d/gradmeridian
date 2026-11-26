@@ -1,19 +1,29 @@
 # GradMeridian security and privacy
 
-The app is public. Visitors use the app without signup or sign-in. The server serves approved catalogue records. The browser owns profile, application, checklist, shortlist and IELTS records and computes matches locally.
+The app is public. Visitors use the app without signup or sign-in. The server serves approved catalogue records. The browser owns profile, application, checklist, shortlist and IELTS records and computes matches locally. The site owner alone can sign in to keep a private profile on the server ([decision 0005](decisions/0005-owner-sign-in.md)).
+
+## Owner sign-in and private profile
+
+- Exactly one account is the owner, designated by an operator in `owner_private.owner`. The app has no sign-up, invitation, email reset or provider sign-in. Another account that signs in is signed out at once and receives no cookie.
+- `public.owner_profile` is readable and writable only by the owner's id under row level security. Other authenticated accounts and anonymous callers cannot read, change, create or infer a row, including under the owner's id. This holds even while sign-ups are open. Turn sign-ups off once the owner has signed in.
+- The app uses the publishable key with the owner's token and never a service key. Tokens are in HttpOnly, SameSite=Lax cookies, Secure in production. Requests to Supabase are uncached. Server Function logging is disabled, and credentials and profile values travel only in request bodies.
+- `/owner`, Profile, Settings and My Matches are dynamic, no-store and noindex. The profile reaches only a response to the signed-in owner and is held in page memory, never in browser storage.
+- Sign-out revokes the session, removes the cookies, reloads this tab and makes other open tabs drop the profile through a cross-tab message, with storage-event and focus fallbacks. A copied access token stays valid until it expires, at most the project's JWT lifetime.
+- Sign-out does not clear applications, shortlists or IELTS progress. Those stay in the browser, visible to anyone using that browser profile. Downloaded JSON files are the owner's to protect.
+- Sign-in attempts reach Supabase from the hosting server, so its rate limits are shared by all visitors. Use a long, unique password.
 
 ## Browser data lifecycle
 
 - Profile and destination preferences are validated together under a versioned Zod schema in local storage. There is no default nationality or excluded destination. Corrupt and unsupported records are ignored with a visible message. Blocked storage and quota failures are reported and failed saves preserve the form draft.
-- Profile input, imported files, preferences and derived matches stay in the browser. They never enter server requests, URLs, cookies, logs or analytics. The server passes the public catalogue and current UTC date to the browser. Sorting and filtering run locally.
-- Anyone using the same browser profile and site origin can see saved details. Data is never synced. Export downloads a JSON file directly from the browser. Import validates the file locally before replacing saved data. Clearing profile data requires confirmation and removes the profile and preferences from this browser. Downloaded files and separate bookmarks are managed independently.
+- Profile input, imported files, preferences and derived matches stay in the browser. They never enter server requests, URLs, cookies, logs or analytics. This describes visitors. The signed-in owner's profile and preferences are saved to the server instead. The server passes the public catalogue and current UTC date to the browser. Sorting and filtering run locally.
+- Anyone using the same browser profile and site origin can see saved details. Visitor data is never synced. Export downloads a JSON file directly from the browser. Import validates the file locally before replacing saved data. Clearing profile data requires confirmation and removes the profile and preferences from this browser. Downloaded files and separate bookmarks are managed independently.
 
 - Application detail IDs live in URL fragments and stay out of HTTP requests. Applications and reusable document preparation share a backup. Shortlists and IELTS records have separate local backups.
 - The speaking workspace asks for microphone access after a visitor action. Its tracks stop when recording stops or the workspace closes. A saved recording stays in the browser and can be removed or included in the IELTS backup.
 
 ## Catalogue access
 
-The app uses a publishable key for optional server-side catalogue reads. RLS and least-privilege grants limit the public role to published data and allowed RPCs. Drafts, evidence and worker review records stay in the operator schema. The browser workspaces have no server persistence and no path into the legacy owner-scoped tables. Keep public and anonymous Supabase signups disabled as defense in depth. Keep migration and import credentials separate from the runtime. [Database schema](DATABASE_SCHEMA.md)
+The app uses a publishable key for optional server-side catalogue reads. RLS and least-privilege grants limit the public role to published data and allowed RPCs. Drafts, evidence and worker review records stay in the operator schema. Apart from the owner profile, the browser workspaces have no server persistence, and the app has no path into the legacy owner-scoped tables. Keep public and anonymous Supabase signups disabled. Keep migration and import credentials separate from the runtime. [Database schema](DATABASE_SCHEMA.md)
 
 ## Fetching and rendering source material
 
@@ -23,6 +33,6 @@ The app uses a publishable key for optional server-side catalogue reads. RLS and
 
 ## Browser controls and secrets
 
-Production uses a request nonce, strict script policy, same-origin connections and no external scripts or analytics. The policy disallows object embedding, framing and base URL changes. Application, document, calendar, reminder, bookmark, profile, settings and matching routes send no-store and noindex headers. HSTS, no-referrer, nosniff and the restricted Permissions Policy apply site-wide.
+Production uses a request nonce, strict script policy, same-origin connections and no external scripts or analytics. The policy disallows object embedding, framing and base URL changes. Application, document, calendar, reminder, bookmark, profile, settings, matching and owner routes send no-store and noindex headers. HSTS, no-referrer, nosniff and the restricted Permissions Policy apply site-wide.
 
 Keep deployment credentials in the environment or approved secret storage. Exclude credentials from source control, fixtures, error output and build logs. Use minimum workflow permissions and immutable third-party action pins. Audit the resolved dependencies and rotate exposed credentials. [Testing](TESTING.md) · [Deployment](DEPLOYMENT.md)
