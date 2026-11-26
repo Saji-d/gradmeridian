@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { LocalBackup } from "@/features/workspace/local-record";
+import { useUndo } from "@/features/workspace/undo";
 import { useStudyRecord } from "./study";
 
 const topics = [
@@ -21,6 +22,14 @@ export function SpeakingPractice() {
   const recorderRef = useRef<MediaRecorder | null>(null);
   const active = useRef(false);
   const { record, save } = storage;
+  const undo = useUndo();
+
+  function removeRecording() {
+    const recording = record?.recording;
+    if (!recording || !save((previous) => ({ ...previous, recording: undefined }))) return;
+    undo.offer({ message: "Recording removed.", restore: () => save((previous) =>
+      ({ ...previous, recording: previous.recording ?? recording })) });
+  }
 
   useEffect(() => {
     active.current = true;
@@ -132,8 +141,9 @@ export function SpeakingPractice() {
       <p role="status">{message || ({ idle: "", requesting: "Waiting for microphone permission…", recording: "Microphone recording is active.", saving: "Saving recording…" })[microphone]}</p>
       {record.recording && <>
         <audio controls src={record.recording} aria-label="Your saved response" />
-        <Button disabled={microphone !== "idle"} variant="outline" onClick={() => save((previous) => ({ ...previous, recording: undefined }))}>Remove recording</Button>
+        <Button disabled={microphone !== "idle"} variant="outline" onClick={removeRecording}>Remove recording</Button>
       </>}
+      {!record.recording && undo.notice}
       <p>On playback, check whether you answered each cue, linked your ideas, and spoke clearly.</p>
     </div>
     <LocalBackup storage={storage} name="gradmeridian-ielts" />

@@ -5,6 +5,8 @@ import type { FormEvent } from "react";
 import { Button } from "@/components/ui/button";
 import { LocalBackup, useLocalRecord } from "@/features/workspace/local-record";
 import { refocus } from "@/features/workspace/unsaved";
+import { useUndo } from "@/features/workspace/undo";
+import { ShowMore } from "@/components/show-more";
 import { dhakaDate, formatDate } from "@/lib/format-date";
 
 import { emptyStudy, planSchema, schedule, skills, studySchema } from "./study-record";
@@ -20,6 +22,7 @@ export function useStudyRecord() {
 export function StudyWorkspace({ page }: { page: "plan" | "progress" }) {
   const storage = useStudyRecord();
   const { record, save } = storage;
+  const undo = useUndo();
   if (!record) return <p role="status">Loading browser data…</p>;
   const { plan, sessions, completed } = record;
   const totals = skills.map((skill) => {
@@ -30,6 +33,14 @@ export function StudyWorkspace({ page }: { page: "plan" | "progress" }) {
   });
   const measured = totals.filter(({ total }) => total > 0);
   const priority = [...measured].sort((a, b) => a.correct / a.total - b.correct / b.total)[0]?.skill;
+
+  function removeSession(session: (typeof sessions)[number]) {
+    const index = sessions.findIndex(({ id }) => id === session.id);
+    if (!save((previous) => ({ ...previous, sessions: previous.sessions.filter(({ id }) => id !== session.id) }))) return;
+    undo.offer({ message: `${humanize(session.skill)} session of ${formatDate(session.date)} removed.`, restore: () =>
+      save((previous) => previous.sessions.some(({ id }) => id === session.id) ? previous
+        : { ...previous, sessions: previous.sessions.toSpliced(index, 0, session) }) });
+  }
 
   function savePlan(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -116,13 +127,14 @@ export function StudyWorkspace({ page }: { page: "plan" | "progress" }) {
       </section>
       <section className="workspace-panel"><h2>Session history</h2>
         {sessions.length === 0 && <p>Log your first practice session to start tracking your work.</p>}
-        {[...sessions].sort((a, b) => b.date.localeCompare(a.date)).map((entry) => <article className="workspace-panel" key={entry.id}>
+        {undo.notice}
+        <ShowMore noun="sessions" step={5}>{[...sessions].sort((a, b) => b.date.localeCompare(a.date)).map((entry) => <article className="session" key={entry.id}>
           <h3>{humanize(entry.skill)} · {formatDate(entry.date)}</h3>
           <p>{humanize(entry.kind)} · {entry.minutes} min{entry.band !== undefined && ` · Band ${entry.band}`}</p>
           <p className="workspace-note">{entry.notes}</p>
-          <Button variant="outline" onClick={() => save((previous) => ({ ...previous,
-            sessions: previous.sessions.filter(({ id }) => id !== entry.id) }))}>Remove session</Button>
-        </article>)}
+          <Button variant="outline" aria-label={`Remove session: ${entry.skill}, ${formatDate(entry.date)}`}
+            onClick={() => removeSession(entry)}>Remove session</Button>
+        </article>)}</ShowMore>
       </section>
     </>}
     <LocalBackup storage={storage} name="gradmeridian-ielts" />
