@@ -8,7 +8,7 @@ Use the Next.js App Router and TypeScript for the app. Keep reusable UI in `src/
 
 ## Safety and data quality
 
-Keep private profile inputs, academic records and credentials out of the repository. Never read `.private/profile.md` or `portfolio-raw.txt` as part of this work. Every database table needs RLS with least-privilege grants. Keep visitor profiles and matching in the browser. Preserve RLS on existing migrations. See [security and privacy](docs/SECURITY_AND_PRIVACY.md).
+Keep private profile inputs, academic records and credentials out of the repository. Never read `.private/profile.md` or `portfolio-raw.txt` as part of this work. Every database table needs RLS with least-privilege grants. Keep visitor profiles and matching in the browser. Only the single database-designated owner has a server-side profile ([decision 0005](docs/decisions/0005-owner-sign-in.md)): add no sign-up or other account flow, use no service key in the app, and never log or cache private values. Preserve RLS on existing migrations. See [security and privacy](docs/SECURITY_AND_PRIVACY.md).
 
 Trace public claims to reviewed sources. Preserve unknown and conflicting fields, verification dates and annual cycles. Avoid mock aggregate counts or matching outputs presented as real. Show future features as pending and make available controls work. Workers honor reviewed permissions and robots rules. Phase 1 worker commands validate and dry-run offline. See [data sources](docs/DATA_SOURCES.md) and [worker design](docs/WORKER_ARCHITECTURE.md).
 
