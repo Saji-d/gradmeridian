@@ -1,5 +1,5 @@
 import {
-  Archive, Bell, BookOpen, HeartHandshake, Building2, CalendarDays, ClipboardCheck, FileText, Globe2,
+  Archive, Banknote, Bell, BookOpen, HeartHandshake, Building2, CalendarDays, ClipboardCheck, FileText, Globe2,
   ChartNoAxesColumn, GraduationCap, Headphones, LayoutDashboard, LibraryBig, MapPin, Mic, PenLine, Sparkles, Trophy,
 } from "lucide-react";
 
@@ -10,6 +10,7 @@ export const studyNav = [
   { href: "/universities", label: "Universities", icon: Building2 },
   { href: "/programs", label: "Programs", icon: GraduationCap },
   { href: "/family", label: "Spouse and visas", icon: HeartHandshake },
+  { href: "/planner", label: "Financial planner", icon: Banknote },
 ];
 
 export const studyWorkspace = [

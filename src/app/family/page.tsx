@@ -27,6 +27,7 @@ export default async function FamilyPage({ searchParams }: { searchParams: Promi
     <Heading title="Moving with a spouse"
       description="What official sources say about taking your husband or wife to a master’s from Bangladesh. This is immigration information, separate from whether you qualify for an award or what it pays."
       date={family.verifiedOn} />
+    <p className="workspace-links"><Link href="/planner">Compare two-person study budgets</Link></p>
     <nav className="chips" aria-label="Spouse filters">{choices.map(([name, label]) =>
       <Link key={name} className="chip" prefetch={false} href={toggled(name)} aria-current={chosen.includes(name) ? "true" : undefined}>{label}</Link>)}</nav>
     <div className="section-heading results"><h2>{items.length} {items.length === 1 ? "destination" : "destinations"}</h2></div>

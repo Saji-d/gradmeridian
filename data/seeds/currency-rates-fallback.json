@@ -1,0 +1,19 @@
+{
+  "rateDate": "2026-09-30",
+  "checkedOn": "2026-11-27",
+  "sourceUrl": "https://fiscaldata.treasury.gov/datasets/treasury-reporting-rates-exchange/",
+  "sourceName": "U.S. Treasury Fiscal Data — Treasury Reporting Rates of Exchange",
+  "unitsPerUSD": {
+    "AUD": 1.435,
+    "BDT": 124,
+    "CAD": 1.418,
+    "CHF": 0.835,
+    "EUR": 0.881,
+    "GBP": 0.752,
+    "JPY": 157.09,
+    "SAR": 3.75,
+    "SEK": 9.983,
+    "TRY": 49.001,
+    "USD": 1
+  }
+}
