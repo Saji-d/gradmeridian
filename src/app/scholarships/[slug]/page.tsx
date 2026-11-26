@@ -5,7 +5,8 @@ import { countries, destination, formatDate, humanize } from "@/lib/catalog";
 
 import { BookmarkButton } from "@/components/scholarship-bookmarks";
 import { getAcademics, getScholarships } from "@/lib/scholarship-data";
-import { applicationWindow } from "@/lib/scholarship-search";
+import { SnapshotNotice } from "@/components/snapshot-notice";
+import { applicationWindow, countdown, describeDeadline } from "@/lib/deadline";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -25,7 +26,10 @@ export default async function ScholarshipDetail({ params }: Props) {
   const relatedUniversities = universities.filter(({ countryCode }) => countryCode === item.countryCode);
   const relatedPrograms = programs.filter(({ universitySlug }) => relatedUniversities.some(({ slug }) => slug === universitySlug));
 
+  const now = new Date();
+
   return <div className="detail">
+    <SnapshotNotice />
     <Link className="back" href="/scholarships">← Scholarships</Link>
     <Heading title={item.name} description={item.summary} date={item.verifiedOn} />
     <div className="bookmark-controls">
@@ -51,9 +55,10 @@ export default async function ScholarshipDetail({ params }: Props) {
       <Facts items={[
         ["Cycle", item.cycle?.label],
         ["Application fee", item.applicationFee],
-        ["Application window", applicationWindow(item, new Date().toISOString().slice(0, 10))],
+        ["Application window", applicationWindow(item, now)],
         ["Opens", item.cycle?.opens ? formatDate(item.cycle.opens) : null],
-        ["Deadline", item.cycle?.closes ? formatDate(item.cycle.closes) : null],
+        ["Deadline", describeDeadline(item.cycle)],
+        ["Time remaining", countdown(item.cycle, now) ?? "Not applicable"],
       ]} />
       {item.applicationProcedure && <p>{item.applicationProcedure}</p>}
       {item.cycle?.notes && <p>{item.cycle.notes}</p>}
@@ -72,7 +77,8 @@ export default async function ScholarshipDetail({ params }: Props) {
       <h2>Study in this destination</h2>
       <p>These catalogue entries are in the same destination. Check the award sources for participating institutions and programmes.</p>
       <ul>{relatedUniversities.map((entry) => <li key={entry.slug}><Link href={`/universities/${entry.slug}`}>{entry.name}</Link></li>)}
-        {relatedPrograms.map((entry) => <li key={entry.slug}><Link href={`/programs/${entry.slug}`}>{entry.name}</Link></li>)}</ul>
+        {relatedPrograms.map((entry) => <li key={entry.slug}><Link href={`/programs/${entry.slug}`}>
+          {entry.name}, {relatedUniversities.find(({ slug }) => slug === entry.universitySlug)?.name}</Link></li>)}</ul>
     </section>}
     <section className="detail-section">
       <h2>Verification</h2>
