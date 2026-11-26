@@ -82,7 +82,11 @@ export function Shell({ children }: { children: ReactNode }) {
         <nav aria-label="Mobile section navigation" onClick={(event) => {
           if ((event.target as Element).closest("a")) event.currentTarget.closest("details")?.removeAttribute("open");
         }}>
-          <SidebarLinks items={[...mainLinks, ...otherLinks, ...settings]} path={path} />
+          {([[modules[isIelts ? 1 : 0].label, mainLinks], [isIelts ? "Study and resources" : "My workspace", otherLinks],
+            ["Profile and settings", settings]] as const).map(([label, items]) => <div key={label} role="group" aria-label={label}>
+            <p className="nav-label" aria-hidden="true">{label}</p>
+            <SidebarLinks items={items} path={path} />
+          </div>)}
         </nav>
       </details>
       <main id="main" tabIndex={-1} className="content">{children}</main>

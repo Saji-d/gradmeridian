@@ -42,11 +42,11 @@ export function ApplicationsWorkspace({ page, id: legacyId }: { page: Page; id?:
   const visible = record.applications.filter(({ status }) => !filter || status === filter);
 
   return <div className="workspace-narrow">
-    <nav className="workspace-links" aria-label="Application workspace">
+    <nav className="chips tabs" aria-label="Application workspace">
       {([["Applications", "applications"], ["Documents", "documents"], ["Calendar", "calendar"],
         ["Reminders", "notifications"], ["Shortlists", "bookmarks"]] as const).map(([label, route]) =>
-        route === "applications" ? <a key={route} href="/applications" aria-current={page === route && !id ? "page" : undefined}>{label}</a>
-          : <Link key={route} href={`/${route}`} aria-current={page === route ? "page" : undefined}>{label}</Link>)}
+        route === "applications" ? <a key={route} className="chip" href="/applications" aria-current={page === route && !id ? "page" : undefined}>{label}</a>
+          : <Link key={route} className="chip" href={`/${route}`} aria-current={page === route ? "page" : undefined}>{label}</Link>)}
     </nav>
     {page === "applications" && (id ? (item
       ? <ApplicationDetail key={item.id} item={item} documents={record.documents} save={save} />
