@@ -1,0 +1,165 @@
+[
+  {
+    "country": "DE",
+    "publisher": "DAAD",
+    "url": "https://www.daad.de/en/studying-in-germany/living-in-germany/finances/",
+    "accessedOn": "2026-11-27",
+    "currency": "EUR",
+    "costs": {
+      "food": {"minimum": 198, "basis": "single student", "period": "month", "detail": "Food spending in the 22nd Social Survey (published in 2023)."},
+      "transport": {"minimum": 89, "basis": "single student", "period": "month", "detail": "Survey mobility spending includes cars and public transport. Replace it with your expected local travel."},
+      "other-living": {"minimum": 111, "basis": "single student", "period": "month", "detail": "Clothing (46) plus leisure, culture and sport (65) in the 22nd Social Survey. Add other personal expenses as needed."}
+    }
+  },
+  {
+    "country": "IT",
+    "publisher": "University of Bologna",
+    "url": "https://www.unibo.it/en/study/life-at-university-and-in-the-city/living-in-the-city/living-costs-in-bologna",
+    "accessedOn": "2026-11-27",
+    "currency": "EUR",
+    "costs": {
+      "food": {"minimum": 60, "basis": "single student", "period": "week", "detail": "Bologna supermarket example used as an Italy benchmark. Adjust for your city and meals out."}
+    }
+  },
+  {
+    "country": "SE",
+    "university": "kth-royal-institute-of-technology",
+    "publisher": "KTH Housing",
+    "url": "https://www.kth.se/en/student/studier/housing/locations/kth-housing-locations-and-accommodation-types-1.946174",
+    "accessedOn": "2026-11-27",
+    "currency": "SEK",
+    "costs": {
+      "accommodation": {"minimum": 8400, "maximum": 10000, "basis": "couple", "period": "month", "detail": "One Malvinas väg studio in the published range. Check availability and request a unit suitable for couples."}
+    }
+  },
+  {
+    "country": "FI",
+    "university": "aalto-university",
+    "publisher": "Hoas",
+    "url": "https://hoas.fi/en/applicants/apartment-types/family-apartment/",
+    "accessedOn": "2026-11-27",
+    "currency": "EUR",
+    "costs": {
+      "accommodation": {"minimum": 600, "maximum": 924, "basis": "family", "period": "month", "detail": "One capital-region studio in the family-apartment range. Partners can apply together."}
+    }
+  },
+  {
+    "country": "FI",
+    "university": "university-of-helsinki",
+    "publisher": "Hoas",
+    "url": "https://hoas.fi/en/applicants/apartment-types/family-apartment/",
+    "accessedOn": "2026-11-27",
+    "currency": "EUR",
+    "costs": {
+      "accommodation": {"minimum": 600, "maximum": 924, "basis": "family", "period": "month", "detail": "One capital-region studio in the family-apartment range. Partners can apply together."}
+    }
+  },
+  {
+    "country": "FI",
+    "university": "aalto-university",
+    "publisher": "Aalto University",
+    "url": "https://www.aalto.fi/en/international-students/moving-to-finland-and-financial-matters",
+    "accessedOn": "2026-11-27",
+    "currency": "EUR",
+    "costs": {
+      "food": {"minimum": 220, "maximum": 380, "basis": "single student", "period": "month", "detail": "Includes student-priced meals. Allow more if a spouse pays ordinary prices."},
+      "transport": {"minimum": 50, "maximum": 70, "basis": "single student", "period": "month", "detail": "Capital-region transport estimate includes discounted student fares. Check the adult fare for your spouse."},
+      "other-living": {"minimum": 80, "maximum": 150, "basis": "single student", "period": "month", "detail": "Clothing (30–50) plus miscellaneous spending (50–100). Add phone, leisure and other costs as needed."}
+    }
+  },
+  {
+    "country": "DE",
+    "university": "university-of-bonn",
+    "publisher": "University of Bonn",
+    "url": "https://www.uni-bonn.de/en/studying/application-admission-and-enrollment/costs",
+    "accessedOn": "2026-11-27",
+    "currency": "EUR",
+    "costs": {
+      "food": {"minimum": 198, "basis": "single student", "period": "month", "detail": "Bonn student food budget."},
+      "other-living": {"minimum": 142, "basis": "single student", "period": "month", "detail": "Clothing (46), communication (31) and leisure (65)."}
+    }
+  },
+  {
+    "country": "DE",
+    "university": "saarland-university",
+    "publisher": "Saarland University",
+    "url": "https://www.uni-saarland.de/en/global/welcome-center/preparing/financing/cost-of-living.html",
+    "accessedOn": "2026-11-27",
+    "currency": "EUR",
+    "costs": {
+      "food": {"minimum": 198, "basis": "single student", "period": "month", "detail": "Saarland University’s 2024 sample budget based on the 2021 student survey."},
+      "transport": {"minimum": 89, "basis": "single student", "period": "month", "detail": "Saarland University’s sample transport budget. Check whether transport is included in your semester fee."},
+      "other-living": {"minimum": 173, "basis": "single student", "period": "month", "detail": "Clothing (46), communication (31), work materials (31), and leisure, culture and sport (65)."}
+    }
+  },
+  {
+    "country": "IT",
+    "university": "politecnico-di-milano",
+    "publisher": "Politecnico di Milano",
+    "url": "https://www.polimi.it/en/prospective-students/how-to-apply/on-arrival-information/useful-information",
+    "accessedOn": "2026-11-27",
+    "currency": "EUR",
+    "costs": {
+      "food": {"minimum": 150, "maximum": 200, "basis": "single student", "period": "month", "detail": "Polimi student food budget."},
+      "transport": {"minimum": 20, "maximum": 30, "basis": "single student", "period": "month", "detail": "Polimi student local travel budget. Check each adult’s fare."},
+      "other-living": {"minimum": 110, "maximum": 230, "basis": "single student", "period": "month", "detail": "Social life (100–200) plus mobile phone (10–30). Add study materials if needed."}
+    }
+  },
+  {
+    "country": "NL",
+    "publisher": "Study in NL (Nuffic)",
+    "url": "https://www.studyinnl.org/finances/daily-student-expenses-and-cost-of-living-in-the-netherlands",
+    "accessedOn": "2026-11-27",
+    "currency": "EUR",
+    "costs": {
+      "food": {"minimum": 244, "basis": "single student", "period": "month", "detail": "Groceries in Nibud’s 2024 student budget."},
+      "transport": {"minimum": 67, "basis": "single student", "period": "month", "detail": "Transport in Nibud’s 2024 student budget."},
+      "other-living": {"minimum": 280, "basis": "single student", "period": "month", "detail": "Study materials (41) and leisure and sports (239) in the 2024 student budget."}
+    }
+  },
+  {
+    "country": "CA",
+    "publisher": "EduCanada",
+    "url": "https://www.educanada.ca/study-plan-etudes/before-avant/budget.aspx?lang=eng",
+    "accessedOn": "2026-11-27",
+    "currency": "CAD",
+    "costs": {
+      "food": {"minimum": 240, "maximum": 480, "basis": "single student", "period": "month", "detail": "Federal international student grocery estimates."},
+      "transport": {"minimum": 80, "maximum": 156, "basis": "single student", "period": "month", "detail": "Federal international student transit pass estimate. Check local fare eligibility."}
+    }
+  },
+  {
+    "country": "JP",
+    "university": "university-of-tsukuba",
+    "publisher": "University of Tsukuba",
+    "url": "https://bpgi.tsukuba.ac.jp/exam/support/",
+    "accessedOn": "2026-11-27",
+    "currency": "JPY",
+    "costs": {
+      "food": {"minimum": 30000, "basis": "single student", "period": "month", "detail": "Tsukuba Bachelor’s Program in Global Issues planning budget."},
+      "other-living": {"minimum": 20000, "maximum": 25000, "basis": "single student", "period": "month", "detail": "Study materials (10,000), communications (5,000) and incidentals (5,000–10,000)."}
+    }
+  },
+  {
+    "country": "KR",
+    "university": "kaist",
+    "publisher": "KAIST",
+    "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/coa",
+    "accessedOn": "2026-11-27",
+    "currency": "KRW",
+    "costs": {
+      "food": {"minimum": 5475000, "basis": "single student", "period": "year", "detail": "Undergraduate student cafeteria budget. Check meal prices for a spouse."}
+    }
+  },
+  {
+    "country": "AE",
+    "university": "mbzuai",
+    "publisher": "Mohamed bin Zayed University of Artificial Intelligence",
+    "url": "https://mbzuai.ac.ae/student-life/accommodation/off-campus-living/",
+    "accessedOn": "2026-11-27",
+    "currency": "AED",
+    "costs": {
+      "accommodation": {"minimum": 57000, "maximum": 100000, "basis": "family", "period": "year", "detail": "One private one-bedroom apartment in Masdar City shared by two adults. Extra rental fees may apply."}
+    }
+  }
+]
