@@ -2,15 +2,17 @@ import Link from "next/link";
 import { destination } from "@/lib/catalog";
 import { academicSelection, type DiscoveryQuery } from "@/lib/academic-discovery";
 import { disciplines, type AcademicCatalog } from "@/lib/academic-schema";
+import { academicRows } from "@/lib/academic-rows";
 import { AcademicList } from "./academic-list";
+import { FilterChips } from "./filter-chips";
 import { Button } from "./ui/button";
 import type { AcademicKind } from "./scholarship-bookmarks";
 
 export function AcademicDiscovery({ catalogue, kind, query = {}, savedOnly = false }: {
   catalogue: AcademicCatalog; kind: AcademicKind; query?: DiscoveryQuery; savedOnly?: boolean;
 }) {
-  const { universities, programs } = savedOnly ? catalogue : academicSelection(catalogue, kind, query);
-  const institutions = new Map(catalogue.universities.map((item) => [item.slug, item]));
+  const selection = savedOnly ? catalogue : academicSelection(catalogue, kind, query);
+  const rows = academicRows(catalogue, kind, selection);
   const providers = [...new Set(catalogue.universities.flatMap((item) => item.rankings.map((ranking) => ranking.provider)))].sort();
   const languages = [...new Set(catalogue.programs.flatMap((item) => item.language ?? []))].sort();
   const field = (name: string) => typeof query[name] === "string" ? query[name] : "";
@@ -19,10 +21,13 @@ export function AcademicDiscovery({ catalogue, kind, query = {}, savedOnly = fal
       <option value="">Any</option>
       {options.map((option) => <option key={option} value={option}>{display(option)}</option>)}
     </select></label>;
+  const noun = kind === "universities"
+    ? rows.length === 1 ? "university" : "universities"
+    : rows.length === 1 ? "programme" : "programmes";
 
   return <>
     {!savedOnly && <>
-      <form key={JSON.stringify(query)} className="filters scholarship-filters" action={`/${kind}`}>
+      <form key={JSON.stringify(query)} className="filters scholarship-filters academic-filters" action={`/${kind}`} aria-label={`Filter ${kind}`}>
         <label>Search<input name="q" type="search" maxLength={120} defaultValue={field("q")} /></label>
         {select("country", "Country", [...new Set(catalogue.universities.map(({ countryCode }) => countryCode))]
           .sort((a, b) => destination(a).localeCompare(destination(b))), destination)}
@@ -32,23 +37,15 @@ export function AcademicDiscovery({ catalogue, kind, query = {}, savedOnly = fal
         {select("funding", "Scholarships", ["listed"], () => "Has linked catalogue awards")}
         <Button type="submit">Apply filters</Button>
       </form>
-      {kind === "programs" && <p className="linked-action"><Link href="/disciplines">Explore academic disciplines</Link></p>}
+      <FilterChips path={`/${kind}`} query={query} labels={{
+        q: ["Search"], country: ["Country", destination], discipline: ["Discipline"], language: ["Teaching language"],
+        ...(kind === "universities" && { provider: ["Ranking provider"] as [string] }),
+        funding: ["Scholarships", () => "linked awards"],
+      }} />
+      <div className="section-heading results"><h2>{rows.length} {noun}</h2>
+        {kind === "programs" && <Link className="standalone" href="/disciplines">Explore academic disciplines</Link>}
+      </div>
     </>}
-    <AcademicList kind={kind} savedOnly={savedOnly} items={kind === "universities" ? universities.map((item) => ({
-      slug: item.slug, name: item.name, meta: [item.city, destination(item.countryCode)].filter(Boolean).join(", "),
-      facts: {
-        Country: destination(item.countryCode), City: item.city,
-        Programmes: catalogue.programs.filter((program) => program.universitySlug === item.slug).map((program) => program.name).join(", ") || null,
-        "Ranking providers": item.rankings.map((ranking) => ranking.provider).join(", ") || null,
-      },
-    })) : programs.map((item) => ({
-      slug: item.slug, name: item.name, meta: [item.degree, institutions.get(item.universitySlug)?.name].filter(Boolean).join(" / "),
-      facts: {
-        University: institutions.get(item.universitySlug)?.name ?? null,
-        Discipline: item.discipline, Degree: item.degree, "Duration (months)": item.durationMonths?.toString() ?? null,
-        "Teaching language": item.language, "English requirements": item.englishRequirement,
-        Tuition: item.tuitionNote, Deadline: item.deadlineNote,
-      },
-    }))} />
+    <AcademicList kind={kind} savedOnly={savedOnly} items={rows} />
   </>;
 }

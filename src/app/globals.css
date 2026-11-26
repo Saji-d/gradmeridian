@@ -301,6 +301,26 @@ a.month[aria-current] { background: var(--primary); border-color: var(--primary)
 .award summary { width: fit-content; min-height: 44px; align-content: center; color: var(--primary); font-weight: 700; font-size: .9rem; }
 .award details p { max-width: 76ch; font-size: .93rem; margin-bottom: .5rem; }
 
+/* Universities and programmes */
+.academic-filters { grid-template-columns: repeat(4, minmax(0, 1fr)); padding-bottom: .9rem; }
+.academic-filters > button { grid-column: auto; grid-row: auto; }
+.record-notes { display: grid; gap: .45rem; margin-top: .75rem; font-size: .92rem; }
+.record-notes > div { display: grid; grid-template-columns: 6rem minmax(0, 1fr); gap: .75rem; }
+.record-notes dt { color: var(--subtle); font-size: .82rem; }
+.record-notes dd { max-width: 76ch; overflow-wrap: anywhere; }
+.record-notes dd.unknown, .compare-table td.unknown { color: var(--subtle); }
+.record-rankings { margin-top: .65rem; font-size: .88rem; }
+.record-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1rem; margin-top: .4rem; color: var(--subtle); font-size: .84rem; }
+.record-foot label { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; cursor: pointer; color: var(--ink); font-weight: 700; }
+.compare-hint { margin-bottom: .6rem; font-size: .9rem; }
+.show-more { width: 100%; margin-top: .8rem; }
+.comparison { max-width: none; scroll-margin-bottom: 8rem; }
+.compare-table th small { display: block; font-weight: 400; color: var(--subtle); }
+.compare-table th:first-child { position: sticky; left: 0; background: var(--paper); min-width: 7rem; }
+.compare-tray { position: sticky; bottom: 0; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; gap: .35rem 1rem; margin-top: 1rem; padding: .55rem .9rem; background: var(--surface); border: 1px solid var(--control); border-radius: 14px; box-shadow: var(--shade); }
+.compare-tray ul { display: flex; flex-wrap: wrap; gap: .4rem; }
+.compare-tray .chip span { max-width: 13rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
 /* Detail pages */
 .crumbs { display: flex; flex-wrap: wrap; gap: .15rem .5rem; margin-bottom: .75rem; font-size: .88rem; color: var(--subtle); }
 .crumbs li { display: inline-flex; align-items: center; gap: .5rem; }
@@ -340,12 +360,18 @@ a.month[aria-current] { background: var(--primary); border-color: var(--primary)
   .scholarship-filters > button { grid-column: 1 / -1; grid-row: auto; }
   .scholarship-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .scholarship-filters > label:first-of-type { grid-column: 1 / -1; }
+  .academic-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .academic-filters > button { grid-column: 1 / -1; }
 }
 @media (max-width: 610px) {
   .top { position: static; }
   .hero-copy { max-width: none; }
   .award { padding: 1rem; }
   .award-head { flex-direction: column; }
+  .key-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .record-notes > div { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .compare-tray ul { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; }
+  .compare-tray .chip { white-space: nowrap; }
   nav.chips { flex-wrap: nowrap; overflow-x: auto; padding-block: .25rem; }
   nav.chips .chip { flex-shrink: 0; }
 }
