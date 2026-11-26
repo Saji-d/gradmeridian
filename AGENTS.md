@@ -12,6 +12,10 @@ Keep private profile inputs, academic records and credentials out of the reposit
 
 Trace public claims to reviewed sources. Preserve unknown and conflicting fields, verification dates and annual cycles. Avoid mock aggregate counts or matching outputs presented as real. Show future features as pending and make available controls work. Workers honor reviewed permissions and robots rules. Phase 1 worker commands validate and dry-run offline. See [data sources](docs/DATA_SOURCES.md) and [worker design](docs/WORKER_ARCHITECTURE.md).
 
+## Dates
+
+Show "today", countdowns and reminders in Asia/Dhaka. Record `closesTime` and `timeZone` on a cycle only when the provider publishes them, and never display a time for a date-only deadline.
+
 ## Verification
 
 Keep changes small and readable. Run `pnpm dev`, `pnpm lint`, `pnpm typecheck`, `pnpm test`, and `pnpm build` as applicable. Run `python3 -m workers`, offline unit tests and the Docker migration check when changing data, workers or SQL. See [testing](docs/TESTING.md) and [roadmap](docs/ROADMAP.md).
