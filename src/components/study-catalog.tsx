@@ -5,6 +5,7 @@ import { countries, destination, humanize } from "@/lib/catalog";
 
 import { getAcademics, getScholarships } from "@/lib/scholarship-data";
 import { AcademicDiscovery } from "./academic-discovery";
+import { SnapshotNotice } from "./snapshot-notice";
 import { BookmarkButton } from "./scholarship-bookmarks";
 import type { DiscoveryQuery } from "@/lib/academic-discovery";
 import { scholarshipRegion } from "@/lib/scholarship-text";
@@ -30,6 +31,7 @@ export async function StudyCatalog({ section, slug, query }: { section: Section;
     : { verifiedOn: catalogue.verifiedOn, items: catalogue[section] };
   const awards = section === "countries" || slug ? (await getScholarships()).items : [];
   if (!slug && section !== "countries") return <>
+    <SnapshotNotice />
     <Heading title={studyTitles[section]} description={descriptions[section]} date={verifiedOn} />
     <AcademicDiscovery catalogue={catalogue} kind={section} query={query} />
   </>;
@@ -40,11 +42,12 @@ export async function StudyCatalog({ section, slug, query }: { section: Section;
     .sort((a, b) => destination(a).localeCompare(destination(b)));
 
   if (!slug) return <>
+    <SnapshotNotice />
     <Heading title={studyTitles[section]} description={descriptions[section]} date={verifiedOn} />
     <div className="listing">{countryItems.map((item) =>
       <Row key={item.slug} title={item.name} href={`/countries/${item.slug}`} meta={item.region ?? undefined}>
         {item.overview && <p>{item.overview}</p>}
-        <p>{destinationAwards(item.code).length} scholarships in the catalogue</p>
+        <p>{destinationAwards(item.code).length} {destinationAwards(item.code).length === 1 ? "scholarship" : "scholarships"} in the catalogue</p>
       </Row>)}</div>
     {additionalDestinations.length > 0 && <section className="detail-section">
       <h2>More scholarship destinations</h2>
@@ -65,6 +68,7 @@ export async function StudyCatalog({ section, slug, query }: { section: Section;
   const linkedAwards = awards.filter((award) => associated.includes(award.slug));
 
   return <div className="detail">
+    <SnapshotNotice />
     <Link className="back" href={`/${section}`}>← {studyTitles[section]}</Link>
     <Heading title={item.name} date={"verifiedOn" in item ? item.verifiedOn : verifiedOn} />
     {section !== "countries" && <BookmarkButton kind={section} slug={item.slug} name={item.name} />}
@@ -87,7 +91,7 @@ export async function StudyCatalog({ section, slug, query }: { section: Section;
           {catalogue.universities.filter(({ countryCode }) => countryCode === item.code).map((university) => <li key={university.slug}>
             <Link href={`/universities/${university.slug}`}>{university.name}</Link>
             {catalogue.programs.filter(({ universitySlug }) => universitySlug === university.slug).map((program) =>
-              <div key={program.slug}><Link href={`/programs/${program.slug}`}>{program.name}</Link></div>)}
+              <div key={program.slug}><Link href={`/programs/${program.slug}`}>{program.name}, {university.name}</Link></div>)}
           </li>)}
         </ul> : <p>No university profiles are available for this destination yet.</p>}
       </section>
