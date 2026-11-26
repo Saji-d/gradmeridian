@@ -33,7 +33,9 @@ export default async function ScholarshipList({ searchParams }: {
     const options = [...new Set(catalog.items.flatMap((item) => values(item, now))
       .filter((value): value is string => Boolean(value)))].sort((a, b) => display(a).localeCompare(display(b), "en", { numeric: true }));
     const selected = raw[name];
-    if (typeof selected === "string" && (options.includes(selected) || name === "country" && /^[A-Z]{2}$/.test(selected))) {
+    if (typeof selected === "string" && (options.includes(selected) || name === "country" && /^[A-Z]{2}$/.test(selected)
+      // A shared month link must keep filtering after its last deadline passes.
+      || name === "month" && /^\d{4}-(0[1-9]|1[0-2])$/.test(selected))) {
       params.set(name, selected);
       if (!options.includes(selected)) options.push(selected);
     }
