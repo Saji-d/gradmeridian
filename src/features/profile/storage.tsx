@@ -1,11 +1,11 @@
 "use client";
 
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
-import { profileImportSchema, preferencesSchema, type Preferences, type Profile } from "./profile";
+import { defaultExcludedCountries, profileImportSchema, preferencesSchema, type Preferences, type Profile } from "./profile";
 
 const key = "gradmeridian-profile";
 type Record = { version: 1; profile: Profile; preferences: Preferences };
-const empty: Record = { version: 1, profile: {}, preferences: preferencesSchema.parse({}) };
+const empty: Record = { version: 1, profile: {}, preferences: preferencesSchema.parse({ excludedCountries: defaultExcludedCountries }) };
 
 function read() {
   let raw: string | null;
@@ -26,8 +26,9 @@ function read() {
 const Storage = createContext<{
   record: Record;
   revision: number;
-  save: (changes: Partial<Pick<Record, "profile" | "preferences">>) => boolean;
+  save: (changes: Partial<Pick<Record, "profile" | "preferences">>, replaceForm?: boolean) => boolean;
   clear: () => boolean;
+  backup: () => string;
 } | null>(null);
 
 export function ProfileStorage({ children }: { children: ReactNode }) {
@@ -47,7 +48,8 @@ export function ProfileStorage({ children }: { children: ReactNode }) {
     return () => window.removeEventListener("storage", sync);
   }, []);
 
-  function save(changes: Partial<Pick<Record, "profile" | "preferences">>) {
+  // Forms remount only when their contents change from outside, so saving keeps keyboard focus.
+  function save(changes: Partial<Pick<Record, "profile" | "preferences">>, replaceForm = false) {
     const record = { ...read().record, ...changes };
     try {
       localStorage.setItem(key, JSON.stringify(record));
@@ -55,7 +57,7 @@ export function ProfileStorage({ children }: { children: ReactNode }) {
       return false;
     }
     setLoaded({ record, warning: "" });
-    setRevision((value) => value + 1);
+    if (replaceForm) setRevision((value) => value + 1);
     return true;
   }
 
@@ -70,7 +72,17 @@ export function ProfileStorage({ children }: { children: ReactNode }) {
     return true;
   }
 
-  return <Storage.Provider value={loaded && { record: loaded.record, revision, save, clear }}>
+  // An unreadable saved profile is exported as it is, so it can be rescued.
+  function backup() {
+    const current = JSON.stringify(loaded?.record ?? empty, null, 2);
+    try {
+      return loaded?.warning ? localStorage.getItem(key) ?? current : current;
+    } catch {
+      return current;
+    }
+  }
+
+  return <Storage.Provider value={loaded && { record: loaded.record, revision, save, clear, backup }}>
     {loaded?.warning && <p className="workspace-notice" role="status">{loaded.warning}</p>}
     {children}
   </Storage.Provider>;
