@@ -4,6 +4,7 @@ import { useState, type FormEvent } from "react";
 import { Button } from "@/components/ui/button";
 import { formText } from "@/features/profile/fields";
 import { signedOutKey } from "@/features/profile/storage";
+import { anyUnsaved } from "@/features/sync/account";
 import { backupBrowserData, removeBrowserData } from "@/features/workspace/browser-data";
 import { changePassword, signIn, signOut } from "./actions";
 
@@ -45,6 +46,9 @@ export function Account() {
     return error || "Password changed. Other sessions were signed out.";
   });
   const leave = useSubmit(async (form) => {
+    if (await anyUnsaved() && !window.confirm("Some changes are not saved to your account yet. Sign out and lose them?")) {
+      return "You are still signed in. Wait for the changes to save, then sign out.";
+    }
     const remove = form.get("remove") === "on";
     if (remove) {
       // Backups come first, and nothing is removed until the owner has seen them.
