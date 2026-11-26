@@ -23,7 +23,7 @@ export function Row({ title, href, external, meta, children, nested }: {
   return <article className="row">
     {meta && <p className="row-meta">{meta}</p>}
     <Title className="row-title">{external ? <a href={href}>{title}<Icon size={17} aria-hidden="true" /></a>
-      : <Link href={href}>{title}<Icon size={17} aria-hidden="true" /></Link>}</Title>
+      : <Link href={href} prefetch={false}>{title}<Icon size={17} aria-hidden="true" /></Link>}</Title>
     {children && <div className="row-copy">{children}</div>}
   </article>;
 }
