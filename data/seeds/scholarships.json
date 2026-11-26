@@ -431,7 +431,9 @@
         "notes": "Closed at 14:00 CET. The Bangladesh partner page lists the same deadline as the foundation.",
         "academicYear": "2026/27",
         "intake": null,
-        "confirmedClosed": true
+        "confirmedClosed": true,
+        "closesTime": "14:00",
+        "timeZone": "Europe/Budapest"
       },
       "summary": "Hungary funds tuition and provides a living contribution. Bangladesh’s sending-partner listing covers full master’s degrees across available fields.",
       "officialUrl": "https://stipendiumhungaricum.hu/apply/",
