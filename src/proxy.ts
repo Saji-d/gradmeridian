@@ -4,8 +4,9 @@ import { accessCookie, refreshCookie, refreshSession, sessionCookies } from "@/f
 export async function proxy(request: NextRequest) {
   const privatePage = /^\/(admin|owner|my-matches|applications|documents|calendar|bookmarks|compare|notifications|profile|settings)(\/|$)/
     .test(request.nextUrl.pathname);
-  // Server Components cannot set cookies, so an expired owner session is renewed here.
-  const refresh = privatePage && !request.cookies.has(accessCookie) ? request.cookies.get(refreshCookie)?.value : undefined;
+  // Server Components cannot set cookies, so an expired owner session is renewed here. Every page can show
+  // the owner's bookmarks and progress, so renewal is not limited to private pages.
+  const refresh = !request.cookies.has(accessCookie) ? request.cookies.get(refreshCookie)?.value : undefined;
   const session = refresh ? await refreshSession(refresh) : undefined;
   const renewed = session ? sessionCookies(session) : session === null ? [accessCookie, refreshCookie]
     .map((name) => ({ name, value: "", path: "/", maxAge: 0 })) : [];

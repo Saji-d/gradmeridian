@@ -70,8 +70,11 @@ export function ObjectivePractice({ skill }: { skill: keyof typeof drills }) {
         <ol>{drill.questions.map((question) => <li key={question.prompt}>{question.correct}. {question.explanation}</li>)}</ol>
         <Button type="button" variant="outline" disabled={!record || saved} onClick={() => {
           const minutes = Math.max(1, Math.min(600, Math.ceil((Date.now() - (start || Date.now())) / 60_000)));
+          // Fixed before saving, so a replay after a conflict adds the same session.
+          const id = crypto.randomUUID();
+          const date = dhakaDate();
           setSaved(save((previous) => ({ ...previous, sessions: [...previous.sessions, {
-            id: crypto.randomUUID(), date: dhakaDate(), skill, kind: "practice",
+            id, date, skill, kind: "practice",
             minutes, correct, total: drill.questions.length, notes: "Short practice exercise",
           }] })));
         }}>Save result to progress</Button>

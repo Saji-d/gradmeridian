@@ -32,7 +32,7 @@ export function ApplicationsWorkspace({ page, id: legacyId }: { page: Page; id?:
   const { record, save } = storage;
   const [filter, setFilter] = useState("");
   const [formError, setFormError] = useState("");
-  if (!record) return <p role="status">Loading browser data…</p>;
+  if (!record) return <p role="status">Loading saved work…</p>;
 
   const events = page === "calendar" || page === "notifications" ? applicationEvents(record.applications) : [];
   const today = dhakaDate();
@@ -50,7 +50,7 @@ export function ApplicationsWorkspace({ page, id: legacyId }: { page: Page; id?:
     </nav>
     {page === "applications" && (id ? (item
       ? <ApplicationDetail key={item.id} item={item} documents={record.documents} save={save} />
-      : <p className="empty">This application is unavailable in this browser. <a href="/applications">View applications</a></p>) : <>
+      : <p className="empty">This application is unavailable. <a href="/applications">View applications</a></p>) : <>
       <form className="workspace-panel workspace-form" onSubmit={(event) => {
         event.preventDefault();
         const name = String(new FormData(event.currentTarget).get("name")).trim();

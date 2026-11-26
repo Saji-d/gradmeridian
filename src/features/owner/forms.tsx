@@ -4,6 +4,7 @@ import { useState, type FormEvent } from "react";
 import { Button } from "@/components/ui/button";
 import { formText } from "@/features/profile/fields";
 import { signedOutKey } from "@/features/profile/storage";
+import { unsentChanges } from "@/features/sync/account";
 import { backupBrowserData, removeBrowserData } from "@/features/workspace/browser-data";
 import { changePassword, signIn, signOut } from "./actions";
 
@@ -45,6 +46,12 @@ export function Account() {
     return error || "Password changed. Other sessions were signed out.";
   });
   const leave = useSubmit(async (form) => {
+    const unsent = await unsentChanges();
+    if (unsent !== "none" && !window.confirm(unsent === "kept"
+      ? "Some changes are not saved to your account yet. This device keeps them encrypted and sends them after you sign in here again. Sign out?"
+      : "Another tab may hold changes that are not saved to your account and not kept on this device. Signing out would lose them. Sign out anyway?")) {
+      return "You are still signed in. Wait for the changes to save, then sign out.";
+    }
     const remove = form.get("remove") === "on";
     if (remove) {
       // Backups come first, and nothing is removed until the owner has seen them.
@@ -82,8 +89,8 @@ export function Account() {
   return <>
     <form action={() => {}} onSubmit={leave.onSubmit} className="workspace-form workspace-panel">
       <p>Signed in as the owner.</p>
-      <p>Applications, documents, shortlists and IELTS progress are saved in this browser and stay here after you sign out,
-        where anyone using it can see them. On a shared computer, remove them.</p>
+      <p>Your applications, documents, bookmarks and IELTS progress are saved to your account and hidden here when you sign out.
+        Anything this browser saved before you signed in stays here unless you remove it.</p>
       <label className="workspace-check"><input name="remove" type="checkbox" />
         Download a backup, then remove this data from this browser</label>
       <Button type="submit" disabled={leave.busy}>Sign out</Button>

@@ -2,9 +2,11 @@
 
 **Phase 9 production release, followed by Improvement Phase A fixes and owner sign-in (deployed 2026-11-26).** The repository bundles 29 scholarship records, including nine Nordic records; eight were checked against directly readable official pages and one is marked `needs_review` because the official pages returned HTTP 406. A configured Supabase Data API serves its independently published catalogue, with reviewed JSON available as fallback. Both modes share validation, term normalization, filters and display. Search, lists and detail pages read one cached copy of the catalogue. Every catalogue page says when the bundled snapshot is shown. Hosted setup is an operator step.
 
-**Phase B, first slice.** New colour and type system; scholarship rows with status, Dhaka deadline and key facts; twelve-month deadline strip, quick filters and removable chips; closed cycles listed last; Ctrl K jump list; breadcrumbs and a persistent application summary on details. Spouse, visa and two-person cost information is not researched and is labelled so. Personal eligibility is not shown on listing rows. BDT conversion does not exist. Applications, bookmarks and IELTS progress are still browser-only.
+**Phase B, first slice.** New colour and type system; scholarship rows with status, Dhaka deadline and key facts; twelve-month deadline strip, quick filters and removable chips; closed cycles listed last; Ctrl K jump list; breadcrumbs and a persistent application summary on details. Spouse, visa and two-person cost information is not researched and is labelled so. Personal eligibility is not shown on listing rows. BDT conversion does not exist. 
 
 **Phase B, remaining slices (not yet merged or deployed).** The overview shows the next scholarship deadlines in Dhaka time and, read from browser storage after the page loads, application deadlines, status counts, documents to prepare, bookmarks and the next IELTS study day. University and programme rows carry their key facts, result counts, removable filter chips and a clearer compare; ranking profiles are named by provider and edition, with no positions. IELTS resources and mock tests have search and filters by skill, type and recorded access cost. My Matches, programmes, universities, resources, mock tests, session history and Profile start short, with one button or section to show the rest. Removing a recording, practice session or application task can be undone until the page is left. Storage keys, record shapes, schema and sign-in are unchanged. At 390 px, IELTS overview, skill pages and the countries list are still long. The owner sign-in browser tests were updated for the collapsed profile sections but not rerun, because they need the local database stack.
+
+**Account sync (built, not yet deployed).** The signed-in owner's applications, documents, reminders, bookmarks and IELTS progress are saved to `public.owner_record` and load on any device ([decision 0006](decisions/0006-owner-saved-work.md)). Requires migration `20261128000000_owner_records.sql`. The table below describes visitors; where it says "browser-local", the signed-in owner's data is in the account.
 
 | Area | Current boundary |
 | --- | --- |
@@ -25,7 +27,7 @@ See [production verification](PHASE9_REVIEW.md), [Phase 8 verification](PHASE8_R
 
 ## Owner sign-in
 
-One owner account with a private profile and preferences ([decision 0005](decisions/0005-owner-sign-in.md)). Visitors need no account. Applications and IELTS progress are not synced. Verified on the hosted project on 2026-11-26: the six migrations are applied, one owner is designated, new sign-ups are off, the 29-record catalogue is published and anonymous responses carry no profile values. The recorded time zone and comparison currency do not yet change dates or amounts.
+One owner account with a private profile and preferences ([decision 0005](decisions/0005-owner-sign-in.md)). Visitors need no account. Saved work is covered by account sync above. Verified on the hosted project on 2026-11-26: the six migrations are applied, one owner is designated, new sign-ups are off, the 29-record catalogue is published and anonymous responses carry no profile values. The recorded time zone and comparison currency do not yet change dates or amounts.
 
 ## Deferred from the audits
 

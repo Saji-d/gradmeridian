@@ -37,7 +37,7 @@ export default async function Dashboard() {
     </section>
     <div className="dashboard-grid">
       <section aria-labelledby="yours">
-        <div className="section-heading"><h2 id="yours">In this browser</h2></div>
+        <div className="section-heading"><h2 id="yours">Your saved work</h2></div>
         <div className="overview"><BrowserOverview names={names} /></div>
       </section>
       <section aria-labelledby="deadlines">

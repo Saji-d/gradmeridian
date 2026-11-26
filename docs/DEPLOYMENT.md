@@ -125,3 +125,7 @@ node scripts/smoke-production.mjs
 The check sends read-only requests to the live origin. It verifies catalogue search, public and browser-workspace pages, per-response script nonces, privacy headers and three expected 404s. Pass a loopback origin to check a local production build. Use a temporary browser context to verify interactive controls and storage.
 
 The review worker has a weekly schedule and manual dispatch on the default branch. It publishes bounded review evidence and uses the dated operator reading described in the [free-tier budget](FREE_TIER_BUDGET.md). The app serves the published or reviewed local catalogue when the worker is paused. An owner reviews evidence and publishes curated records through the protected import path.
+
+## Owner saved work
+
+Apply `supabase/migrations/20261128000000_owner_records.sql` (dry run first, as above) before or soon after deploying. It only adds `public.owner_record` and its policy. Until it exists, a signed-in owner cannot see or change saved work, so apply it before deploying. After applying, sign in, and use **Add to my account** if the browser offers it.

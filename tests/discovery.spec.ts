@@ -33,9 +33,12 @@ test("jumps to a record from the keyboard and never overflows a phone", async ({
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/scholarships");
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
-  await page.keyboard.press("Control+k");
   const input = page.getByRole("combobox", { name: "Jump to" });
-  await expect(input).toBeFocused();
+  // The shortcut exists only once the header has hydrated.
+  await expect(async () => {
+    await page.keyboard.press("Control+k");
+    await expect(input).toBeFocused({ timeout: 500 });
+  }).toPass();
   await input.fill("no-such-record");
   await expect(input).toHaveAttribute("aria-expanded", "false");
   await input.fill("daad");

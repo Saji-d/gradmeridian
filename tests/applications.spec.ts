@@ -60,7 +60,7 @@ test("exports, validates and clears application backups", async ({ page }) => {
 
   page.on("dialog", (dialog) => dialog.accept());
   await page.getByRole("button", { name: "Clear saved data" }).click();
-  await expect(page.getByText("This application is unavailable in this browser.")).toBeVisible();
+  await expect(page.getByText("This application is unavailable.")).toBeVisible();
   await page.getByLabel("Import backup").setInputFiles({
     name: "invalid.json", mimeType: "application/json", buffer: Buffer.from('{"version":99}'),
   });

@@ -23,7 +23,7 @@ export function StudyWorkspace({ page }: { page: "plan" | "progress" }) {
   const storage = useStudyRecord();
   const { record, save } = storage;
   const undo = useUndo();
-  if (!record) return <p role="status">Loading browser data…</p>;
+  if (!record) return <p role="status">Loading saved work…</p>;
   const { plan, sessions, completed } = record;
   const totals = skills.map((skill) => {
     const matching = sessions.filter((entry) => entry.skill === skill);

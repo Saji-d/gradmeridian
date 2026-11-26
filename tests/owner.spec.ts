@@ -70,7 +70,7 @@ test.describe("with the local stack", () => {
       user.id = (await response.json()).id;
     }
     await request.dispose();
-    sql("delete from owner_private.owner; delete from public.owner_profile;");
+    sql("delete from owner_private.owner; delete from public.owner_profile; delete from public.owner_record;");
   });
 
   test.afterAll(() => {
@@ -212,6 +212,166 @@ test.describe("with the local stack", () => {
       await context.close();
     });
   }
+
+  test("keeps saved work in the account across devices and hides it at sign-out", async ({ browser, baseURL, request }) => {
+    sql("delete from public.owner_record;");
+    const note = `FictionalApplication${suffix}`;
+    const first = await browser.newContext({ baseURL });
+    const page = await first.newPage();
+    const bookmark = (target: Page) => target.getByRole("button", { name: /Bookmark Development-Related/ });
+    const search = "/scholarships?q=development+related";
+
+    // Saved before signing in, as a visitor.
+    await page.goto(search);
+    await bookmark(page).click();
+    await expect(bookmark(page)).toHaveAttribute("aria-pressed", "true");
+
+    await signIn(page, owner.email);
+    await expect(page).toHaveURL(/\/profile$/);
+    await expect(page.getByText(/still holds bookmarks/)).toBeVisible();
+    page.once("dialog", (dialog) => dialog.accept());
+    const download = page.waitForEvent("download");
+    await page.getByRole("button", { name: "Add to my account" }).click();
+    await download;
+    await expect(page.getByText("Added to your account and removed from this browser.")).toBeVisible();
+    expect(await page.evaluate(() => localStorage.getItem("gradmeridian-bookmarks-v1"))).toBeNull();
+    expect(sql("select record->>'scholarships' from public.owner_record where key = 'bookmarks'")).toContain("daad");
+
+    await page.goto("/applications");
+    const name = page.getByRole("textbox", { name: "Application name" });
+    await name.fill(note);
+    await name.press("Enter");
+    await expect.poll(() => sql("select count(*) from public.owner_record where key = 'applications'")).toBe("1");
+
+    // A second device loads everything on sign-in and writes nothing to browser storage.
+    const { viewport, userAgent, isMobile, hasTouch } = devices["Pixel 7"];
+    const second = await browser.newContext({ baseURL, viewport, userAgent, isMobile, hasTouch });
+    const phone = await second.newPage();
+    await signIn(phone, owner.email);
+    await expect(phone).toHaveURL(/\/profile$/);
+    await phone.goto("/applications");
+    await expect(phone.getByText(note).first()).toBeVisible();
+    await phone.goto(search);
+    await expect(bookmark(phone)).toHaveAttribute("aria-pressed", "true");
+    expect(await phone.evaluate(() => JSON.stringify({ ...localStorage }))).not.toMatch(/FictionalApplication|daad/);
+
+    // A device with a stale copy adds to the newer one instead of replacing it.
+    await page.goto("/universities");
+    await expect(page.getByRole("button", { name: /^Bookmark / }).first()).toBeEnabled();
+    await bookmark(phone).click();
+    await expect.poll(() => sql("select record->>'scholarships' from public.owner_record where key = 'bookmarks'")).toBe("[]");
+    await page.getByRole("button", { name: /^Bookmark / }).first().click();
+    await expect.poll(() => sql("select jsonb_array_length(record->'universities') from public.owner_record where key = 'bookmarks'")).toBe("1");
+    expect(sql("select record->>'scholarships' from public.owner_record where key = 'bookmarks'")).toBe("[]");
+
+    // Both devices bookmark the same unsaved item from stale copies: it stays bookmarked.
+    await phone.goto("/programs");
+    await page.goto("/programs");
+    const programme = (target: Page) => target.getByRole("button", { name: /^Bookmark / }).first();
+    await expect(programme(page)).toBeVisible();
+    await expect(programme(phone)).toBeVisible();
+    const programmes = () => sql("select jsonb_array_length(record->'programs') from public.owner_record where key = 'bookmarks'");
+    await programme(phone).click();
+    await expect.poll(programmes).toBe("1");
+    await programme(page).click();
+    await expect(programme(page)).toHaveAttribute("aria-pressed", "true");
+    await page.reload();
+    await expect(programme(page)).toHaveAttribute("aria-pressed", "true");
+    expect(programmes()).toBe("1");
+
+    // Visitors and other accounts get nothing.
+    const rows = `${api}/rest/v1/owner_record?select=*`;
+    expect(sql("select count(*) from public.owner_record where key = 'device-key'")).toBe("1");
+    expect((await request.get(rows, { headers: { apikey: key } })).status()).toBe(401);
+    const headers = { apikey: key, Authorization: `Bearer ${await tokenFor(request, other.email)}` };
+    expect(await (await request.get(rows, { headers })).json()).toEqual([]);
+    for (const path of ["/", "/applications", "/bookmarks", "/documents"]) {
+      expect(await (await request.get(path)).text()).not.toContain(note);
+    }
+
+    // Signing out hides the data and keeps it saved.
+    await phone.goto("/owner");
+    await phone.getByRole("button", { name: "Sign out" }).click();
+    await expect(phone.getByRole("button", { name: "Sign in" })).toBeVisible();
+    await phone.goto("/applications");
+    await expect(phone.getByRole("textbox", { name: "Application name" })).toBeVisible();
+    await expect(phone.getByText(note)).toHaveCount(0);
+    expect(sql("select count(*) from public.owner_record where key <> 'device-key'")).toBe("2");
+    await first.close();
+    await second.close();
+  });
+
+  const applications = (path: string) => sql(`select jsonb_path_query_first(record, '${path}') #>> '{}' from public.owner_record where key = 'applications'`);
+  // Every account read and write is a Server Function call; failing them is the same as losing the connection.
+  const cut = (target: Page) => target.route("**/*", (route) =>
+    route.request().headers()["next-action"] ? route.abort() : route.continue());
+
+  test("does not revert another device's fields and recovers changes from a closed page", async ({ browser, baseURL }) => {
+    sql("delete from public.owner_record where key <> 'device-key';");
+    const name = `FictionalOffline${suffix}`;
+    const first = await browser.newContext({ baseURL });
+    const second = await browser.newContext({ baseURL });
+    const laptop = await first.newPage();
+    const phone = await second.newPage();
+    for (const page of [laptop, phone]) {
+      await signIn(page, owner.email);
+      await expect(page).toHaveURL(/\/profile$/);
+    }
+    await laptop.goto("/applications");
+    const field = laptop.getByRole("textbox", { name: "Application name" });
+    await field.fill(name);
+    await field.press("Enter");
+    await expect.poll(() => applications("$.applications[0].name")).toBe(name);
+    const url = laptop.url();
+    await phone.goto(url);
+    await expect(phone.getByRole("heading", { name })).toBeVisible();
+
+    // The phone changes the status; the laptop, still showing the old one, edits only the notes.
+    await phone.getByLabel("Status").selectOption("Submitted");
+    await phone.getByRole("button", { name: "Save application" }).click();
+    await expect.poll(() => applications("$.applications[0].status")).toBe("Submitted");
+    await laptop.getByLabel("Notes", { exact: true }).fill("laptop note");
+    await laptop.getByRole("button", { name: "Save application" }).click();
+    await expect.poll(() => applications("$.applications[0].notes")).toBe("laptop note");
+    expect(applications("$.applications[0].status")).toBe("Submitted");
+
+    // Offline, then the page is closed before the change could be sent.
+    await laptop.reload();
+    await expect(laptop.getByRole("heading", { name })).toBeVisible();
+    await cut(laptop);
+    await laptop.getByLabel("Interview preparation").fill("written offline");
+    await laptop.getByRole("button", { name: "Save application" }).click();
+    await expect(laptop.getByText("Some changes are not saved to your account yet.", { exact: false })).toBeVisible();
+    const onDevice = () => new Promise<string>((resolve) => {
+      const open = indexedDB.open("gradmeridian-outbox");
+      open.onsuccess = () => {
+        const all = open.result.transaction("unsent").objectStore("unsent").getAll();
+        all.onsuccess = () => resolve(JSON.stringify(all.result.map((row) => [row.name, new TextDecoder().decode(row.data)])));
+      };
+    });
+    await expect.poll(() => laptop.evaluate(onDevice)).toContain("applications");
+    const stored = await laptop.evaluate(onDevice) + await laptop.evaluate(() => JSON.stringify({ ...localStorage }));
+    for (const value of ["written offline", name]) expect(stored).not.toContain(value);
+
+    // Signing out elsewhere in this browser warns about the unsent change.
+    const other = await first.newPage();
+    await other.goto("/owner");
+    other.once("dialog", (dialog) => dialog.dismiss());
+    await other.getByRole("button", { name: "Sign out" }).click();
+    await expect(other.getByText("You are still signed in.", { exact: false })).toBeVisible();
+    await other.close();
+
+    await laptop.close();
+    expect(applications("$.applications[0].interviewNotes")).toBe("");
+    const reopened = await first.newPage();
+    await reopened.goto(url);
+    await expect.poll(() => applications("$.applications[0].interviewNotes")).toBe("written offline");
+    await expect(reopened.getByLabel("Interview preparation")).toHaveValue("written offline");
+    await expect.poll(() => reopened.evaluate(onDevice)).toBe("[]");
+    expect(applications("$.applications[0].status")).toBe("Submitted");
+    await first.close();
+    await second.close();
+  });
 
   test("removes browser data at sign-out only after a backup is approved", async ({ page }) => {
     const stored = () => page.evaluate(() =>

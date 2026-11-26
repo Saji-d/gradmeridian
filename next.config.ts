@@ -4,6 +4,8 @@ const config: NextConfig = {
   poweredByHeader: false,
   // Server Function arguments carry sign-in details and the private profile.
   logging: { serverFunctions: false },
+  // A saved record can hold a speaking recording.
+  experimental: { serverActions: { bodySizeLimit: "4mb" } },
   async headers() {
     return [
       {

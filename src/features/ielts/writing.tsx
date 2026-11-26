@@ -16,7 +16,7 @@ export function WritingPractice() {
   const [task, setTask] = useState<keyof typeof prompts>("task1");
   const [saved, setSaved] = useState("");
   const { record, save } = storage;
-  if (!record) return <p role="status">Loading browser data…</p>;
+  if (!record) return <p role="status">Loading saved work…</p>;
 
   return <section className="detail-section workspace-narrow">
     <h2>Writing practice</h2>
@@ -24,7 +24,7 @@ export function WritingPractice() {
       event.preventDefault();
       const draft = String(new FormData(event.currentTarget).get("draft"));
       const stored = save((previous) => ({ ...previous, drafts: { ...previous.drafts, [task]: draft } }));
-      setSaved(stored ? "Draft saved." : "Could not save the draft. Check browser storage.");
+      setSaved(stored ? "Draft saved." : "Could not save the draft.");
     }}>
       <label>Practice task<select value={task} onChange={(event) => {
         const next = event.target.value as keyof typeof prompts;

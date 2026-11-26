@@ -11,7 +11,7 @@ export async function SavedScholarships({ compare = false }: { compare?: boolean
     <SnapshotNotice />
     <Heading title={compare ? "Compare scholarships" : "Bookmarks"} description={compare
       ? "Choose two or three saved scholarships to compare their funding, deadlines and eligibility."
-      : "Revisit scholarships saved on this browser."} />
+      : "Revisit the scholarships you saved."} />
     <BookmarkLibrary compare={compare} items={items.map((item) => ({
       slug: item.slug, name: item.name, destination: destination(item.countryCode),
       funding: item.fundingType ? humanize(item.fundingType) : "Not verified",
