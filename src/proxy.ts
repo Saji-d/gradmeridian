@@ -28,4 +28,10 @@ export function proxy(request: NextRequest) {
   return response;
 }
 
-export const config = { matcher: ["/((?!_next/static|_next/image|favicon.ico|meridian.svg).*)"] };
+// Link prefetches skip the proxy, as the framework's CSP guide recommends.
+export const config = {
+  matcher: [{
+    source: "/((?!_next/static|_next/image|favicon.ico|meridian.svg).*)",
+    missing: [{ type: "header", key: "next-router-prefetch" }, { type: "header", key: "purpose", value: "prefetch" }],
+  }],
+};
