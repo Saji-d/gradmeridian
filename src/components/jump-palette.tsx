@@ -6,7 +6,7 @@ import { useEffect, useRef, useState, type KeyboardEvent } from "react";
 import { Search, X } from "lucide-react";
 import { searchWords } from "@/lib/scholarship-text";
 
-type Entry = { href: string; label: string; kind: string; extra?: string };
+type Entry = { href: string; label: string; kind: string; extra?: string; terms?: string };
 
 export function JumpPalette() {
   const dialog = useRef<HTMLDialogElement>(null);
@@ -47,7 +47,7 @@ export function JumpPalette() {
 
   const words = searchWords(query);
   const results = (entries ?? []).filter((entry) => {
-    const tokens = searchWords(`${entry.label} ${entry.kind} ${entry.extra ?? ""}`);
+    const tokens = searchWords(`${entry.label} ${entry.kind} ${entry.extra ?? ""} ${entry.terms ?? ""}`);
     return words.every((word) => tokens.some((token) => token.startsWith(word)));
   }).slice(0, 30);
   const index = Math.min(active, Math.max(0, results.length - 1));
@@ -73,7 +73,7 @@ export function JumpPalette() {
       onClick={(event) => { if (event.target === dialog.current) dialog.current?.close(); }}>
       <div className="palette-bar">
         <input autoFocus value={query} placeholder="Scholarship, university, programme or page" aria-label="Jump to"
-          role="combobox" aria-expanded="true" aria-controls="jump-results" aria-activedescendant={results.length ? `jump-${index}` : undefined}
+          role="combobox" aria-expanded={results.length > 0} aria-controls={results.length ? "jump-results" : undefined} aria-activedescendant={results.length ? `jump-${index}` : undefined}
           onChange={(event) => { setQuery(event.target.value); setActive(0); }} onKeyDown={keys} />
         <button type="button" aria-label="Close" onClick={() => dialog.current?.close()}><X size={18} aria-hidden="true" /></button>
       </div>
