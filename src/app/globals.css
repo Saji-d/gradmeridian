@@ -429,5 +429,18 @@ a.month[aria-current] { background: var(--primary); border-color: var(--primary)
 @media (max-width: 900px), (pointer: coarse) {
   :is(.workspace-links, .linked-action, .empty, .pagination, .results, .notice, .bookmark-controls, .sources li, .facts dd, .match-card, .award details p, .record-aside > div) > a:not([class*="inline-flex"], .chip),
   :is(.detail-section, .detail-section li, .detail-section li > div, .detail-section p) > a:not(.row a, [class*="inline-flex"]),
-  .award-title a, .match-card h2 a, .compare-table th a { display: inline-flex; align-items: center; min-height: 44px; }
+  .family li > a, .award-title a, .match-card h2 a, .compare-table th a { display: inline-flex; align-items: center; min-height: 44px; }
 }
+
+.family h4 { margin: .8rem 0 .3rem; font-weight: 700; }
+.family ul { list-style: disc; padding-left: 1.25rem; max-width: 76ch; font-size: .93rem; }
+.family li + li { margin-top: .3rem; }
+.family a, .award > p a { color: var(--primary); text-decoration: underline; text-underline-offset: .2em; }
+.award { scroll-margin-top: 6rem; }
+/* Wide tables scroll inside their own region instead of stretching the page. */
+.record > .detail, .record > .detail > *, .award, .award details, .family { min-width: 0; }
+.family .compare-table td a, .detail-section > p > a:only-child { display: inline-flex; align-items: center; min-height: 44px; }
+.family { overflow-wrap: anywhere; }
+.family .compare-table { overflow-wrap: normal; }
+/* Screen-reader text inside a scrolling table is positioned against the table, not the page. */
+.compare-scroll { position: relative; }

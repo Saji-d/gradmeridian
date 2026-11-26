@@ -1,0 +1,81 @@
+import { money, spouseLabels, togetherLabels, tone, workLabels } from "@/lib/family";
+import type { FamilyRecord } from "@/lib/family-schema";
+import { formatDate } from "@/lib/format-date";
+
+const who = { student: "Student", spouse: "Spouse", both: "Both" };
+const period = { month: "a month", year: "a year", once: "once" };
+
+function Source({ href }: { href: string | null }) {
+  return href && <> <a href={href}>Official source<span className="sr-only"> on {new URL(href).hostname}</span></a></>;
+}
+
+export function FamilySummary({ record }: { record: FamilyRecord }) {
+  return <>
+    <p className="award-status">
+      <span className={`pill${tone(record.spouseVisa.status)}`}>{spouseLabels[record.spouseVisa.status]}</span>
+      <span className={`pill${tone(record.together.status)}`}>{togetherLabels[record.together.status]}</span>
+      <span className={`pill${tone(record.workRights.status)}`}>{workLabels[record.workRights.status]}</span>
+    </p>
+    {record.upcomingRestriction && <p className="workspace-notice">
+      <strong>{record.upcomingRestriction.status === "passed-not-in-force" ? "Passed, not in force." : "Proposed restriction."}</strong>{" "}
+      {record.upcomingRestriction.text}{" "}
+      {record.upcomingRestriction.effectiveDate
+        ? `Effective ${formatDate(record.upcomingRestriction.effectiveDate)}.`
+        : "Effective date not confirmed."}
+      <Source href={record.upcomingRestriction.sourceUrl} />
+    </p>}
+  </>;
+}
+
+export function FamilyDetails({ record }: { record: FamilyRecord }) {
+  return <div className="family">
+    <p className="workspace-notice">{record.secondCheck
+      ? "The visa, timing and work answers were checked against official pages a second time, and set to not confirmed where a page could not be read. Amounts, fees, processing times and statistics were mostly read only once."
+      : "Not yet checked a second time. Treat every detail here as a lead to confirm."}</p>
+    {([["Spouse visa", record.spouseVisa], ["Applying together", record.together], ["Spouse work rights", record.workRights]] as const)
+      .map(([label, claim]) => <p key={label}><strong>{label}.</strong> {claim.summary}<Source href={claim.sourceUrl} /></p>)}
+
+    {record.restrictions.length > 0 && <><h4>Conditions and restrictions</h4>
+      <ul>{record.restrictions.map((item) => <li key={item.text}>{item.text}<Source href={item.sourceUrl} /></li>)}</ul></>}
+
+    <h4>Proof of funds (money to show, not money spent)</h4>
+    {record.funds.length ? <ul>{record.funds.map((item) => <li key={`${item.applies}-${item.amount}-${item.period}`}>
+      {who[item.applies]}: {money(item.amount, item.currency)} {period[item.period]}. {item.note}<Source href={item.sourceUrl} /></li>)}</ul>
+      : <p>Not confirmed.</p>}
+
+    <h4>Visa fees</h4>
+    {record.fees.length ? <ul>{record.fees.map((item) => <li key={`${item.applies}-${item.label}`}>
+      {who[item.applies]}: {item.label}, {money(item.amount, item.currency)}<Source href={item.sourceUrl} /></li>)}</ul>
+      : <p>Not confirmed. This does not mean there is no fee.</p>}
+
+    <h4>Processing time</h4>
+    {record.processing.length ? <ul>{record.processing.map((item) => <li key={item.text}>
+      {who[item.applies]}: {item.text}<Source href={item.sourceUrl} /></li>)}</ul> : <p>Not published or not confirmed.</p>}
+
+    {record.insurance && <p><strong>Health insurance.</strong> {record.insurance.summary}<Source href={record.insurance.sourceUrl} /></p>}
+    {record.accommodation && <p><strong>Accommodation.</strong> {record.accommodation.summary}<Source href={record.accommodation.sourceUrl} /></p>}
+
+    <h4>Family money from scholarships</h4>
+    {record.allowances.length ? <ul>{record.allowances.map((item) => <li key={item.summary}>{item.summary}<Source href={item.sourceUrl} /></li>)}</ul>
+      : <p>No family allowance confirmed. A fully funded award does not by itself pay for a spouse.</p>}
+
+    <h4>Approval statistics</h4>
+    <p>{record.statisticsNote} Past rates are not your chance of getting a visa.</p>
+    {record.statistics.length > 0 && <div className="compare-scroll" tabIndex={0} role="region" aria-label="Visa statistics">
+      <table className="compare-table">
+        <thead><tr>{["Category", "Applicants", "Measure", "Value", "Period", "Sample", "Source"].map((head) => <th scope="col" key={head}>{head}</th>)}</tr></thead>
+        <tbody>{record.statistics.map((item, index) => <tr key={index}>
+          <th scope="row">{item.category}</th><td>{item.nationality === "BD" ? "Bangladeshi" : "All nationalities"}</td>
+          <td>{item.measure}</td><td>{item.value}</td><td>{item.period}</td><td>{item.sampleSize ?? "Not published"}</td>
+          <td><a href={item.sourceUrl}>Official<span className="sr-only"> source for {item.category}</span></a></td></tr>)}</tbody>
+      </table>
+    </div>}
+
+    {record.recentChanges.length > 0 && <><h4>Recent and coming changes</h4>
+      <ul>{record.recentChanges.map((item) => <li key={item.text}>{item.date}: {item.text}<Source href={item.sourceUrl} /></li>)}</ul></>}
+
+    {record.unknowns.length > 0 && <><h4>Not confirmed</h4>
+      <ul>{record.unknowns.map((item) => <li key={item}>{item}</li>)}</ul></>}
+    <p className="muted">Checked {formatDate(record.reviewedOn)}. Rules change: confirm with the official source before deciding.</p>
+  </div>;
+}

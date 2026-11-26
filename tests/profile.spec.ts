@@ -42,7 +42,13 @@ for (const device of ["Desktop Chrome", "Pixel 7"] as const) {
       // Long result lists start short; the rest is one button away.
       const showAll = page.getByRole("button", { name: /^Show all \d+ opportunities$/ });
       await showAll.click();
+      const spouseInfo = australia.locator("details").filter({ hasText: "Spouse, visa and costs" });
+      await expect(spouseInfo.locator("summary")).toBeVisible();
+      await spouseInfo.locator("summary").click();
+      await expect(spouseInfo.getByText(/Immigration information only/)).toBeVisible();
       await australia.getByText("Requirements, gaps and documents").click();
+      const requirements = australia.locator("details").filter({ hasText: "Requirements, gaps and documents" });
+      await expect(requirements.getByText(/Spouse visa/)).toHaveCount(0);
       await expect(australia.getByText(/Route citizenship · not applicable/)).toBeVisible();
       await expect(australia.getByText(/Citizenship and residency ·/)).toHaveCount(0);
 

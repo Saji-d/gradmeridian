@@ -1,0 +1,2267 @@
+{
+ "verifiedOn": "2026-11-26",
+ "items": [
+  {
+   "code": "AE",
+   "reviewedOn": "2026-11-26",
+   "spouseVisa": {
+    "status": "conditional",
+    "summary": "Family members of foreign university students may stay in the UAE if they can afford suitable housing; the page does not specify separate spouse eligibility conditions.",
+    "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-studying-in-the-uae"
+   },
+   "together": {
+    "status": "unknown",
+    "summary": "The official page confirms family may stay but does not say whether the spouse can apply or travel with the student, or must follow after arrival.",
+    "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-studying-in-the-uae"
+   },
+   "workRights": {
+    "status": "unknown",
+    "summary": "The official student-family guidance opened does not explain whether a spouse may work or needs a separate work permit.",
+    "sourceUrl": null
+   },
+   "restrictions": [
+    {
+     "text": "The family of a foreign student at a UAE university may stay if it can afford suitable housing; the official guidance does not specify a minimum programme duration or scholarship condition.",
+     "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-studying-in-the-uae"
+    },
+    {
+     "text": "The student-visa page says the student must provide a university/institute certificate specifying the study duration; this requirement is for the student application.",
+     "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-studying-in-the-uae"
+    }
+   ],
+   "funds": [],
+   "fees": [],
+   "processing": [
+    {
+     "applies": "student",
+     "text": "General entry-permit guidance says the holder must enter within 60 days and complete residence issuance within 60 days after entry; it does not publish a student/dependant decision time.",
+     "sourceUrl": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60"
+    }
+   ],
+   "insurance": {
+    "summary": "ICP entry-permit service terms list a valid UAE health-insurance policy; the page does not clarify whether this applies to every student-family residence case.",
+    "sourceUrl": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60"
+   },
+   "accommodation": {
+    "summary": "Family members of foreign university students may stay as long as they can afford suitable housing; no amount or proof format is specified.",
+    "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-studying-in-the-uae"
+   },
+   "allowances": [],
+   "statistics": [],
+   "statisticsNote": "Bangladesh-specific dependant statistics are not published in the official sources reviewed. Dubai's official open-data page lists aggregate residence transactions but not a student-spouse series by nationality, period, or decision measure.",
+   "recentChanges": [],
+   "unknowns": [
+    "Whether a spouse may apply and travel at the same time as the student, or only after arrival.",
+    "Whether a student-dependent spouse may work and what permit is required.",
+    "Specific proof-of-funds threshold, spouse application fee, decision time, and Bangladesh-specific processing.",
+    "Whether any listed UAE scholarship provides a spouse/family allowance."
+   ],
+   "secondCheck": false
+  },
+  {
+   "code": "AU",
+   "reviewedOn": "2026-11-26",
+   "spouseVisa": {
+    "status": "exception",
+    "summary": "For applications lodged from 2 Oct 2026, a Bangladeshi master's student generally cannot include a spouse unless a stated exemption applies. Home Affairs lists PhD students, DFAT/Defence-sponsored students, foreign-government scholarship recipients and eligible Pacific/ASEAN students; check whether a specific scholarship qualifies.",
+    "sourceUrl": "https://immi.homeaffairs.gov.au/Visa-subsite/files/changes-to-student-visa-applications-factsheet.pdf"
+   },
+   "together": {
+    "status": "conditional",
+    "summary": "Only exempt students may include a spouse, and only in the same application, lodged from the same location. No one can add a spouse after the visa is granted (no subsequent entrants, no exceptions).",
+    "sourceUrl": "https://immi.homeaffairs.gov.au/Visa-subsite/files/changes-to-student-visa-applications-factsheet.pdf"
+   },
+   "workRights": {
+    "status": "unknown",
+    "summary": "The opened family-members page confirms who may be included but does not state a spouse's work limit. The cited Student visa page did not load, so verify the work condition on the visa grant before relying on any hours.",
+    "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+   },
+   "restrictions": [
+    {
+     "text": "For applications lodged from 2 October 2026, partners and children may be included only if the student studies a PhD, is sponsored by DFAT or Defence, receives a foreign-government scholarship, or is an eligible Pacific/ASEAN student. Earlier applications are assessed under the rules in force when lodged.",
+     "sourceUrl": "https://immi.homeaffairs.gov.au/Visa-subsite/files/changes-to-student-visa-applications-factsheet.pdf"
+    },
+    {
+     "text": "The Home Affairs fact sheet lists receiving a foreign-government scholarship; it does not say the scholarship must fully fund the studies. Whether any particular Bangladeshi scholarship qualifies was not confirmed.",
+     "sourceUrl": "https://immi.homeaffairs.gov.au/Visa-subsite/files/changes-to-student-visa-applications-factsheet.pdf"
+    },
+    {
+     "text": "Current student visa holders cannot add family after grant; the fact sheet says there are no exemptions to this subsequent-entrant rule.",
+     "sourceUrl": "https://immi.homeaffairs.gov.au/Visa-subsite/files/changes-to-student-visa-applications-factsheet.pdf"
+    }
+   ],
+   "funds": [
+    {
+     "applies": "student",
+     "amount": 29710,
+     "currency": "AUD",
+     "period": "year",
+     "note": "Minimum 12-month living costs; add 12 months of tuition and travel.",
+     "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+    },
+    {
+     "applies": "spouse",
+     "amount": 10394,
+     "currency": "AUD",
+     "period": "year",
+     "note": "Additional 12-month living costs for a partner (only if allowed to include one).",
+     "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+    },
+    {
+     "applies": "student",
+     "amount": 2000,
+     "currency": "AUD",
+     "period": "once",
+     "note": "Guide travel cost when applying from outside Australia (outside Africa).",
+     "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+    },
+    {
+     "applies": "both",
+     "amount": 102500,
+     "currency": "AUD",
+     "period": "year",
+     "note": "Alternative evidence: parents' or partner's personal income in the 12 months before applying, when bringing family (AUD 87,856 without family).",
+     "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+    }
+   ],
+   "fees": [
+    {
+     "applies": "student",
+     "label": "Student visa (subclass 500), all other students, base application charge (price table updated 1 Jul 2026)",
+     "amount": 2500,
+     "currency": "AUD",
+     "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/fees-and-charges/current-visa-pricing"
+    },
+    {
+     "applies": "spouse",
+     "label": "Student visa additional applicant aged 18 or over (all other students)",
+     "amount": 1530,
+     "currency": "AUD",
+     "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/fees-and-charges/current-visa-pricing"
+    },
+    {
+     "applies": "student",
+     "label": "Subsequent temporary application charge (only where it applies)",
+     "amount": 700,
+     "currency": "AUD",
+     "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/fees-and-charges/current-visa-pricing"
+    }
+   ],
+   "processing": [
+    {
+     "applies": "both",
+     "text": "No Bangladesh-specific time was read. Offshore student applications are prioritised under Ministerial Direction 115 (lodged from 14 Nov 2025); use the Home Affairs processing time tool.",
+     "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+    }
+   ],
+   "insurance": {
+    "summary": "The student and every accompanying family member must hold Overseas Student Health Cover (OSHC) for the whole stay, starting from the day of arrival. Policy details are required when applying.",
+    "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+   },
+   "accommodation": {
+    "summary": "No visa rule requiring proof of family housing was found on the student visa page. Australia Awards: institutions are not required to arrange accommodation for family members.",
+    "sourceUrl": "https://www.dfat.gov.au/sites/default/files/aus-awards-scholarships-policy-handbook.pdf"
+   },
+   "allowances": [
+    {
+     "scholarshipSlug": "australia-awards-bangladesh",
+     "summary": "No financial support for dependants: the scholar pays their visas and costs. A scholar accompanied or later joined by dependants loses the reunion airfare. All dependants must be declared in the scholar's visa application.",
+     "sourceUrl": "https://www.dfat.gov.au/sites/default/files/aus-awards-scholarships-policy-handbook.pdf"
+    }
+   ],
+   "statistics": [
+    {
+     "category": "Subclass 500 secondary applicants (partners and children), all sectors, all lodgement locations",
+     "nationality": "BD",
+     "measure": "grant rate = granted/(granted+refused), computed from official pivot data",
+     "value": "90.3% (2,751 granted, 297 refused)",
+     "period": "FY 2024-25",
+     "sampleSize": "3,048 decisions",
+     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx"
+    },
+    {
+     "category": "Subclass 500 secondary applicants (partners and children), all sectors, all lodgement locations",
+     "nationality": "BD",
+     "measure": "grant rate = granted/(granted+refused), computed from official pivot data",
+     "value": "79.6% (3,912 granted, 1,000 refused)",
+     "period": "FY 2025-26",
+     "sampleSize": "4,912 decisions",
+     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx"
+    },
+    {
+     "category": "Subclass 500 secondary applicants (partners and children), all sectors, all lodgement locations",
+     "nationality": "BD",
+     "measure": "grant rate = granted/(granted+refused), computed from official pivot data",
+     "value": "47.0% (302 granted, 341 refused)",
+     "period": "1 Jul-30 Sep 2026",
+     "sampleSize": "643 decisions",
+     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx"
+    },
+    {
+     "category": "Subclass 500 secondary applicants, Higher Education sector, lodged outside Australia",
+     "nationality": "BD",
+     "measure": "grant rate = granted/(granted+refused), computed from official pivot data",
+     "value": "72.5% (2,223 granted, 843 refused)",
+     "period": "FY 2025-26",
+     "sampleSize": "3,066 decisions",
+     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx"
+    },
+    {
+     "category": "Subclass 500 secondary applicants, Higher Education sector, lodged outside Australia",
+     "nationality": "BD",
+     "measure": "grant rate = granted/(granted+refused), computed from official pivot data",
+     "value": "20.5% (80 granted, 310 refused)",
+     "period": "1 Jul-30 Sep 2026",
+     "sampleSize": "390 decisions",
+     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx"
+    },
+    {
+     "category": "Subclass 500 primary applicants, Higher Education sector, lodged outside Australia",
+     "nationality": "BD",
+     "measure": "grant rate = granted/(granted+refused), computed from official pivot data",
+     "value": "66.6% (8,342 granted, 4,178 refused)",
+     "period": "FY 2025-26",
+     "sampleSize": "12,520 decisions",
+     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx"
+    },
+    {
+     "category": "Subclass 500 primary applicants, Higher Education sector, lodged outside Australia",
+     "nationality": "BD",
+     "measure": "grant rate = granted/(granted+refused), computed from official pivot data",
+     "value": "19.9% (193 granted, 779 refused)",
+     "period": "1 Jul-30 Sep 2026",
+     "sampleSize": "972 decisions",
+     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx"
+    },
+    {
+     "category": "Subclass 500 secondary applicants, all sectors, all lodgement locations",
+     "nationality": "ALL",
+     "measure": "grant rate = granted/(granted+refused), computed from official pivot data",
+     "value": "74.4% (45,991 granted, 15,785 refused)",
+     "period": "FY 2025-26",
+     "sampleSize": "61,776 decisions",
+     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx"
+    }
+   ],
+   "statisticsNote": "Official data.gov.au pivot (locked at 30 Sep 2026) gives grant/refusal counts by citizenship and primary/secondary applicant. 'Secondary' includes children, not spouses only; 'Higher Education' includes bachelor's and coursework master's. Q1 2026-27 mostly predates the 2 Oct ban and is no guide to chances now.",
+   "recentChanges": [
+    {
+     "date": "2026-10-02",
+     "text": "In force from 2 October 2026: most student visa applicants cannot include family; only the listed exemptions may do so, and no student may add family after grant.",
+     "sourceUrl": "https://minister.homeaffairs.gov.au/JulianHill/Pages/student-visa-integrity-reforms-take-effect-today.aspx"
+    },
+    {
+     "date": "2026-07-01",
+     "text": "Visa price table updated: base student charge AUD 2,500, adult additional applicant AUD 1,530.",
+     "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/fees-and-charges/current-visa-pricing"
+    },
+    {
+     "date": "2026-06",
+     "text": "Australia Awards Policy Handbook updated; it predates the October rule.",
+     "sourceUrl": "https://www.dfat.gov.au/sites/default/files/aus-awards-scholarships-policy-handbook.pdf"
+    }
+   ],
+   "unknowns": [
+    "Processing time for subclass 500, Bangladesh or general: the interactive tool was not read.",
+    "Marriage evidence and the onshore Student 500 application rules could not be rechecked because the Student 500 page returned only a loading shell.",
+    "The June 2026 Australia Awards handbook still advises scholars to bring families after approval, which conflicts with the 2 Oct 2026 no-subsequent-entrant rule; confirm with DFAT before relying on it.",
+    "Whether the PhD exemption covers any particular master's by research, or a particular Bangladeshi foreign-government scholarship, was not confirmed; the Student 500 page returned only a loading shell.",
+    "Spouse's own visa (e.g. visitor) as an alternative: deliberately not covered (student/dependant figures only).",
+    "Spouse work conditions for a coursework master's, including in-session and out-of-session hours: the cited Student visa page did not load and the family-members page does not state them."
+   ],
+   "secondCheck": true
+  },
+  {
+   "code": "CA",
+   "reviewedOn": "2026-11-26",
+   "spouseVisa": {
+    "status": "conditional",
+    "summary": "A spouse can apply for temporary residence with a student. A spousal open work permit exists only if the student's master's is 16 months or longer (or a doctorate/listed program). Shorter master's: no spousal open work permit.",
+    "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/help-your-spouse-common-law-partner-work-canada.html"
+   },
+   "together": {
+    "status": "yes",
+    "summary": "Family members file their own forms but may submit together with the student, online or at a Visa Application Centre. A spousal work permit may be requested from outside Canada as a family group. Approval is not guaranteed.",
+    "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/guide-5269-applying-study-permit-outside-canada.html"
+   },
+   "workRights": {
+    "status": "permit-required",
+    "summary": "An open work permit is available only if the student has a valid study permit and is in a 16+ month master's, doctoral or listed eligible program. Otherwise the spouse needs another work permit; an open permit allows work for most employers.",
+    "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/help-your-spouse-common-law-partner-work-canada.html"
+   },
+   "restrictions": [
+    {
+     "text": "Spousal open work permit: master's must be 16 months or longer; the enrolment proof must clearly show this (a range must start at 16 months or more).",
+     "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/temporary-residents/foreign-workers/public-policy-competitiveness-economy/c42.html"
+    },
+    {
+     "text": "Spouse must have enough funds to support themself, separate from the funds shown for the student's study permit.",
+     "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/temporary-residents/foreign-workers/public-policy-competitiveness-economy/c42.html"
+    },
+    {
+     "text": "Genuine relationship required; proof such as a marriage certificate. Proxy, telephone, fax or internet marriages where a party was not physically present are not accepted. Common-law requires at least one year of cohabitation.",
+     "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/guide-5269-applying-study-permit-outside-canada.html"
+    },
+    {
+     "text": "The student must also show they will leave Canada when the permit expires; family members must meet all temporary residence requirements.",
+     "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/guide-5269-applying-study-permit-outside-canada.html"
+    }
+   ],
+   "funds": [
+    {
+     "applies": "student",
+     "amount": 23448,
+     "currency": "CAD",
+     "period": "year",
+     "note": "Living costs outside Quebec for 1 person, applications on or after 1 Sep 2026; excludes tuition and travel. Quebec sets its own amounts.",
+     "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html"
+    },
+    {
+     "applies": "both",
+     "amount": 29192,
+     "currency": "CAD",
+     "period": "year",
+     "note": "Living costs outside Quebec for a family of 2 (student + spouse), applications on or after 1 Sep 2026; excludes tuition and travel. A spouse seeking the open work permit must also show own separate funds (no figure published).",
+     "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html"
+    }
+   ],
+   "fees": [
+    {
+     "applies": "student",
+     "label": "Study permit",
+     "amount": 150,
+     "currency": "CAD",
+     "sourceUrl": "https://ircc.canada.ca/english/information/fees/fees.asp"
+    },
+    {
+     "applies": "spouse",
+     "label": "Work permit processing fee",
+     "amount": 155,
+     "currency": "CAD",
+     "sourceUrl": "https://ircc.canada.ca/english/information/fees/fees.asp"
+    },
+    {
+     "applies": "spouse",
+     "label": "Open work permit holder fee",
+     "amount": 100,
+     "currency": "CAD",
+     "sourceUrl": "https://ircc.canada.ca/english/information/fees/fees.asp"
+    },
+    {
+     "applies": "student",
+     "label": "Biometrics (individual; family applying together capped at CAD 170 in total)",
+     "amount": 85,
+     "currency": "CAD",
+     "sourceUrl": "https://ircc.canada.ca/english/information/fees/fees.asp"
+    },
+    {
+     "applies": "spouse",
+     "label": "Biometrics (individual; family applying together capped at CAD 170 in total)",
+     "amount": 85,
+     "currency": "CAD",
+     "sourceUrl": "https://ircc.canada.ca/english/information/fees/fees.asp"
+    }
+   ],
+   "processing": [
+    {
+     "applies": "student",
+     "text": "Study permit applied from Bangladesh: 4 weeks (IRCC processing-time data updated 25 Nov 2026). Estimate, not a guarantee.",
+     "sourceUrl": "https://www.canada.ca/content/dam/ircc/documents/json/data-ptime-en.json"
+    },
+    {
+     "applies": "spouse",
+     "text": "Work permit applied from Bangladesh: 29 weeks (IRCC data updated 25 Nov 2026). This is the figure for all work permits from outside Canada, not a spousal-permit-only figure. It may be far longer than the study permit.",
+     "sourceUrl": "https://www.canada.ca/content/dam/ircc/documents/json/data-ptime-en.json"
+    },
+    {
+     "applies": "both",
+     "text": "Faster processing for accompanying family is offered only to doctoral students, not master's students.",
+     "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/graduate-student/faster-processing.html"
+    }
+   ],
+   "insurance": {
+    "summary": "Health coverage depends on the province. Some require a waiting period or give no free coverage to international students, so private insurance is needed. Ask the school; this page does not state spouse coverage.",
+    "sourceUrl": "https://www.educanada.ca/study-plan-etudes/before-avant/health-care-assurance-maladie.aspx?lang=eng"
+   },
+   "accommodation": null,
+   "allowances": [],
+   "statistics": [
+    {
+     "category": "New work permits issued to spouses of international students",
+     "nationality": "ALL",
+     "measure": "change in number, Jan-Dec 2025 vs Jan-Dec 2024",
+     "value": "73% drop",
+     "period": "2024 vs 2025",
+     "sampleSize": null,
+     "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/transparency/committees/cimm-mar-23-2026/temporary-foreign-workers.html"
+    }
+   ],
+   "statisticsNote": "IRCC publishes no approval rate or count for spouses of students from Bangladesh. The only dependant figure found is the all-nationality 73% drop in new spousal permits. Bangladesh-specific processing times are published for study and work permits in general.",
+   "recentChanges": [
+    {
+     "date": "2025-01-21",
+     "text": "Family open work permits limited to spouses of students in master's of 16+ months, doctoral, and select professional/eligible programs.",
+     "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/changes-open-work-permits-family-members-temporary-residents.html"
+    },
+    {
+     "date": "2026-09-01",
+     "text": "Higher living-cost proof of funds applies (CAD 23,448 single; CAD 29,192 for two, outside Quebec).",
+     "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html"
+    },
+    {
+     "date": "2026-12-01",
+     "text": "The IRCC fee list marks several fees as increasing on 1 Dec 2026. The study permit, work permit, open work permit holder and biometrics lines carried no such marker when read; re-check before paying.",
+     "sourceUrl": "https://ircc.canada.ca/english/information/fees/fees.asp"
+    }
+   ],
+   "unknowns": [
+    "Approval rate for spousal open work permits, for Bangladesh or overall: not published on pages read.",
+    "Separate funds amount a spouse must show for the open work permit: no figure published.",
+    "Whether a spouse's work permit filed together with the study permit is decided on the study-permit timeline or the 29-week work-permit timeline: not stated.",
+    "Quebec funds and CAQ rules for spouses: not checked.",
+    "Housing/accommodation requirement for dependants: none found on pages read; not confirmed either way.",
+    "Family allowance in any listed scholarship tenable in Canada (ubc-mastercard-foundation-scholars): not checked as relevant to Bangladeshi master's students; unknown."
+   ],
+   "secondCheck": true
+  },
+  {
+   "code": "CH",
+   "reviewedOn": "2026-11-26",
+   "spouseVisa": {
+    "status": "unknown",
+    "summary": "The cited federal law page requires JavaScript and the Zurich directive is a PDF returned as unreadable binary; I could not verify the student-spouse eligibility rules from either page.",
+    "sourceUrl": "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/migration-integration/einreise-aufenthalt/weisungen/Aus-%20und%20Weiterbildung.pdf"
+   },
+   "together": {
+    "status": "unknown",
+    "summary": "No waiting period appears in the federal family articles read, but no official page confirms that a student's spouse can apply at the same time and travel with the student. Ask the cantonal migration office before planning.",
+    "sourceUrl": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20260201/en/pdf-a/fedlex-data-admin-ch-eli-cc-2007-758-20260201-en-pdf-a-1.pdf"
+   },
+   "workRights": {
+    "status": "unknown",
+    "summary": "The cited federal law PDF was not readable in the page reader, so I could not verify whether a spouse of a master's student may work or which permit conditions apply.",
+    "sourceUrl": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20260201/en/pdf-a/fedlex-data-admin-ch-eli-cc-2007-758-20260201-en-pdf-a-1.pdf"
+   },
+   "restrictions": [
+    {
+     "text": "Art. 44/45: spouse must live with the student, suitable housing, no social assistance, and no supplementary benefits.",
+     "sourceUrl": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20260201/en/pdf-a/fedlex-data-admin-ch-eli-cc-2007-758-20260201-en-pdf-a-1.pdf"
+    },
+    {
+     "text": "B-permit spouses must speak the local language or register for a language course (Zurich: German, leading to at least A1). Not required for short-stay permit family.",
+     "sourceUrl": "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/migration-integration/einreise-aufenthalt/weisungen/Aus-%20und%20Weiterbildung.pdf"
+    },
+    {
+     "text": "Zurich: academic further-education students must show they support the family from their own salary or scholarship; help from parents or relatives is not accepted.",
+     "sourceUrl": "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/migration-integration/einreise-aufenthalt/weisungen/Aus-%20und%20Weiterbildung.pdf"
+    },
+    {
+     "text": "Zurich: outside Swiss universities / universities of applied sciences, family reunification for students is treated differently (generally not granted); family stay ends when studies end.",
+     "sourceUrl": "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/migration-integration/einreise-aufenthalt/weisungen/Aus-%20und%20Weiterbildung.pdf"
+    },
+    {
+     "text": "Short-stay family members' work permit is limited to the sponsor's permit validity.",
+     "sourceUrl": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20260101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20260101-de-pdf-a-2.pdf"
+    }
+   ],
+   "funds": [
+    {
+     "applies": "student",
+     "amount": 21000,
+     "currency": "CHF",
+     "period": "year",
+     "note": "Canton of Zurich: living costs and accommodation for 12 months (Swiss bank statement, guarantor or scholarship). Other cantons may differ.",
+     "sourceUrl": "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/migration-integration/einreise-aufenthalt/weisungen/Aus-%20und%20Weiterbildung.pdf"
+    }
+   ],
+   "fees": [],
+   "processing": [
+    {
+     "applies": "both",
+     "text": "General: national (D) visas are processed by the cantons; as a rule expect one to several months, varying by canton and purpose. No Bangladesh-specific time read.",
+     "sourceUrl": "https://www.sem.admin.ch/sem/en/home/themen/einreise/faq.html"
+    }
+   ],
+   "insurance": null,
+   "accommodation": {
+    "summary": "Suitable, needs-appropriate housing for the family is a legal condition for the spouse's permit; applicants must show it to the canton.",
+    "sourceUrl": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20260201/en/pdf-a/fedlex-data-admin-ch-eli-cc-2007-758-20260201-en-pdf-a-1.pdf"
+   },
+   "allowances": [
+    {
+     "scholarshipSlug": "eth-zurich-esop",
+     "summary": "ESOP: CHF 12,000 per semester (13,500 from HS27) for living and study costs plus tuition waiver. The page mentions no family or spouse allowance.",
+     "sourceUrl": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html"
+    }
+   ],
+   "statistics": [],
+   "statisticsNote": "No official figures on permits for students' spouses or for Bangladeshi dependants were found.",
+   "recentChanges": [],
+   "unknowns": [
+    "Student-spouse eligibility rules and spouse work rights could not be verified because the cited Federal Act page is JavaScript-only and the Zurich directive PDF was returned as unreadable binary.",
+    "Spouse's required income/means: assessed by the canton under SKOS social-assistance guidelines; no fixed figure read.",
+    "Whether the Zurich student directive (dated November 2021) is still current; other cantons (Vaud, Geneva, Bern, Basel etc.) not checked.",
+    "Embassy of Switzerland in Dhaka checklists, fees and processing times (eda.admin.ch denied access).",
+    "Whether master's students receive a B or L permit in the relevant canton, which decides spouse work rights.",
+    "Visa and permit fees; health-insurance rules for the spouse."
+   ],
+   "secondCheck": true
+  },
+  {
+   "code": "DE",
+   "reviewedOn": "2026-11-26",
+   "spouseVisa": {
+    "status": "conditional",
+    "summary": "A student's spouse can get a family visa if married before the student's permit was granted, the stay is expected to exceed 1 year, both are 18+, the spouse has German A1, and income, insurance and living space are sufficient.",
+    "sourceUrl": "https://www.gesetze-im-internet.de/aufenthg_2004/__30.html"
+   },
+   "together": {
+    "status": "no",
+    "summary": "For the current Dhaka family-reunion route, the spouse applies after the student has a German residence permit and address registration. A student-visa portal announced for 1 Jan 2027 will accept joint family applications where applicable, but does not confirm that a master's spouse can qualify before the student arrives.",
+    "sourceUrl": "https://dhaka.diplo.de/bd-en/service/2684978-2684978"
+   },
+   "workRights": {
+    "status": "full",
+    "summary": "Under section 4a, holders of a residence title may work unless a law forbids it; no separate work permit. This is the general rule, so check that the issued permit states work is allowed.",
+    "sourceUrl": "https://www.gesetze-im-internet.de/aufenthg_2004/__4a.html"
+   },
+   "restrictions": [
+    {
+     "text": "Marriage must already exist when the student's permit is granted and the stay must be expected to exceed one year. A one-year master's may not qualify.",
+     "sourceUrl": "https://www.gesetze-im-internet.de/aufenthg_2004/__30.html"
+    },
+    {
+     "text": "Marrying after the student's visa leaves family reunion to the officer's discretion.",
+     "sourceUrl": "https://india.diplo.de/in-en/service/2546328-2546328"
+    },
+    {
+     "text": "Spouse needs basic German (A1) before the visa; in Bangladesh only the Goethe-Institut certificate is accepted (limited exemptions).",
+     "sourceUrl": "https://dhaka.diplo.de/bd-en/service/2685180-2685180"
+    },
+    {
+     "text": "Sufficient living space is required, and subsistence including health insurance without public funds.",
+     "sourceUrl": "https://www.gesetze-im-internet.de/englisch_aufenthg/englisch_aufenthg.html"
+    },
+    {
+     "text": "Student must be able to support the whole family without public funds.",
+     "sourceUrl": "https://www.auswaertiges-amt.de/en/visa-service/buergerservice/faq/09-familiennachzug-studenten/606700"
+    },
+    {
+     "text": "Dhaka only accepts applicants permanently resident in its area; documents include marriage records, QR-code birth certificates, address sketch maps and photos. Verification may be required (10-12 weeks, BDT 35,000).",
+     "sourceUrl": "https://dhaka.diplo.de/bd-en/service/2684978-2684978"
+    }
+   ],
+   "funds": [
+    {
+     "applies": "student",
+     "amount": 11904,
+     "currency": "EUR",
+     "period": "year",
+     "note": "Blocked account figure on the Dhaka student checklist (EUR 992/month). A scholarship confirmation or formal sponsorship letter are alternatives. This does not cover the spouse.",
+     "sourceUrl": "https://dhaka.diplo.de/bd-en/service/2685884-2685884"
+    }
+   ],
+   "fees": [
+    {
+     "applies": "student",
+     "label": "National (D) visa fee, adult (waived for publicly funded scholarship holders)",
+     "amount": 75,
+     "currency": "EUR",
+     "sourceUrl": "https://dhaka.diplo.de/bd-en/service/2682868-2682868"
+    },
+    {
+     "applies": "spouse",
+     "label": "National (D) family visa fee, adult (waived for spouses covered by a public scholarship's funding)",
+     "amount": 75,
+     "currency": "EUR",
+     "sourceUrl": "https://dhaka.diplo.de/bd-en/service/2682868-2682868"
+    },
+    {
+     "applies": "spouse",
+     "label": "Residence permit issued in Germany (statutory fee)",
+     "amount": 100,
+     "currency": "EUR",
+     "sourceUrl": "https://www.gesetze-im-internet.de/aufenthv/__45.html"
+    },
+    {
+     "applies": "spouse",
+     "label": "Document verification, if the embassy requires it",
+     "amount": 35000,
+     "currency": "BDT",
+     "sourceUrl": "https://dhaka.diplo.de/bd-en/service/2684978-2684978"
+    }
+   ],
+   "processing": [
+    {
+     "applies": "spouse",
+     "text": "Dhaka's family-reunion page dated 22 Nov 2026 says processing is usually up to 6 months; the appointment wait is separate.",
+     "sourceUrl": "https://dhaka.diplo.de/bd-en/service/2684978-2684978"
+    },
+    {
+     "applies": "spouse",
+     "text": "The July 2026 Dhaka family-reunion checklist instead gives a minimum processing time of about 8 months, excluding the old-list/appointment wait. The official pages conflict; the current estimate is uncertain.",
+     "sourceUrl": "https://dhaka.diplo.de/resource/blob/2684980/3a0143d4653f218e91a51ddb77c22faf/p-checklist-family-reunion-data.pdf"
+    },
+    {
+     "applies": "student",
+     "text": "Dhaka student visa: processing about 4 weeks once the application is with the embassy; appointment waiting time is separate.",
+     "sourceUrl": "https://dhaka.diplo.de/bd-en/service/2685884-2685884"
+    }
+   ],
+   "insurance": {
+    "summary": "Subsistence rules require sufficient health insurance for family members. Dhaka asks for travel health insurance valid on arrival shortly before issuing the spouse's visa. DAAD says family must be insured from day one.",
+    "sourceUrl": "https://www.daad.de/en/studying-in-germany/scholarships/information-for-scholarship-applicants/"
+   },
+   "accommodation": {
+    "summary": "Sufficient living space is a legal condition for family reunion (children under two are not counted). DAAD says scholarship holders must arrange family accommodation themselves.",
+    "sourceUrl": "https://www.gesetze-im-internet.de/englisch_aufenthg/englisch_aufenthg.html"
+   },
+   "allowances": [
+    {
+     "scholarshipSlug": "daad-epos",
+     "summary": "EPOS lists a monthly allowance for accompanying family members and rent subsidy 'under certain circumstances'; not automatic. The student rate is EUR 992/month for graduates.",
+     "sourceUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database.pdf?detail=50076777"
+    },
+    {
+     "scholarshipSlug": "daad-epos",
+     "summary": "DAAD general rule: partner allowance EUR 276/month and child allowance, only where the programme provides and funding exceeds 6 months. If DAAD funds a German course first, family may come only after it.",
+     "sourceUrl": "https://www.daad.de/en/studying-in-germany/scholarships/information-for-scholarship-applicants/"
+    },
+    {
+     "scholarshipSlug": "daad-epos",
+     "summary": "National visa fee is waived for foreigners on publicly funded scholarships and for their spouse as long as covered by the funding.",
+     "sourceUrl": "https://www.auswaertiges-amt.de/en/visa-service/215870-215870"
+    }
+   ],
+   "statistics": [
+    {
+     "category": "National visas processed: spouse reunification (all sponsor types, not only students)",
+     "nationality": "ALL",
+     "measure": "visas processed at German Embassy Dhaka (applicants mainly Bangladeshi; not a count of approvals)",
+     "value": "654",
+     "period": "calendar 2025",
+     "sampleSize": null,
+     "sourceUrl": "https://www.auswaertiges-amt.de/resource/blob/2756162/ec04907290341d48d55566e631f9d533/statistik-2025-nationale-visa-data.pdf"
+    },
+    {
+     "category": "National visas processed: study (incl. preparation and study applicants)",
+     "nationality": "ALL",
+     "measure": "visas processed at German Embassy Dhaka",
+     "value": "1853",
+     "period": "calendar 2025",
+     "sampleSize": null,
+     "sourceUrl": "https://www.auswaertiges-amt.de/resource/blob/2756162/ec04907290341d48d55566e631f9d533/statistik-2025-nationale-visa-data.pdf"
+    }
+   ],
+   "statisticsNote": "The Federal Foreign Office publishes processed national visas by mission and purpose. It does not separate spouses of students, give outcomes, or give nationality, so no student-spouse approval rate is available.",
+   "recentChanges": [
+    {
+     "date": "2026-11-22",
+     "text": "Current Dhaka family-reunion instructions say the old waiting list is closed and will be processed before new portal registrations; expedited appointments are unavailable.",
+     "sourceUrl": "https://dhaka.diplo.de/bd-en/service/2684978-2684978"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "Upcoming: Dhaka's student-visa portal is scheduled to start for bachelor's/master's applications. It says joint family applications may be submitted 'where applicable'; this does not establish spouse eligibility.",
+     "sourceUrl": "https://dhaka.diplo.de/bd-en/service/2682868-2682868"
+    }
+   ],
+   "unknowns": [
+    "Euro amount of income required for a student's spouse: no official fixed figure found; the local foreigners authority assesses.",
+    "Length of the current Dhaka family-reunion appointment wait.",
+    "Whether any student-spouse can file jointly under the new 2027 student portal.",
+    "Residence Act English translation is current only to May 2024 amendments."
+   ],
+   "secondCheck": true
+  },
+  {
+   "code": "FI",
+   "reviewedOn": "2026-11-26",
+   "spouseVisa": {
+    "status": "conditional",
+    "summary": "Under the current rule, a spouse may apply for a family-ties permit if relationship and income conditions are met. Parliament passed a bill on 25 Nov 2026 that would require the student to live in Finland for one year before the spouse applies; it was not in force on 26 Nov and no start date had been confirmed.",
+    "sourceUrl": "https://infofinland.fi/en/moving-to-finland/non-eu-citizens/family-member-in-finland"
+   },
+   "together": {
+    "status": "unknown",
+    "summary": "The readable official pages did not confirm whether a master's student's spouse can currently lodge together. The bill passed by Parliament would require one year of the student's residence before the spouse may apply, with a transition for applications filed before commencement; that rule is not yet in force.",
+    "sourceUrl": null
+   },
+   "workRights": {
+    "status": "full",
+    "summary": "Once a family-ties permit is granted, the spouse has an unrestricted right to work for as long as it is valid.",
+    "sourceUrl": "https://infofinland.fi/en/work-and-enterprise/finnish-working-life/right-to-work-in-finland"
+   },
+   "upcomingRestriction": {
+    "status": "passed-not-in-force",
+    "effectiveDate": null,
+    "text": "A student must live in Finland for one year before a spouse can apply for family reunification. Parliament passed the bill on 25 Nov 2026; no commencement date was confirmed by 26 Nov.",
+    "sourceUrl": "https://avoindata.eduskunta.fi/api/v1/tables/VaskiData/rows?columnName=Eduskuntatunnus&columnValue=HaVM%2032/2026%20vp&perPage=10&page=0"
+   },
+   "restrictions": [
+    {
+     "text": "Passed-not-in-force bill (not current law as of 26 Nov 2026): would require one year of residence for family of students in secondary and higher education, including master's students. Exceptions include a child the student gives birth to in Finland or an exceptionally weighty reason / a child's best interest.",
+     "sourceUrl": "https://avoindata.eduskunta.fi/api/v1/tables/VaskiData/rows?columnName=Eduskuntatunnus&columnValue=HaVM%2032/2026%20vp&perPage=10&page=0"
+    },
+    {
+     "text": "Passed-not-in-force bill transition: family applications filed before the law enters into force would be decided under the old family provision.",
+     "sourceUrl": "https://avoindata.eduskunta.fi/api/v1/tables/VaskiData/rows?columnName=Eduskuntatunnus&columnValue=HaVM%2032/2026%20vp&perPage=10&page=0"
+    },
+    {
+     "text": "Spouse and sponsor must be married or in a registered partnership, or have cohabited at least 2 years (or share a child, or other important reason). Both must be at least 21 (exception for joint-custody parents).",
+     "sourceUrl": "https://infofinland.fi/en/moving-to-finland/non-eu-citizens/residence-permit-for-a-spouse"
+    },
+    {
+     "text": "Sufficient income for the couple is required for the spouse's permit; the student or the spouse must show it.",
+     "sourceUrl": "https://infofinland.fi/en/moving-to-finland/non-eu-citizens/residence-permit-for-a-spouse"
+    },
+    {
+     "text": "Marriage, birth and similar Bangladeshi certificates must be MFA-authenticated, verified by VFS Global (about 45 working days) and legalised by the Finnish Embassy before applying; translations too if not in Finnish, Swedish or English.",
+     "sourceUrl": "https://finlandabroad.fi/web/bgd/current-affairs/-/asset_publisher/h5w4iTUJhNne/content/verification-of-srilankan-and-bangladeshi-documents-required-from-3rd-of-november-onwards-in-vfs-new-delhi/384951"
+    },
+    {
+     "text": "Identity and biometrics must be done at a Finnish mission or VFS centre; for Bangladesh this is in India (New Delhi), so an Indian visa may be needed.",
+     "sourceUrl": "https://finlandabroad.fi/web/bgd/current-affairs/-/asset_publisher/h5w4iTUJhNne/content/verification-of-srilankan-and-bangladeshi-documents-required-from-3rd-of-november-onwards-in-vfs-new-delhi/384951"
+    }
+   ],
+   "funds": [
+    {
+     "applies": "student",
+     "amount": 800,
+     "currency": "EUR",
+     "period": "month",
+     "note": "EUR 9,600 for a year's permit, plus tuition fees on top. Grants from official sources accepted; private sponsorship by relatives is not.",
+     "sourceUrl": "https://infofinland.fi/en/moving-to-finland/non-eu-citizens/study-in-finland"
+    }
+   ],
+   "fees": [
+    {
+     "applies": "student",
+     "label": "First residence permit for study, online (2026; paper EUR 750)",
+     "amount": 600,
+     "currency": "EUR",
+     "sourceUrl": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute/2025/1336/fin@/media/8402.pdf"
+    },
+    {
+     "applies": "spouse",
+     "label": "First residence permit, other grounds incl. family, adult, online (2026; paper EUR 800)",
+     "amount": 750,
+     "currency": "EUR",
+     "sourceUrl": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute/2025/1336/fin@/media/8402.pdf"
+    }
+   ],
+   "processing": [
+    {
+     "applies": "spouse",
+     "text": "Current processing time not confirmed: the Finnish Immigration Service's processing page could not be read.",
+     "sourceUrl": "https://migri.fi/en/processing-times"
+    },
+    {
+     "applies": "both",
+     "text": "Bangladesh-specific: document verification by VFS Global takes about 45 working days and must finish before the residence permit application and identification appointment.",
+     "sourceUrl": "https://finlandabroad.fi/web/bgd/current-affairs/-/asset_publisher/h5w4iTUJhNne/content/verification-of-srilankan-and-bangladeshi-documents-required-from-3rd-of-november-onwards-in-vfs-new-delhi/384951"
+    }
+   ],
+   "insurance": {
+    "summary": "Students need private medical and medicine insurance (deductible max EUR 300; not travel insurance; at least EUR 120,000 cover for studies under 2 years). The spouse's insurance requirement was not confirmed.",
+    "sourceUrl": "https://infofinland.fi/en/moving-to-finland/non-eu-citizens/study-in-finland"
+   },
+   "accommodation": {
+    "summary": "Official study portal warns that student family housing is limited and spouses may find work hard without local language skills.",
+    "sourceUrl": "https://www.studyinfinland.fi/faq"
+   },
+   "allowances": [],
+   "statistics": [
+    {
+     "category": "First residence permit applications by students' family members",
+     "nationality": "BD",
+     "measure": "applications (count)",
+     "value": "1441 (2024: 1034; 2023: 787)",
+     "period": "calendar 2025",
+     "sampleSize": null,
+     "sourceUrl": "https://avoindata.eduskunta.fi/api/v1/tables/VaskiData/rows?columnName=Eduskuntatunnus&columnValue=HE%20161/2026%20vp&perPage=10&page=0"
+    },
+    {
+     "category": "First residence permits granted to students' family members",
+     "nationality": "ALL",
+     "measure": "permits granted (count)",
+     "value": "7539 (2024: 5877)",
+     "period": "calendar 2025",
+     "sampleSize": null,
+     "sourceUrl": "https://avoindata.eduskunta.fi/api/v1/tables/VaskiData/rows?columnName=Eduskuntatunnus&columnValue=HE%20161/2026%20vp&perPage=10&page=0"
+    },
+    {
+     "category": "First family-ties permits granted to students' spouses",
+     "nationality": "ALL",
+     "measure": "permits granted (count)",
+     "value": "4089 (2024 full year: 3269)",
+     "period": "1 Jan-14 Sep 2025",
+     "sampleSize": null,
+     "sourceUrl": "https://avoindata.eduskunta.fi/api/v1/tables/VaskiData/rows?columnName=Eduskuntatunnus&columnValue=HE%20161/2026%20vp&perPage=10&page=0"
+    },
+    {
+     "category": "First student residence permit decisions (students themselves)",
+     "nationality": "ALL",
+     "measure": "share of negative decisions",
+     "value": "8.5%",
+     "period": "calendar 2025",
+     "sampleSize": null,
+     "sourceUrl": "https://avoindata.eduskunta.fi/api/v1/tables/VaskiData/rows?columnName=Eduskuntatunnus&columnValue=HE%20161/2026%20vp&perPage=10&page=0"
+    }
+   ],
+   "statisticsNote": "Figures come from Government bill HE 161/2026 (source: Migri). Bangladesh was among the two largest nationalities for students' family applications. No Bangladesh-specific approval or refusal rate for dependants was found; Migri's statistics service was not used.",
+   "recentChanges": [
+    {
+     "date": "2026-09-10",
+     "text": "Proposed bill HE 161/2026 (not then law): a one-year wait before students' family reunification, language requirement for student permits, and student funds level moved to a decree.",
+     "sourceUrl": "https://avoindata.eduskunta.fi/api/v1/tables/VaskiData/rows?columnName=Eduskuntatunnus&columnValue=HE%20161/2026%20vp&perPage=10&page=0"
+    },
+    {
+     "date": "2026-11-25",
+     "text": "Passed by Parliament, not yet in force as of 26 Nov 2026: the student-family waiting period would be one year, with a transition for applications filed before commencement. The commencement date was not published in the parliamentary record read; do not treat the bill as current law.",
+     "sourceUrl": "https://avoindata.eduskunta.fi/api/v1/tables/VaskiData/rows?columnName=Eduskuntatunnus&columnValue=HE%20161/2026%20vp&perPage=10&page=0"
+    }
+   ],
+   "unknowns": [
+    "Whether a master's student's spouse may currently lodge a family-ties application at the same time: Migri pages were blocked and the readable official pages did not confirm simultaneous filing.",
+    "Exact entry-into-force date of the new law (bill says early 2027).",
+    "Spouse income threshold in euros: Migri (migri.fi) blocks automated access and no other official page read states the current amount.",
+    "migri.fi, valtioneuvosto.fi and intermin.fi could not be read (HTTP 403 bot check); current Migri processing times are therefore missing.",
+    "Whether the spouse needs private health insurance.",
+    "Whether the student's scholarship status changes the family funds assessment."
+   ],
+   "secondCheck": true
+  },
+  {
+   "code": "FR",
+   "reviewedOn": "2026-11-26",
+   "spouseVisa": {
+    "status": "conditional",
+    "summary": "No spouse visa attached to a student visa. Family reunification needs the student to have 18 months' lawful residence first. Campus France Bangladesh says a spouse may only visit on a short-stay visa of about 3 months.",
+    "sourceUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11166?lang=en"
+   },
+   "together": {
+    "status": "no",
+    "summary": "The student visa covers only the student. A spouse would need a separate visa on their own merits; a long-stay 'visitor' visa exists (no work), but no official page read confirms it is granted to a student's spouse.",
+    "sourceUrl": "https://www.bangladesh.campusfrance.org/en/faq/i-am-going-to-apply-for-a-student-visa-and-i-would-like-to-bring-my-spouse-with-me-to-france"
+   },
+   "workRights": {
+    "status": "unknown",
+    "summary": "The official visitor page bars work for visitor status, but the opened family-reunification page does not state the spouse's work entitlement after reunification. Do not assume the visitor restriction applies to that later permit.",
+    "sourceUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/F302?lang=en"
+   },
+   "restrictions": [
+    {
+     "text": "Family reunification: sponsor needs a residence document of at least 1 year (student counts) and 18 months' residence; legally married adult spouse living abroad.",
+     "sourceUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11166?lang=en"
+    },
+    {
+     "text": "Reunification income: for 2-3 people, average gross minimum wage over the previous 12 months, EUR 1,867.02/month.",
+     "sourceUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11166?lang=en"
+    },
+    {
+     "text": "Reunification housing: minimum 22-28 m2 for a couple depending on zone, meeting health standards.",
+     "sourceUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11166?lang=en"
+    },
+    {
+     "text": "Visitor status: sufficient resources (own or a family member's), health insurance, and a commitment not to work.",
+     "sourceUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/F302?lang=en"
+    }
+   ],
+   "funds": [
+    {
+     "applies": "student",
+     "amount": 877.5,
+     "currency": "EUR",
+     "period": "month",
+     "note": "Minimum resources for the student visa/permit.",
+     "sourceUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231?lang=en"
+    },
+    {
+     "applies": "spouse",
+     "amount": 17735.19,
+     "currency": "EUR",
+     "period": "year",
+     "note": "Only for the 'visitor' card (single person; EUR 1,477.93 net/month). Applies only if the spouse obtains visitor status; French-language page may show an older figure.",
+     "sourceUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/F302?lang=en"
+    },
+    {
+     "applies": "both",
+     "amount": 1867.02,
+     "currency": "EUR",
+     "period": "month",
+     "note": "Only for family reunification after 18 months (household of 2-3).",
+     "sourceUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11166?lang=en"
+    }
+   ],
+   "fees": [
+    {
+     "applies": "student",
+     "label": "Validation of student long-stay visa (VLS-TS) after arrival; consular visa fee extra",
+     "amount": 150,
+     "currency": "EUR",
+     "sourceUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231?lang=en"
+    }
+   ],
+   "processing": [
+    {
+     "applies": "spouse",
+     "text": "General: family reunification decision due within 6 months of a complete OFII file; no reply means refusal. This starts only after the 18-month residence period, with the consular visa afterwards.",
+     "sourceUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11166?lang=en"
+    }
+   ],
+   "insurance": {
+    "summary": "The visitor card requires health insurance for the whole stay. Eiffel scholarship supplemental cover excludes accompanying family members.",
+    "sourceUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/F302?lang=en"
+   },
+   "accommodation": {
+    "summary": "Family reunification requires normal, decent housing: at least 22 m2 (zones A bis/A), 24 m2 (B1/B2) or 28 m2 (C) for a couple.",
+    "sourceUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11166?lang=en"
+   },
+   "allowances": [
+    {
+     "scholarshipSlug": "france-excellence-eiffel",
+     "summary": "Master's allowance EUR 1,200/month for the scholar only; the supplemental health scheme excludes accompanying family. No family allowance found in the 2027 rules.",
+     "sourceUrl": "https://www.campusfrance.org/system/files/medias/documents/2026-10/reglementation_bourse_eiffel_2027_EN.pdf"
+    },
+    {
+     "scholarshipSlug": "france-excellence-eiffel",
+     "summary": "The 2027 scholar's undertaking states that facilities given to the scholar (funding, visa, residence card) do not extend to family members who might join.",
+     "sourceUrl": "https://www.campusfrance.org/system/files/medias/documents/2026-10/Engagement_boursier_eiffel_2027.pdf"
+    }
+   ],
+   "statistics": [],
+   "statisticsNote": "No official figures on visas for spouses of students, or for Bangladeshi dependants, were found.",
+   "recentChanges": [
+    {
+     "date": "2026-08-01",
+     "text": "Government page updated 1 August 2026 shows the student minimum resources as EUR 877.5/month.",
+     "sourceUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231?lang=en"
+    }
+   ],
+   "unknowns": [
+    "Work rights for a spouse after family reunification with a student: not stated on the opened official family-reunification page; the official visitor page only confirms no work on visitor status.",
+    "Whether the French mission in Dhaka will issue a long-stay visitor visa to the spouse of a student.",
+    "france-visas.gouv.fr (HTTP 403) could not be read: visa fees, Dhaka document lists and processing times are missing.",
+    "legifrance.gouv.fr (bot check) could not be read to verify the work entitlement of a reunified student's spouse."
+   ],
+   "secondCheck": true
+  },
+  {
+   "code": "GB",
+   "reviewedOn": "2026-11-26",
+   "spouseVisa": {
+    "status": "exception",
+    "summary": "Only if the student is government-sponsored on a course over 6 months, or on a full-time postgraduate course of 9+ months that is a PhD/doctorate or research-based higher degree. A typical taught master's started since 1 Jan 2024 does not qualify.",
+    "sourceUrl": "https://www.gov.uk/student-visa/family-members"
+   },
+   "together": {
+    "status": "yes",
+    "summary": "Where eligible, the partner may apply at the same time as the student (combined funds) or later, from outside the UK using the student's application number. Entry clearance must be obtained before arrival.",
+    "sourceUrl": "https://www.gov.uk/student-visa/family-members"
+   },
+   "workRights": {
+    "status": "full",
+    "summary": "A dependant partner's visa allows work, including self-employment, except as a professional sportsperson or sports coach (some limits apply only to certain further-application cases). No public funds.",
+    "sourceUrl": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student"
+   },
+   "restrictions": [
+    {
+     "text": "Qualifying student: government scholarship/sponsorship and full-time course of 6 months or longer, OR full-time postgraduate course of 9 months or longer that (starting 1 Jan 2024 or later) is a PhD/doctorate or research-based higher degree.",
+     "sourceUrl": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student"
+    },
+    {
+     "text": "'Research-based higher degree' means the research component is larger than any taught component measured by student effort.",
+     "sourceUrl": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-introduction"
+    },
+    {
+     "text": "Partner: spouse or civil partner (marriage valid where it took place), or unmarried partner in a durable relationship of at least 2 years; both 18 or over.",
+     "sourceUrl": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-relationship-with-partner"
+    },
+    {
+     "text": "Applicants covered by the tuberculosis rules (check for Bangladesh) must provide a TB certificate.",
+     "sourceUrl": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student"
+    },
+    {
+     "text": "Chevening: scholars are advised not to bring dependants and the programme will not endorse dependants' visa applications.",
+     "sourceUrl": "https://www.chevening.org/wp-content/uploads/2026/08/Terms-Conditions-Scholarships_-August-2026-1.pdf"
+    }
+   ],
+   "funds": [
+    {
+     "applies": "student",
+     "amount": 1529,
+     "currency": "GBP",
+     "period": "month",
+     "note": "London living funds, up to 9 months, plus unpaid first-year tuition. Rises to GBP 1,570 for applications from 30 Nov 2026.",
+     "sourceUrl": "https://www.gov.uk/student-visa/money"
+    },
+    {
+     "applies": "student",
+     "amount": 1171,
+     "currency": "GBP",
+     "period": "month",
+     "note": "Outside London, up to 9 months, plus tuition. Rises to GBP 1,203 for applications from 30 Nov 2026.",
+     "sourceUrl": "https://www.gov.uk/student-visa/money"
+    },
+    {
+     "applies": "student",
+     "amount": 1570,
+     "currency": "GBP",
+     "period": "month",
+     "note": "New London figure for applications made on or after 30 Nov 2026.",
+     "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026-accessible"
+    },
+    {
+     "applies": "student",
+     "amount": 1203,
+     "currency": "GBP",
+     "period": "month",
+     "note": "New outside-London figure for applications made on or after 30 Nov 2026.",
+     "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026-accessible"
+    },
+    {
+     "applies": "spouse",
+     "amount": 845,
+     "currency": "GBP",
+     "period": "month",
+     "note": "London, per partner, up to 9 months, in addition to the student's funds; held 28 days (sponsorship covering both can replace this).",
+     "sourceUrl": "https://www.gov.uk/student-visa/family-members"
+    },
+    {
+     "applies": "spouse",
+     "amount": 680,
+     "currency": "GBP",
+     "period": "month",
+     "note": "Outside London, per partner, up to 9 months, in addition to the student's funds.",
+     "sourceUrl": "https://www.gov.uk/student-visa/family-members"
+    }
+   ],
+   "fees": [
+    {
+     "applies": "student",
+     "label": "Student visa application from outside the UK",
+     "amount": 558,
+     "currency": "GBP",
+     "sourceUrl": "https://www.gov.uk/student-visa"
+    },
+    {
+     "applies": "spouse",
+     "label": "Dependant partner visa application",
+     "amount": 558,
+     "currency": "GBP",
+     "sourceUrl": "https://www.gov.uk/student-visa/family-members"
+    },
+    {
+     "applies": "student",
+     "label": "Immigration Health Surcharge, per year",
+     "amount": 776,
+     "currency": "GBP",
+     "sourceUrl": "https://www.gov.uk/healthcare-immigration-application/how-much-pay"
+    },
+    {
+     "applies": "spouse",
+     "label": "Immigration Health Surcharge, per year (adult dependant of a student)",
+     "amount": 776,
+     "currency": "GBP",
+     "sourceUrl": "https://www.gov.uk/healthcare-immigration-application/how-much-pay"
+    }
+   ],
+   "processing": [
+    {
+     "applies": "student",
+     "text": "General (not Bangladesh-specific): decision usually within 3 weeks when applying outside the UK.",
+     "sourceUrl": "https://www.gov.uk/guidance/visa-processing-times-applications-outside-the-uk"
+    },
+    {
+     "applies": "spouse",
+     "text": "No separate student-dependant figure published on the pages read; the 12-week 'family' figures are a different route (family of settled persons) and should not be applied.",
+     "sourceUrl": "https://www.gov.uk/guidance/visa-processing-times-applications-outside-the-uk"
+    }
+   ],
+   "insurance": {
+    "summary": "Each applicant pays the Immigration Health Surcharge with the visa (GBP 776 a year for students and their dependants; partial years are rounded as GOV.UK describes), giving access to NHS care.",
+    "sourceUrl": "https://www.gov.uk/healthcare-immigration-application/how-much-pay"
+   },
+   "accommodation": {
+    "summary": "No immigration requirement to show accommodation for a dependant was found on the pages read.",
+    "sourceUrl": "https://www.gov.uk/student-visa/family-members"
+   },
+   "allowances": [
+    {
+     "scholarshipSlug": "chevening-bangladesh",
+     "summary": "Award covers the scholar only. No financial or pastoral support for dependants, no travel, and the programme will not endorse dependants' visa applications; scholars are advised not to bring them.",
+     "sourceUrl": "https://www.chevening.org/wp-content/uploads/2026/08/Terms-Conditions-Scholarships_-August-2026-1.pdf"
+    },
+    {
+     "scholarshipSlug": "commonwealth-masters",
+     "summary": "No spouse allowance listed. Child allowance (GBP 622 first child, 154 second/third) only for widowed, divorced or single-parent scholars. CSC says families must be largely self-funded.",
+     "sourceUrl": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/"
+    }
+   ],
+   "statistics": [
+    {
+     "category": "Entry clearance: Sponsored study, Student, dependants (partners and children)",
+     "nationality": "BD",
+     "measure": "grant rate = issued/(issued+refused), computed from official outcome counts; withdrawals excluded",
+     "value": "83.1% (735 issued, 149 refused)",
+     "period": "Year ending Sep 2026",
+     "sampleSize": "884 decisions",
+     "sourceUrl": "https://assets.publishing.service.gov.uk/media/6afd7db5df17de35d3a44e5f/entry-clearance-visa-outcomes-datasets-sep-2026.xlsx"
+    },
+    {
+     "category": "Entry clearance: Sponsored study, Student, dependants (partners and children)",
+     "nationality": "BD",
+     "measure": "grant rate = issued/(issued+refused), computed from official outcome counts; withdrawals excluded",
+     "value": "93.7% (1,468 issued, 98 refused)",
+     "period": "Year ending Sep 2025",
+     "sampleSize": "1,566 decisions",
+     "sourceUrl": "https://assets.publishing.service.gov.uk/media/6afd7db5df17de35d3a44e5f/entry-clearance-visa-outcomes-datasets-sep-2026.xlsx"
+    },
+    {
+     "category": "Entry clearance: Sponsored study, Student, dependants (partners and children)",
+     "nationality": "ALL",
+     "measure": "grant rate = issued/(issued+refused), computed from official outcome counts; withdrawals excluded",
+     "value": "86.2% (13,514 issued, 2,169 refused)",
+     "period": "Year ending Sep 2026",
+     "sampleSize": "15,683 decisions",
+     "sourceUrl": "https://assets.publishing.service.gov.uk/media/6afd7db5df17de35d3a44e5f/entry-clearance-visa-outcomes-datasets-sep-2026.xlsx"
+    },
+    {
+     "category": "Entry clearance: Sponsored study, Student, main applicants (all course levels)",
+     "nationality": "BD",
+     "measure": "grant rate = issued/(issued+refused), computed from official outcome counts; withdrawals excluded",
+     "value": "74.6% (5,588 issued, 1,899 refused)",
+     "period": "Year ending Sep 2026",
+     "sampleSize": "7,487 decisions",
+     "sourceUrl": "https://assets.publishing.service.gov.uk/media/6afd7db5df17de35d3a44e5f/entry-clearance-visa-outcomes-datasets-sep-2026.xlsx"
+    }
+   ],
+   "statisticsNote": "Home Office quarterly data (published 26 Nov 2026; 2026 figures provisional) give Student dependant outcomes by nationality. 'Dependant' includes children as well as partners and does not separate master's students. Outcomes may relate to earlier applications.",
+   "recentChanges": [
+    {
+     "date": "2026-11-30",
+     "text": "Upcoming from 30 November 2026: student living-fund figures rise to GBP 1,570 (London) and GBP 1,203 (outside London). HC 584 changes ST 12 only, not the dependant figures.",
+     "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026-accessible"
+    },
+    {
+     "date": "2026-04-08",
+     "text": "Student and dependant visa fee is GBP 558 (previously GBP 524).",
+     "sourceUrl": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-april-2026"
+    },
+    {
+     "date": "2024-01-01",
+     "text": "Taught postgraduate students (courses starting from this date) can no longer bring dependants unless government-sponsored.",
+     "sourceUrl": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student"
+    }
+   ],
+   "unknowns": [
+    "Whether a particular master's counts as 'research-based' must be confirmed by the university on the CAS.",
+    "Bangladesh-specific or dependant-specific processing time.",
+    "Statistics split by spouse versus child, or by master's level: not in the dataset used.",
+    "Handbook detail for Commonwealth scholars bringing a spouse (not read)."
+   ],
+   "secondCheck": true
+  },
+  {
+   "code": "HU",
+   "reviewedOn": "2026-11-26",
+   "spouseVisa": {
+    "status": "no",
+    "summary": "No dependant route: a student (or training) residence permit holder cannot be a sponsor for a spouse's family-reunification permit (Act XC of 2023, s.54(6) and s.71(4)(g)). Applies to master's students, with or without scholarship.",
+    "sourceUrl": "https://net.jogtar.hu/jogszabaly?docid=a2300090.tv"
+   },
+   "together": {
+    "status": "no",
+    "summary": "The spouse cannot apply as the student's dependant, either together or later. Coming would require the spouse to qualify for a permit entirely on their own grounds, which was not assessed here.",
+    "sourceUrl": "https://net.jogtar.hu/jogszabaly?docid=a2300090.tv"
+   },
+   "workRights": {
+    "status": "none",
+    "summary": "There is no student-dependant permit, so no spouse work right flows from the student's status.",
+    "sourceUrl": "https://net.jogtar.hu/jogszabaly?docid=a2300090.tv"
+   },
+   "restrictions": [
+    {
+     "text": "Section 54(6): no other third-country national's residence title may be based on the stay of a study-permit holder (exception only for a child born in Hungary, s.71(5)).",
+     "sourceUrl": "https://net.jogtar.hu/jogszabaly?docid=a2300090.tv"
+    },
+    {
+     "text": "Section 71(4)(g): family reunification permit is refused where the sponsor holds a study permit (including job-search/business start after study) or a training permit.",
+     "sourceUrl": "https://net.jogtar.hu/jogszabaly?docid=a2300090.tv"
+    },
+    {
+     "text": "Stipendium Hungaricum call repeats that study-permit applicants or holders' family cannot get family reunification under current law.",
+     "sourceUrl": "https://stipendiumhungaricum.hu/wp-content/uploads/2025/10/BA_MA_OTM_Call_for_Applications_2026_27.pdf"
+    }
+   ],
+   "funds": [],
+   "fees": [],
+   "processing": [],
+   "insurance": null,
+   "accommodation": null,
+   "allowances": [
+    {
+     "scholarshipSlug": "stipendium-hungaricum",
+     "summary": "No visa help, administrative services or extra money for family members or accompanying persons; the scholarship contributes only to the scholar's living costs.",
+     "sourceUrl": "https://stipendiumhungaricum.hu/documents/stipendium_hungaricum/OR/SH_OR.pdf"
+    },
+    {
+     "scholarshipSlug": "stipendium-hungaricum",
+     "summary": "2026/27 bachelor's/master's call states the same and notes family reunification is not granted for study-permit holders' families.",
+     "sourceUrl": "https://stipendiumhungaricum.hu/wp-content/uploads/2025/10/BA_MA_OTM_Call_for_Applications_2026_27.pdf"
+    }
+   ],
+   "statistics": [],
+   "statisticsNote": "No dependant statistics apply or were found, since the student route does not provide family reunification.",
+   "recentChanges": [
+    {
+     "date": "2024-01-01",
+     "text": "Act XC of 2023 entered into force (s.285); under it study-permit holders cannot sponsor family reunification (the relevant subsections carry later amendment markers).",
+     "sourceUrl": "https://net.jogtar.hu/jogszabaly?docid=a2300090.tv"
+    }
+   ],
+   "unknowns": [
+    "oif.gov.hu (immigration authority) returned HTTP 403; the position rests on the consolidated Act (Jogtar) and the official scholarship documents.",
+    "Whether a short-stay visit or an independent permit (e.g. the spouse's own study or work permit) is realistic for a Bangladeshi spouse.",
+    "Student proof-of-funds amount, permit fees, processing times and Bangladesh application location.",
+    "When the current wording of s.54(6) and s.71(4)(g) took effect (amendment markers not traced)."
+   ],
+   "secondCheck": true
+  },
+  {
+   "code": "IE",
+   "reviewedOn": "2026-11-26",
+   "spouseVisa": {
+    "status": "exception",
+    "summary": "An ordinary master's student is generally ineligible to sponsor a spouse. Exceptions include PhD students and students on an ISD-approved scholarship programme; whether a particular scholarship qualifies must be confirmed.",
+    "sourceUrl": "https://www.irishimmigration.ie/coming-to-join-family-in-ireland/joining-a-non-eea-non-swiss-national/join-non-eea-family-member/"
+   },
+   "together": {
+    "status": "unknown",
+    "summary": "The current policy permits immediate family reunification for PhD and ISD-approved scholarship sponsors, but does not say whether a spouse can submit at the same time as the initial student application. Ordinary master's students are ineligible sponsors.",
+    "sourceUrl": "https://www.irishimmigration.ie/coming-to-join-family-in-ireland/joining-a-non-eea-non-swiss-national/join-non-eea-family-member/"
+   },
+   "workRights": {
+    "status": "unknown",
+    "summary": "Ordinary student permission does not provide a spouse route. The work conditions for a spouse admitted under an exceptional PhD or scholarship route were not confirmed from the current policy pages.",
+    "sourceUrl": null
+   },
+   "restrictions": [
+    {
+     "text": "Family members generally may not join a non-EEA student, but a spouse may apply immediately if the student is a PhD student or on an ISD-approved scholarship programme (Category B).",
+     "sourceUrl": "https://www.irishimmigration.ie/coming-to-join-family-in-ireland/joining-a-non-eea-non-swiss-national/join-non-eea-family-member/"
+    },
+    {
+     "text": "The student-permission page says family members of most non-EEA students must apply for a visa in their own right; the PhD and approved-scholarship exceptions are listed in the 2026 family-reunification policy.",
+     "sourceUrl": "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/student-permission/"
+    },
+    {
+     "text": "Master's degree students must pay fees up front (at least EUR 6,000 if higher) and hold private medical insurance.",
+     "sourceUrl": "https://assets.ireland.ie/documents/NDVO_20250708_IRL_Visa_checklist_Study.pdf"
+    }
+   ],
+   "funds": [
+    {
+     "applies": "student",
+     "amount": 10000,
+     "currency": "EUR",
+     "period": "year",
+     "note": "Visa-required students: immediate access to at least EUR 10,000, plus ready access to EUR 10,000 per further year, in addition to fees. Does not cover a spouse.",
+     "sourceUrl": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/a-fee-paying-private-primary-or-secondary-school/information-on-student-finances/"
+    }
+   ],
+   "fees": [
+    {
+     "applies": "student",
+     "label": "Single-entry visa",
+     "amount": 60,
+     "currency": "EUR",
+     "sourceUrl": "https://www.irishimmigration.ie/preclearance-and-entry-visas-fees/"
+    },
+    {
+     "applies": "student",
+     "label": "Immigration registration certificate (IRP)",
+     "amount": 300,
+     "currency": "EUR",
+     "sourceUrl": "https://www.irishimmigration.ie/registering-your-immigration-permission/how-to-register-your-immigration-permission-for-the-first-time/required-documents/"
+    }
+   ],
+   "processing": [],
+   "insurance": {
+    "summary": "Students must have private medical insurance. The insurance conditions for a spouse admitted under an exceptional PhD or scholarship route were not confirmed.",
+    "sourceUrl": "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/student-permission/"
+   },
+   "accommodation": null,
+   "allowances": [
+    {
+     "scholarshipSlug": "ireland-international-education-scholarship",
+     "summary": "EUR 10,000 stipend and one-year fee waiver. No support for relatives or dependants; the FAQ warns family members needing a visa might not be granted one.",
+     "sourceUrl": "https://hea.ie/assets/uploads/2026/01/2026-GOI-IES-FAQs_Updated_28-January-2026.pdf"
+    }
+   ],
+   "statistics": [],
+   "statisticsNote": "No dependant statistics for students were found; the route is not open to master's students' spouses apart from the stated exceptions.",
+   "recentChanges": [
+    {
+     "date": "2026-06-12",
+     "text": "In force for applications from 12 June 2026: ordinary student-permission holders remain ineligible sponsors, with immediate family reunification available to PhD students and students on ISD-approved scholarship programmes.",
+     "sourceUrl": "https://www.irishimmigration.ie/coming-to-join-family-in-ireland/joining-a-non-eea-non-swiss-national/join-non-eea-family-member/"
+    }
+   ],
+   "unknowns": [
+    "Whether any scholarship in the catalogue is ISD-approved: the public policy lists the category but does not identify this catalogue's programmes.",
+    "Whether a spouse admitted under the PhD or approved-scholarship exception has permission to work: not confirmed from the pages read.",
+    "No public list of ISD-approved scholarship programmes was found; do not assume GOI-IES or another catalogue award qualifies.",
+    "Whether a spouse could realistically get an independent permission or short visit visa alongside the student.",
+    "Where Bangladeshi applicants lodge visas and current processing times (the New Delhi information leaflet returned HTTP 403)."
+   ],
+   "secondCheck": true
+  },
+  {
+   "code": "IT",
+   "reviewedOn": "2026-11-26",
+   "spouseVisa": {
+    "status": "unknown",
+    "summary": "The cited law page did not expose readable text establishing whether a master's student can bring a spouse. The official integration portal describes family reunification generally and mentions entry accompanying a family member, but does not establish this student-specific route.",
+    "sourceUrl": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art29"
+   },
+   "together": {
+    "status": "unknown",
+    "summary": "The cited legal page did not expose readable text confirming whether a spouse may apply alongside a master's student or what the process requires.",
+    "sourceUrl": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1999-08-31;394~art6"
+   },
+   "workRights": {
+    "status": "unknown",
+    "summary": "The cited legal page did not expose readable text confirming work rights for a spouse admitted as a master's student's family member.",
+    "sourceUrl": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art30"
+   },
+   "restrictions": [
+    {
+     "text": "Reunification right requires the sponsor to hold a permit of at least one year (study counts).",
+     "sourceUrl": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art28"
+    },
+    {
+     "text": "Since law 187/2024, requesting later reunification for a spouse requires 2 years of uninterrupted legal residence, which a student on a 2-year master's will generally not reach in time.",
+     "sourceUrl": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art28"
+    },
+    {
+     "text": "Spouse must be at least 18 and not legally separated.",
+     "sourceUrl": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art29"
+    },
+    {
+     "text": "Housing must be certified suitable by the municipality (e.g. at least 28 m2 for two people; stricter occupancy check since law 187/2024).",
+     "sourceUrl": "https://integrazionemigranti.gov.it/it-it/Ricerca-news/Dettaglio-news/id/2002/Ricongiungimento-familiare-chi-ne-ha-diritto-e-come-si-richiede"
+    },
+    {
+     "text": "Dhaka requires apostilled marriage certificate and Nikah Nama (Bangla and English) for spouses, plus the nulla osta from Italy's Immigration Desk.",
+     "sourceUrl": "https://ambdhaka.esteri.it/wp-content/uploads/2026/08/Family-reunion-SUI.pdf"
+    },
+    {
+     "text": "Student visa in Dhaka needs Universitaly pre-enrolment, 12 months of bank statements and accommodation proof; a scholarship does not exempt from showing financial means.",
+     "sourceUrl": "https://ambdhaka.esteri.it/wp-content/uploads/2026/07/Study-University-pre-enrolment.pdf"
+    }
+   ],
+   "funds": [
+    {
+     "applies": "student",
+     "amount": 10179.85,
+     "currency": "EUR",
+     "period": "year",
+     "note": "Minimum for study visa from academic year 2026/27; tuition not included.",
+     "sourceUrl": "https://consbuenosaires.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/studenti-internazionali-nuove-indicazioni-su-visto-e-immatricolazione-per-gli-anni-accademici-2026-2027-e-2027-2028/"
+    },
+    {
+     "applies": "spouse",
+     "amount": 10651.68,
+     "currency": "EUR",
+     "period": "year",
+     "note": "Calculated, not published as such: income test = annual social allowance (2026: 546.24 x 13 = 7,101.12) plus half for one family member. How a student's savings count toward this 'income' is not confirmed.",
+     "sourceUrl": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.assegno-sociale-50184.assegno-sociale.html"
+    }
+   ],
+   "fees": [
+    {
+     "applies": "student",
+     "label": "National study visa (D), Dhaka, paid in BDT",
+     "amount": 50,
+     "currency": "EUR",
+     "sourceUrl": "https://ambdhaka.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/quanto-costa-un-visto-e-come-pagare/"
+    },
+    {
+     "applies": "spouse",
+     "label": "National visa (D) other than study, Dhaka, paid in BDT",
+     "amount": 116,
+     "currency": "EUR",
+     "sourceUrl": "https://ambdhaka.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/quanto-costa-un-visto-e-come-pagare/"
+    }
+   ],
+   "processing": [
+    {
+     "applies": "spouse",
+     "text": "General legal deadline: family nulla osta within 150 days of the request; the visa step comes after. Not Bangladesh-specific.",
+     "sourceUrl": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art29"
+    },
+    {
+     "applies": "spouse",
+     "text": "Dhaka: the embassy/VFS may request additional documents for family visas; applicants must monitor the VFS tracker for requests and deadlines. No processing time published on pages read.",
+     "sourceUrl": "https://ambdhaka.esteri.it/en/news/dall_ambasciata/2026/04/important-information-on-requests-for-additional-documents-for-family-visas/"
+    },
+    {
+     "applies": "student",
+     "text": "Dhaka: pre-enrolled students are emailed by VFS Global for an appointment; last submission day for university pre-enrolment visas for 2026/27 was 30 November 2026.",
+     "sourceUrl": "https://ambdhaka.esteri.it/en/news/dall_ambasciata/2026/06/notice-for-student-visa-applicants/"
+    }
+   ],
+   "insurance": {
+    "summary": "Holders of a family-reasons permit must register with the National Health Service (SSN). Cover before registration was not confirmed. Dhaka's student visa checklist requires Schengen-wide travel insurance.",
+    "sourceUrl": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art34"
+   },
+   "accommodation": {
+    "summary": "Spouse route requires a home certified as meeting health and suitability standards and occupancy limits (about 28 m2 for 2 people), accepted before the nulla osta.",
+    "sourceUrl": "https://integrazionemigranti.gov.it/it-it/Ricerca-news/Dettaglio-news/id/2002/Ricongiungimento-familiare-chi-ne-ha-diritto-e-come-si-richiede"
+   },
+   "allowances": [
+    {
+     "scholarshipSlug": "maeci-italian-government-grants",
+     "summary": "2026/27 MAECI call: EUR 10,800 for 9 months with health insurance for the recipient only; the call text mentions no family or spouse allowance.",
+     "sourceUrl": "https://www.esteri.it/wp-content/uploads/2026/03/Bando-26-27-ENG.pdf"
+    }
+   ],
+   "statistics": [],
+   "statisticsNote": "No official figures on student-spouse visas or Bangladeshi student dependants were found. Not a sign of zero or low issuance.",
+   "recentChanges": [
+    {
+     "date": "2024-12",
+     "text": "Law 187/2024: 2-year residence before spouse reunification requests and stricter housing occupancy checks.",
+     "sourceUrl": "https://integrazionemigranti.gov.it/it-it/Ricerca-news/Dettaglio-news/id/2002/Ricongiungimento-familiare-chi-ne-ha-diritto-e-come-si-richiede"
+    },
+    {
+     "date": "2026-06",
+     "text": "From academic year 2026/27 the study-visa means requirement is at least EUR 10,179.85 a year.",
+     "sourceUrl": "https://consbuenosaires.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/studenti-internazionali-nuove-indicazioni-su-visto-e-immatricolazione-per-gli-anni-accademici-2026-2027-e-2027-2028/"
+    }
+   ],
+   "unknowns": [
+    "Whether a master's student may bring a spouse, apply together, and what work rights a student-family permit provides: the cited Normattiva pages did not expose the relevant text; the readable official integration portal pages were not student-specific.",
+    "How Sportello Unico offices apply the income test to a student with savings/scholarship but no Italian income, and whether the 'al seguito' route is accepted in practice for students.",
+    "Whether the 2-year rule is ever applied to accompanying (al seguito) requests; no official clarification found.",
+    "VFS Global Bangladesh checklists and fees (HTTP 403).",
+    "Dhaka processing and appointment times for family visas.",
+    "Residence permit (permesso di soggiorno) fees for student and spouse."
+   ],
+   "secondCheck": true
+  },
+  {
+   "code": "JP",
+   "reviewedOn": "2026-11-26",
+   "spouseVisa": {
+    "status": "yes",
+    "summary": "'Dependent' (Family Stay) status covers a spouse supported by a foreigner holding 'Student' status. Granted case by case; proof of the relationship and of the student's means (bank balance or scholarship certificate) is required. Period up to 5 years, set individually.",
+    "sourceUrl": "https://www.moj.go.jp/isa/applications/status/dependent.html"
+   },
+   "together": {
+    "status": "unknown",
+    "summary": "No official page read says whether the spouse's Certificate of Eligibility may be filed together with the student's. It asks for the student's passport or residence card copy. MEXT asks its grantees to arrive alone first, secure housing, then bring family.",
+    "sourceUrl": "https://www.moj.go.jp/isa/applications/status/dependent.html"
+   },
+   "workRights": {
+    "status": "permit-required",
+    "summary": "A Dependent may work only with 'permission to engage in other activity'. The blanket permission allows up to 28 hours a week (application form only); anything beyond needs individual permission.",
+    "sourceUrl": "https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri07_00004.html"
+   },
+   "restrictions": [
+    {
+     "text": "The spouse must be supported by the student; submit a document proving the relationship (family register, marriage acceptance certificate, marriage certificate copy, etc.), with a Japanese translation.",
+     "sourceUrl": "https://www.moj.go.jp/isa/applications/status/dependent.html"
+    },
+    {
+     "text": "A student sponsor shows a bank balance certificate in their name, or a scholarship certificate stating amount and period, or other proof the spouse's living costs can be covered. No minimum amount is published.",
+     "sourceUrl": "https://www.moj.go.jp/isa/applications/status/dependent.html"
+    },
+    {
+     "text": "Embassy list for a Dependent visa: Certificate of Eligibility, passport, photos, marriage certificate (Nikahnama or Special Marriage Act), copy of the spouse's passport if in Japan, and guarantor's residence card copy.",
+     "sourceUrl": "https://www.bd.emb-japan.go.jp/en/visa/visaadditional.html"
+    },
+    {
+     "text": "MEXT: it is difficult for grantees with spouse and children to find appropriate housing; arrive alone first.",
+     "sourceUrl": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf"
+    }
+   ],
+   "funds": [],
+   "fees": [
+    {
+     "applies": "spouse",
+     "label": "Certificate of Eligibility application: no fee",
+     "amount": 0,
+     "currency": "JPY",
+     "sourceUrl": "https://www.moj.go.jp/isa/applications/procedures/16-1.html"
+    },
+    {
+     "applies": "student",
+     "label": "Japan visa fee for Bangladeshi nationals: free",
+     "amount": 0,
+     "currency": "BDT",
+     "sourceUrl": "https://www.bd.emb-japan.go.jp/itpr_en/visa.html"
+    },
+    {
+     "applies": "spouse",
+     "label": "Japan visa fee for Bangladeshi nationals: free",
+     "amount": 0,
+     "currency": "BDT",
+     "sourceUrl": "https://www.bd.emb-japan.go.jp/itpr_en/visa.html"
+    },
+    {
+     "applies": "student",
+     "label": "VFS Global service charge per application (study / COE-based)",
+     "amount": 1900,
+     "currency": "BDT",
+     "sourceUrl": "https://www.vfsglobal.com/one-pager/japan/bangladesh/english/index.html"
+    },
+    {
+     "applies": "spouse",
+     "label": "VFS Global service charge per application (dependent)",
+     "amount": 1900,
+     "currency": "BDT",
+     "sourceUrl": "https://www.vfsglobal.com/one-pager/japan/bangladesh/english/index.html"
+    },
+    {
+     "applies": "spouse",
+     "label": "Later extension of stay in Japan, 1-year period, at counter (from 1 Oct 2026; online 27,000)",
+     "amount": 33000,
+     "currency": "JPY",
+     "sourceUrl": "https://www.moj.go.jp/isa/content/001469199.pdf"
+    },
+    {
+     "applies": "student",
+     "label": "Later extension of stay in Japan, 1-year period, at counter (from 1 Oct 2026; online 27,000)",
+     "amount": 33000,
+     "currency": "JPY",
+     "sourceUrl": "https://www.moj.go.jp/isa/content/001469199.pdf"
+    }
+   ],
+   "processing": [
+    {
+     "applies": "spouse",
+     "text": "Certificate of Eligibility, Family Stay: average 76.5 days to issue (permits granted Sep 2026; all nationalities, all sponsor types).",
+     "sourceUrl": "https://www.moj.go.jp/isa/content/001474412.pdf"
+    },
+    {
+     "applies": "student",
+     "text": "Certificate of Eligibility, Student: average 48.1 days (Sep 2026; all nationalities).",
+     "sourceUrl": "https://www.moj.go.jp/isa/content/001474412.pdf"
+    },
+    {
+     "applies": "both",
+     "text": "Official standard processing time for a Certificate of Eligibility is 1 to 3 months.",
+     "sourceUrl": "https://www.moj.go.jp/isa/applications/procedures/16-1.html"
+    },
+    {
+     "applies": "both",
+     "text": "Dhaka visa stage (Bangladesh-specific): minimum 7 working days from VFS submission. In mid-March to early June and mid-September to late October, VFS appointments may take over a month.",
+     "sourceUrl": "https://www.bd.emb-japan.go.jp/itpr_en/visa.html"
+    }
+   ],
+   "insurance": {
+    "summary": "Foreign residents staying 3 months or longer must join National Health Insurance (unless covered by an employee scheme); premiums depend on previous-year income and patients generally pay 30%.",
+    "sourceUrl": "https://www.studyinjapan.go.jp/en/life/insurance/"
+   },
+   "accommodation": {
+    "summary": "No immigration rule requiring family housing was found on the pages read. MEXT warns family housing is hard to find and asks grantees to arrive alone first.",
+    "sourceUrl": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf"
+   },
+   "allowances": [
+    {
+     "scholarshipSlug": "mext-research-bangladesh",
+     "summary": "2027 research-student guidelines list a monthly allowance (144,000 yen for master's), tuition waiver and the grantee's travel. No spouse or family allowance is listed; family travel and costs are not covered.",
+     "sourceUrl": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf"
+    }
+   ],
+   "statistics": [
+    {
+     "category": "Certificate of Eligibility, status Family Stay (all sponsors, not only spouses of students)",
+     "nationality": "ALL",
+     "measure": "average days from application to issue",
+     "value": "76.5 days",
+     "period": "permits granted September 2026",
+     "sampleSize": null,
+     "sourceUrl": "https://www.moj.go.jp/isa/content/001474412.pdf"
+    },
+    {
+     "category": "Certificate of Eligibility, status Student",
+     "nationality": "ALL",
+     "measure": "average days from application to issue",
+     "value": "48.1 days",
+     "period": "permits granted September 2026",
+     "sampleSize": null,
+     "sourceUrl": "https://www.moj.go.jp/isa/content/001474412.pdf"
+    },
+    {
+     "category": "Certificate of Eligibility, status Family Stay",
+     "nationality": "ALL",
+     "measure": "average days from application to issue",
+     "value": "70.0 days",
+     "period": "permits granted July 2026",
+     "sampleSize": null,
+     "sourceUrl": "https://www.moj.go.jp/isa/content/001470530.pdf"
+    }
+   ],
+   "statisticsNote": "ISA publishes monthly average processing days by status (approved cases only; refusals and withdrawals excluded). No Bangladesh-specific figures, and no approval rate for spouses of students, were found.",
+   "recentChanges": [
+    {
+     "date": "2026-10-01",
+     "text": "Residence-permit fees (extension, change of status) raised and now vary by period granted.",
+     "sourceUrl": "https://www.moj.go.jp/isa/content/001469199.pdf"
+    },
+    {
+     "date": "2026-07-01",
+     "text": "Japan revised visa fees; the Dhaka embassy states visas remain free for Bangladeshi nationals.",
+     "sourceUrl": "https://www.bd.emb-japan.go.jp/itpr_en/visa.html"
+    }
+   ],
+   "unknowns": [
+    "Whether spouse and student COE applications may be filed simultaneously for a master's student.",
+    "Minimum bank balance expected from a student sponsor: not published.",
+    "Approval or refusal rates for Bangladeshi dependants: not found.",
+    "Any fee for the work (other activity) permission: not stated on the page read.",
+    "The embassy documents page also lists other categories; confirm the current Dependent checklist with VFS."
+   ],
+   "secondCheck": true
+  },
+  {
+   "code": "KR",
+   "reviewedOn": "2026-11-26",
+   "spouseVisa": {
+    "status": "unknown",
+    "summary": "The cited HiKorea manual page did not expose readable content, and the cited official guide was unreadable; master's-student spouse eligibility could not be confirmed.",
+    "sourceUrl": "https://www.hikorea.go.kr/board/BoardNtcDetailR.pt?BBS_SEQ=1&BBS_GB_CD=BS10&NTCCTT_SEQ=1062&page=1"
+   },
+   "together": {
+    "status": "unknown",
+    "summary": "The cited HiKorea manual page and official guide could not be read, so whether a spouse may apply together with a master's student is unconfirmed.",
+    "sourceUrl": "https://www.hikorea.go.kr/board/BoardNtcDetailR.pt?BBS_SEQ=1&BBS_GB_CD=BS10&NTCCTT_SEQ=1062&page=1"
+   },
+   "workRights": {
+    "status": "unknown",
+    "summary": "The cited HiKorea manual page did not expose readable content; the claimed F-3 work restriction and master's-spouse pilot could not be verified.",
+    "sourceUrl": "https://www.hikorea.go.kr/board/BoardNtcDetailR.pt?BBS_SEQ=1&BBS_GB_CD=BS10&NTCCTT_SEQ=1062&page=1"
+   },
+   "restrictions": [
+    {
+     "text": "2023 official guide: D-2 students in bachelor's-or-higher programmes who have stayed over 6 months can invite a spouse; some D-2/D-4 students with less than 2 years' stay are restricted unless there are humanitarian reasons.",
+     "sourceUrl": "https://www.immigration.go.kr/bbs/immigration_eng/230/454085/download.do"
+    },
+    {
+     "text": "Visa manual: original marriage certificate with translator's confirmation and apostille (or Korean consular confirmation for non-convention countries), proof of ability to support the family, a guarantee letter and proof of residence.",
+     "sourceUrl": "https://www.hikorea.go.kr/board/BoardNtcDetailR.pt?BBS_SEQ=1&BBS_GB_CD=BS10&NTCCTT_SEQ=1062&page=1"
+    },
+    {
+     "text": "Dhaka F-3 checklist: invitation and guarantee letters, inviter's alien card and passport copies, house contract in Korea, enrolment certificate, bank statement and solvency certificate, income certificate (last 2 years).",
+     "sourceUrl": "https://overseas.mofa.go.kr/bd-en/brd/m_23302/view.do?seq=3&page=1"
+    },
+    {
+     "text": "Dhaka applicant documents: marriage certificate and Nikahnama, family relationship certificate (within 3 months), TB test from a designated centre (within 3 months), passport valid 6 months, air-ticket booking slip. Apply in person.",
+     "sourceUrl": "https://overseas.mofa.go.kr/bd-en/brd/m_23302/view.do?seq=3&page=1"
+    },
+    {
+     "text": "Bangladesh is on Korea's list of 21 countries with high overstay rates, which brings stricter document and visa-issuance rules for self-funded students.",
+     "sourceUrl": "https://www.hikorea.go.kr/board/BoardNtcDetailR.pt?BBS_SEQ=1&BBS_GB_CD=BS10&NTCCTT_SEQ=1062&page=1"
+    }
+   ],
+   "funds": [],
+   "fees": [
+    {
+     "applies": "spouse",
+     "label": "Dhaka F-3 page: visa of less than 90 days, single entry (apply for extension after entry)",
+     "amount": 40,
+     "currency": "USD",
+     "sourceUrl": "https://overseas.mofa.go.kr/bd-en/brd/m_23302/view.do?seq=3&page=1"
+    }
+   ],
+   "processing": [
+    {
+     "applies": "both",
+     "text": "No processing time for Dhaka was published on the pages read.",
+     "sourceUrl": "https://overseas.mofa.go.kr/bd-en/brd/m_23302/view.do?seq=3&page=1"
+    }
+   ],
+   "insurance": {
+    "summary": "Foreigners (including D-2 and F-3 visa types) staying over six months are subject to mandatory National Health Insurance; D-2 students are enrolled from arrival or registration per NHIS. Budget a separate or family contribution for the spouse.",
+    "sourceUrl": "https://www.nhis.or.kr/english/wbheaa02900m01.do"
+   },
+   "accommodation": {
+    "summary": "The Dhaka F-3 checklist requires a house contract in Korea and says dormitory rooms are not recommended; the visa manual also requires proof of residence.",
+    "sourceUrl": "https://overseas.mofa.go.kr/bd-en/brd/m_23302/view.do?seq=3&page=1"
+   },
+   "allowances": [
+    {
+     "scholarshipSlug": "global-korea-scholarship-graduate",
+     "summary": "2026 GKS-G benefits list airfare for the scholar, tuition, Korean training and a monthly allowance (degree programme KRW 16,560,000 a year). No spouse or family allowance or family airfare is listed.",
+     "sourceUrl": "https://overseas.mofa.go.kr/us-boston-en/brd/m_4558/view.do?seq=761392"
+    }
+   ],
+   "statistics": [],
+   "statisticsNote": "No official count or approval rate for F-3 dependants of students, for Bangladesh or overall, was found. No statistic is given.",
+   "recentChanges": [
+    {
+     "date": "2026-04-26",
+     "text": "Dhaka embassy F-3 document checklist updated.",
+     "sourceUrl": "https://overseas.mofa.go.kr/bd-en/brd/m_23302/view.do?seq=3&page=1"
+    }
+   ],
+   "unknowns": [
+    "Master's-student spouse eligibility, joint application, and spouse work rights: the cited HiKorea manual page did not expose relevant content and the official guide was unreadable; the claimed work pilot was not verified.",
+    "Whether the 6-month waiting period in the 2023 guide still applies: it was not located in the current manuals' D-2/F-3 passages; not confirmed either way.",
+    "Minimum funds or income a student must show for a spouse: no figure found.",
+    "Student (D-2) visa fee and funds figure: not recorded here; not verified for Bangladesh.",
+    "Processing time in Dhaka.",
+    "NHIS premium amount for a student's spouse.",
+    "Current manuals are Korean-language distribution files; passages were read and paraphrased from Korean."
+   ],
+   "secondCheck": true
+  },
+  {
+   "code": "NL",
+   "reviewedOn": "2026-11-26",
+   "spouseVisa": {
+    "status": "unknown",
+    "summary": "The cited IND FAQ only exposed collapsed questions and the cited partner-permit materials could not be read; master's-student spouse eligibility could not be confirmed from the pages opened.",
+    "sourceUrl": "https://ind.nl/en/service-and-contact/frequently-asked-questions"
+   },
+   "together": {
+    "status": "unknown",
+    "summary": "The cited IND materials could not be read, so whether a spouse may apply or travel together with a master's student is unconfirmed.",
+    "sourceUrl": "https://ind.nl/en/forms/3087.pdf"
+   },
+   "workRights": {
+    "status": "unknown",
+    "summary": "The cited IND brochure could not be read and the relevant official page was unavailable, so a master's student's spouse work rights could not be confirmed.",
+    "sourceUrl": "https://ind.nl/en/forms/3085.pdf"
+   },
+   "restrictions": [
+    {
+     "text": "Spouses married before the student's lawful residence must both be at least 18; marriages formed afterwards, and unmarried partners, require age 21.",
+     "sourceUrl": "https://ind.nl/en/forms/3085.pdf"
+    },
+    {
+     "text": "Unmarried partners need a lasting and exclusive relationship. Documents include marriage certificate and unmarried-status declaration.",
+     "sourceUrl": "https://ind.nl/en/forms/3085.pdf"
+    },
+    {
+     "text": "Family member must live with the sponsor; claiming public benefits can lead to withdrawal of the permit.",
+     "sourceUrl": "https://ind.nl/en/forms/3085.pdf"
+    },
+    {
+     "text": "Study-permit holders may count a grant, bank balance or third-party financing as means, including for their partner.",
+     "sourceUrl": "https://ind.nl/en/independent-sustainable-and-sufficient-income"
+    }
+   ],
+   "funds": [
+    {
+     "applies": "student",
+     "amount": 1130.77,
+     "currency": "EUR",
+     "period": "month",
+     "note": "IND study norm for higher education, 2026; 12 months must be shown, tuition extra. Changes every 1 January.",
+     "sourceUrl": "https://ind.nl/en/required-amounts-income-requirements"
+    },
+    {
+     "applies": "spouse",
+     "amount": 2337.0,
+     "currency": "EUR",
+     "period": "month",
+     "note": "Published partner-sponsor requirement (gross social-security salary without holiday allowance; 2523.96 with), 1 Jul-31 Dec 2026. How IND combines this with a student's savings/grant is not spelled out.",
+     "sourceUrl": "https://ind.nl/en/required-amounts-income-requirements"
+    }
+   ],
+   "fees": [
+    {
+     "applies": "student",
+     "label": "Study residence permit application",
+     "amount": 254,
+     "currency": "EUR",
+     "sourceUrl": "https://ind.nl/en/fees-costs-of-an-application"
+    },
+    {
+     "applies": "spouse",
+     "label": "Residence permit to stay with a family member/partner",
+     "amount": 254,
+     "currency": "EUR",
+     "sourceUrl": "https://ind.nl/en/fees-costs-of-an-application"
+    }
+   ],
+   "processing": [
+    {
+     "applies": "spouse",
+     "text": "General: the procedure takes a maximum of 90 days (IND brochure). Not Bangladesh-specific; further information requests may occur.",
+     "sourceUrl": "https://ind.nl/en/forms/3085.pdf"
+    },
+    {
+     "applies": "both",
+     "text": "Bangladesh: if the IND approval letter names Dhaka, book the MVV appointment within 3 months; passport with MVV sticker can take up to 10 working days. Appointment slots fill up quickly.",
+     "sourceUrl": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-bangladesh"
+    }
+   ],
+   "insurance": null,
+   "accommodation": {
+    "summary": "No housing requirement for the partner was found in the IND brochure. Note: Maastricht's mandatory room for NL-High Potential scholars is not suitable for partners, spouses or children.",
+    "sourceUrl": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+   },
+   "allowances": [
+    {
+     "scholarshipSlug": "maastricht-nl-high-potential",
+     "summary": "Pays the student's living costs (EUR 20,150 for 13 months or 38,750 for 25), insurance and visa costs. No family allowance listed, and the compulsory scholarship room is not suitable for a spouse or children.",
+     "sourceUrl": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+    }
+   ],
+   "statistics": [],
+   "statisticsNote": "IND's 2025 annual figures give overall family and student application totals, but no separate count for family of students and no Bangladesh dependant figures.",
+   "recentChanges": [],
+   "unknowns": [
+    "Master's-student spouse eligibility, simultaneous application, and work rights: the cited IND FAQ content was collapsed, the cited PDFs were unreadable, and attempted direct pages returned 404.",
+    "Exact work-permit note placed on a student's spouse's residence document (wetten.overheid.nl sits behind a bot check and was not read).",
+    "How the IND converts a student's bank balance or grant into the spouse funds test, and the total to show for a couple.",
+    "Spouse health-insurance obligation.",
+    "Whether a civic integration exam abroad applies to a student's partner.",
+    "IND brochures read carry no clear revision date; IND's partner web pages are interactive and could not be read."
+   ],
+   "secondCheck": true
+  },
+  {
+   "code": "SA",
+   "reviewedOn": "2026-11-26",
+   "spouseVisa": {
+    "status": "conditional",
+    "summary": "The Ministry describes family members residing with an external scholarship student, with healthcare subject to applicable regulations; it gives no specific spouse-visa eligibility or application rules.",
+    "sourceUrl": "https://www.moe.gov.sa/en/education/admission-and-registration/publicuniversitiesscholarships"
+   },
+   "together": {
+    "status": "unknown",
+    "summary": "The official scholarship guidance does not say whether a spouse applies or travels with the student, or only after arrival.",
+    "sourceUrl": "https://www.moe.gov.sa/en/education/admission-and-registration/publicuniversitiesscholarships"
+   },
+   "workRights": {
+    "status": "unknown",
+    "summary": "The official scholarship and visa guidance opened does not state whether a student’s spouse may work or needs a separate permit.",
+    "sourceUrl": null
+   },
+   "restrictions": [
+    {
+     "text": "The Ministry says applicants need a Saudi-university scholarship to obtain a study visa; external scholarships are available for students applying from outside the Kingdom.",
+     "sourceUrl": "https://www.moe.gov.sa/en/education/admission-and-registration/publicuniversitiesscholarships"
+    },
+    {
+     "text": "The public-university scholarship page includes master's study and sets a maximum age of 30 for master's applicants; this is a scholarship condition, not a general student-visa age rule.",
+     "sourceUrl": "https://www.moe.gov.sa/en/education/admission-and-registration/publicuniversitiesscholarships"
+    },
+    {
+     "text": "Scholarship types and benefits vary by university; full and partial awards are distinguished, and family healthcare is conditional on family being brought to reside with the student and applicable rules.",
+     "sourceUrl": "https://www.moe.gov.sa/en/education/admission-and-registration/publicuniversitiesscholarships"
+    }
+   ],
+   "funds": [],
+   "fees": [
+    {
+     "applies": "student",
+     "label": "Residence permit for scholarship student, for duration of study",
+     "amount": 0,
+     "currency": "SAR",
+     "sourceUrl": "https://www.moe.gov.sa/en/education/admission-and-registration/publicuniversitiesscholarships"
+    }
+   ],
+   "processing": [
+    {
+     "applies": "student",
+     "text": "General process: apply for a scholarship through a public university, obtain the study visa from a Saudi embassy, then after arrival the scholarship recipient may obtain a residence permit for the study duration; no decision time is published.",
+     "sourceUrl": "https://www.moe.gov.sa/en/education/admission-and-registration/publicuniversitiesscholarships"
+    }
+   ],
+   "insurance": {
+    "summary": "External scholarship benefits may include healthcare for family members brought to reside with the student, where regulations require it; this is not described as an unconditional spouse benefit.",
+    "sourceUrl": "https://www.moe.gov.sa/en/education/admission-and-registration/publicuniversitiesscholarships"
+   },
+   "accommodation": {
+    "summary": "Housing is listed among possible external-scholarship benefits for the student; the page does not say that it covers a spouse.",
+    "sourceUrl": "https://www.moe.gov.sa/en/education/admission-and-registration/publicuniversitiesscholarships"
+   },
+   "allowances": [
+    {
+     "scholarshipSlug": null,
+     "summary": "The Ministry lists healthcare for family members brought to reside with an external scholarship student if regulations require it; it does not specify a spouse cash allowance.",
+     "sourceUrl": "https://www.moe.gov.sa/en/education/admission-and-registration/publicuniversitiesscholarships"
+    }
+   ],
+   "statistics": [],
+   "statisticsNote": "Bangladesh-specific dependant statistics are not published in the official sources reviewed; the Ministry of Education statistics pages opened did not provide spouse-visa counts by nationality, period, or decision outcome.",
+   "recentChanges": [],
+   "unknowns": [
+    "Specific spouse residence visa eligibility, application requirements, marriage-document rules, and whether a spouse can be included in the student's initial application.",
+    "Spouse work authorization, proof-of-funds threshold, spouse fees, processing times, and Bangladesh-specific embassy/visa-centre procedures.",
+    "Whether family healthcare, housing, or any cash support is available to this student's spouse under a particular university scholarship; the Ministry says benefits vary by university and applicable rules."
+   ],
+   "secondCheck": false
+  },
+  {
+   "code": "SE",
+   "reviewedOn": "2026-11-26",
+   "spouseVisa": {
+    "status": "yes",
+    "summary": "Spouses, registered and cohabiting partners of first/second-cycle (incl. master's) students can get a residence permit for the student's permit period, if funds, relationship proof and (for stays under a year) health insurance are met.",
+    "sourceUrl": "https://www.migrationsverket.se/en/you-want-to-apply/study/family-who-want-to-apply-afterwards.html"
+   },
+   "together": {
+    "status": "yes",
+    "summary": "Family may apply at the same time as the student, or later from outside Sweden. A later application needs more than 3 months left on the student's permit. The permit must be granted before travelling.",
+    "sourceUrl": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html"
+   },
+   "workRights": {
+    "status": "unknown",
+    "summary": "The agency's student-family pages do not say whether the spouse may work. An employer page says people permitted to live with a relative may take any job, but does not mention student families. Confirm with Migrationsverket before relying on spouse income.",
+    "sourceUrl": "https://www.migrationsverket.se/arbetsgivare/du-vill-anstalla/anstalla-nagon-som-redan-har-ratt-att-arbeta-i-sverige.html"
+   },
+   "restrictions": [
+    {
+     "text": "Spouse's permit lasts the same period as the student's and never beyond the spouse's passport validity.",
+     "sourceUrl": "https://www.migrationsverket.se/en/you-want-to-apply/study/family-who-want-to-apply-afterwards.html"
+    },
+    {
+     "text": "Applying after the student: the student needs more than three months left on the permit.",
+     "sourceUrl": "https://www.migrationsverket.se/en/you-want-to-apply/study/family-who-want-to-apply-afterwards.html"
+    },
+    {
+     "text": "You must plan to live together for the whole permit period. Married couples submit a marriage certificate or similar; documents should be in Swedish or English, translations certified.",
+     "sourceUrl": "https://www.migrationsverket.se/en/you-want-to-apply/study/family-who-want-to-apply-afterwards.html"
+    },
+    {
+     "text": "Family of people on 'other studies' permits cannot get this permit; first- and second-cycle (bachelor's/master's) and doctoral students' families can.",
+     "sourceUrl": "https://www.migrationsverket.se/en/you-want-to-apply/study/family-who-want-to-apply-afterwards.html"
+    },
+    {
+     "text": "Student must be finally admitted to full-time on-site study (no distance learning) and have paid any tuition fee before applying.",
+     "sourceUrl": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html"
+    },
+    {
+     "text": "Family permits can be revoked if the family tie ends or the student's permit is revoked.",
+     "sourceUrl": "https://www.migrationsverket.se/en/newsarchive/newrulesforresidencepermitsforstudiesinhighereducation.5.7e7ff7f619e5ace55a714.html"
+    },
+    {
+     "text": "From 11 June 2026, first- and second-cycle students are generally limited to 15 work hours a week during semesters (unlimited in June-August, with exceptions). This is the student's work rule; the student-family pages do not state a spouse work limit.",
+     "sourceUrl": "https://www.migrationsverket.se/en/newsarchive/newrulesforresidencepermitsforstudiesinhighereducation.5.7e7ff7f619e5ace55a714.html"
+    }
+   ],
+   "funds": [
+    {
+     "applies": "student",
+     "amount": 10656,
+     "currency": "SEK",
+     "period": "month",
+     "note": "Minimum if applied in 2026, for the whole permit period. Reduced if free housing/food is provided. 2027 figure not published on the page read.",
+     "sourceUrl": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html"
+    },
+    {
+     "applies": "spouse",
+     "amount": 4440,
+     "currency": "SEK",
+     "period": "month",
+     "note": "Additional amount for a spouse/cohabiting partner, whole permit period. Own bank assets, scholarship etc.; money from relatives must already be in your own account.",
+     "sourceUrl": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html"
+    }
+   ],
+   "fees": [
+    {
+     "applies": "student",
+     "label": "Residence permit application (exempt for e.g. SI, EU or Sida scholarship holders whose grant covers living costs)",
+     "amount": 1500,
+     "currency": "SEK",
+     "sourceUrl": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html"
+    },
+    {
+     "applies": "spouse",
+     "label": "Family member residence permit application (adult), non-refundable",
+     "amount": 1500,
+     "currency": "SEK",
+     "sourceUrl": "https://www.migrationsverket.se/en/you-want-to-apply/study/family-who-want-to-apply-afterwards.html"
+    }
+   ],
+   "processing": [
+    {
+     "applies": "student",
+     "text": "General, not Bangladesh-specific: 75% of recently decided first-time higher-education cases (last 12 months) were decided within 3 months.",
+     "sourceUrl": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html"
+    },
+    {
+     "applies": "spouse",
+     "text": "General, not Bangladesh-specific: for family applying afterwards, 75% of recently decided cases were decided within 5 months. A joint application may be handled differently.",
+     "sourceUrl": "https://www.migrationsverket.se/en/you-want-to-apply/study/family-who-want-to-apply-afterwards.html"
+    }
+   ],
+   "insurance": {
+    "summary": "If the stay is under one year, student and family need comprehensive health insurance (family rule from 1 Oct 2026). Stays of a year or more normally allow population registration and public healthcare.",
+    "sourceUrl": "https://www.migrationsverket.se/en/newsarchive/newrulesforfamilymembersaccompanyingstudents.5.15b2309e1a04e5ed2071cb4.html"
+   },
+   "accommodation": {
+    "summary": "The Migration Agency's listed requirements for student-family permits do not include proof of housing. Family housing availability was not checked.",
+    "sourceUrl": "https://www.migrationsverket.se/en/you-want-to-apply/study/family-who-want-to-apply-afterwards.html"
+   },
+   "allowances": [
+    {
+     "scholarshipSlug": "swedish-institute-global-professionals-2027",
+     "summary": "The SI Scholarship for Global Professionals does not provide additional grants for family members.",
+     "sourceUrl": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/"
+    },
+    {
+     "scholarshipSlug": "si-pioneering-women-stem-2027",
+     "summary": "SI Pioneering Women in STEM (SEK 12,000/month allowance) does not provide additional grants for family members.",
+     "sourceUrl": "https://si.se/en/apply/scholarships/pioneeringwomeninstem/"
+    }
+   ],
+   "statistics": [
+    {
+     "category": "Residence permits granted: relative of a student (first-time)",
+     "nationality": "BD",
+     "measure": "permits granted (count)",
+     "value": "371",
+     "period": "calendar 2025",
+     "sampleSize": null,
+     "sourceUrl": "https://www.migrationsverket.se/download/18.2cd2e409193b84c506a3321c/1789468403244/Beviljade%20uppeh%C3%A5llstillst%C3%A5nd%20Studier%202025.xlsx"
+    },
+    {
+     "category": "Residence permits granted: higher education students (first-time)",
+     "nationality": "BD",
+     "measure": "permits granted (count)",
+     "value": "662",
+     "period": "calendar 2025",
+     "sampleSize": null,
+     "sourceUrl": "https://www.migrationsverket.se/download/18.2cd2e409193b84c506a3321c/1789468403244/Beviljade%20uppeh%C3%A5llstillst%C3%A5nd%20Studier%202025.xlsx"
+    },
+    {
+     "category": "Residence permits granted: relative of a student (extensions)",
+     "nationality": "BD",
+     "measure": "permits granted (count)",
+     "value": "104",
+     "period": "calendar 2025",
+     "sampleSize": null,
+     "sourceUrl": "https://www.migrationsverket.se/download/18.2cd2e409193b84c506a3321c/1789468403244/Beviljade%20uppeh%C3%A5llstillst%C3%A5nd%20Studier%202025.xlsx"
+    },
+    {
+     "category": "Residence permits granted: relative of a student (first-time)",
+     "nationality": "BD",
+     "measure": "permits granted (count)",
+     "value": "199",
+     "period": "January-October 2026",
+     "sampleSize": null,
+     "sourceUrl": "https://www.migrationsverket.se/download/18.f09188f19bb7cf3a2aa56/1794836697355/Beviljade%20uppeh%C3%A5llstillst%C3%A5nd%20p%C3%A5%20grund%20av%20studier.xlsx"
+    },
+    {
+     "category": "Residence permits granted: higher education students (first-time)",
+     "nationality": "BD",
+     "measure": "permits granted (count)",
+     "value": "202",
+     "period": "January-October 2026",
+     "sampleSize": null,
+     "sourceUrl": "https://www.migrationsverket.se/download/18.f09188f19bb7cf3a2aa56/1794836697355/Beviljade%20uppeh%C3%A5llstillst%C3%A5nd%20p%C3%A5%20grund%20av%20studier.xlsx"
+    },
+    {
+     "category": "Residence permits granted: relative of a student (first-time)",
+     "nationality": "ALL",
+     "measure": "permits granted (count)",
+     "value": "2997",
+     "period": "January-October 2026",
+     "sampleSize": null,
+     "sourceUrl": "https://www.migrationsverket.se/om-migrationsverket/statistik/studier.html"
+    },
+    {
+     "category": "Residence permits granted: higher education students (first-time)",
+     "nationality": "ALL",
+     "measure": "permits granted (count)",
+     "value": "7716",
+     "period": "January-October 2026",
+     "sampleSize": null,
+     "sourceUrl": "https://www.migrationsverket.se/om-migrationsverket/statistik/studier.html"
+    }
+   ],
+   "statisticsNote": "Official counts of granted permits by nationality exist. 'Relative of a student' mixes spouses and children and families of all student types, including doctoral, so it is not a spouse approval rate. No refusal or approval rate for Bangladeshi dependants was found.",
+   "recentChanges": [
+    {
+     "date": "2026-06-11",
+     "text": "In force for first- and second-cycle student permits from 11 June 2026: student work is generally capped at 15 hours/week in semesters, study progress and address rules tightened, and switching to some permits from within Sweden is harder. The work cap is for the student, not a stated spouse limit.",
+     "sourceUrl": "https://www.migrationsverket.se/en/newsarchive/newrulesforresidencepermitsforstudiesinhighereducation.5.7e7ff7f619e5ace55a714.html"
+    },
+    {
+     "date": "2026-10-01",
+     "text": "In force from 1 October 2026 for student families: comprehensive health insurance is required for family stays up to a year; a child guardianship condition applies; the student-family maintenance requirement is unchanged.",
+     "sourceUrl": "https://www.migrationsverket.se/en/newsarchive/newrulesforfamilymembersaccompanyingstudents.5.15b2309e1a04e5ed2071cb4.html"
+    },
+    {
+     "date": "2026-10-01",
+     "text": "The general family-ties reform also took effect, but Migrationsverket directs student families to separate student-specific rules. Those pages still allow family to apply with the student, or later if more than three months remain on the permit; no two-year wait is stated for this route.",
+     "sourceUrl": "https://www.migrationsverket.se/en/you-want-to-apply/study/family-who-want-to-apply-afterwards.html"
+    }
+   ],
+   "unknowns": [
+    "Whether a student's spouse may work: not stated on the student-family pages; the work-permit exemption list in the Aliens Ordinance chapter 5 read does not name student family members, and no explicit official statement either way was found.",
+    "Where Bangladeshi applicants attend biometrics/interview and any local waiting time: the Embassy of Sweden Dhaka page could not be read (HTTP 403).",
+    "Whether the application-fee exemption for SI/EU scholarship holders extends to the spouse.",
+    "Maintenance amounts that will apply to applications made in 2027."
+   ],
+   "secondCheck": true
+  },
+  {
+   "code": "TR",
+   "reviewedOn": "2026-11-26",
+   "spouseVisa": {
+    "status": "unknown",
+    "summary": "The official sources readable in this review did not establish the spouse's residence-permit eligibility through a foreign master's student.",
+    "sourceUrl": null
+   },
+   "together": {
+    "status": "unknown",
+    "summary": "The official student guidance describes the student's visa and post-arrival residence process, but not the spouse's application timing or travel.",
+    "sourceUrl": "https://www.studyinturkiye.gov.tr/StudyinTurkey/ShowDetail?rID=Egqvn0o1tiU=&cId=PE4Nr0mMoY4"
+   },
+   "workRights": {
+    "status": "permit-required",
+    "summary": "Foreigners must obtain a work permit or exemption before working in Türkiye; a spouse's residence status alone is not stated to authorize work.",
+    "sourceUrl": "https://www.csgb.gov.tr/en/frequently-asked-questions/directorate-general-of-international-labour-force/work-permit/"
+   },
+   "restrictions": [
+    {
+     "text": "The official study portal includes graduate-level students in the student residence-permit procedure and says they should submit documents through their university after applying.",
+     "sourceUrl": "https://www.studyinturkiye.gov.tr/StudyinTurkey/ShowDetail?rID=Egqvn0o1tiU=&cId=PE4Nr0mMoY4"
+    },
+    {
+     "text": "Türkiye Scholarships covers master's study; its official page describes tuition, a monthly student stipend, accommodation, health insurance and a one-off flight, but does not describe spouse eligibility or benefits.",
+     "sourceUrl": "https://turkiyeburslari.gov.tr/whyturkiyescholarships"
+    }
+   ],
+   "funds": [],
+   "fees": [],
+   "processing": [
+    {
+     "applies": "student",
+     "text": "General guidance says to apply for a student visa at a Turkish consulate after admission; procedures can take time but no processing duration is given.",
+     "sourceUrl": "https://www.studyinturkiye.gov.tr/StudyinTurkey/ShowDetail?rID=Egqvn0o1tiU=&cId=PE4Nr0mMoY4"
+    },
+    {
+     "applies": "spouse",
+     "text": "For a complete work-permit application, the Ministry says evaluation is completed within 30 days; this is a general work-permit timeline, not Bangladesh-specific.",
+     "sourceUrl": "https://www.csgb.gov.tr/en/frequently-asked-questions/directorate-general-of-international-labour-force/work-permit/"
+    }
+   ],
+   "insurance": null,
+   "accommodation": {
+    "summary": "Türkiye Scholarships describes accommodation as a student benefit; the opened official page does not say that it covers a spouse.",
+    "sourceUrl": "https://turkiyeburslari.gov.tr/whyturkiyescholarships"
+   },
+   "allowances": [],
+   "statistics": [],
+   "statisticsNote": "Bangladesh-specific dependant statistics are not published in the official sources readable in this review. The migration authority's residence-permit and fee pages could not be read, so no counts or fees are reported.",
+   "recentChanges": [
+    {
+     "date": "2023-11-29",
+     "text": "A higher-education protocol took effect for student residence applications: associate, undergraduate, graduate and doctoral students submit required documents to their university after applying.",
+     "sourceUrl": "https://www.studyinturkiye.gov.tr/StudyinTurkey/ShowDetail?rID=Egqvn0o1tiU=&cId=PE4Nr0mMoY4"
+    }
+   ],
+   "unknowns": [
+    "Student-sponsored family residence eligibility, including minimum residence duration, income threshold and marriage-document requirements; the migration-authority page was unreadable.",
+    "Whether the spouse can apply or travel with the student or only after arrival.",
+    "Student/dependant proof-of-funds, spouse fees, visa processing times, and Bangladesh-specific visa-centre requirements.",
+    "Whether Türkiye Scholarships provides any spouse/family allowance or accommodation for family."
+   ],
+   "secondCheck": false
+  },
+  {
+   "code": "US",
+   "reviewedOn": "2026-11-26",
+   "spouseVisa": {
+    "status": "yes",
+    "summary": "A spouse of an F-1 student may apply for an F-2 visa with their own Form I-20 from the school. No degree-level or programme-length limit is stated. The visa itself is decided by a consular officer and is not guaranteed.",
+    "sourceUrl": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-9"
+   },
+   "together": {
+    "status": "yes",
+    "summary": "F-2 may accompany the student or 'follow to join' later, once the student is admitted and enrolled (or about to be within 30 days). Either way the spouse needs their own Form I-20.",
+    "sourceUrl": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-9"
+   },
+   "workRights": {
+    "status": "none",
+    "summary": "F-2 dependants may not work and cannot get a Social Security number. They may study only less than full time (or recreationally); full-time study needs a change to F-1.",
+    "sourceUrl": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-9"
+   },
+   "restrictions": [
+    {
+     "text": "Student must be on F-1 and keep full-time status; F-2 status depends on it.",
+     "sourceUrl": "https://studyinthestates.dhs.gov/students/get-started/bringing-dependents-to-the-united-states"
+    },
+    {
+     "text": "A separate Form I-20 is required for the spouse; the school official must be satisfied the student can afford dependants before adding them.",
+     "sourceUrl": "https://studyinthestates.dhs.gov/sevis-help-hub/student-records/dependents/managing-dependents-overview"
+    },
+    {
+     "text": "No employment of any kind for F-2.",
+     "sourceUrl": "https://studyinthestates.dhs.gov/students/get-started/bringing-dependents-to-the-united-states"
+    },
+    {
+     "text": "F-1 student must show funds for tuition and living expenses; dependants' costs are set by the school on the I-20 (no federal fixed amount found).",
+     "sourceUrl": "https://studyinthestates.dhs.gov/students/prepare/financial-ability"
+    }
+   ],
+   "funds": [],
+   "fees": [
+    {
+     "applies": "student",
+     "label": "Visa application (MRV) fee, F category",
+     "amount": 185,
+     "currency": "USD",
+     "sourceUrl": "https://www.ustraveldocs.com/bd/en/step-3"
+    },
+    {
+     "applies": "spouse",
+     "label": "Visa application (MRV) fee, F category (each applicant pays)",
+     "amount": 185,
+     "currency": "USD",
+     "sourceUrl": "https://www.ustraveldocs.com/bd/en/step-3"
+    }
+   ],
+   "processing": [
+    {
+     "applies": "both",
+     "text": "Dhaka interview wait times are published through the appointment system and travel.state.gov; they could not be read. No figure recorded. Administrative processing can add time.",
+     "sourceUrl": "https://www.ustraveldocs.com/bd/en/step-4"
+    }
+   ],
+   "insurance": null,
+   "accommodation": null,
+   "allowances": [],
+   "statistics": [],
+   "statisticsNote": "The State Department publishes nonimmigrant visa issuance by nationality and class (including F-2), but travel.state.gov blocked automated access, so no figure was read. Issuance counts would not show refusal rates for F-2 in any case.",
+   "recentChanges": [
+    {
+     "date": "2026-11-16",
+     "text": "A federal court (D. Mass.) vacated DHS's rule that would have replaced 'duration of status' with fixed admission periods for F students and dependants; DHS disagrees and is considering next steps.",
+     "sourceUrl": "https://www.uscis.gov/i-539"
+    },
+    {
+     "date": "2026-07-17",
+     "text": "DHS published that fixed-admission-period rule (since vacated).",
+     "sourceUrl": "https://www.federalregister.gov/documents/2026/07/17/2026-14439/establishing-a-fixed-time-period-of-admission-and-an-extension-of-stay-procedure-for-nonimmigrant"
+    },
+    {
+     "date": "2026-01-21",
+     "text": "Visa bond requirement began for Bangladeshi B1/B2 (visitor) visas; it is a visitor measure, not an F-1/F-2 rule.",
+     "sourceUrl": "https://bd.usembassy.gov/nonimmigrant-visas/"
+    }
+   ],
+   "unknowns": [
+    "The SEVIS I-901 fee applies to the F-1 student only (F-2 exempt, https://studyinthestates.dhs.gov/students/prepare/paying-the-i-901-sevis-fee); the amount was not read, so it is not listed.",
+    "Visa integrity fee: whether it is being collected from F applicants was not verified.",
+    "Reciprocity (issuance) fee for Bangladeshi F visas: on travel.state.gov, not readable.",
+    "Dhaka appointment wait time and F-2 issuance statistics: not readable.",
+    "No federal health-insurance or accommodation requirement for F-2 was verified either way; schools often set their own.",
+    "Family allowances: none of the listed catalogue scholarships was identified as tenable in the US; not researched."
+   ],
+   "secondCheck": true
+  }
+ ]
+}

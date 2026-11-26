@@ -65,6 +65,8 @@ export default async function ScholarshipList({ searchParams }: {
     ["window", "Upcoming deadline", "Deadline ahead"],
     ["bangladesh", "eligible", "Open to Bangladeshis"],
     ["tuition", "100", "All tuition covered"],
+    ["spouse", "join", "Spouse can come"],
+    ["spousework", "work", "Spouse can work"],
   ].filter(([name, value]) => facets.find((entry) => entry.name === name)?.options.includes(value));
   const active = facets.flatMap(({ name, label, display }) => {
     const value = params.get(name);
