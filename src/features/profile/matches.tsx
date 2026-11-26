@@ -11,7 +11,11 @@ import { useProfileStorage } from "./storage";
 
 const regions = new Intl.DisplayNames(["en"], { type: "region" });
 
-export function Matches({ awards, now: instant }: { awards: Scholarship[]; now: string }) {
+export function Matches({ awards, now: instant, spouseStatuses }: {
+  awards: Scholarship[];
+  now: string;
+  spouseStatuses: Record<string, string>;
+}) {
   const storage = useProfileStorage();
   const [ordering, setOrdering] = useState("alignment");
   if (!storage) return <p>Loading matches…</p>;
@@ -50,6 +54,12 @@ export function Matches({ awards, now: instant }: { awards: Scholarship[]; now: 
             ? [`Deadline ${shortDeadline(award.cycle)}`, countdown(award.cycle, now), award.cycle?.tentative && "tentative"].filter(Boolean).join(", ")
             : "Deadline needs verification"}</span>
         </p>
+        <details>
+          <summary>Spouse, visa and costs<span className="sr-only"> for {award.name}</span></summary>
+          <p>Immigration information only; it does not change academic eligibility or scholarship funding.</p>
+          <p><strong>Spouse visa status.</strong> <Link href={`/family#${award.countryCode}`}>{spouseStatuses[award.countryCode] ?? "Not researched"}</Link></p>
+          <p>Living costs for two and a budget in taka are not calculated yet.</p>
+        </details>
         <details>
           <summary>Requirements, gaps and documents<span className="sr-only"> for {award.name}</span></summary>
           <Facts items={[

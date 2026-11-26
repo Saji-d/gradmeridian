@@ -1,4 +1,5 @@
 import { countries, destination, humanize } from "./catalog";
+import { spouseCanJoin, spouseCanWork } from "./family";
 import { applicationWindow, deadlineMonth, deadlineOrder, deadlinePassed, monthName, windowLabels } from "./deadline";
 import type { Scholarship } from "./scholarship-schema";
 
@@ -22,6 +23,8 @@ export const filters: Filter[] = [
     .filter(({ label, mandatory }) => label === "Work experience" && mandatory === true).map(() => "Required") },
   { name: "fee", label: "Application fee", values: (item) => [item.applicationFee ? "Fee documented" : null] },
   { name: "bangladesh", label: "Bangladesh eligibility", values: (item) => [item.bangladeshEligibility], display: eligibilityLabel },
+  { name: "spouse", label: "Spouse visa", values: (item) => [spouseCanJoin(item.countryCode) ? "join" : null], display: () => "Spouse can come" },
+  { name: "spousework", label: "Spouse work", values: (item) => [spouseCanWork(item.countryCode) ? "work" : null], display: () => "Spouse can work" },
   { name: "status", label: "Verification status", values: (item) => [item.status], display: humanize },
   { name: "verified", label: "Last reviewed", values: (item) => [item.verifiedOn] },
 ];

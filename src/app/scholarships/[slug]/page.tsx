@@ -6,6 +6,8 @@ import { countries, destination, formatDate, humanize } from "@/lib/catalog";
 import { BookmarkButton } from "@/components/scholarship-bookmarks";
 import { getAcademics, getScholarships } from "@/lib/scholarship-data";
 import { SnapshotNotice } from "@/components/snapshot-notice";
+import { FamilyDetails, FamilySummary } from "@/components/family-details";
+import { familyFor } from "@/lib/family";
 import { buttonVariants } from "@/components/ui/button";
 import { applicationWindow, countdown, describeDeadline, shortDeadline, windowLabels } from "@/lib/deadline";
 
@@ -28,6 +30,7 @@ export default async function ScholarshipDetail({ params }: Props) {
   const relatedPrograms = programs.filter(({ universitySlug }) => relatedUniversities.some(({ slug }) => slug === universitySlug));
 
   const now = new Date();
+  const spouse = familyFor(item.countryCode);
 
   const sections = [["funding", "Funding"], ["eligibility", "Eligibility"], ["application", "Application and documents"],
     ["family", "Spouse, visa and costs"], ["gaps", "Verification gaps"], ["verification", "Verification"]];
@@ -71,9 +74,11 @@ export default async function ScholarshipDetail({ params }: Props) {
       <h3>Required documents</h3><TextList items={item.documents} />
     </section>
     <section className="detail-section" id="family"><h2>Spouse, visa and costs</h2>
-      <p>Not researched yet for {destination(item.countryCode)}: whether a spouse can come and work, visa fees and approval
-        statistics for Bangladeshi applicants, and living costs for two. Funding for you does not mean funding or a visa for
-        a spouse. Check the official immigration pages before deciding.</p>
+      <p>This is about immigration in {destination(item.countryCode)}, not what this award pays. Funding for you does not mean
+        funding or a visa for a spouse.</p>
+      {spouse ? <><FamilySummary record={spouse} /><FamilyDetails record={spouse} /></>
+        : <p>Spouse and visa rules for this destination have not been researched yet.</p>}
+      <p>Living costs for two and a budget in taka are not calculated yet.</p>
       {country?.immigrationUrl && <p><a href={country.immigrationUrl}>Official student immigration guidance</a></p>}
     </section>
     <section className="detail-section" id="gaps"><h2>Verification gaps</h2>

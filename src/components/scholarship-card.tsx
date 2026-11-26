@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { BookmarkButton } from "./scholarship-bookmarks";
+import { FamilySummary } from "./family-details";
+import { familyFor } from "@/lib/family";
 import { destination, formatDate, humanize } from "@/lib/catalog";
 import { applicationWindow, countdown, deadlinePassed, shortDeadline, windowLabels } from "@/lib/deadline";
 import { daysBetween, dhakaDate } from "@/lib/format-date";
@@ -20,6 +22,7 @@ export function ScholarshipCard({ item, now, universities }: { item: Scholarship
   const open = window === "Within recorded dates";
   const money = item.benefits.filter(({ label }) => support.test(label));
   const left = countdown(item.cycle, now);
+  const spouse = familyFor(item.countryCode);
 
   return <article className="award">
     <div className="award-head">
@@ -42,13 +45,15 @@ export function ScholarshipCard({ item, now, universities }: { item: Scholarship
       <Fact label="Application fee" value={item.applicationFee && "Documented, see details"} />
       <Fact label="Sources checked" value={`${formatDate(item.verifiedOn)}${item.status === "needs_review" ? ", needs review" : ""}`} />
     </dl>
+    {spouse ? <FamilySummary record={spouse} /> : <p className="award-status"><span className="pill">Spouse visa not researched</span></p>}
     <details>
-      <summary>Details, family and costs<span className="sr-only"> for {item.name}</span></summary>
+      <summary>Details<span className="sr-only"> for {item.name}</span></summary>
       <p>{item.summary}</p>
       {money.map(({ label, detail }) => <p key={label + detail}><strong>{label}.</strong> {detail}</p>)}
       {item.applicationFee && <p><strong>Application fee.</strong> {item.applicationFee}</p>}
       {item.cycle?.notes && <p><strong>Dates.</strong> {item.cycle.notes}</p>}
-      <p><strong>Spouse visa, spouse work, visa approval statistics and costs for two.</strong> Not researched yet.</p>
+      {spouse && <p><strong>Spouse.</strong> {spouse.spouseVisa.summary} <Link href={`/family#${item.countryCode}`} prefetch={false}>All spouse and visa details</Link></p>}
+      <p><strong>Costs for two.</strong> Not calculated yet.</p>
       <p><Link href={`/scholarships/${item.slug}`} prefetch={false}>Full requirements and sources</Link></p>
     </details>
   </article>;
