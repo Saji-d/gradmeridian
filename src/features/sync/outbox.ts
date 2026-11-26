@@ -15,12 +15,14 @@ let held = false;
 let queue: Promise<unknown> = Promise.resolve();
 
 export async function unlock(secret: string) {
+  // Without Web Locks a second tab could not tell a live tab's changes from abandoned ones, so none are kept.
+  if (!navigator.locks) return;
   const bytes = Uint8Array.from(atob(secret), (character) => character.charCodeAt(0));
   key = await crypto.subtle.importKey("raw", bytes, "AES-GCM", false, ["encrypt", "decrypt"]);
   if (held) return;
   held = true;
   // Held for the life of the tab, so another tab does not take over changes this one is still sending.
-  void navigator.locks?.request(lockName(tab), () => new Promise(() => {}));
+  void navigator.locks.request(lockName(tab), () => new Promise(() => {}));
 }
 
 export function lock() {
@@ -60,7 +62,8 @@ export function keep(name: RecordName, unsent: Unsent) {
   });
 }
 
-export const sent = (name: RecordName) => forget(`${tab}:${name}`);
+export const rowId = (name: RecordName) => `${tab}:${name}`;
+export const sent = (name: RecordName) => forget(rowId(name));
 export const forget = (id: string) => next(() => run("readwrite", (store) => store.delete(id)));
 
 /** How many tabs of this site are signed in and able to hold unsent changes, or null when that cannot be known. */

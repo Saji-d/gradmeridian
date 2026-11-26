@@ -32,7 +32,8 @@ export async function unsentChanges(): Promise<Held> {
       window.clearTimeout(timer);
       channel.close();
       const all = [own, ...answers];
-      const silent = tabs !== null && answers.length < tabs;
+      // Where tabs cannot be counted, a silent one cannot be ruled out.
+      const silent = tabs === null || answers.length < tabs;
       resolve(all.includes("lost") || silent ? "lost" : all.includes("kept") ? "kept" : "none");
     };
     // Without a tab count, a short wait is all that can be done.

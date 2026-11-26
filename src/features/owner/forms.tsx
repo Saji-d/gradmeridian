@@ -49,7 +49,7 @@ export function Account() {
     const unsent = await unsentChanges();
     if (unsent !== "none" && !window.confirm(unsent === "kept"
       ? "Some changes are not saved to your account yet. This device keeps them encrypted and sends them after you sign in here again. Sign out?"
-      : "Some changes are not saved to your account and could not be kept on this device. Signing out will lose them. Sign out anyway?")) {
+      : "Another tab may hold changes that are not saved to your account and not kept on this device. Signing out would lose them. Sign out anyway?")) {
       return "You are still signed in. Wait for the changes to save, then sign out.";
     }
     const remove = form.get("remove") === "on";
