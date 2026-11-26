@@ -18,8 +18,9 @@ test("keeps the saved value and reports it when both changed the same thing", ()
   expect(clashes).toEqual([".draft"]);
 });
 
-test("does not drop an item one side edited and the other removed", () => {
+test("never undoes a saved edit or deletion, and reports the clash", () => {
   const base = [row("a", "new")];
   expect(merge3(base, [], [row("a", "sent")])).toMatchObject({ value: [row("a", "sent")], clashes: [".a"] });
-  expect(merge3(base, [row("a", "new", "kept")], [])).toMatchObject({ value: [row("a", "new", "kept")], clashes: [".a"] });
+  expect(merge3(base, [row("a", "new", "offline")], [])).toMatchObject({ value: [], clashes: [".a"] });
+  expect(merge3({ recording: "old" }, { recording: "new" }, {})).toEqual({ value: {}, clashes: [".recording"] });
 });

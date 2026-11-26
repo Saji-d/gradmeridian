@@ -1,7 +1,8 @@
 /**
  * Three-way merge for recovering changes made while a save could not be sent. `mine` and `theirs` both started
  * from `base`. A change on one side applies; where both changed the same value, theirs (already saved) stays and
- * the clash is reported so the other value is not discarded unseen.
+ * the clash is reported so the other value is not discarded unseen. Something deleted in the saved copy is never
+ * brought back.
  */
 export const canonical = (value: unknown): string => JSON.stringify(value, (_, entry) =>
   entry && typeof entry === "object" && !Array.isArray(entry)
@@ -27,13 +28,13 @@ export function merge3(base: unknown, mine: unknown, theirs: unknown, path = "")
     const value = [...new Set([...there.keys(), ...here.keys()])].flatMap((key) => {
       const [before, a, b] = [was.get(key), here.get(key), there.get(key)];
       if (a !== undefined && b !== undefined) return [nested(before, a, b, `${path}.${key}`)];
-      const only = a ?? b;
       // New on one side.
-      if (before === undefined) return [only];
-      // Removed on one side: the removal applies unless the other side edited it.
-      if (same(only, before)) return [];
+      if (before === undefined) return [a ?? b];
+      // Removed here and untouched there, or the reverse: the removal applies.
+      if (same(a ?? b, before)) return [];
+      // Removed on one side and edited on the other: what is saved stays as it is, present or deleted.
       clashes.push(`${path}.${key}`);
-      return [only];
+      return b === undefined ? [] : [b];
     });
     return { value, clashes };
   }
