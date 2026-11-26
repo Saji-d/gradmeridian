@@ -98,22 +98,6 @@
       "outcome": "Interpret reported bands and raw practice marks."
     },
     {
-      "id": "score-handbook",
-      "name": "Guide to understanding IELTS scores",
-      "provider": "IELTS",
-      "official": true,
-      "url": "https://cdn.ielts.org/ielts-guides/guide-to-ielts-scores-2025.pdf",
-      "module": "general",
-      "variant": "both",
-      "category": "pdf",
-      "level": "all",
-      "access": "free",
-      "registrationRequired": false,
-      "restrictions": null,
-      "description": "Official reference about interpreting scores, with scoring and sample-material guidance.",
-      "outcome": "Use bands and descriptors to frame realistic study goals."
-    },
-    {
       "id": "academic-samples",
       "name": "IELTS Academic sample questions",
       "provider": "IELTS",
