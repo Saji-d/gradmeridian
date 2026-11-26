@@ -2100,6 +2100,78 @@
       "verifiedOn": "2026-11-26",
       "applicationProcedure": "Choose to apply for the scholarship on the master’s admission application form in Studyinfo during the application period.",
       "applicationFee": null
+    },
+    {
+      "slug": "helsinki-scholarship-programme-2027",
+      "name": "University of Helsinki Scholarship Programme",
+      "provider": "University of Helsinki",
+      "providerType": "university",
+      "countryCode": "FI",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "International master's programmes in English"
+      ],
+      "fundingType": "varies",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Tuition",
+          "detail": "For the 2027 application round, tuition fee waivers cover either 50% or 100% of tuition; only a limited number are awarded and most cover 50%."
+        },
+        {
+          "label": "Living costs",
+          "detail": "Living costs are not covered."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Tuition status",
+          "detail": "Scholarships are for applicants liable to pay tuition fees; Bangladeshi applicants are generally fee-paying unless a Finnish residence-status exemption applies.",
+          "mandatory": true
+        },
+        {
+          "label": "Admission",
+          "detail": "Apply to an eligible international master's programme; programme admission and scholarship selection are separate decisions.",
+          "mandatory": true
+        }
+      ],
+      "english": "Meet the English and programme-specific entry requirements of the selected master's programme.",
+      "documents": [],
+      "cycle": {
+        "label": "Autumn 2027 admission",
+        "opens": "2027-01-05",
+        "closes": "2027-01-19",
+        "notes": "Upcoming. 5 January 2027 at 08:00 to 19 January 2027 at 23:59, UTC+2. There is no separate scholarship form.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false,
+        "closesTime": "23:59",
+        "timeZone": "Europe/Helsinki"
+      },
+      "summary": "Limited 50% or 100% tuition-fee waivers for fee-paying international master's applicants at the University of Helsinki.",
+      "officialUrl": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+      "applicationUrl": "https://studyinfo.fi/",
+      "sources": [
+        {
+          "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+          "covers": "2027 waiver types, fee-paying eligibility and living-cost exclusion."
+        },
+        {
+          "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-international-masters-programmes/how-apply",
+          "covers": "Autumn 2027 application window and UTC+2 opening and closing times."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "Exact award numbers are not published.",
+        "Programme-specific waiver policy must be checked on the selected programme page."
+      ],
+      "verifiedOn": "2026-11-26",
+      "applicationProcedure": "Apply for a tuition fee waiver on the same Studyinfo form used for the master’s application. Required attachments are due 26 January 2027.",
+      "applicationFee": null
     }
   ]
 }
