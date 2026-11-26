@@ -19,6 +19,10 @@ Search supports the structured facts in the reviewed seeds. Coverage percentages
 
 See [production verification](PHASE9_REVIEW.md), [Phase 8 verification](PHASE8_REVIEW.md), [Phase 7 verification](PHASE7_REVIEW.md), [Phase 6 verification](PHASE6_REVIEW.md), [Phase 5 verification](PHASE5_REVIEW.md), [Phase 4 verification](PHASE4_REVIEW.md), [Phase 3 verification](PHASE3_REVIEW.md), [Phase 2 verification](PHASE2_REVIEW.md), the [roadmap](ROADMAP.md) and [testing](TESTING.md).
 
+## Owner sign-in (not yet deployed)
+
+One owner account with a private profile and preferences ([decision 0005](decisions/0005-owner-sign-in.md)). Visitors need no account. Applications and IELTS progress are not synced. The migration is not applied to the hosted project and the owner is not designated: follow the [owner steps](DEPLOYMENT.md#owner-sign-in). The recorded time zone and comparison currency do not yet change dates or amounts.
+
 ## Operator steps after Improvement Phase A
 
 1. Deploy the application while the existing catalogue schema and its 20 records remain in place. The compatibility path was checked against the prior RPC and record shape; no migration or import is a prerequisite for this code deployment.
