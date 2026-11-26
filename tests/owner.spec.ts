@@ -1,4 +1,4 @@
-import { devices, expect, test, type APIRequestContext, type Page } from "@playwright/test";
+import { devices, expect, test, type APIRequestContext, type Download, type Page } from "@playwright/test";
 import { execFileSync } from "node:child_process";
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -221,6 +221,7 @@ test.describe("with the local stack", () => {
     await page.evaluate(() => {
       localStorage.setItem("gradmeridian-applications-v1", "{\"fictional\":1}");
       localStorage.setItem("gradmeridian-ielts-v1", "{\"fictional\":2}");
+      localStorage.setItem("gradmeridian.scholarship-bookmarks", "[\"fictional-award\"]");
       localStorage.setItem("gradmeridian-theme", "dark");
     });
     const remove = page.getByLabel(/then remove this data/);
@@ -231,13 +232,18 @@ test.describe("with the local stack", () => {
     await expect(page.getByText("Nothing was removed. You are still signed in.")).toBeVisible();
     expect(await stored()).toEqual(["{\"fictional\":1}", "{\"fictional\":2}", "dark"]);
 
-    const downloads: string[] = [];
-    page.on("download", (download) => downloads.push(download.suggestedFilename()));
+    const downloads: Download[] = [];
+    page.on("download", (download) => downloads.push(download));
     page.once("dialog", (dialog) => dialog.accept());
     await page.getByRole("button", { name: "Sign out" }).click();
     await expect(page.getByRole("button", { name: "Sign in" })).toBeVisible();
     expect(await stored()).toEqual([null, null, "dark"]);
-    expect(downloads).toEqual(["gradmeridian-applications-v1.json", "gradmeridian-ielts-v1.json"]);
+    expect(downloads.map((download) => download.suggestedFilename()))
+      .toEqual(["gradmeridian-applications-v1.json", "gradmeridian-bookmarks-v1.json", "gradmeridian-ielts-v1.json"]);
+    // An older bookmark list comes out in the form the restore button accepts.
+    expect(JSON.parse(readFileSync(await downloads[1].path(), "utf8")))
+      .toEqual({ version: 1, scholarships: ["fictional-award"], universities: [], programs: [] });
+    expect(await page.evaluate(() => localStorage.getItem("gradmeridian.scholarship-bookmarks"))).toBeNull();
   });
 
   test("changes the password while signed in", async ({ page }) => {
