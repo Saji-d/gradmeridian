@@ -354,7 +354,9 @@
         "notes": "Closed. The ministry specifies 14:00 Italian time.",
         "academicYear": "2026/27",
         "intake": null,
-        "confirmedClosed": true
+        "confirmedClosed": true,
+        "closesTime": "14:00",
+        "timeZone": "Europe/Rome"
       },
       "summary": "Italy’s foreign ministry funds study and research in Italy. Applicants should check whether the host university waives tuition.",
       "officialUrl": "https://ambdhaka.esteri.it/en/news/dall_ambasciata/2026/03/italian-government-study-grants-for-foreign-and-italian-students-residing-abroad-a-y-2026-2027/",
