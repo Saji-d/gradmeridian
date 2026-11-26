@@ -52,3 +52,7 @@ See [testing](TESTING.md) for the isolated PostgreSQL check and [security design
 
 
 The [Phase 3 migration](../supabase/migrations/20261125020000_academic_catalog.sql) publishes universities, ranking profiles and programmes together as one validated JSON snapshot. The service-only import replaces the singleton only when its payload changes. The public read RPC uses SELECT-only RLS. The current publication accepts link-only ranking records. The app and importer reject rank values, and the snapshot table also rejects rank values in ranking entries. The Phase 1 normalized academic tables remain schema foundations for later ingestion and relationships. The current publication uses the snapshot, so one read obtains both registries consistently. University scholarship links are validated against curated award slugs by the importer.
+
+## Owner saved work
+
+`public.owner_record (user_id, key, record, revision)` has one row per owner and key (`applications`, `bookmarks`, `ielts`). `record` is a JSON object of at most 4 MB. Row level security permits only the designated owner. A write matches the current `revision` and stores the next one.
