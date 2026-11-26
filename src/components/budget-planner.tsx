@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import { Heading } from "@/components/editorial";
-import { destination, scholarships } from "@/lib/catalog";
+import { destination, scholarships, universities } from "@/lib/catalog";
 import { familyFor, money } from "@/lib/family";
 import { calculateBudget, lineBdt, type BudgetLine, type BudgetPeriod } from "@/lib/budget-planner";
 import { convertToBdt, dailySourceUrl, type CurrencyRatePayload } from "@/lib/currency-rates";
@@ -10,6 +10,7 @@ import {
   fundingForDisplay, universityApplicationFee,
 } from "@/lib/scholarship-funding";
 import type { FeeEvidence, FundingBenefit, FundingRecord } from "@/lib/scholarship-funding-schema";
+import { livingCategories, livingCost } from "@/lib/living-costs";
 import { formatDate } from "@/lib/format-date";
 
 const STORAGE_KEY = "gradmeridian.budget-planner.v1";
@@ -45,7 +46,7 @@ type DraftValue = {
   referenceUrl?: string;
   referenceDate?: string;
 };
-type ScenarioDraft = { awardSlug: string; months: string; values: Record<string, DraftValue> };
+type ScenarioDraft = { awardSlug: string; universitySlug?: string; months: string; values: Record<string, DraftValue> };
 type LineConfig = BudgetLine & { note?: string; category: "cost" | "funding" };
 
 function blankScenario(): ScenarioDraft {
@@ -65,6 +66,7 @@ function isDraftValue(entry: unknown): entry is DraftValue {
 function validDraft(value: unknown): value is ScenarioDraft[] {
   if (!Array.isArray(value) || value.length !== 2) return false;
   return value.every((scenario) => scenario && typeof scenario === "object"
+    && (scenario.universitySlug === undefined || typeof scenario.universitySlug === "string")
     && typeof scenario.awardSlug === "string" && typeof scenario.months === "string"
     && scenario.values && typeof scenario.values === "object"
     && Object.values(scenario.values).every(isDraftValue));
@@ -202,7 +204,7 @@ function stipendDefault(record: FundingRecord) {
   );
 }
 
-function makeLines(awardSlug: string): LineConfig[] {
+function makeLines(awardSlug: string, universitySlug: string, legacyLiving: boolean): LineConfig[] {
   const award = scholarships.items.find((item) => item.slug === awardSlug);
   if (!award) return [];
   const record = fundingForDisplay(award.slug, award.officialUrl, award.tuitionCoveragePct, award.verifiedOn);
@@ -272,13 +274,17 @@ function makeLines(awardSlug: string): LineConfig[] {
   const livingLines = [
     line("travel", "Travel for both people", null, countryCurrency || null, "one-time", null, null, "cost",
       "No comparable official travel estimate was loaded. Enter your own expected total for two."),
-    line("accommodation", "Accommodation for two", null, countryCurrency || null, "monthly", null, null, "cost",
-      "No comparable official couple accommodation figure was loaded. Enter a monthly estimate for two."),
-    line("living", "Living costs for two", null, countryCurrency || null, "monthly", null, null, "cost",
-      "No comparable official couple living-cost figure was loaded. Enter a monthly estimate for two."),
-    line("insurance", "Health insurance for two", null, countryCurrency || null, "unknown", null, null, "cost",
-      "No comparable official two-person insurance amount was loaded. Enter the quote and its period."),
   ];
+  for (const id of Object.keys(livingCategories) as (keyof typeof livingCategories)[]) {
+    if (legacyLiving && (id === "food" || id === "transport" || id === "other-living")) continue;
+    const estimate = livingCost(award.countryCode, universitySlug, id);
+    livingLines.push(line(id, livingCategories[id], estimate?.amount ?? null,
+      estimate?.currency ?? (countryCurrency || null), estimate || id !== "insurance" ? "monthly" : "unknown",
+      estimate?.sourceUrl ?? null, estimate?.accessedOn ?? null, "cost",
+      estimate?.note ?? "No estimate available. Enter the amount you expect to pay for both people."));
+  }
+  if (legacyLiving) livingLines.push(line("living", "Living costs for two", null, countryCurrency || null, "monthly",
+    null, null, "cost", "This saved combined entry covers food, local transport and other living costs."));
   lines.push(...visaFees, sourceTuition, ...livingLines);
   lines.push(stipendDefault(record));
   lines.push(benefitDefault(record.familyAllowance, "family-allowance"));
@@ -322,7 +328,10 @@ function Scenario({
   setDraft: (next: ScenarioDraft) => void;
 }) {
   const award = scholarships.items.find(({ slug }) => slug === draft.awardSlug);
-  const configs = useMemo(() => makeLines(draft.awardSlug), [draft.awardSlug]);
+  const universitySlug = draft.universitySlug ?? "";
+  const legacyLiving = Boolean(draft.values.living);
+  const configs = useMemo(() => makeLines(draft.awardSlug, universitySlug, legacyLiving),
+    [draft.awardSlug, universitySlug, legacyLiving]);
   const months = draft.months.trim() === "" ? null : Number(draft.months);
   const validMonths = months !== null && Number.isInteger(months) && months > 0 ? months : null;
   const lines = configs.map((config) => updatedLine(config, draft));
@@ -349,7 +358,7 @@ function Scenario({
   const changeAward = (slug: string) => setDraft({ ...blankScenario(), awardSlug: slug });
   const grouped: [string, LineConfig[]][] = [
     ["Application and visa fees", configs.filter(({ id }) => id.includes("fee") || id.startsWith("visa-"))],
-    ["Tuition, travel and living", configs.filter(({ id }) => ["tuition", "travel", "accommodation", "living", "insurance"].includes(id))],
+    ["Tuition, travel and living", configs.filter(({ id }) => ["tuition", "travel", "living"].includes(id) || id in livingCategories)],
     ["Award funding", configs.filter(({ id }) => ["stipend", "family-allowance"].includes(id))],
   ];
 
@@ -364,6 +373,15 @@ function Scenario({
     </label>
     {award && <>
       <p className="planner-country">{destination(award.countryCode)} · {award.name}</p>
+      <label className="planner-award">University (optional)
+        <select aria-label={`Plan ${index} university`} value={universitySlug}
+          onChange={(event) => setDraft({ ...draft, universitySlug: event.target.value })}>
+          <option value="">Use destination estimates</option>
+          {universities.items.filter((item) => item.countryCode === award.countryCode).map((item) =>
+            <option key={item.slug} value={item.slug}>{item.name}</option>)}
+        </select>
+        <small>University estimates take priority where available. Your edits are kept.</small>
+      </label>
       <label className="planner-duration">Study duration in months
         <input aria-label={`Plan ${index} study duration in months`} type="number" min="1" step="1"
           value={draft.months} onChange={(event) => setDraft({ ...draft, months: event.target.value })} />
@@ -378,7 +396,7 @@ function Scenario({
           const currency = stored?.currency ?? config.currency ?? "";
           const period = stored?.period ?? config.period;
           const benefit = config.id === "stipend" || config.id === "family-allowance";
-          const hasCustomReference = ["tuition", "travel", "accommodation", "living", "insurance"].includes(config.id)
+          const hasCustomReference = ["tuition", "travel", "living"].includes(config.id) || config.id in livingCategories
             || config.id.endsWith("-unknown");
           const fixedFullCoverage = config.id === "tuition" && config.coveragePercent === 100;
           return <fieldset className="planner-line" key={config.id}>
@@ -410,7 +428,7 @@ function Scenario({
                 ? "I confirmed this allowance applies to us"
                 : "I confirmed this stipend and amount in my award terms"}
             </label>}
-            <p className="planner-line-note">{config.note ?? "Enter the amount that applies to your application."}</p>
+            <p className="planner-line-note">{stored && config.sourceUrl && config.id in livingCategories && "Your entry · Evidence baseline: "}{config.note ?? "Enter the amount that applies to your application."}</p>
             {config.sourceUrl && <p className="planner-source">
               <a href={config.sourceUrl}>Evidence source</a>
               {config.checkedOn && <> · checked {formatDate(config.checkedOn)}</>}
@@ -519,8 +537,8 @@ export function BudgetPlanner() {
 
   return <>
     <Heading title="Plan the cost of studying as two"
-      description="Compare two awards for a student and spouse. Verified application, visa and award amounts start from the evidence catalogue; travel, tuition, housing, living and insurance stay unknown until you enter them. Proof of funds is shown apart from spending." />
-    <p className="workspace-notice">Plans are saved only in this browser, including for a signed-in owner. They are not sent to an account or database. No two-person living or travel estimate is published; enter your own figures and verify them with the relevant institution or provider.</p>
+      description="Compare two awards for a student and spouse. Use source-linked monthly living estimates where available and edit them to fit your household. Proof of funds is shown apart from spending." />
+    <p className="workspace-notice">Plans are saved only in this browser, including for a signed-in owner. They are not sent to an account or database.</p>
     {storageNotice && <p role="status" className="workspace-notice">{storageNotice}</p>}
     <section className="planner-rates" aria-label="BDT conversion source">
       <p><strong>BDT conversion.</strong> Rate date: <time dateTime={rateData.rateDate ?? undefined}>{rateData.rateDate ?? "not available"}</time>
