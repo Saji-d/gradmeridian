@@ -1,0 +1,852 @@
+{
+  "verifiedOn": "2026-11-27",
+  "items": {
+    "daad-epos": {
+      "sourceUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50076777",
+      "checkedOn": "2026-11-27",
+      "stipend": {
+        "status": "provided",
+        "detail": "Amounts depend on study level; DAAD states that the doctoral rate increased in February 2026.",
+        "variants": [
+          {
+            "amount": 992,
+            "currency": "EUR",
+            "period": "month",
+            "duration": "12 to 42 months, depending on the postgraduate course",
+            "scope": "Graduates",
+            "sourceUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50076777",
+            "verifiedOn": "2026-11-27"
+          },
+          {
+            "amount": 1400,
+            "currency": "EUR",
+            "period": "month",
+            "duration": "From February 2026; funding duration depends on the course",
+            "scope": "Doctoral candidates",
+            "sourceUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50076777",
+            "verifiedOn": "2026-11-27"
+          }
+        ],
+        "sourceUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50076777",
+        "verifiedOn": "2026-11-27"
+      },
+      "travel": {
+        "status": "conditional",
+        "detail": "Travel allowance, unless travel is covered by the home country or another funding source.",
+        "sourceUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50076777",
+        "verifiedOn": "2026-11-27"
+      },
+      "insurance": {
+        "status": "provided",
+        "detail": "Payments towards health, accident and personal liability insurance.",
+        "sourceUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50076777",
+        "verifiedOn": "2026-11-27"
+      },
+      "familyAllowance": {
+        "status": "conditional",
+        "detail": "A monthly allowance for accompanying family members may be available under certain circumstances; amount not stated on this page.",
+        "sourceUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50076777",
+        "verifiedOn": "2026-11-27"
+      }
+    },
+    "erasmus-mundus-joint-masters": {
+      "sourceUrl": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
+      "checkedOn": "2026-11-27",
+      "travel": {
+        "status": "provided",
+        "detail": "Full scholarships contribute to travel and visa costs; programme-specific amounts are not stated here.",
+        "sourceUrl": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
+        "verifiedOn": "2026-11-27"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "Full scholarships contribute to a living allowance; no amount or payment period is stated on this page.",
+        "sourceUrl": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
+        "verifiedOn": "2026-11-27"
+      }
+    },
+    "chevening-bangladesh": {
+      "sourceUrl": "https://www.chevening.org/scholarship/bangladesh/",
+      "checkedOn": "2026-11-27",
+      "stipend": {
+        "status": "provided",
+        "detail": "Monthly personal living allowance; rate depends on whether the university is in London and is subject to annual review. The page does not state the current amount.",
+        "sourceUrl": "https://www.chevening.org/faqs/what-does-a-chevening-scholarship-cover/",
+        "verifiedOn": "2026-11-27"
+      },
+      "scholarshipApplicationFee": {
+        "status": "no-fee",
+        "waiver": "not-applicable",
+        "sourceUrl": "https://www.chevening.org/resource-hub/guidance/application-criteria/",
+        "verifiedOn": "2026-11-27"
+      },
+      "tuitionCoverage": {
+        "detail": "Chevening describes its standard scholarship as fully funded; the exact tuition terms for an individual award are not stated on this page.",
+        "sourceUrl": "https://www.chevening.org/scholarships/",
+        "verifiedOn": "2026-11-27"
+      }
+    },
+    "commonwealth-masters": {
+      "sourceUrl": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+      "checkedOn": "2026-11-27",
+      "scholarshipApplicationFee": {
+        "status": "no-fee",
+        "waiver": "not-applicable",
+        "sourceUrl": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+        "verifiedOn": "2026-11-27"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Approved tuition fees are covered by agreement between the CSC and the UK university.",
+        "sourceUrl": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+        "verifiedOn": "2026-11-27"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "Rates are stated at current levels by the CSC.",
+        "variants": [
+          {
+            "amount": 1712,
+            "currency": "GBP",
+            "period": "month",
+            "scope": "Universities outside the London metropolitan area",
+            "sourceUrl": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+            "verifiedOn": "2026-11-27"
+          },
+          {
+            "amount": 2000,
+            "currency": "GBP",
+            "period": "month",
+            "scope": "Universities in the London metropolitan area",
+            "sourceUrl": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+            "verifiedOn": "2026-11-27"
+          }
+        ],
+        "sourceUrl": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+        "verifiedOn": "2026-11-27"
+      },
+      "travel": {
+        "status": "provided",
+        "detail": "Approved return airfare from the scholar's home country to the UK, plus a study travel grant for study-related travel in the UK or overseas. Dependant fares are not covered.",
+        "sourceUrl": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+        "verifiedOn": "2026-11-27"
+      },
+      "familyAllowance": {
+        "status": "conditional",
+        "detail": "For scholars with children who are widowed, divorced or single parents: GBP 622 per month for the first child and GBP 154 per month for the second and third children under 16, if they live with the scholar at the same UK address. This is a contribution, not full family maintenance.",
+        "sourceUrl": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+        "verifiedOn": "2026-11-27"
+      }
+    },
+    "maeci-italian-government-grants": {
+      "sourceUrl": "https://www.esteri.it/wp-content/uploads/2026/03/Bando-26-27-ENG.pdf",
+      "checkedOn": "2026-11-27",
+      "stipend": {
+        "status": "provided",
+        "amount": 10800,
+        "currency": "EUR",
+        "period": "program-total",
+        "duration": "Fixed nine-month award for the 2026–27 call; paid in three instalments.",
+        "sourceUrl": "https://www.esteri.it/wp-content/uploads/2026/03/Bando-26-27-ENG.pdf",
+        "verifiedOn": "2026-11-27"
+      },
+      "insurance": {
+        "status": "provided",
+        "detail": "A collective MAECI health policy covers illness or accident expenses only during the scholarship period.",
+        "sourceUrl": "https://www.esteri.it/wp-content/uploads/2026/03/Bando-26-27-ENG.pdf",
+        "verifiedOn": "2026-11-27"
+      }
+    },
+    "stipendium-hungaricum": {
+      "sourceUrl": "https://stipendiumhungaricum.hu/apply/",
+      "checkedOn": "2026-11-27"
+    },
+    "mext-research-bangladesh": {
+      "sourceUrl": "https://www.bd.emb-japan.go.jp/itpr_ja/00_000706.html"
+    },
+    "global-korea-scholarship-graduate": {
+      "sourceUrl": "https://overseas.mofa.go.kr/bd-en/brd/m_2124/view.do?seq=760090",
+      "checkedOn": "2026-11-27"
+    },
+    "turkiye-scholarships-graduate": {
+      "sourceUrl": "https://turkiyeburslari.gov.tr/fulltimeprograms",
+      "checkedOn": "2026-11-27",
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "sourceUrl": "https://turkiyeburslari.gov.tr/fulltimeprograms",
+        "verifiedOn": "2026-11-27"
+      },
+      "stipend": {
+        "status": "provided",
+        "variants": [
+          {
+            "amount": 9500,
+            "currency": "TRY",
+            "period": "month",
+            "scope": "Master's students",
+            "sourceUrl": "https://turkiyeburslari.gov.tr/fulltimeprograms",
+            "verifiedOn": "2026-11-27"
+          },
+          {
+            "amount": 13000,
+            "currency": "TRY",
+            "period": "month",
+            "scope": "PhD students",
+            "sourceUrl": "https://turkiyeburslari.gov.tr/fulltimeprograms",
+            "verifiedOn": "2026-11-27"
+          }
+        ],
+        "sourceUrl": "https://turkiyeburslari.gov.tr/fulltimeprograms",
+        "verifiedOn": "2026-11-27"
+      },
+      "travel": {
+        "status": "provided",
+        "detail": "A one-time flight ticket at the beginning of study and another when graduating.",
+        "sourceUrl": "https://turkiyeburslari.gov.tr/fulltimeprograms",
+        "verifiedOn": "2026-11-27"
+      },
+      "insurance": {
+        "status": "provided",
+        "detail": "Health insurance is included.",
+        "sourceUrl": "https://turkiyeburslari.gov.tr/fulltimeprograms",
+        "verifiedOn": "2026-11-27"
+      }
+    },
+    "france-excellence-eiffel": {
+      "sourceUrl": "https://www.campusfrance.org/fr/le-programme-de-bourses-france-excellence-eiffel",
+      "checkedOn": "2026-11-27"
+    },
+    "eth-zurich-esop": {
+      "sourceUrl": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html/",
+      "checkedOn": "2026-11-27",
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "waiver": "not-applicable",
+        "detail": "ESOP is submitted through the same eApply Master's application.",
+        "sourceUrl": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html/",
+        "verifiedOn": "2026-11-27"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Includes a tuition-fee waiver for the regular programme duration.",
+        "sourceUrl": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html/",
+        "verifiedOn": "2026-11-27"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": 13500,
+        "currency": "CHF",
+        "period": "semester",
+        "duration": "Three or four semesters, depending on the Master's programme; the CHF 13,500 amount applies from autumn semester 2027.",
+        "sourceUrl": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html/",
+        "verifiedOn": "2026-11-27"
+      },
+      "linkedUniversities": {
+        "eth-zurich": {
+          "sourceUrl": "https://ethz.ch/en/studies/master/application/swiss-university-bachelor/how-to-apply.html",
+          "checkedOn": "2026-11-27"
+        }
+      }
+    },
+    "australia-awards-bangladesh": {
+      "sourceUrl": "https://www.dfat.gov.au/people-to-people/australia-awards/participating-countries/bangladesh-information-for-intake"
+    },
+    "mbzuai-msc-funding": {
+      "sourceUrl": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions/",
+      "linkedUniversities": {
+        "mbzuai": {
+          "sourceUrl": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions/"
+        }
+      }
+    },
+    "kaust-fellowship": {
+      "sourceUrl": "https://admissions.kaust.edu.sa/fees-funding",
+      "checkedOn": "2026-11-27",
+      "universityApplicationFee": {
+        "status": "no-fee",
+        "waiver": "not-applicable",
+        "sourceUrl": "https://admissions.kaust.edu.sa/info-and-contact/faqs",
+        "verifiedOn": "2026-11-27"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "sourceUrl": "https://admissions.kaust.edu.sa/fees-funding",
+        "verifiedOn": "2026-11-27"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The Ph.D. amount depends on qualifications and academic progress.",
+        "variants": [
+          {
+            "amount": 20000,
+            "currency": "USD",
+            "period": "year",
+            "scope": "M.S. students",
+            "sourceUrl": "https://admissions.kaust.edu.sa/fees-funding",
+            "verifiedOn": "2026-11-27"
+          },
+          {
+            "amount": 25000,
+            "maximumAmount": 30000,
+            "currency": "USD",
+            "period": "year",
+            "scope": "Ph.D. students, depending on qualifications and academic progress",
+            "sourceUrl": "https://admissions.kaust.edu.sa/fees-funding",
+            "verifiedOn": "2026-11-27"
+          }
+        ],
+        "sourceUrl": "https://admissions.kaust.edu.sa/fees-funding",
+        "verifiedOn": "2026-11-27"
+      },
+      "travel": {
+        "status": "provided",
+        "detail": "Initial relocation and travel to KAUST, and return home upon graduation.",
+        "sourceUrl": "https://admissions.kaust.edu.sa/fees-funding",
+        "verifiedOn": "2026-11-27"
+      },
+      "insurance": {
+        "status": "provided",
+        "detail": "Health insurance for students and eligible dependants living on campus.",
+        "sourceUrl": "https://admissions.kaust.edu.sa/fees-funding",
+        "verifiedOn": "2026-11-27"
+      },
+      "linkedUniversities": {
+        "kaust": {
+          "status": "no-fee",
+          "waiver": "not-applicable",
+          "sourceUrl": "https://admissions.kaust.edu.sa/info-and-contact/faqs",
+          "verifiedOn": "2026-11-27"
+        }
+      }
+    },
+    "oxford-clarendon": {
+      "sourceUrl": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants",
+      "linkedUniversities": {
+        "university-of-oxford": {
+          "sourceUrl": "https://www.ox.ac.uk/admissions/graduate/application-guide/declaration-and-payment/application-fee"
+        }
+      }
+    },
+    "gates-cambridge-international": {
+      "sourceUrl": "https://www.student-funding.cam.ac.uk/fund/gates-cambridge-scholarship-2026",
+      "checkedOn": "2026-11-27",
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "The award covers the University Composition Fee.",
+        "sourceUrl": "https://www.student-funding.cam.ac.uk/fund/gates-cambridge-scholarship-2026",
+        "verifiedOn": "2026-11-27"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The scholarship includes a maintenance stipend; the page gives the total annual award value but not the stipend amount separately.",
+        "sourceUrl": "https://www.student-funding.cam.ac.uk/fund/gates-cambridge-scholarship-2026",
+        "verifiedOn": "2026-11-27"
+      },
+      "travel": {
+        "status": "provided",
+        "detail": "Travel costs into and out of the UK are covered.",
+        "sourceUrl": "https://www.student-funding.cam.ac.uk/fund/gates-cambridge-scholarship-2026",
+        "verifiedOn": "2026-11-27"
+      },
+      "insurance": {
+        "status": "provided",
+        "detail": "The award includes the student immigration health surcharge.",
+        "sourceUrl": "https://www.student-funding.cam.ac.uk/fund/gates-cambridge-scholarship-2026",
+        "verifiedOn": "2026-11-27"
+      },
+      "familyAllowance": {
+        "status": "conditional",
+        "detail": "A discretionary Dependant Children Allowance may be available; this is not a spouse allowance.",
+        "sourceUrl": "https://www.student-funding.cam.ac.uk/fund/gates-cambridge-scholarship-2026",
+        "verifiedOn": "2026-11-27"
+      },
+      "linkedUniversities": {
+        "university-of-cambridge": {
+          "status": "fee",
+          "detail": "This scholarship record includes Master's and PhD study, which have different Cambridge application fees.",
+          "variants": [
+            {
+              "amount": 85,
+              "currency": "GBP",
+              "scope": "Other postgraduate degree applications (including Master's)",
+              "refundability": "conditional",
+              "waiver": "available",
+              "waiverDetails": "Eligible applicants may request a fee waiver. A 14-day cancellation period may allow a full refund; if processing starts, only a partial refund may be due.",
+              "sourceUrl": "https://www.postgraduate.study.cam.ac.uk/apply/how/application-fee",
+              "verifiedOn": "2026-11-27"
+            },
+            {
+              "amount": 20,
+              "currency": "GBP",
+              "scope": "Doctoral courses, per applicant and academic year of entry",
+              "refundability": "conditional",
+              "waiver": "available",
+              "waiverDetails": "Eligible applicants may request a fee waiver. A 14-day cancellation period may allow a full refund; if processing starts, only a partial refund may be due.",
+              "sourceUrl": "https://www.postgraduate.study.cam.ac.uk/apply/how/application-fee",
+              "verifiedOn": "2026-11-27"
+            }
+          ],
+          "waiver": "available",
+          "waiverDetails": "Eligible applicants may request a fee waiver.",
+          "sourceUrl": "https://www.postgraduate.study.cam.ac.uk/apply/how/application-fee",
+          "verifiedOn": "2026-11-27"
+        }
+      }
+    },
+    "ubc-mastercard-foundation-scholars": {
+      "sourceUrl": "https://mastercardfdn.scholars.ubc.ca/graduate-admissions/",
+      "linkedUniversities": {
+        "university-of-british-columbia": {
+          "status": "fee",
+          "amount": 168.25,
+          "currency": "CAD",
+          "refundability": "non-refundable",
+          "waiver": "available",
+          "waiverDetails": "For eligible international applicants whose citizenship and correspondence address are in a UN-designated least-developed country.",
+          "detail": "International graduate fee for September 2027–August 2028; some programmes set different or supplemental fees.",
+          "sourceUrl": "https://www.grad.ubc.ca/prospective-students/application-admission/online-application-fee",
+          "verifiedOn": "2026-11-27"
+        }
+      }
+    },
+    "cambridge-trust-international-masters": {
+      "sourceUrl": "https://www.cambridgetrust.org/scholarship/cambridge-masters-studentship-international/",
+      "checkedOn": "2026-11-27",
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "waiver": "not-applicable",
+        "detail": "No separate scholarship application is required; applicants apply for Cambridge admission.",
+        "sourceUrl": "https://www.cambridgetrust.org/scholarship/cambridge-masters-studentship-international/",
+        "verifiedOn": "2026-11-27"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Covers the University tuition fee; College Fee is covered for MASt only.",
+        "sourceUrl": "https://www.cambridgetrust.org/scholarship/cambridge-masters-studentship-international/",
+        "verifiedOn": "2026-11-27"
+      },
+      "linkedUniversities": {
+        "university-of-cambridge": {
+          "status": "fee",
+          "amount": 85,
+          "currency": "GBP",
+          "refundability": "conditional",
+          "waiver": "available",
+          "waiverDetails": "A fee waiver is available to applicants who meet the University's eligibility criteria. A 14-day cancellation period may allow a full refund; after processing starts, only a partial refund may be due.",
+          "sourceUrl": "https://www.postgraduate.study.cam.ac.uk/apply/how/application-fee",
+          "verifiedOn": "2026-11-27"
+        }
+      }
+    },
+    "maastricht-nl-high-potential": {
+      "sourceUrl": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+      "checkedOn": "2026-11-27",
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "sourceUrl": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+        "verifiedOn": "2026-11-27"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "Living-expense totals depend on whether the Master's programme lasts 13 or 25 months; the payment schedule is not stated.",
+        "variants": [
+          {
+            "amount": 20150,
+            "currency": "EUR",
+            "period": "program-total",
+            "duration": "13 months",
+            "scope": "One-year Master's programme",
+            "sourceUrl": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+            "verifiedOn": "2026-11-27"
+          },
+          {
+            "amount": 38750,
+            "currency": "EUR",
+            "period": "program-total",
+            "duration": "25 months",
+            "scope": "Two-year Master's programme",
+            "sourceUrl": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+            "verifiedOn": "2026-11-27"
+          }
+        ],
+        "sourceUrl": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+        "verifiedOn": "2026-11-27"
+      },
+      "insurance": {
+        "status": "provided",
+        "amount": 700,
+        "currency": "EUR",
+        "detail": "Health and liability insurance is arranged and paid by the university; the source does not state the coverage period.",
+        "sourceUrl": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+        "verifiedOn": "2026-11-27"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The page says the allocated room is not suitable for partners or children; it does not confirm a family allowance.",
+        "sourceUrl": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+        "verifiedOn": "2026-11-27"
+      }
+    },
+    "ireland-international-education-scholarship": {
+      "sourceUrl": "https://hea.ie/policy/internationalisation/goi-ies/",
+      "checkedOn": "2026-11-27"
+    },
+    "swedish-institute-global-professionals-2027": {
+      "sourceUrl": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+      "checkedOn": "2026-11-27",
+      "scholarshipApplicationFee": {
+        "status": "no-fee",
+        "waiver": "not-applicable",
+        "detail": "The Swedish Institute charges no fee to apply for its scholarship. The separate University Admissions application fee is non-refundable.",
+        "sourceUrl": "https://si.se/en/apply/faq-scholarships-on-masters-level/",
+        "verifiedOn": "2026-11-27"
+      },
+      "universityApplicationFee": {
+        "status": "fee",
+        "amount": 900,
+        "currency": "SEK",
+        "refundability": "non-refundable",
+        "waiver": "unknown",
+        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+        "verifiedOn": "2026-11-27"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "sourceUrl": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+        "verifiedOn": "2026-11-27"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": 12000,
+        "currency": "SEK",
+        "period": "month",
+        "sourceUrl": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+        "verifiedOn": "2026-11-27"
+      },
+      "travel": {
+        "status": "provided",
+        "amount": 15000,
+        "currency": "SEK",
+        "period": "one-time",
+        "detail": "One-time travel grant; it is not available to students already living in Sweden.",
+        "sourceUrl": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+        "verifiedOn": "2026-11-27"
+      },
+      "insurance": {
+        "status": "not-included",
+        "detail": "The scholarship does not include insurance.",
+        "sourceUrl": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+        "verifiedOn": "2026-11-27"
+      },
+      "familyAllowance": {
+        "status": "not-included",
+        "detail": "No additional grants for family members are provided.",
+        "sourceUrl": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+        "verifiedOn": "2026-11-27"
+      }
+    },
+    "si-pioneering-women-stem-2027": {
+      "sourceUrl": "https://si.se/en/apply/scholarships/pioneeringwomeninstem/",
+      "checkedOn": "2026-11-27",
+      "scholarshipApplicationFee": {
+        "status": "no-fee",
+        "waiver": "not-applicable",
+        "detail": "The Swedish Institute charges no fee to apply for its scholarship. The separate University Admissions application fee is non-refundable.",
+        "sourceUrl": "https://si.se/en/apply/faq-scholarships-on-masters-level/",
+        "verifiedOn": "2026-11-27"
+      },
+      "universityApplicationFee": {
+        "status": "fee",
+        "amount": 900,
+        "currency": "SEK",
+        "refundability": "non-refundable",
+        "waiver": "unknown",
+        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+        "verifiedOn": "2026-11-27"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "sourceUrl": "https://si.se/en/apply/scholarships/pioneeringwomeninstem/",
+        "verifiedOn": "2026-11-27"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": 12000,
+        "currency": "SEK",
+        "period": "month",
+        "sourceUrl": "https://si.se/en/apply/scholarships/pioneeringwomeninstem/",
+        "verifiedOn": "2026-11-27"
+      },
+      "travel": {
+        "status": "provided",
+        "amount": 15000,
+        "currency": "SEK",
+        "period": "one-time",
+        "detail": "One-time travel grant; it is not available to students already living in Sweden.",
+        "sourceUrl": "https://si.se/en/apply/scholarships/pioneeringwomeninstem/",
+        "verifiedOn": "2026-11-27"
+      },
+      "insurance": {
+        "status": "not-included",
+        "detail": "The scholarship does not include insurance.",
+        "sourceUrl": "https://si.se/en/apply/scholarships/pioneeringwomeninstem/",
+        "verifiedOn": "2026-11-27"
+      },
+      "familyAllowance": {
+        "status": "not-included",
+        "detail": "No additional grants for family members are provided.",
+        "sourceUrl": "https://si.se/en/apply/scholarships/pioneeringwomeninstem/",
+        "verifiedOn": "2026-11-27"
+      }
+    },
+    "kth-scholarship-2027": {
+      "sourceUrl": "https://www.kth.se/en/studies/master/kth-scholarship-1.72827",
+      "checkedOn": "2026-11-27",
+      "universityApplicationFee": {
+        "status": "fee",
+        "amount": 900,
+        "currency": "SEK",
+        "refundability": "non-refundable",
+        "waiver": "unknown",
+        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+        "verifiedOn": "2026-11-27"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Covers tuition for year one and year two if first-year study results are satisfactory; living costs are excluded.",
+        "sourceUrl": "https://www.kth.se/en/studies/master/kth-scholarship-1.72827",
+        "verifiedOn": "2026-11-27"
+      },
+      "stipend": {
+        "status": "not-included",
+        "detail": "The scholarship covers tuition but not living costs.",
+        "sourceUrl": "https://www.kth.se/en/studies/master/kth-scholarship-1.72827",
+        "verifiedOn": "2026-11-27"
+      },
+      "linkedUniversities": {
+        "kth-royal-institute-of-technology": {
+          "status": "fee",
+          "amount": 900,
+          "currency": "SEK",
+          "refundability": "non-refundable",
+          "waiver": "unknown",
+          "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+          "verifiedOn": "2026-11-27"
+        }
+      }
+    },
+    "uppsala-global-scholarship-2027": {
+      "sourceUrl": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships",
+      "checkedOn": "2026-11-27",
+      "universityApplicationFee": {
+        "status": "fee",
+        "amount": 900,
+        "currency": "SEK",
+        "refundability": "non-refundable",
+        "waiver": "unknown",
+        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+        "verifiedOn": "2026-11-27"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Covers the full tuition fee; living expenses are excluded.",
+        "sourceUrl": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships",
+        "verifiedOn": "2026-11-27"
+      },
+      "stipend": {
+        "status": "not-included",
+        "detail": "The scholarship covers tuition but not living expenses.",
+        "sourceUrl": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships",
+        "verifiedOn": "2026-11-27"
+      }
+    },
+    "lund-global-scholarship-2027": {
+      "sourceUrl": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+      "checkedOn": "2026-11-27",
+      "universityApplicationFee": {
+        "status": "fee",
+        "amount": 900,
+        "currency": "SEK",
+        "refundability": "non-refundable",
+        "waiver": "unknown",
+        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+        "verifiedOn": "2026-11-27"
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "detail": "The university says grants may cover part or all of tuition; the percentage depends on the programme and faculty.",
+        "sourceUrl": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+        "verifiedOn": "2026-11-27"
+      },
+      "linkedUniversities": {
+        "lund-university": {
+          "status": "fee",
+          "amount": 900,
+          "currency": "SEK",
+          "refundability": "non-refundable",
+          "waiver": "unknown",
+          "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+          "verifiedOn": "2026-11-27"
+        }
+      }
+    },
+    "liu-international-scholarship-2027": {
+      "sourceUrl": "https://liu.se/en/article/scholarships",
+      "checkedOn": "2026-11-27",
+      "universityApplicationFee": {
+        "status": "fee",
+        "amount": 900,
+        "currency": "SEK",
+        "refundability": "non-refundable",
+        "waiver": "unknown",
+        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+        "verifiedOn": "2026-11-27"
+      },
+      "tuitionCoverage": {
+        "status": "partial",
+        "percentage": 50,
+        "detail": "Tuition is normally reduced by 50%; the university may set a different percentage each year.",
+        "sourceUrl": "https://liu.se/en/article/scholarships",
+        "verifiedOn": "2026-11-27"
+      },
+      "linkedUniversities": {
+        "linkoping-university": {
+          "status": "fee",
+          "amount": 900,
+          "currency": "SEK",
+          "refundability": "non-refundable",
+          "waiver": "unknown",
+          "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+          "verifiedOn": "2026-11-27"
+        }
+      }
+    },
+    "aalto-excellence-scholarship-2027": {
+      "sourceUrl": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+      "checkedOn": "2026-11-27",
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "waiver": "not-applicable",
+        "detail": "The scholarship request is part of the university admission application; there is no separate scholarship application.",
+        "sourceUrl": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+        "verifiedOn": "2026-11-27"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "The Excellence Scholarship waives the full tuition fee for the normative degree period.",
+        "sourceUrl": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+        "verifiedOn": "2026-11-27"
+      },
+      "stipend": {
+        "status": "not-included",
+        "detail": "The scholarship does not cover living costs.",
+        "sourceUrl": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+        "verifiedOn": "2026-11-27"
+      },
+      "universityApplicationFee": {
+        "status": "fee",
+        "amount": 100,
+        "currency": "EUR",
+        "refundability": "non-refundable",
+        "waiver": "available",
+        "waiverDetails": "Some applicants are exempt, including qualifying holders of a Finnish continuous residence permit granted on grounds other than study.",
+        "waiverSourceUrl": "https://studyinfo.fi/konfo/sv/sivu/fragor-och-svar-om-ansokan-till-hogskolor",
+        "waiverVerifiedOn": "2026-11-27",
+        "detail": "One Finnish application fee covers applications to programmes beginning in the same semester.",
+        "sourceUrl": "https://studyinfo.fi/konfo/sv/sivu/ansoekningsavgift",
+        "verifiedOn": "2026-11-27"
+      },
+      "linkedUniversities": {
+        "aalto-university": {
+          "status": "fee",
+          "amount": 100,
+          "currency": "EUR",
+          "refundability": "non-refundable",
+          "waiver": "available",
+          "waiverDetails": "Some applicants are exempt, including qualifying holders of a Finnish continuous residence permit granted on grounds other than study.",
+          "waiverSourceUrl": "https://studyinfo.fi/konfo/sv/sivu/fragor-och-svar-om-ansokan-till-hogskolor",
+          "waiverVerifiedOn": "2026-11-27",
+          "sourceUrl": "https://studyinfo.fi/konfo/sv/sivu/ansoekningsavgift",
+          "verifiedOn": "2026-11-27"
+        }
+      }
+    },
+    "helsinki-scholarship-programme-2027": {
+      "sourceUrl": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+      "checkedOn": "2026-11-27",
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "waiver": "not-applicable",
+        "detail": "Applicants request the tuition waiver using the same form as the Master's admission application.",
+        "sourceUrl": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+        "verifiedOn": "2026-11-27"
+      },
+      "tuitionCoverage": {
+        "status": "variable",
+        "detail": "The 2027 programme offers 50% or 100% tuition waivers; most available awards cover 50%. The scholarship does not cover living expenses.",
+        "sourceUrl": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+        "verifiedOn": "2026-11-27"
+      },
+      "stipend": {
+        "status": "not-included",
+        "detail": "The university states its scholarship programme does not cover living expenses.",
+        "sourceUrl": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+        "verifiedOn": "2026-11-27"
+      },
+      "universityApplicationFee": {
+        "status": "fee",
+        "amount": 100,
+        "currency": "EUR",
+        "refundability": "non-refundable",
+        "waiver": "available",
+        "waiverDetails": "Some applicants are exempt, including qualifying holders of a Finnish continuous residence permit granted on grounds other than study.",
+        "waiverSourceUrl": "https://studyinfo.fi/konfo/sv/sivu/fragor-och-svar-om-ansokan-till-hogskolor",
+        "waiverVerifiedOn": "2026-11-27",
+        "detail": "One Finnish application fee covers applications to programmes beginning in the same semester.",
+        "sourceUrl": "https://studyinfo.fi/konfo/sv/sivu/ansoekningsavgift",
+        "verifiedOn": "2026-11-27"
+      },
+      "linkedUniversities": {
+        "university-of-helsinki": {
+          "status": "fee",
+          "amount": 100,
+          "currency": "EUR",
+          "refundability": "non-refundable",
+          "waiver": "available",
+          "waiverDetails": "Some applicants are exempt, including qualifying holders of a Finnish continuous residence permit granted on grounds other than study.",
+          "waiverSourceUrl": "https://studyinfo.fi/konfo/sv/sivu/fragor-och-svar-om-ansokan-till-hogskolor",
+          "waiverVerifiedOn": "2026-11-27",
+          "sourceUrl": "https://studyinfo.fi/konfo/sv/sivu/ansoekningsavgift",
+          "verifiedOn": "2026-11-27"
+        }
+      }
+    },
+    "tampere-tuition-scholarship-2027": {
+      "sourceUrl": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
+      "universityApplicationFee": {
+        "status": "fee",
+        "amount": 100,
+        "currency": "EUR",
+        "refundability": "non-refundable",
+        "waiver": "available",
+        "waiverDetails": "Some applicants are exempt, including qualifying holders of a Finnish continuous residence permit granted on grounds other than study.",
+        "waiverSourceUrl": "https://studyinfo.fi/konfo/sv/sivu/fragor-och-svar-om-ansokan-till-hogskolor",
+        "waiverVerifiedOn": "2026-11-27",
+        "sourceUrl": "https://studyinfo.fi/konfo/sv/sivu/ansoekningsavgift",
+        "verifiedOn": "2026-11-27"
+      }
+    }
+  }
+}
