@@ -7,6 +7,7 @@ export type Rule = { label: string; evidence: Evidence; evaluate: (profile: Prof
 export type Factor = Rule & { weight: number };
 export type ReviewedRules = { mandatory: Rule[]; alignment?: Factor[] };
 
+const commonwealth = new Set("BD BZ BW DM SZ FJ GA GM GH GD GY IN JM KE KI LS MW MY MV MU MS MZ NA NR NG PK PG RW SH LC VC WS SL SB ZA LK TZ TG TO TV UG VU ZM".split(" "));
 const euEea = new Set("AT BE BG HR CY CZ DK EE FI FR DE GR HU IS IE IT LV LI LT LU MT NL NO PL PT RO SK SI ES SE".split(" "));
 const outsideEurope = ({ nationality }: Profile): Result => {
   if (!nationality) return { state: "unknown", reason: "Add your citizenship and check any dual citizenship with the provider." };
@@ -102,6 +103,21 @@ export const expandedRules = {
     "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
     [["Age", ({ birthDate }) => !birthDate ? { state: "unknown", reason: "Add your date of birth to check the age limit." }
       : { state: birthDate >= "1991-09-02" ? "satisfied" : "not satisfied", reason: "Applicants may be at most 35 years old on 1 September 2027." }]]),
+  "commonwealth-masters": makeRules("2027/28", "2026-11-25",
+    "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+    [["Citizenship or equivalent status", ({ nationality }) => ({
+      state: nationality && commonwealth.has(nationality) ? "satisfied" : "unknown",
+      reason: "Check citizenship or refugee status in a listed eligible country, or British Protected Person status.",
+    })]]),
+  "global-korea-scholarship-graduate": makeRules("2026 Bangladesh Embassy Track", "2026-11-25",
+    "https://mo.dongguk.edu/resources/files/2026_KGSP-G_Application%20Guidelines%20%28English%29.pdf",
+    [["Academic grade pathway", ({ cgpa, gradingScale }) => {
+      const minimum = new Map([[4, 2.64], [4.3, 2.8], [4.5, 2.91], [5, 3.23]]).get(gradingScale ?? 0);
+      return {
+        state: minimum != null && cgpa != null && cgpa >= minimum ? "satisfied" : "unknown",
+        reason: "Compare the previous degree’s original transcript with the official GPA or class-rank pathways.",
+      };
+    }]]),
   "stipendium-hungaricum": makeRules("2026/27", "2026-11-25",
     "https://stipendiumhungaricum.hu/wp-content/uploads/2025/10/BA_MA_OTM_Call_for_Applications_2026_27.pdf",
     [["Sending partner citizenship", () => ({
