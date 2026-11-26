@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added sign-in for the site owner only, with a private server-side profile, password change and approved import of a browser profile. Profile version 2 adds time zone, comparison currency and preferred specialisation.
 - Show dates, countdowns and reminders in Asia/Dhaka, keeping each provider's date, time and zone, with no invented times.
 - List open possibilities before ineligible and closed awards in My Matches, and keep overdue tasks in Reminders.
 - Added editable Bangladesh defaults, field-level profile errors and warnings for unsaved edits.
