@@ -224,7 +224,7 @@ h2 { font-size: clamp(1.4rem, 2.2vw, 1.85rem); letter-spacing: -.025em; }
 
 .workspace-panel audio { width: 100%; max-width: 24rem; }
 .workspace-note { overflow-wrap: anywhere; white-space: pre-wrap; }
-.workspace-panel li > label:has(input[type="checkbox"]) { display: inline-flex; align-items: center; min-height: 44px; gap: .5rem; }
+.workspace-panel li > label:has(input[type="checkbox"]), .workspace-form label.workspace-check { display: inline-flex; align-items: center; min-height: 44px; gap: .5rem; }
 
 .workspace-event-list { list-style: none; padding: 0; margin: 0; }
 .workspace-event-list li { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1rem; min-height: 44px; padding-block: .35rem; border-top: 1px solid var(--line); overflow-wrap: anywhere; }

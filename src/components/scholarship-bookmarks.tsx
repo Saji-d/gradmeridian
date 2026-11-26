@@ -37,6 +37,13 @@ function currentBookmarks() {
     universities: legacyRead(legacyKey("universities")), programs: legacyRead(legacyKey("programs")) };
 }
 
+/** The saved bookmarks in the form the restore button accepts, including ones still under the older keys. */
+export function bookmarkBackup() {
+  const saved = localStorage.getItem(storageKey);
+  if (saved !== null) return saved;
+  return kinds.some((kind) => localStorage.getItem(legacyKey(kind)) !== null) ? JSON.stringify(currentBookmarks()) : null;
+}
+
 function writeBookmarks(value: Bookmarks) {
   localStorage.setItem(storageKey, JSON.stringify(bookmarkSchema.parse(value)));
   for (const kind of kinds) localStorage.removeItem(legacyKey(kind));

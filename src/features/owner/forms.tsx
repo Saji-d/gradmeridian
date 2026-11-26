@@ -4,6 +4,7 @@ import { useState, type FormEvent } from "react";
 import { Button } from "@/components/ui/button";
 import { formText } from "@/features/profile/fields";
 import { signedOutKey } from "@/features/profile/storage";
+import { backupBrowserData, removeBrowserData } from "@/features/workspace/browser-data";
 import { changePassword, signIn, signOut } from "./actions";
 
 // As elsewhere, there is no native submission path, so credentials never reach a URL.
@@ -43,8 +44,22 @@ export function Account() {
     if (!error) element.reset();
     return error || "Password changed. Other sessions were signed out.";
   });
-  const leave = useSubmit(async () => {
+  const leave = useSubmit(async (form) => {
+    const remove = form.get("remove") === "on";
+    if (remove) {
+      // Backups come first, and nothing is removed until the owner has seen them.
+      let saved: string[];
+      try {
+        saved = backupBrowserData();
+      } catch {
+        return "Could not back up this browser’s data, so nothing was removed. You are still signed in.";
+      }
+      if (saved.length && !window.confirm(`Check your downloads for: ${saved.join(", ")}. Remove this data from this browser and sign out?`)) {
+        return "Nothing was removed. You are still signed in.";
+      }
+    }
     await signOut();
+    if (remove) removeBrowserData();
     try {
       if ("BroadcastChannel" in window) {
         const channel = new BroadcastChannel(signedOutKey);
@@ -67,6 +82,10 @@ export function Account() {
   return <>
     <form action={() => {}} onSubmit={leave.onSubmit} className="workspace-form workspace-panel">
       <p>Signed in as the owner.</p>
+      <p>Applications, documents, shortlists and IELTS progress are saved in this browser and stay here after you sign out,
+        where anyone using it can see them. On a shared computer, remove them.</p>
+      <label className="workspace-check"><input name="remove" type="checkbox" />
+        Download a backup, then remove this data from this browser</label>
       <Button type="submit" disabled={leave.busy}>Sign out</Button>
       {leave.message && <p className="workspace-notice" role="alert">{leave.message}</p>}
     </form>

@@ -1,6 +1,6 @@
 # Implementation status
 
-**Phase 9 production release, followed by Improvement Phase A fixes (2026-11-26, not yet deployed).** The repository bundles 29 scholarship records, including nine Nordic records; eight were checked against directly readable official pages and one is marked `needs_review` because the official pages returned HTTP 406. A configured Supabase Data API serves its independently published catalogue, with reviewed JSON available as fallback. Both modes share validation, term normalization, filters and display. Search, lists and detail pages read one cached copy of the catalogue. Every catalogue page says when the bundled snapshot is shown. Hosted setup is an operator step.
+**Phase 9 production release, followed by Improvement Phase A fixes and owner sign-in (deployed 2026-11-26).** The repository bundles 29 scholarship records, including nine Nordic records; eight were checked against directly readable official pages and one is marked `needs_review` because the official pages returned HTTP 406. A configured Supabase Data API serves its independently published catalogue, with reviewed JSON available as fallback. Both modes share validation, term normalization, filters and display. Search, lists and detail pages read one cached copy of the catalogue. Every catalogue page says when the bundled snapshot is shown. Hosted setup is an operator step.
 
 | Area | Current boundary |
 | --- | --- |
@@ -19,16 +19,9 @@ Search supports the structured facts in the reviewed seeds. Coverage percentages
 
 See [production verification](PHASE9_REVIEW.md), [Phase 8 verification](PHASE8_REVIEW.md), [Phase 7 verification](PHASE7_REVIEW.md), [Phase 6 verification](PHASE6_REVIEW.md), [Phase 5 verification](PHASE5_REVIEW.md), [Phase 4 verification](PHASE4_REVIEW.md), [Phase 3 verification](PHASE3_REVIEW.md), [Phase 2 verification](PHASE2_REVIEW.md), the [roadmap](ROADMAP.md) and [testing](TESTING.md).
 
-## Owner sign-in (not yet deployed)
+## Owner sign-in
 
-One owner account with a private profile and preferences ([decision 0005](decisions/0005-owner-sign-in.md)). Visitors need no account. Applications and IELTS progress are not synced. The migration is not applied to the hosted project and the owner is not designated: follow the [owner steps](DEPLOYMENT.md#owner-sign-in). The recorded time zone and comparison currency do not yet change dates or amounts.
-
-## Operator steps after Improvement Phase A
-
-1. Deploy the application while the existing catalogue schema and its 20 records remain in place. The compatibility path was checked against the prior RPC and record shape; no migration or import is a prerequisite for this code deployment.
-2. Apply `supabase/migrations/20261126000000_catalog_cleanup.sql`, then run the importer to publish the 29-record seed. The migration is additive and the import is repeatable.
-3. Turn off hosted Auth sign-ups (email and anonymous).
-4. Run `node scripts/smoke-production.mjs`.
+One owner account with a private profile and preferences ([decision 0005](decisions/0005-owner-sign-in.md)). Visitors need no account. Applications and IELTS progress are not synced. Verified on the hosted project on 2026-11-26: the six migrations are applied, one owner is designated, new sign-ups are off, the 29-record catalogue is published and anonymous responses carry no profile values. The recorded time zone and comparison currency do not yet change dates or amounts.
 
 ## Deferred from the audits
 
