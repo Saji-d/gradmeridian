@@ -59,7 +59,7 @@ for (const device of ["Desktop Chrome", "Pixel 7"] as const) {
       expect(download.suggestedFilename()).toBe("gradmeridian-profile.json");
       const exported = JSON.parse(await readFile(await download.path(), "utf8"));
       expect(exported).toMatchObject({
-        version: 1, profile: { university, nationality: "NZ" }, preferences: { includedCountries: [destination] },
+        version: 2, profile: { university, nationality: "NZ" }, preferences: { includedCountries: [destination] },
       });
 
       await page.goto("/my-matches");
