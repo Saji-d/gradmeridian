@@ -81,6 +81,10 @@ test("profile import is strict and preserves unknown values and publication stat
   } };
   expect(profileImportSchema.parse(payload)).toEqual(payload);
   expect(profileImportSchema.safeParse({ ...payload, owner_id: "fictional" }).success).toBe(false);
+  const version2 = { version: 2, profile: { timeZone: "Asia/Dhaka", comparisonCurrency: "BDT", preferredSpecialisation: "Fictional topic" } };
+  expect(profileImportSchema.parse(version2)).toEqual(version2);
+  expect(profileImportSchema.safeParse({ version: 2, profile: { timeZone: "Nowhere/Fictional" } }).success).toBe(false);
+  expect(profileImportSchema.safeParse({ version: 3, profile: {} }).success).toBe(false);
   expect(profileImportSchema.safeParse({ version: 1, profile: { cgpa: 4, gradingScale: 3 } }).success).toBe(false);
   expect(preferences.excludedCountries).toEqual([]);
   expect(preferencesSchema.parse({ excludedCountries: [] }).excludedCountries).toEqual([]);
