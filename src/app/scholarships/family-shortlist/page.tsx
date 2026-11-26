@@ -40,7 +40,8 @@ export default async function FamilyShortlistPage() {
           {funding.tuitionCoverage.sourceUrl && <a href={funding.tuitionCoverage.sourceUrl}>Full tuition</a>}
           {" and "}{funding.stipend.sourceUrl && <a href={funding.stipend.sourceUrl}>{stipendText(funding)}</a>}.
           {" "}{funding.stipend.detail}{" "}
-          Tuition checked {formatDate(funding.tuitionCoverage.verifiedOn)}. Stipend checked {formatDate(funding.stipend.verifiedOn)}.</p>
+          {funding.tuitionCoverage.verifiedOn && <>Tuition checked {formatDate(funding.tuitionCoverage.verifiedOn)}. </>}
+          {funding.stipend.verifiedOn && <>Stipend checked {formatDate(funding.stipend.verifiedOn)}.</>}</p>
         {funding.stipend.variants.length > 0 && <ul>{funding.stipend.variants.map((variant) =>
           <li key={variant.scope}>{variant.scope} · <a href={variant.sourceUrl}>{money(variant.amount, variant.currency)}
             {variant.maximumAmount === null ? "" : `–${money(variant.maximumAmount, variant.currency)}`}</a>
