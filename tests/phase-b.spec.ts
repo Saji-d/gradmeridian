@@ -154,3 +154,16 @@ test("gives standalone links a finger-sized target on a phone", async ({ page })
     expect(small, path).toEqual([]);
   }
 });
+
+test("forgets a pending undo once study data is cleared", async ({ page }) => {
+  await page.goto("/ielts/progress");
+  await page.getByRole("textbox", { name: "Date" }).or(page.getByLabel("Date", { exact: true })).first().fill("2026-11-01");
+  await page.getByLabel("Minutes", { exact: true }).fill("20");
+  await page.getByRole("button", { name: "Save session" }).click();
+  await page.getByRole("button", { name: /^Remove session/ }).click();
+  await expect(page.getByRole("button", { name: "Undo" })).toBeVisible();
+  await page.getByText("Browser data and backup").click();
+  page.once("dialog", (dialog) => dialog.accept());
+  await page.getByRole("button", { name: "Clear saved data" }).click();
+  await expect(page.getByRole("button", { name: "Undo" })).toHaveCount(0);
+});
