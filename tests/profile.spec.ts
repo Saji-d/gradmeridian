@@ -11,7 +11,7 @@ for (const device of ["Desktop Chrome", "Pixel 7"] as const) {
     test("edits, matches, exports, imports and clears without sending personal data", async ({ page, context }) => {
       const university = "FictionalNetworkSentinelUniversity";
       const imported = "FictionalImportedSentinelUniversity";
-      const destination = "ZZ";
+      const destination = "AQ";
       const traffic: Promise<string>[] = [];
       context.on("request", (request) => traffic.push(request.allHeaders().then((headers) =>
         [request.method(), request.url(), request.postData() ?? "", JSON.stringify(headers)].join("\n"))));
@@ -23,8 +23,13 @@ for (const device of ["Desktop Chrome", "Pixel 7"] as const) {
       expect(policy).toContain("'strict-dynamic'");
       expect(policy).not.toMatch(/unsafe-inline|unsafe-eval/);
       await expect(page.getByText(/visible to anyone using this browser profile/)).toBeVisible();
-      await expect(page.getByLabel("Nationality")).toHaveValue("");
-      await expect(page.getByText("Australia Awards Bangladesh", { exact: true })).toHaveCount(0);
+      await expect(page.getByLabel("Nationality")).toHaveValue("BD");
+      await expect(page.getByLabel("Country of residence")).toHaveValue("BD");
+      expect(await page.evaluate((key) => localStorage.getItem(key), profileKey)).toBeNull();
+      await page.goto("/my-matches");
+      await expect(page.getByText(/No profile is saved in this browser/)).toBeVisible();
+      await expect(page.getByRole("article")).toHaveCount(0);
+      await page.goto("/profile");
       await page.getByLabel("Nationality").fill("NZ");
       await page.getByLabel("University", { exact: true }).fill(university);
       await page.getByRole("button", { name: "Save profile" }).click();
@@ -39,10 +44,14 @@ for (const device of ["Desktop Chrome", "Pixel 7"] as const) {
       await expect(australia.getByText(/Citizenship and residency ·/)).toHaveCount(0);
 
       await page.goto("/settings");
-      await expect(page.getByLabel("Exclude these countries")).toHaveValue("");
+      await expect(page.getByLabel("Exclude these countries")).toHaveValue("IN, PK, LK, BT, NP, AF");
+      await page.getByLabel("Include only these countries").fill("ZZ");
+      await page.getByRole("button", { name: "Save destinations" }).click();
+      await expect(page.getByText(/Unknown country code: ZZ/)).toBeVisible();
       await page.getByLabel("Include only these countries").fill(destination);
       await page.getByRole("button", { name: "Save destinations" }).click();
       await expect(page.getByText("Destination preferences saved.")).toBeVisible();
+      await expect(page.getByRole("button", { name: "Save destinations" })).toBeFocused();
 
       const downloaded = page.waitForEvent("download");
       await page.getByRole("button", { name: "Download JSON" }).click();
@@ -92,7 +101,7 @@ for (const device of ["Desktop Chrome", "Pixel 7"] as const) {
       expect(requests.length).toBeGreaterThan(0);
       for (const request of requests) {
         expect(request).toMatch(/^GET\n/);
-        expect(request).not.toMatch(/FictionalNetworkSentinel|FictionalImportedSentinel|gradmeridian-profile|includedCountries|nationality|\bZZ\b/);
+        expect(request).not.toMatch(/FictionalNetworkSentinel|FictionalImportedSentinel|gradmeridian-profile|includedCountries|nationality|\bAQ\b/);
       }
       expect(browserLogs.filter((line) => line.includes("Content Security Policy"))).toEqual([]);
       expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(viewport.width);
