@@ -10,7 +10,7 @@ With dependencies installed, use each development command from the repository ro
 | `pnpm test` | Application unit tests |
 | `pnpm audit` | Dependency audit |
 | `pnpm build` | Production build |
-| `pnpm test:e2e` | Chromium smoke tests against the production build. Install Chromium first with `pnpm exec playwright install chromium` |
+| `pnpm test:e2e` | Browser smoke tests against the production build (uses installed Google Chrome locally; CI installs Playwright Chromium) |
 | `python3 -m workers --source erasmus-plus` | JSON structure, evidence references and offline fetch plan |
 | `python3 -m unittest discover -s workers/tests -v` | Offline fixtures for registry, seed validation and fetch restrictions |
 | `./scripts/check-migrations.sh` | Applies migrations in throwaway PostgreSQL 17 and checks RLS, privileges, repeat import and retained cycles |
@@ -41,12 +41,12 @@ The planner suite checks two signed-in browser contexts, approved import with a 
 OWNER_TEST_BEFORE_PLANNER_MIGRATION=1 pnpm test:e2e tests/owner.spec.ts -g 'protects browser plans before'
 ```
 
-## Cross-browser workspace checks
+## Local browser suite
 
-Install Firefox with `pnpm exec playwright install firefox` and run this focused suite against a production build in the isolated copy.
+Local browser tests run on installed Google Chrome (`channel: "chrome"` in `playwright.config.ts`); Firefox and WebKit checks are no longer run locally, and CI uses Playwright's bundled Chromium. Run the focused workspace suites against a production build in the isolated copy:
 
 ```bash
-pnpm test:e2e --browser firefox tests/accessibility.spec.ts tests/academic.spec.ts tests/applications.spec.ts tests/ielts.spec.ts
+pnpm test:e2e tests/accessibility.spec.ts tests/academic.spec.ts tests/applications.spec.ts tests/ielts.spec.ts
 ```
 
-The focused suite covers keyboard focus, theme contrast tokens, 320- and 390-pixel widths, discovery, local backups and exports, and IELTS study progress. The full Chromium suite additionally exercises recording with a simulated microphone.
+The focused suite covers keyboard focus, theme contrast tokens, 320- and 390-pixel widths, discovery, local backups and exports, and IELTS study progress. The full suite additionally exercises recording with a simulated microphone.
