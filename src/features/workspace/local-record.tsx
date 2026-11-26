@@ -4,6 +4,7 @@ import { useEffect, useState, type ChangeEvent } from "react";
 import { useAccountMode } from "@/features/sync/account";
 import { recordName } from "@/features/sync/records";
 import * as store from "@/features/sync/store";
+import { replacedEvent } from "./undo";
 import type { ZodType } from "zod";
 import { Button } from "@/components/ui/button";
 
@@ -68,6 +69,7 @@ export function useLocalRecord<T>(key: string, schema: ZodType<T>, empty: T) {
     try {
       if (file.size > 5_000_000) throw new Error("Backup too large");
       const next = schema.parse(JSON.parse(await file.text()));
+      window.dispatchEvent(new Event(replacedEvent));
       if (account) {
         if (!store.change(account, empty, () => next)) throw new Error("Not saved");
         return;
@@ -83,6 +85,7 @@ export function useLocalRecord<T>(key: string, schema: ZodType<T>, empty: T) {
 
   function clear() {
     if (!window.confirm(account ? "Clear this data from your account on every device?" : "Clear all saved data in this workspace?")) return;
+    window.dispatchEvent(new Event(replacedEvent));
     if (account) {
       store.change(account, empty, () => empty);
       return;
