@@ -7,11 +7,12 @@ import { useState, useSyncExternalStore } from "react";
 import { Button } from "@/components/ui/button";
 import { LocalBackup, downloadFile, useLocalRecord } from "@/features/workspace/local-record";
 import { useStudyRecord } from "@/features/ielts/study";
-import { localDate, schedule } from "@/features/ielts/study-record";
-import { formatDate } from "@/lib/format-date";
+import { schedule } from "@/features/ielts/study-record";
+import { refocus } from "@/features/workspace/unsaved";
+import { addDays, daysBetween, dhakaDate, formatDate } from "@/lib/format-date";
 import { ApplicationDetail } from "./detail";
 import { applicationCsv, applicationIcs } from "./exports";
-import { applicationEvents, applicationsSchema, documentTypes, emptyApplications, statuses } from "./record";
+import { applicationEvents, applicationsSchema, documentTypes, dueReminders, emptyApplications, statuses } from "./record";
 
 function useApplications() {
   return useLocalRecord("gradmeridian-applications-v1", applicationsSchema, emptyApplications);
@@ -34,12 +35,9 @@ export function ApplicationsWorkspace({ page, id: legacyId }: { page: Page; id?:
   if (!record) return <p role="status">Loading browser data…</p>;
 
   const events = page === "calendar" || page === "notifications" ? applicationEvents(record.applications) : [];
-  const today = new Date();
-  const through = new Date(today.getFullYear(), today.getMonth(), today.getDate() + record.reminderDays);
-  const closed = new Set(record.applications.filter(({ status }) =>
-    ["Accepted", "Rejected", "Withdrawn"].includes(status)).map(({ id }) => id));
-  const reminders = events.filter(({ date, id }) =>
-    date >= localDate(today) && date <= localDate(through) && !closed.has(id));
+  const today = dhakaDate();
+  const through = addDays(today, record.reminderDays);
+  const reminders = page === "notifications" ? dueReminders(record.applications, today, through) : [];
   const item = record.applications.find((entry) => entry.id === id);
   const visible = record.applications.filter(({ status }) => !filter || status === filter);
 
@@ -98,7 +96,7 @@ export function ApplicationsWorkspace({ page, id: legacyId }: { page: Page; id?:
     {page === "calendar" && <section className="workspace-panel workspace-form">
       <h2>Dated applications and tasks</h2>
       {events.length === 0 ? <p>Add a deadline, interview date or task due date to see it here.</p> : <>
-        <EventList events={events} />
+        <EventList events={events} today={today} />
         <Button variant="outline" onClick={() => downloadFile("gradmeridian-calendar.ics",
           new Blob([applicationIcs(record.applications)], { type: "text/calendar;charset=utf-8" }))}>Export calendar</Button>
       </>}
@@ -108,25 +106,35 @@ export function ApplicationsWorkspace({ page, id: legacyId }: { page: Page; id?:
         event.preventDefault();
         const reminderDays = Number(new FormData(event.currentTarget).get("days"));
         save((previous) => ({ ...previous, reminderDays }));
+        refocus("save-reminders");
       }}>
         <label>Remind me within this many days<input name="days" type="number" required min={0} max={90} defaultValue={record.reminderDays} /></label>
         <p>Reminders appear here when you open this workspace. You can also import the calendar into an app you use.</p>
-        <Button>Save reminder window</Button>
+        <Button id="save-reminders">Save reminder window</Button>
       </form>
       <section className="workspace-panel">
-        <h2>Upcoming reminders</h2>
-        {reminders.length > 0 ? <EventList events={reminders} /> : <p>No active applications or tasks are due in this window.</p>}
+        <h2>Overdue and upcoming reminders</h2>
+        <p>Days are counted from today in Bangladesh (Asia/Dhaka).</p>
+        {reminders.length > 0 ? <EventList events={reminders} today={today} /> : <p>No active applications or tasks are due in this window.</p>}
       </section>
-      <StudyReminders from={localDate(today)} through={localDate(through)} />
+      <StudyReminders from={today} through={through} />
     </>}
     <LocalBackup storage={storage} name="gradmeridian-applications" />
   </div>;
 }
 
-function EventList({ events }: { events: ReturnType<typeof applicationEvents> }) {
+function dueLabel(today: string, date: string) {
+  const days = daysBetween(today, date);
+  if (days === 0) return "Today";
+  if (days < 0) return `Past by ${-days} ${days === -1 ? "day" : "days"}`;
+  return `In ${days} ${days === 1 ? "day" : "days"}`;
+}
+
+function EventList({ events, today }: { events: ReturnType<typeof applicationEvents>; today: string }) {
   return <ul className="workspace-event-list">{events.map(({ key, date, name, id }) => <li key={key}>
     <a href={`/applications#${id}`}>{name}</a>
     <time dateTime={date}>{formatDate(date)}</time>
+    <small>{dueLabel(today, date)}</small>
   </li>)}</ul>;
 }
 
