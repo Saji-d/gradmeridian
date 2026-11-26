@@ -8,11 +8,12 @@ const draftValue = z.object({
   currency: z.string(),
   period: z.enum(["one-time", "monthly", "yearly", "program-total", "unknown"]),
   confirmed: z.boolean(),
-  referenceUrl: z.string().optional(),
-  referenceDate: z.string().optional(),
-});
+  referenceUrl: z.string(),
+  referenceDate: z.string(),
+}).partial();
 const scenario = z.object({
   awardSlug: z.string(),
+  universitySlug: z.string().optional(),
   months: z.string(),
   values: z.record(z.string(), draftValue),
 });
