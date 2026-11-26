@@ -118,6 +118,7 @@ export default async function ScholarshipList({ searchParams }: {
       <Button type="submit"><Search size={16} aria-hidden="true" /> Search</Button>
     </form>
     <div className="section-heading results"><h2>{total} {total === 1 ? "scholarship" : "scholarships"}</h2>
+      <p className="muted">Closed cycles are listed last.</p>
       {filtered && <Link href="/scholarships">Clear filters</Link>}
     </div>
     {active.length > 0 && <ul className="chips" aria-label="Active filters">{active.map(({ name, text }) =>

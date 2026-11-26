@@ -52,7 +52,8 @@ export function searchScholarships(items: Scholarship[], params: URLSearchParams
     if (!query.length) return true;
     const tokens = scholarshipSearchText(item, countries.items);
     return query.every((term) => tokens.some((token) => token.startsWith(term)));
-  }).sort((a, b) => order(a, b) || compare.name(a, b) || a.slug.localeCompare(b.slug));
+  }).sort((a, b) => Number(deadlinePassed(a.cycle, now)) - Number(deadlinePassed(b.cycle, now))
+    || order(a, b) || compare.name(a, b) || a.slug.localeCompare(b.slug));
   const pages = Math.max(1, Math.ceil(matches.length / pageSize));
   const requested = params.get("page") ?? "";
   const page = /^\d+$/.test(requested) ? Math.max(1, Math.min(pages, Number(requested))) : 1;
