@@ -1945,6 +1945,89 @@
       "verifiedOn": "2026-11-26",
       "applicationProcedure": "Apply to a master's programme through University Admissions and pay the application fee; submit a separate scholarship form when Lund opens its scholarship application round.",
       "applicationFee": null
+    },
+    {
+      "slug": "liu-international-scholarship-2027",
+      "name": "LiU International Scholarship",
+      "provider": "Linköping University",
+      "providerType": "university",
+      "countryCode": "SE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Linköping University master's programmes"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 50,
+      "benefits": [
+        {
+          "label": "Tuition",
+          "detail": "Tuition fees are normally reduced by 50%; the university may set the percentage and selection rules for a given round."
+        },
+        {
+          "label": "Living costs",
+          "detail": "No living-cost support is described on the scholarship page."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Tuition status",
+          "detail": "For international master's students required to pay tuition fees; Bangladesh is outside the EU/EEA and Switzerland.",
+          "mandatory": true
+        },
+        {
+          "label": "First round and first priority",
+          "detail": "Apply and submit all documents by the first admission round deadlines, rank the LiU programme first and be admitted to it in the first notification of selection results.",
+          "mandatory": true
+        },
+        {
+          "label": "Academic minimum",
+          "detail": "LiU states a minimum of GPA 3.5 on a 4.0 scale, a first or high second class degree, or an equivalent average (criteria introduced in 2026).",
+          "mandatory": true
+        },
+        {
+          "label": "Selection",
+          "detail": "A limited number of scholarships are offered to applicants with significant academic potential; eligible admitted students are invited to apply.",
+          "mandatory": true
+        },
+        {
+          "label": "Continuation",
+          "detail": "To retain the award for the following year, students must pass at least 75% of their first-year courses by 1 July.",
+          "mandatory": true
+        }
+      ],
+      "english": "Meet the English and programme-specific entry requirements of the chosen master's programme.",
+      "documents": [],
+      "cycle": {
+        "label": "Autumn 2027 admission",
+        "opens": "2027-04-01",
+        "closes": "2027-04-05",
+        "notes": "Upcoming. LiU lists an application period of 1 to 5 April 2027, closing at 23:59 CET, after the first admission results. The 15 January 2027 programme deadline is separate.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false,
+        "closesTime": "23:59",
+        "timeZone": "Europe/Stockholm"
+      },
+      "summary": "A competitive tuition reduction for high-potential fee-paying international master's students at Linköping University.",
+      "officialUrl": "https://liu.se/en/article/scholarships",
+      "applicationUrl": null,
+      "sources": [
+        {
+          "url": "https://liu.se/en/article/scholarships",
+          "covers": "Eligibility, academic minimum, normal 50% tuition reduction, continuation rule and the 2027 application window."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "The 50% figure is the normal reduction; the percentage for a given round is not guaranteed.",
+        "The scholarship form address and required documents were not verified."
+      ],
+      "verifiedOn": "2026-11-26",
+      "applicationProcedure": "Apply to an eligible master's programme through University Admissions. The scholarship form opens for eligible admitted applicants after selection results in early April.",
+      "applicationFee": null
     }
   ]
 }
