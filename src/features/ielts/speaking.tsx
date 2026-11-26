@@ -118,7 +118,7 @@ export function SpeakingPractice() {
     }
   }
 
-  if (!record) return <p role="status">Loading browser data…</p>;
+  if (!record) return <p role="status">Loading saved work…</p>;
   return <section className="detail-section workspace-narrow">
     <h2>Speaking practice</h2>
     <div className="workspace-panel workspace-form">

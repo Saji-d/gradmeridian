@@ -7,9 +7,9 @@ const height = (page: Page) => page.evaluate(() => document.documentElement.scro
 test("starts an empty browser with useful actions and no zeros, then shows saved progress", async ({ page }) => {
   const response = await page.goto("/");
   // Nothing personal is rendered on the server.
-  expect(await response!.text()).not.toMatch(/Your application deadlines|Nothing is saved in this browser/);
-  const yours = page.getByRole("region", { name: "In this browser" });
-  await expect(yours.getByText("Nothing is saved in this browser yet.", { exact: false })).toBeVisible();
+  expect(await response!.text()).not.toMatch(/Your application deadlines|Nothing is saved/);
+  const yours = page.getByRole("region", { name: "Your saved work" });
+  await expect(yours.getByText("Nothing is saved yet.", { exact: false })).toBeVisible();
   await expect(yours.getByRole("link", { name: /Track an application/ })).toBeVisible();
   await expect(yours.getByText(/\b0\b/)).toHaveCount(0);
   await expect(page.getByRole("region", { name: "Next scholarship deadlines" })).toBeVisible();

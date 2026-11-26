@@ -38,7 +38,7 @@ export function BrowserOverview({ names }: { names: RecordNames }) {
   };
 
   // Browser records are read after mounting, so the server never renders anything personal.
-  if (!applications.record || !study.record) return <p role="status">Loading browser data…</p>;
+  if (!applications.record || !study.record) return <p role="status">Loading saved work…</p>;
 
   const today = dhakaDate();
   const { record } = applications;
@@ -51,7 +51,7 @@ export function BrowserOverview({ names }: { names: RecordNames }) {
     && !study.record.plan && !study.record.sessions.length;
 
   if (untouched) return <>
-    <p className="muted">Nothing is saved in this browser yet. Start with any of these.</p>
+    <p className="muted">Nothing is saved yet. Start with any of these.</p>
     <ul className="overview-start">{starts.map(([href, title, text]) =>
       <li key={href}><Link href={href} prefetch={false}><strong>{title}</strong><span>{text}</span></Link></li>)}</ul>
   </>;

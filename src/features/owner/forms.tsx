@@ -82,8 +82,8 @@ export function Account() {
   return <>
     <form action={() => {}} onSubmit={leave.onSubmit} className="workspace-form workspace-panel">
       <p>Signed in as the owner.</p>
-      <p>Applications, documents, shortlists and IELTS progress are saved in this browser and stay here after you sign out,
-        where anyone using it can see them. On a shared computer, remove them.</p>
+      <p>Your applications, documents, bookmarks and IELTS progress are saved to your account and hidden here when you sign out.
+        Anything this browser saved before you signed in stays here unless you remove it.</p>
       <label className="workspace-check"><input name="remove" type="checkbox" />
         Download a backup, then remove this data from this browser</label>
       <Button type="submit" disabled={leave.busy}>Sign out</Button>

@@ -176,7 +176,7 @@ export const useProfileStorage = () => useContext(Storage);
 export function ProfilePrivacy() {
   if (useContext(AccountMode)) {
     return <p className="workspace-notice">Signed in. This profile and these destination preferences are saved privately
-      to your account. Applications and IELTS progress stay in this browser. <Link href="/owner" prefetch={false}>Account and sign out</Link></p>;
+      to your account. <Link href="/owner" prefetch={false}>Account and sign out</Link></p>;
   }
   return <p className="workspace-notice">Your profile and destination preferences stay in this browser.
     They are never synced and are visible to anyone using this browser profile.</p>;
