@@ -1,7 +1,9 @@
 """Offline structural checks for checked-in seeds and their references."""
 
 import json
-from datetime import date
+import re
+from datetime import date, datetime, time, timezone
+from zoneinfo import ZoneInfo
 
 from workers.registry import DATA, https_url, load_registry
 
@@ -66,6 +68,20 @@ def validate(data=DATA):
                 opens, closes = (date.fromisoformat(cycle[key]) if cycle[key] else None
                                  for key in ("opens", "closes"))
                 _require(not (opens and closes) or opens <= closes, f"{identifier}: invalid cycle dates")
+                zone, clock = cycle.get("timeZone"), cycle.get("closesTime")
+                zone_info = ZoneInfo(zone) if zone is not None else None
+                if clock is not None:
+                    _require(re.fullmatch(r"(?:[01]\d|2[0-3]):[0-5]\d", clock),
+                             f"{identifier}: closing time must use HH:MM")
+                    _require(closes and zone_info, f"{identifier}: closing time needs a date and zone")
+                    wall_time = datetime.combine(closes, time.fromisoformat(clock))
+                    instants = {
+                        aware.astimezone(timezone.utc)
+                        for fold in (0, 1)
+                        if (aware := wall_time.replace(tzinfo=zone_info, fold=fold))
+                        .astimezone(timezone.utc).astimezone(zone_info).replace(tzinfo=None) == wall_time
+                    }
+                    _require(len(instants) == 1, f"{identifier}: closing time is ambiguous or nonexistent in its zone")
             if name.startswith("ielts-"):
                 _require(record["access"] in {"free", "free_registration", "freemium"},
                          f"{identifier}: unknown access classification")
