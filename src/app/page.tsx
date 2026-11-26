@@ -1,15 +1,18 @@
 import Link from "next/link";
 import { ArrowRight, Building2, CalendarDays, GraduationCap, MapPin, Trophy } from "lucide-react";
 import { Verify } from "@/components/editorial";
-import { destination, formatDate, upcomingDeadlines } from "@/lib/catalog";
+import { SnapshotNotice } from "@/components/snapshot-notice";
+import { destination, upcomingDeadlines } from "@/lib/catalog";
+import { countdown, describeDeadline } from "@/lib/deadline";
 import { getScholarships } from "@/lib/scholarship-data";
 import { buttonVariants } from "@/components/ui/button";
 
 export default async function Dashboard() {
   const scholarships = await getScholarships();
-  const today = new Date().toISOString().slice(0, 10);
-  const deadlines = upcomingDeadlines(today, scholarships.items).slice(0, 3);
+  const now = new Date();
+  const deadlines = upcomingDeadlines(now, scholarships.items).slice(0, 3);
   return <>
+    <SnapshotNotice />
     <section className="hero">
       <div className="hero-copy">
         <h1>Your world of<br className="hero-break" /> academic opportunities.</h1>
@@ -33,7 +36,7 @@ export default async function Dashboard() {
             [MapPin, "Countries", "Higher education and student visa guidance", "/countries"],
             [Building2, "Universities", "Institution profiles and admissions links", "/universities"],
             [GraduationCap, "Programs", "Degrees, language requirements and tuition", "/programs"],
-          ] as const).map(([Icon, title, description, href]) => <Link key={href} href={href} className="directory-item">
+          ] as const).map(([Icon, title, description, href]) => <Link key={href} href={href} prefetch={false} className="directory-item">
             <span className="tile-icon"><Icon size={19} aria-hidden="true" /></span>
             <span><strong>{title}</strong><small>{description}</small></span>
             <ArrowRight size={16} aria-hidden="true" />
@@ -43,10 +46,10 @@ export default async function Dashboard() {
       <section aria-labelledby="deadlines">
         <div className="section-heading"><h2 id="deadlines">Upcoming deadlines</h2><CalendarDays size={18} aria-hidden="true" /></div>
         <div className="deadline-panel">
-          {deadlines.length ? deadlines.map(({ item, deadline }) => <Link key={item.slug} href={`/scholarships/${item.slug}`} className="deadline">
-            <time dateTime={deadline}>{formatDate(deadline)}</time>
+          {deadlines.length ? deadlines.map((item) => <Link key={item.slug} href={`/scholarships/${item.slug}`} prefetch={false} className="deadline">
+            <time dateTime={item.cycle!.closes!}>{describeDeadline(item.cycle)}</time>
             <strong>{item.name}</strong>
-            <span>{destination(item.countryCode)}</span>
+            <span>{destination(item.countryCode)} · {countdown(item.cycle, now)}{item.cycle?.tentative && " · Tentative"}</span>
             <small>{item.cycle?.notes}</small>
           </Link>) : <p className="empty">No upcoming dates are recorded in the scholarship catalogue.</p>}
           {scholarships.verifiedOn && <Verify date={scholarships.verifiedOn} />}
