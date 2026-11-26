@@ -92,8 +92,6 @@ export default async function ScholarshipList({ searchParams }: {
     </label>;
 
   const listing = <>
-    <Heading title="Scholarships" description="Browse funding opportunities and check award terms, eligibility and official application sources." date={catalog.verifiedOn ?? undefined} />
-    <SnapshotNotice />
     <p><Link className="chip" href="/scholarships/family-shortlist">Spouse-friendly and fully funded shortlist</Link></p>
     <section className="runway" aria-labelledby="runway">
       <h2 id="runway">Deadlines in the next 12 months</h2>
@@ -143,10 +141,14 @@ export default async function ScholarshipList({ searchParams }: {
       {page < pages && <Link href={pageLink(page + 1)} rel="next">Next page</Link>}
     </nav>}
   </>;
-  if (owner.state === "error") {
-    return <>{listing}<p role="status">Your account profile is unavailable. Try again or manage sign-in.</p></>;
-  }
-  return <ProfileStorage account={owner.state === "owner" ? { record: owner.record } : undefined}>
-    <CatalogueCheck>{listing}</CatalogueCheck>
-  </ProfileStorage>;
+  return <>
+    <Heading title="Scholarships" description="Browse funding opportunities and check award terms, eligibility and official application sources." date={catalog.verifiedOn ?? undefined} />
+    <SnapshotNotice />
+    {owner.state === "error" ? <>
+      <p role="status">Your account profile is unavailable. Try again later, or <Link href="/owner" prefetch={false}>manage sign-in</Link>.</p>
+      {listing}
+    </> : <ProfileStorage account={owner.state === "owner" ? { record: owner.record } : undefined}>
+      <CatalogueCheck>{listing}</CatalogueCheck>
+    </ProfileStorage>}
+  </>;
 }

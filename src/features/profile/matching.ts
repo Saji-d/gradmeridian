@@ -3,7 +3,7 @@ import { dhakaDate } from "../../lib/format-date";
 import type { Scholarship } from "@/lib/scholarship-schema";
 import type { Preferences, Profile } from "./profile";
 
-import { expandedRules, type State, type Result, type Evidence, type Factor, type ReviewedRules } from "./eligibility-rules";
+import { expandedRules, type Result, type Evidence, type Factor, type ReviewedRules } from "./eligibility-rules";
 export type { State } from "./eligibility-rules";
 
 type Requirement = Result & { label: string; evidence?: Evidence };
@@ -170,6 +170,15 @@ export function personalStatus({ routeAvailable, requirements }: ReturnType<type
   return requirements[0].state === "unknown" ? "Citizenship needed" : "Route does not apply";
 }
 
+function disciplineKey(field: string) {
+  const normalized = field.trim().toLowerCase();
+  if (["cse", "computer science and engineering", "computer science & engineering", "computer science"].includes(normalized)) {
+    return "computer science";
+  }
+  if (normalized === "information system") return "information systems";
+  return normalized;
+}
+
 export const matchSorts = {
   alignment: "Highest profile alignment",
   funding: "Fully funded first",
@@ -182,17 +191,16 @@ export const matchSorts = {
 
 export function sortMatches(awards: Scholarship[], profile: Profile, preferences: Preferences, sort: string, now: Date) {
   const today = dhakaDate(now);
-  const disciplines = new Set((profile.preferredDisciplines ?? []).map((field) => field.toLowerCase()));
+  const disciplines = new Set((profile.preferredDisciplines ?? []).map(disciplineKey));
   const items = awards.filter(({ countryCode }) =>
     !preferences.excludedCountries.includes(countryCode) &&
     (!preferences.includedCountries.length || preferences.includedCountries.includes(countryCode)),
   ).map((award) => {
     const rank = preferences.prioritizedCountries.indexOf(award.countryCode);
     const evaluation = evaluate(award, profile, today);
-    const fields = evaluation.routeAvailable ? award.fields.filter((field) => disciplines.has(field.toLowerCase())) : [];
+    const fields = evaluation.routeAvailable ? award.fields.filter((field) => disciplines.has(disciplineKey(field))) : [];
     const closed = deadlinePassed(award.cycle, now);
-    const unmet = evaluation.routeAvailable && (mandatoryStatus(evaluation.requirements) === "Mandatory requirement unmet" ||
-      award.bangladeshEligibility?.startsWith("not_eligible") && profile.nationality === "BD");
+    const unmet = evaluation.routeAvailable && mandatoryStatus(evaluation.requirements) === "Mandatory requirement unmet";
     // Open possibilities come first, then awards that do not fit, then closed cycles, whatever the chosen sort.
     const tier = closed ? 2 : !evaluation.routeAvailable || unmet ? 1 : 0;
     // A score beside a failed requirement or a closed cycle would mislead.

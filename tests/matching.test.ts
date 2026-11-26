@@ -1,6 +1,7 @@
 import { describe, expect, test } from "vitest";
 import { scholarships } from "../src/lib/catalog";
-import { mandatoryStatus, matchSorts, sortMatches, type State } from "../src/features/profile/matching";
+import { uniqueWorkMonths } from "../src/features/profile/eligibility-rules";
+import { evaluate, mandatoryStatus, matchSorts, sortMatches, type State } from "../src/features/profile/matching";
 import { defaultExcludedCountries, isCountryCode, preferencesSchema, profileImportSchema, type Profile } from "../src/features/profile/profile";
 
 const today = new Date("2026-11-27T06:00:00Z");
@@ -106,11 +107,51 @@ test("lists dated open deadlines first, before undated and closed awards", () =>
   const orders = items.filter(({ tier }) => tier === 0).map(({ order }) => order);
   expect(orders).toEqual([...orders].sort((a, b) => a - b));
   const ubc = items.find(({ award }) => award.slug === "ubc-mastercard-foundation-scholars")!;
-  expect(ubc.tier).toBe(1);
+  expect(ubc.tier).toBe(0);
+  expect(mandatoryStatus(ubc.requirements)).toBe("Needs verification");
 });
 
 test("default exclusions are editable preferences and country codes are checked", () => {
   expect(defaultExcludedCountries).toEqual(["IN", "PK", "LK", "BT", "NP", "AF"]);
   expect(["BD", "SE", "FI", "EU"].every(isCountryCode)).toBe(true);
   expect(["ZZ", "QQ", "Germany"].some(isCountryCode)).toBe(false);
+});
+
+test("counts distinct full DAAD work months and excludes work after application", () => {
+  const award = scholarships.items.find(({ slug }) => slug === "daad-epos")!;
+  const periods = [{ start: "2023-01", end: "2024-01" }, { start: "2023-06", end: "2024-06" }];
+  const check = (relevantWorkPeriods: Profile["relevantWorkPeriods"], daadApplicationDate = "2026-11-27") =>
+    evaluate(award, { relevantWorkPeriods, daadApplicationDate }, "2026-11-27").requirements.find(({ label }) => label === "Work experience");
+  expect(uniqueWorkMonths(periods, "2024-04")).toBe(15);
+  expect(check(periods)?.state).toBe("unknown");
+  const completed = [...periods, { start: "2024-06", end: "2025-01" }];
+  expect(check(completed)?.state).toBe("satisfied");
+  expect(check(completed, "2024-12-31")?.state).toBe("unknown");
+  expect(profileImportSchema.safeParse({ version: 2, profile: { relevantWorkPeriods: [{ start: "2024-09", end: "2024-03" }] } }).success).toBe(false);
+});
+
+test("uses scoped, cycle-bound fee status and withholds conflicting evidence", () => {
+  const award = scholarships.items.find(({ slug }) => slug === "kth-scholarship-2027")!;
+  const profile = { feeExemptAwards: [award.slug] };
+  const check = (item: typeof award, record: Profile) => evaluate(item, record, "2026-11-27");
+  expect(mandatoryStatus(check(award, profile).requirements)).toBe("Mandatory requirement unmet");
+  expect(check(award, profile).requirements[0].evidence).toMatchObject({
+    cycle: "Autumn 2027 admission", reviewedOn: "2026-11-27",
+  });
+  expect(mandatoryStatus(check(award, { ...profile, feePayingAwards: [award.slug] }).requirements)).toBe("Needs verification");
+  expect(mandatoryStatus(check({ ...award, verifiedOn: "2026-11-27" }, profile).requirements)).toBe("Needs verification");
+});
+
+test("checks the Maastricht age boundary and leaves other conditions unresolved", () => {
+  const award = scholarships.items.find(({ slug }) => slug === "maastricht-nl-high-potential")!;
+  const age = (birthDate: string) => evaluate(award, { birthDate }, "2026-11-27").requirements.find(({ label }) => label === "Age");
+  expect(age("1991-09-01")?.state).toBe("not satisfied");
+  expect(age("1991-09-02")?.state).toBe("satisfied");
+});
+
+test("recognizes CSE as a computer science field preference without changing mandatory checks", () => {
+  const item = sortMatches(scholarships.items, { preferredDisciplines: ["CSE"] }, preferences, "fields", today)
+    .find(({ award }) => award.slug === "kaust-fellowship")!;
+  expect(item.fields).toEqual(["Computer science"]);
+  expect(mandatoryStatus(item.requirements)).toBe("Needs verification");
 });

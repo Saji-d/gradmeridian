@@ -4,22 +4,17 @@ import { createContext, useContext, useState, type ReactNode } from "react";
 import type { Scholarship } from "@/lib/scholarship-schema";
 import { ProfileForm } from "./editor";
 import { evaluate, personalStatus } from "./matching";
-import type { Profile } from "./profile";
+import { hasProfile, type Profile } from "./profile";
 import { useProfileStorage } from "./storage";
 
 const CheckProfile = createContext<Profile | null>(null);
-
-export function hasProfile(profile?: Profile) {
-  return profile != null && Object.values(profile).some((value) => value != null &&
-    (!Array.isArray(value) || value.length > 0));
-}
 
 export function CatalogueCheck({ children }: { children: ReactNode }) {
   const storage = useProfileStorage();
   const [temporary, setTemporary] = useState<Profile | null>(null);
   const [formVersion, setFormVersion] = useState(0);
   const saved = storage?.record.profile;
-  const profile = hasProfile(saved) ? saved! : temporary;
+  const profile = hasProfile(saved) ? saved : temporary;
   return <CheckProfile.Provider value={profile}>
     {storage && !storage.account && !hasProfile(saved) && <details className="workspace-panel workspace-narrow">
       <summary>Temporary eligibility check</summary>

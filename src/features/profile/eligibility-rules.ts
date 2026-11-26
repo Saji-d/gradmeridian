@@ -8,9 +8,9 @@ export type Factor = Rule & { weight: number };
 export type ReviewedRules = { mandatory: Rule[]; alignment?: Factor[] };
 
 const euEea = new Set("AT BE BG HR CY CZ DK EE FI FR DE GR HU IS IE IT LV LI LT LU MT NL NO PL PT RO SK SI ES SE".split(" "));
-const outsideEurope = (includeSwiss: boolean) => ({ nationality }: Profile): Result => {
+const outsideEurope = ({ nationality }: Profile): Result => {
   if (!nationality) return { state: "unknown", reason: "Add your citizenship and check any dual citizenship with the provider." };
-  const excluded = euEea.has(nationality) || (includeSwiss && nationality === "CH");
+  const excluded = euEea.has(nationality) || nationality === "CH";
   return excluded
     ? { state: "not satisfied", reason: "The citizenship entered is outside the award’s eligible group." }
     : { state: "satisfied", reason: "The citizenship entered meets this condition. Check any dual citizenship with the provider." };
@@ -53,10 +53,10 @@ export const expandedRules = {
     [feeCheck("kth-scholarship-2027")]),
   "uppsala-global-scholarship-2027": makeRules(autumn, nordicReview,
     "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships",
-    [["Nationality", outsideEurope(true)], feeCheck("uppsala-global-scholarship-2027")]),
+    [["Nationality", outsideEurope], feeCheck("uppsala-global-scholarship-2027")]),
   "lund-global-scholarship-2027": makeRules(autumn, nordicReview,
     "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
-    [["Nationality", outsideEurope(true)], feeCheck("lund-global-scholarship-2027")]),
+    [["Nationality", outsideEurope], feeCheck("lund-global-scholarship-2027")]),
   "liu-international-scholarship-2027": makeRules(autumn, nordicReview,
     "https://liu.se/en/article/scholarships", [feeCheck("liu-international-scholarship-2027")]),
   "aalto-excellence-scholarship-2027": makeRules(autumn, nordicReview,
@@ -102,6 +102,23 @@ export const expandedRules = {
     "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
     [["Age", ({ birthDate }) => !birthDate ? { state: "unknown", reason: "Add your date of birth to check the age limit." }
       : { state: birthDate >= "1991-09-02" ? "satisfied" : "not satisfied", reason: "Applicants may be at most 35 years old on 1 September 2027." }]]),
+  "stipendium-hungaricum": makeRules("2026/27", "2026-11-25",
+    "https://stipendiumhungaricum.hu/wp-content/uploads/2025/10/BA_MA_OTM_Call_for_Applications_2026_27.pdf",
+    [["Sending partner citizenship", () => ({
+      state: "satisfied", reason: "The call lists Bangladesh as a sending partner for full-time programmes. Nomination is a separate requirement.",
+    })]]),
+  "eth-zurich-esop": makeRules("Autumn 2027 entry", nordicReview,
+    "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html/",
+    [["Prior master’s", ({ ethMastersEnrolledOrCompleted: masters }) => ({
+      state: masters === "yes" ? "not satisfied" : masters === "no" ? "satisfied" : masters ?? "unknown",
+      reason: "ETH excludes applicants already enrolled in a master’s or holding a master’s degree.",
+    })]]),
+  "kaust-fellowship": makeRules("Fall 2027 — Round 2", "2026-11-25",
+    "https://admissions.kaust.edu.sa/how-to-apply/entry-requirements",
+    [["Minimum CGPA", ({ cgpa, gradingScale }) => ({
+      state: gradingScale === 4 && cgpa != null ? cgpa >= 3 ? "satisfied" : "not satisfied" : "unknown",
+      reason: "KAUST publishes a 3.0 minimum on a 4-point scale or equivalent. Confirm other grading scales with KAUST.",
+    })]]),
   "mbzuai-msc-funding": makeRules("Fall 2027 — MSc Artificial Intelligence", "2026-11-25",
     "https://mbzuai.ac.ae/admissions/graduate-masters-admissions",
     [["Minimum CGPA floor", ({ cgpa, gradingScale }) => gradingScale !== 4 || cgpa == null

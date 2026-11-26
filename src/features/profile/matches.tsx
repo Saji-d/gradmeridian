@@ -7,6 +7,7 @@ import { ShowMore } from "@/components/show-more";
 import { countdown, describeDeadline, shortDeadline } from "@/lib/deadline";
 import type { Scholarship } from "@/lib/scholarship-schema";
 import { mandatoryStatus, matchSorts, sortMatches } from "./matching";
+import { hasProfile } from "./profile";
 import { useProfileStorage } from "./storage";
 
 const regions = new Intl.DisplayNames(["en"], { type: "region" });
@@ -20,7 +21,7 @@ export function Matches({ awards, now: instant, spouseStatuses }: {
   const [ordering, setOrdering] = useState("alignment");
   if (!storage) return <p>Loading matches…</p>;
   const { profile, preferences } = storage.record;
-  if (!Object.values(profile).some((value) => value != null)) {
+  if (!hasProfile(profile)) {
     return <p className="empty">No profile is saved in {storage.account ? "your account" : "this browser"}. <Link href="/profile">Add profile details</Link> to
       compare awards, or <Link href="/scholarships">browse all scholarships</Link>.</p>;
   }

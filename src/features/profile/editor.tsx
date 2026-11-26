@@ -59,6 +59,13 @@ export function ProfileEditor() {
   </>;
 }
 
+const temporaryFields = new Set<keyof Profile>([
+  "nationality", "residenceCountry", "birthDate", "cgpa", "gradingScale", "plannedApplicationCountry",
+  "allDegreesCompletedInBangladesh", "ugcRecognizedDegree", "englishProficiency",
+  "relevantFullTimeExperienceMonths", "courseBuildsOnPriorStudy", "daadApplicationDate",
+  "cheveningReturnCommitment", "ethMastersEnrolledOrCompleted", "onsiteMastersStudy",
+]);
+
 export function ProfileForm({ profile: saved, defaults, onSave, temporary = false }: {
   profile: Profile; defaults: Profile; temporary?: boolean; onSave: (profile: Profile) => Promise<string>;
 }) {
@@ -99,7 +106,9 @@ export function ProfileForm({ profile: saved, defaults, onSave, temporary = fals
     {prefilled && !temporary && <p className="workspace-notice">Nationality and residence are pre-filled for Bangladesh. Change them if needed;
       nothing is saved until you press Save profile.</p>}
     <p className="muted">Open a section to edit it. Saving keeps every section, open or closed.</p>
-    {fieldGroups.filter(({ country }) => !country || country === nationality).map(({ title, fields }, index) => {
+    {fieldGroups.filter(({ title, country }) =>
+      (!country || country === nationality) && (!temporary || title !== "Research and activities"),
+    ).map(({ title, fields }, index) => {
       const filled = fields.filter(({ name }) => saved[name] != null).length;
       return <details key={title} className="workspace-panel profile-section" open={index === 0 || undefined}>
       <summary>
@@ -108,7 +117,7 @@ export function ProfileForm({ profile: saved, defaults, onSave, temporary = fals
         <ChevronDown size={18} aria-hidden="true" />
       </summary>
       <div className="workspace-grid" role="group" aria-labelledby={`section-${index}`}>
-        {fields.map(({ name, label, kind }) => {
+        {fields.filter(({ name }) => !temporary || temporaryFields.has(name)).map(({ name, label, kind }) => {
           const value = profile[name];
           return <label key={name}>{label}
             {kind === "list" ? <textarea name={name} rows={2} placeholder="One entry per line" defaultValue={Array.isArray(value) ? value.join("\n") : ""} />
@@ -140,7 +149,7 @@ export function ProfileForm({ profile: saved, defaults, onSave, temporary = fals
           <textarea name="publications" rows={3} defaultValue={profile.publications?.map(({ title, status }) => `${status ?? ""} | ${title}`).join("\n")} />
           <small>One per line, using status | title. Statuses are planned, submitted, under-review, accepted and published. Leave status blank if unknown.</small>
         </label>}
-        {title === "Study goals" && <>
+        {title === "Study goals" && !temporary && <>
           <label>Tuition budget amount <input name="budgetAmount" type="number" min={0} step="any" defaultValue={profile.tuitionBudget?.amount} /></label>
           <label>Tuition budget currency <input name="budgetCurrency" placeholder="Three-letter currency code" maxLength={3} defaultValue={profile.tuitionBudget?.currency} /></label>
         </>}

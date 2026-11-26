@@ -33,6 +33,7 @@ export const preferencesSchema = z.strictObject({
 
 export const profileSchema = z.strictObject({
   nationality: country.nullish(),
+  ethMastersEnrolledOrCompleted: z.enum(["yes", "no", "pending"]).nullish(),
   daadApplicationDate: z.iso.date().nullish(),
   cheveningReturnCommitment: z.enum(["yes", "no", "pending"]).nullish(),
   birthDate: z.iso.date().nullish(),
@@ -103,4 +104,9 @@ export const profileImportSchema = z.strictObject({
 
 export type Profile = z.infer<typeof profileSchema>;
 export type Preferences = z.infer<typeof preferencesSchema>;
+export function hasProfile(profile?: Profile): profile is Profile {
+  return profile != null && Object.values(profile).some((value) => value != null &&
+    (!Array.isArray(value) || value.length > 0));
+}
+
 export const maxImportBytes = 1024 * 1024;

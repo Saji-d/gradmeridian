@@ -54,6 +54,7 @@ export const fieldGroups: { title: string; country?: string; fields: Field[] }[]
     { name: "plannedApplicationCountry", label: "Country you plan to apply from", kind: "country" },
   ] },
   { title: "Award-specific checks", fields: [
+    { name: "ethMastersEnrolledOrCompleted", label: "For ETH ESOP, are you already enrolled in a master’s or do you hold one?", kind: "choice" },
     { name: "daadApplicationDate", label: "DAAD EPOS application date for your chosen course", kind: "date" },
     { name: "cheveningReturnCommitment", label: "For Chevening, can you commit to returning to your country of award for two years?", kind: "choice" },
     { name: "onsiteMastersStudy", label: "For MAECI, will you attend the chosen master’s programme onsite in Italy?", kind: "choice" },
