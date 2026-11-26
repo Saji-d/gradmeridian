@@ -17,15 +17,12 @@ export default async function FamilyShortlistPage() {
     <Heading title="Spouse-friendly and fully funded shortlist"
       description="Master’s awards with verified full student tuition and a living stipend, a documented spouse route, and at least one sourced living-cost estimate for two." />
     <p className="workspace-notice">Eligibility, admission, residence permission and affordability need separate checks. An award can fund the student while the couple still has a funding gap.</p>
-    <nav className="chips" aria-label="Related pages">
-      <Link className="chip" href="/scholarships">All scholarships</Link>
-      <Link className="chip" href="/family">Spouse and visa evidence</Link>
-      <Link className="chip" href="/planner">Plan a budget for two</Link>
-    </nav>
-    <p className="workspace-notice">Destinations appear in catalogue priority order, then awards by name. Costs are individual monthly benchmarks. Use the planner to add your own quotes.</p>
-    <p className="workspace-notice">{payload.rateDate
-      ? <>Approximate BDT values use {payload.stale ? "stale " : ""}<a href={payload.sourceUrl}>{payload.sourceName}</a> rates dated {formatDate(payload.rateDate)}. {payload.assumptions.join(" ")}</>
-      : "BDT rates are unavailable. Costs are shown in their source currencies."}</p>
+    {payload.rateDate
+      ? <details className="planner-rates">
+        <summary>BDT conversion · {payload.stale ? "stale rates · " : ""}{formatDate(payload.rateDate)}</summary>
+        <p><a href={payload.sourceUrl}>{payload.sourceName}</a>. {payload.assumptions.join(" ")}</p>
+      </details>
+      : <p className="workspace-notice">BDT rates are unavailable. Costs are shown in their source currencies.</p>}
     {entries.length === 0 && <p>No bundled awards currently meet all three evidence requirements.</p>}
     {entries.map(({ award, family, funding, university, benchmarks }) => {
       const missing = benchmarks.filter(({ cost }) => cost === null).map(({ label }) => label);
@@ -33,7 +30,7 @@ export default async function FamilyShortlistPage() {
         universityApplicationFee(funding).status === "unknown" ? "university application fee" : "",
         funding.scholarshipApplicationFee.status === "unknown" ? "scholarship application fee" : "",
       ].filter(Boolean);
-      return <article key={award.slug} className="workspace-panel">
+      return <article key={award.slug} className="workspace-panel detail-section">
         <h2><Link href={`/scholarships/${award.slug}`}>{award.name}</Link></h2>
         <p>{destination(award.countryCode)}</p>
         <p><strong>Student funding.</strong>{" "}
@@ -70,5 +67,11 @@ export default async function FamilyShortlistPage() {
         {missing.length > 0 && <p><strong>Monthly costs still unknown.</strong> {missing.join(", ")}.</p>}
       </article>;
     })}
+    <p className="workspace-notice">Awards follow destination priority, then name. Use the planner to compare your own quotes.</p>
+    <nav aria-label="Related pages"><div className="chips">
+      <Link className="chip" href="/scholarships">All scholarships</Link>
+      <Link className="chip" href="/family">Spouse and visa evidence</Link>
+      <Link className="chip" href="/planner">Plan a budget for two</Link>
+    </div></nav>
   </>;
 }
