@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { useUnsavedWarning } from "@/features/workspace/unsaved";
 import { Button } from "@/components/ui/button";
 import { LocalBackup } from "@/features/workspace/local-record";
 import { useStudyRecord } from "./study";
@@ -13,15 +14,17 @@ const prompts = {
 export function WritingPractice() {
   const storage = useStudyRecord();
   const [task, setTask] = useState<keyof typeof prompts>("task1");
+  const [saved, setSaved] = useState("");
   const { record, save } = storage;
   if (!record) return <p role="status">Loading browser data…</p>;
 
   return <section className="detail-section workspace-narrow">
     <h2>Writing practice</h2>
-    <form key={task + record.drafts[task]} className="workspace-panel workspace-form" onSubmit={(event) => {
+    <form key={task} onChange={() => setSaved("")} className="workspace-panel workspace-form" onSubmit={(event) => {
       event.preventDefault();
       const draft = String(new FormData(event.currentTarget).get("draft"));
-      save((previous) => ({ ...previous, drafts: { ...previous.drafts, [task]: draft } }));
+      const stored = save((previous) => ({ ...previous, drafts: { ...previous.drafts, [task]: draft } }));
+      setSaved(stored ? "Draft saved." : "Could not save the draft. Check browser storage.");
     }}>
       <label>Practice task<select value={task} onChange={(event) => {
         const next = event.target.value as keyof typeof prompts;
@@ -32,6 +35,7 @@ export function WritingPractice() {
       <p>{prompts[task]}</p>
       <Draft initial={record.drafts[task]} target={task === "task1" ? 150 : 250} />
       <Button>Save draft</Button>
+      {saved && <p role="status">{saved}</p>}
     </form>
     <LocalBackup storage={storage} name="gradmeridian-ielts" />
   </section>;
@@ -39,6 +43,13 @@ export function WritingPractice() {
 
 function Draft({ initial, target }: { initial: string; target: number }) {
   const [text, setText] = useState(initial);
+  const [loaded, setLoaded] = useState(initial);
+  if (loaded !== initial) {
+    // The stored draft changed: it was saved, restored or edited in another tab.
+    setLoaded(initial);
+    setText(initial);
+  }
+  useUnsavedWarning(text !== initial);
   const count = text.trim() ? text.trim().split(/\s+/).length : 0;
   return <>
     <label>Your draft<textarea rows={12} maxLength={16000} name="draft" value={text} onChange={(event) => setText(event.target.value)} aria-describedby="word-count" /></label>
