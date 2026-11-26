@@ -1,6 +1,6 @@
 # Browser profile import
 
-Open **Profile → Import profile JSON** and choose a JSON file up to 1 MiB. The browser reads and validates it locally. Use **Settings → Download JSON** to export the same format. Anyone using this browser profile can view the saved data. Keep downloaded copies somewhere you control.
+Open **Profile → Import profile JSON** and choose a JSON file up to 1 MiB. The browser reads and validates it locally. A signed-in owner's import is then saved to the private account profile instead of the browser. Use **Settings → Download JSON** to export the same format. Anyone using this browser profile can view the saved data. Keep downloaded copies somewhere you control.
 
 A successful import replaces your profile. Omitting `preferences` preserves your saved destination settings. Including it replaces the destination settings and applies defaults to omitted preference keys. Invalid input leaves saved records untouched. Use `null` or omit a profile field when it is unknown. Publication statuses remain distinct.
 
@@ -35,7 +35,9 @@ A successful import replaces your profile. Omitting `preferences` preserves your
 }
 ```
 
-## Version 1 fields
+## Fields
+
+The app writes version 2 and reads versions 1 and 2. Version 2 adds the last three profile fields below.
 
 | Fields | Format |
 | --- | --- |
@@ -47,6 +49,9 @@ A successful import replaces your profile. Omitting `preferences` preserves your
 | `publications` | Up to 30 objects with `title` and `status`. Status is `planned`, `submitted`, `under-review`, `accepted`, `published` or null |
 | `ieltsOverall`, `ieltsListening`, `ieltsReading`, `ieltsWriting`, `ieltsSpeaking` | Scores from 0 to 9 in half-band steps |
 | `englishProficiency` | `completed` or `pending` |
+| `timeZone` | IANA time zone name, such as `Asia/Dhaka` |
+| `comparisonCurrency` | Three-letter currency code |
+| `preferredSpecialisation` | Single-line text up to 300 characters |
 | `tuitionBudget` | Object with nonnegative `amount` and three-letter `currency` |
 | `courseBuildsOnPriorStudy`, `allDegreesCompletedInBangladesh`, `ugcRecognizedDegree` | `yes`, `no` or `pending` for the Australia Awards Bangladesh conditions |
 | `preferences.includedCountries`, `preferences.excludedCountries`, `preferences.prioritizedCountries` | Arrays of two-letter country codes. All lists start empty. Exclusions take precedence |
