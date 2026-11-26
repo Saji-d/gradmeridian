@@ -5,7 +5,7 @@ import { Heading } from "@/components/editorial";
 import { destination, scholarships } from "@/lib/catalog";
 import { familyFor, money } from "@/lib/family";
 import { calculateBudget, lineBdt, type BudgetLine, type BudgetPeriod } from "@/lib/budget-planner";
-import { convertToBdt, rateAssumptions, type CurrencyRatePayload } from "@/lib/currency-rates";
+import { convertToBdt, dailySourceUrl, type CurrencyRatePayload } from "@/lib/currency-rates";
 import {
   fundingForDisplay, universityApplicationFee,
 } from "@/lib/scholarship-funding";
@@ -30,11 +30,11 @@ const countryCurrencies: Record<string, string> = {
 };
 const defaultRateState: CurrencyRatePayload = {
   rateDate: null,
-  sourceName: "U.S. Treasury Fiscal Data",
-  sourceUrl: "https://fiscaldata.treasury.gov/datasets/treasury-reporting-rates-exchange/",
+  sourceName: "Frankfurter",
+  sourceUrl: dailySourceUrl,
   mode: "unavailable",
   rates: {},
-  assumptions: rateAssumptions(),
+  assumptions: [],
 };
 
 type DraftValue = {
@@ -494,7 +494,8 @@ export function BudgetPlanner() {
           throw new Error("Rate service returned an invalid response");
         }
         setRateData(data);
-        if (data.mode === "manual-fallback") setRateMessage("Live rates were unavailable; using the dated repository fallback.");
+        if (data.mode === "manual-fallback") setRateMessage("Daily rates were unavailable. The dated fallback may be stale.");
+        if (data.mode === "live" && data.stale) setRateMessage("Stale rates. At least one quote is more than four days old.");
         if (data.mode === "unavailable") setRateMessage("No sufficiently recent trustworthy rate is available. Original currencies only.");
       })
       .catch((error: unknown) => setRateMessage(error instanceof Error ? error.message : "Rate service is unavailable."));
@@ -523,7 +524,7 @@ export function BudgetPlanner() {
     {storageNotice && <p role="status" className="workspace-notice">{storageNotice}</p>}
     <section className="planner-rates" aria-label="BDT conversion source">
       <p><strong>BDT conversion.</strong> Rate date: <time dateTime={rateData.rateDate ?? undefined}>{rateData.rateDate ?? "not available"}</time>
-        {" · "}{rateData.mode === "live" ? "cached official Treasury rates" : rateData.mode === "manual-fallback" ? "dated manual fallback" : "no trustworthy rate"}</p>
+        {" · "}{rateData.mode === "live" ? "cached daily reference rates" : rateData.mode === "manual-fallback" ? "dated manual fallback" : "no trustworthy rate"}</p>
       <p>Source: <a href={rateData.sourceUrl}>{rateData.sourceName}</a></p>
       {rateMessage && <p role="status">{rateMessage}</p>}
       {rateData.assumptions.length > 0 && <details><summary>Rate assumptions</summary>

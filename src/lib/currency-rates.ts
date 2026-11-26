@@ -1,19 +1,3 @@
-export const currencySourceNames = {
-  AUD: "Australia-Dollar",
-  BDT: "Bangladesh-Taka",
-  CAD: "Canada-Dollar",
-  CHF: "Switzerland-Franc",
-  EUR: "Euro Zone-Euro",
-  GBP: "United Kingdom-Pound",
-  JPY: "Japan-Yen",
-  SAR: "Saudi Arabia-Riyal",
-  SEK: "Sweden-Krona",
-  TRY: "Turkey-New Lira",
-  USD: "United States-Dollar",
-} as const;
-
-export type CurrencyCode = keyof typeof currencySourceNames;
-
 export type CurrencyRatePayload = {
   rateDate: string | null;
   sourceName: string;
@@ -21,16 +5,9 @@ export type CurrencyRatePayload = {
   mode: "live" | "manual-fallback" | "unavailable";
   rates: Record<string, number>;
   assumptions: string[];
+  stale?: boolean;
 };
 
-export type TreasuryRateRow = {
-  country_currency_desc?: unknown;
-  exchange_rate?: unknown;
-  record_date?: unknown;
-};
-
-const sourceUrl = "https://fiscaldata.treasury.gov/datasets/treasury-reporting-rates-exchange/";
-const sourceName = "U.S. Treasury Fiscal Data — Treasury Reporting Rates of Exchange";
 const assumptions = [
   "Treasury reports foreign-currency units per US dollar; estimated BDT per currency unit is the BDT-per-USD rate divided by that currency's units-per-USD rate.",
   "These quarterly government reporting rates are estimates, not retail exchange quotes; bank fees and exchange spreads are not included.",
@@ -38,30 +15,10 @@ const assumptions = [
 ];
 
 export function rateIsFresh(rateDate: string, now = new Date()) {
-  const parsed = Date.parse(`${rateDate}T00:00:00Z`);
-  return /^\d{4}-\d{2}-\d{2}$/.test(rateDate)
-    && Number.isFinite(parsed)
+  const parsed = dateValue(rateDate);
+  return Number.isFinite(parsed)
     && parsed <= now.getTime()
     && now.getTime() - parsed <= 180 * 24 * 60 * 60 * 1000;
-}
-
-export function deriveBdtRates(rows: TreasuryRateRow[], now = new Date()) {
-  const dates = rows.map(({ record_date }) => record_date)
-    .filter((date): date is string => typeof date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(date));
-  const rateDate = dates.toSorted().at(-1) ?? null;
-  if (!rateDate || !rateIsFresh(rateDate, now)) return null;
-
-  const unitsPerUsd: Record<string, number> = { USD: 1 };
-  for (const [code, sourceName] of Object.entries(currencySourceNames)) {
-    if (code === "USD") continue;
-    const row = rows.find((entry) => entry.country_currency_desc === sourceName && entry.record_date === rateDate);
-    const value = typeof row?.exchange_rate === "number" || typeof row?.exchange_rate === "string"
-      ? Number(row.exchange_rate) : Number.NaN;
-    if (!Number.isFinite(value) || value <= 0) return null;
-    unitsPerUsd[code] = value;
-  }
-  const bdtPerUsd = unitsPerUsd.BDT;
-  return Object.fromEntries(Object.entries(unitsPerUsd).map(([code, value]) => [code, bdtPerUsd / value]));
 }
 
 export function convertToBdt(amount: number, currency: string, rates: Record<string, number>) {
@@ -77,4 +34,38 @@ export function rateAssumptions() {
   return assumptions;
 }
 
-export { sourceName as currencyRateSourceName, sourceUrl as currencyRateSourceUrl };
+export const dailyQuotes = "AED,AUD,CAD,CHF,EUR,GBP,HUF,JPY,KRW,SAR,SEK,TRY,USD";
+export const dailySourceUrl = "https://frankfurter.dev/";
+
+function dateValue(date: string) {
+  const parsed = Date.parse(date + "T00:00:00Z");
+  return Number.isFinite(parsed) && new Date(parsed).toISOString().slice(0, 10) === date ? parsed : NaN;
+}
+
+export function dailyBdtRates(payload: unknown, now = new Date()): CurrencyRatePayload | null {
+  if (!Array.isArray(payload)) return null;
+  const today = new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Dhaka" }).format(now);
+  const rates: Record<string, number> = { BDT: 1 };
+  let oldest = today;
+  for (const quote of dailyQuotes.split(",")) {
+    const row = payload.find((item) => item?.base === "BDT" && item.quote === quote);
+    if (typeof row?.date !== "string" || !Number.isFinite(dateValue(row.date)) || row.date > today
+      || typeof row.rate !== "number" || !Number.isFinite(row.rate) || row.rate <= 0
+      || !Number.isFinite(1 / row.rate)) return null;
+    rates[quote] = 1 / row.rate;
+    if (row.date < oldest) oldest = row.date;
+  }
+  return {
+    rateDate: oldest,
+    stale: dateValue(today) - dateValue(oldest) > 4 * 86_400_000,
+    sourceName: "Frankfurter",
+    sourceUrl: dailySourceUrl,
+    mode: "live",
+    rates,
+    assumptions: [
+      "Frankfurter blends reference rates from institutions. Each quote is inverted to give BDT per unit of the original currency.",
+      "Currencies can update on different days. The date shown is the oldest quote used in this set.",
+      "These estimates exclude bank fees and exchange spreads.",
+    ],
+  };
+}

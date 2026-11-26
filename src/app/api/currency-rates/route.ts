@@ -1,12 +1,11 @@
 import fallbackData from "../../../../data/seeds/currency-rates-fallback.json";
 import {
-  currencyRateSourceName, currencyRateSourceUrl, deriveBdtRates, rateAssumptions, rateIsFresh,
-  type CurrencyRatePayload, type TreasuryRateRow,
+  dailyBdtRates, dailyQuotes, rateAssumptions, rateIsFresh, type CurrencyRatePayload,
 } from "@/lib/currency-rates";
 
-export const revalidate = 86_400;
+const revalidate = 6 * 60 * 60;
 
-const apiUrl = "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/rates_of_exchange?fields=country_currency_desc,exchange_rate,record_date&sort=-record_date&page%5Bsize%5D=1000";
+const apiUrl = `https://api.frankfurter.dev/v2/rates?base=BDT&quotes=${dailyQuotes}`;
 const fallback = fallbackData as {
   rateDate: string;
   sourceUrl: string;
@@ -25,6 +24,7 @@ function fallbackPayload(now = new Date()): CurrencyRatePayload {
     sourceUrl: fallback.sourceUrl,
     mode: Object.keys(rates).length ? "manual-fallback" : "unavailable",
     rates,
+    stale: true,
     assumptions: rateAssumptions(),
   };
 }
@@ -35,22 +35,11 @@ export async function GET() {
       next: { revalidate },
       signal: AbortSignal.timeout(8_000),
     });
-    if (!response.ok) throw new Error(`Treasury exchange-rate request failed: ${response.status}`);
-    const payload: { data?: TreasuryRateRow[] } = await response.json();
-    if (!Array.isArray(payload.data)) throw new Error("Treasury exchange-rate response has no data rows");
-    const rates = deriveBdtRates(payload.data);
-    const rateDate = payload.data.map(({ record_date }) => record_date)
-      .filter((date): date is string => typeof date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(date))
-      .toSorted().at(-1) ?? null;
-    if (!rates || !rateDate) throw new Error("Treasury exchange-rate response is incomplete or stale");
-    return Response.json({
-      rateDate,
-      sourceName: currencyRateSourceName,
-      sourceUrl: currencyRateSourceUrl,
-      mode: "live",
-      rates,
-      assumptions: rateAssumptions(),
-    } satisfies CurrencyRatePayload);
+    if (!response.ok) throw new Error("Rate request failed");
+    const payload = dailyBdtRates(await response.json());
+    if (payload && !payload.stale) return Response.json(payload);
+    const backup = fallbackPayload();
+    return Response.json(payload && (!backup.rateDate || payload.rateDate! >= backup.rateDate) ? payload : backup);
   } catch {
     return Response.json(fallbackPayload(), { headers: { "X-Rate-Source": "manual-fallback" } });
   }

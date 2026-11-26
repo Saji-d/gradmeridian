@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { calculateBudget, type BudgetLine } from "../src/lib/budget-planner";
-import { convertToBdt, currencySourceNames, deriveBdtRates } from "../src/lib/currency-rates";
+import { convertToBdt, dailyQuotes, dailyBdtRates } from "../src/lib/currency-rates";
 
 const rates = { USD: 100, EUR: 125, BDT: 1 };
 const amount = (id: string, value: number, currency = "USD", period: BudgetLine["period"] = "one-time"): BudgetLine => ({
@@ -8,22 +8,20 @@ const amount = (id: string, value: number, currency = "USD", period: BudgetLine[
 });
 
 describe("BDT conversion and two-person funding-gap totals", () => {
-  it("derives BDT per original currency unit from dated Treasury units-per-USD rows", () => {
-    const rows = Object.entries(currencySourceNames).filter(([code]) => code !== "USD")
-      .map(([code, country_currency_desc]) => ({
-        country_currency_desc,
-        record_date: "2026-09-30",
-        exchange_rate: code === "BDT" ? "125" : code === "EUR" ? "0.8" : "1",
-      }));
-    const result = deriveBdtRates(rows, new Date("2026-11-27T00:00:00Z"));
-    expect(result?.USD).toBe(125);
-    expect(result?.EUR).toBe(156.25);
-    expect(result?.BDT).toBe(1);
-    expect(convertToBdt(10, "EUR", result ?? {})).toBe(1562.5);
-    expect(convertToBdt(10, "XXX", result ?? {})).toBeNull();
+  it("inverts daily reference quotes and reports the oldest date", () => {
+    const rows = dailyQuotes.split(",").map((quote) => ({
+      base: "BDT", quote, date: quote === "EUR" ? "2026-11-26" : "2026-11-27",
+      rate: quote === "USD" ? 0.008 : quote === "EUR" ? 0.0064 : 1,
+    }));
+    const now = new Date("2026-11-26T22:30:00Z");
+    const result = dailyBdtRates(rows, now);
+    expect(result).toMatchObject({ rateDate: "2026-11-26", stale: false, rates: { USD: 125, EUR: 156.25, BDT: 1 } });
+    expect(convertToBdt(10, "EUR", result?.rates ?? {})).toBe(1562.5);
+    expect(convertToBdt(10, "XXX", result?.rates ?? {})).toBeNull();
     expect(convertToBdt(Number.MAX_VALUE, "USD", { USD: 2 })).toBeNull();
-    expect(deriveBdtRates(rows.filter(({ country_currency_desc }) => country_currency_desc !== "Bangladesh-Taka"),
-      new Date("2026-11-27T00:00:00Z"))).toBeNull();
+    expect(dailyBdtRates(rows.slice(1), now)).toBeNull();
+    expect(dailyBdtRates(rows, new Date("2026-11-25T00:00:00Z"))).toBeNull();
+    expect(dailyBdtRates(rows, new Date("2026-12-01T00:00:00Z"))?.stale).toBe(true);
   });
 
   it("normalizes one-off, monthly, yearly and programme totals without counting proof of funds", () => {
