@@ -10,9 +10,20 @@ Use the semantic tokens in `src/app/globals.css`. Light mode is cool paper with 
 - Unknown is shown as "Not verified" or "Not researched yet". It is never zero, free or confirmed.
 - The signature element is the twelve-month deadline strip. Keep other decoration quiet.
 
+## Overview and long pages
+
+- The overview shows what is due next. Personal blocks are client-only and read browser storage after mounting. An empty browser gets starting actions, never zero counts.
+- Catalogue rows reuse the scholarship row: title, place, short facts, notes, verification date. Counts of nothing read "None listed here". A ranking appears only as a recorded provider and edition.
+- Filtered lists show a result count, one removable chip per filter and an empty state with a way back.
+- Long lists show the first few items and a "Show all" button (`ShowMore`). Long forms use disclosure sections whose closed fields still submit, and an invalid field opens its section.
+- Removing a small item (task, session, recording) offers Undo. Deleting a whole application or clearing data asks first.
+- Add a loading state with Suspense or a `loading` file only where the route cannot return "not found", so missing records keep their 404 status.
+
 ## Navigation and interaction
 
 - Keep Study Abroad and IELTS Academy in a shared header. The chosen module controls the sidebar. On compact screens, expose contextual links through a keyboard-operable disclosure.
+- Links that stand on their own are at least 44px tall on touch and narrow screens. Links inside a sentence follow the text.
+- The compact menu is grouped like the sidebar. Workspace tabs use chips with `aria-current`.
 - Use the shadcn-derived Button for actions, links for navigation and labeled native inputs for filters. Preserve 44px controls and visible focus indicators. Form filters use URL query parameters so the results can be shared.
 - Respect the system color preference by default. The header control stores an explicit choice on that device. Keep the light and dark layouts equivalent.
 - Details use a reading column with breadcrumbs and a summary that stays in view: beside the text on wide screens, at the bottom on narrow ones. Search results are separate rows. Ctrl or Command K opens the jump list. Use Lucide for functional icons with adjacent text or accessible names.

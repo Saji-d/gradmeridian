@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import type { useLocalRecord } from "@/features/workspace/local-record";
 import { refocus } from "@/features/workspace/unsaved";
+import { useUndo } from "@/features/workspace/undo";
 import { dhakaDate, formatDate } from "@/lib/format-date";
 import { applicationFields, documentTypes, statuses, type Application, type ApplicationsRecord } from "./record";
 
@@ -20,9 +21,17 @@ export function ApplicationDetail({ item, documents, save }: Props) {
   const router = useRouter();
   const titleRef = useRef<HTMLHeadingElement>(null);
   useEffect(() => { titleRef.current?.focus(); }, [item.id]);
+  const undo = useUndo();
   function update(transform: (previous: Application) => Application) {
     return save((previous) => ({ ...previous, applications: previous.applications.map((entry) =>
       entry.id === item.id ? transform(entry) : entry) }));
+  }
+
+  function removeTask(task: Application["tasks"][number], index: number) {
+    if (!update((previous) => ({ ...previous, tasks: previous.tasks.filter(({ id }) => id !== task.id) }))) return;
+    undo.offer({ message: `Task “${task.title}” removed.`, restore: () => update((previous) =>
+      previous.tasks.some(({ id }) => id === task.id) ? previous
+        : { ...previous, tasks: previous.tasks.toSpliced(index, 0, task) }) });
   }
 
   return <>
@@ -67,13 +76,13 @@ export function ApplicationDetail({ item, documents, save }: Props) {
         </div>
         <Button>Add task</Button>
       </form>
-      <ul className="workspace-event-list">{item.tasks.map((task) => <li key={task.id}>
+      {undo.notice}
+      <ul className="workspace-event-list">{item.tasks.map((task, index) => <li key={task.id}>
         <label><input type="checkbox" checked={task.done} onChange={(event) => {
           const done = event.target.checked;
           update((previous) => ({ ...previous, tasks: previous.tasks.map((entry) => entry.id === task.id ? { ...entry, done } : entry) }));
         }} /> {task.title}{task.due && ` · ${formatDate(task.due)}`}</label>
-        <Button variant="outline" aria-label={`Remove task ${task.title}`} onClick={() =>
-          update((previous) => ({ ...previous, tasks: previous.tasks.filter(({ id }) => id !== task.id) }))}>Remove</Button>
+        <Button variant="outline" aria-label={`Remove task ${task.title}`} onClick={() => removeTask(task, index)}>Remove</Button>
       </li>)}</ul>
     </section>
     <section className="workspace-panel">
@@ -90,7 +99,7 @@ export function ApplicationDetail({ item, documents, save }: Props) {
     </section>
     <section className="workspace-panel">
       <h2>Status history</h2>
-      <ol>{[...item.history].reverse().map(({ at, status }, index) => <li key={`${at}-${index}`}>
+      <ol className="workspace-event-list">{[...item.history].reverse().map(({ at, status }, index) => <li key={`${at}-${index}`}>
         <time dateTime={at}>{formatDate(dhakaDate(new Date(at)))}</time> · {status}
       </li>)}</ol>
       <Button variant="outline" onClick={() => {

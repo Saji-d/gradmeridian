@@ -39,6 +39,9 @@ for (const device of ["Desktop Chrome", "Pixel 7"] as const) {
 
       await page.goto("/my-matches");
       const australia = page.getByRole("article").filter({ hasText: "Australia Awards Scholarships in Bangladesh" });
+      // Long result lists start short; the rest is one button away.
+      const showAll = page.getByRole("button", { name: /^Show all \d+ opportunities$/ });
+      await showAll.click();
       await australia.getByText("Requirements, gaps and documents").click();
       await expect(australia.getByText(/Route citizenship · not applicable/)).toBeVisible();
       await expect(australia.getByText(/Citizenship and residency ·/)).toHaveCount(0);
@@ -82,6 +85,7 @@ for (const device of ["Desktop Chrome", "Pixel 7"] as const) {
       await expect(page.getByLabel("University", { exact: true })).toHaveValue(imported);
       await expect(page.getByText("Australia Awards Bangladesh", { exact: true })).toBeVisible();
       await page.goto("/my-matches");
+      await showAll.click();
       await expect(australia).toBeVisible();
       await australia.getByText("Requirements, gaps and documents").click();
       await expect(australia.getByText(/Citizenship and residency ·/)).toBeVisible();

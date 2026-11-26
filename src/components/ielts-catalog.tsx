@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { ReactNode } from "react";
 import { ArrowRight } from "lucide-react";
 import { Facts, Heading, Row, Sources, TextList } from "@/components/editorial";
 import { format, humanize, mocks, resources } from "@/lib/catalog";
@@ -7,21 +8,57 @@ import { lessons } from "@/features/ielts/lessons";
 import { WritingPractice } from "@/features/ielts/writing";
 import { SpeakingPractice } from "@/features/ielts/speaking";
 import { skillNav } from "@/lib/navigation";
+import { filterLibrary, libraryLabel, type LibraryEntry } from "@/lib/library-filters";
+import { FilterChips } from "./filter-chips";
+import { LibraryFilterForm } from "./library-filter-form";
+import { ShowMore } from "./show-more";
 
 const aiResourceIds = ["bc-ready", "cam-write-improve", "elsa-speak"];
 
 function accessLabel(access: string, registration: boolean | null) {
-  return `${humanize(access)} / ${registration === null ? "Registration unverified" : registration ? "Registration required" : "No registration required"}`;
+  const note = registration === null ? "registration unverified" : registration ? "registration required" : "no registration required";
+  // "Free with registration" already says that registering is needed.
+  return access === "free_registration" && registration ? libraryLabel(access) : `${libraryLabel(access)}, ${note}`;
 }
 
-function ResourceList({ items, nested }: { items: typeof resources.items; nested?: boolean }) {
-  if (!items.length) return <p className="empty">No verified resources are available for this skill yet.</p>;
-  return <div className="listing">{items.map((item) => <Row key={item.id} external nested={nested}
-    title={item.name} href={item.url} meta={`${item.provider} / ${item.official ? "Official IELTS resource" : "Third-party resource"} / ${humanize(item.variant)}`}>
-    <p>{item.description}</p><p>{item.outcome}</p>
+type Resource = typeof resources.items[number];
+
+function ResourceRow({ item, nested }: { item: Resource; nested?: boolean }) {
+  return <Row external nested={nested} title={item.name} href={item.url}
+    meta={`${item.provider}, ${item.official ? "official IELTS resource" : "third-party resource"}, ${libraryLabel(item.variant)}`}>
     <p>{accessLabel(item.access, item.registrationRequired)}</p>
-    {item.restrictions && <p>{item.restrictions}</p>}
-  </Row>)}</div>;
+    <details>
+      <summary>About this resource<span className="sr-only">: {item.name}</span></summary>
+      <p>{item.description}</p><p>{item.outcome}</p>
+      {item.restrictions && <p>{item.restrictions}</p>}
+    </details>
+  </Row>;
+}
+
+function ResourceList({ items, nested }: { items: Resource[]; nested?: boolean }) {
+  if (!items.length) return <p className="empty">No verified resources are available for this skill yet.</p>;
+  return <div className="listing">{items.map((item) => <ResourceRow key={item.id} item={item} nested={nested} />)}</div>;
+}
+
+type Query = Record<string, string | string[] | undefined>;
+const variants = ["academic", "both", "general_training"];
+
+/** Search and filters, the result count, chips and the matching rows of one library. */
+function Library<T>({ path, noun, items, describe, row, query }: {
+  path: string; noun: [string, string]; items: T[]; describe: (item: T) => LibraryEntry;
+  row: (item: T) => ReactNode; query: Query;
+}) {
+  const result = filterLibrary(items, describe, query);
+  const total = result.items.length;
+  return <>
+    <LibraryFilterForm path={path} query={query} options={result.options} />
+    <FilterChips path={path} query={query} labels={{
+      q: ["Search"], skill: ["Skill", libraryLabel], type: ["Type", libraryLabel], access: ["Access cost", libraryLabel],
+    }} />
+    <div className="section-heading results"><h2>{total} {total === 1 ? noun[0] : noun[1]}</h2></div>
+    {total ? <ShowMore key={JSON.stringify(query)} noun={noun[1]} className="listing">{result.items.map(row)}</ShowMore>
+      : <div className="empty"><p>Nothing matches this search and these filters.</p><Link href={path}>Show all {noun[1]}</Link></div>}
+  </>;
 }
 
 export const languageTitles = { vocabulary: "Vocabulary", grammar: "Grammar", pronunciation: "Pronunciation" };
@@ -94,16 +131,22 @@ export function IeltsSkill({ skill }: { skill: "listening" | "reading" | "writin
 
 export const libraryTitles = { resources: "Resource library", "mock-tests": "Mock tests", "ai-tools": "AI tools" };
 
-export function IeltsLibrary({ section }: { section: keyof typeof libraryTitles }) {
+export function IeltsLibrary({ section, query = {} }: { section: keyof typeof libraryTitles; query?: Query }) {
   if (section === "mock-tests") return <>
     <Heading title={libraryTitles[section]} description="Use the provider links to find practice tests and see what each offers for timing, access and feedback." date={mocks.verifiedOn} />
     <p className="notice"><Link href="/ielts/progress">Log results from a practice test</Link></p>
-    <div className="listing">{mocks.items.map((item) => <Row key={item.id} external title={item.name}
-      href={item.url} meta={`${item.provider} / ${item.official ? "Official IELTS provider" : "Third-party provider"} / ${humanize(item.variant)}`}>
-      <p>{item.modules.map(humanize).join(", ")}{item.durationMinutes ? ` / ${item.durationMinutes} minutes` : ""}</p>
-      <p>{accessLabel(item.access, item.registrationRequired)}</p><p>{item.scoring}</p>
-      <p>{item.explanations ?? "Answer explanations unverified."}</p>
-    </Row>)}</div>
+    <Library path="/ielts/mock-tests" noun={["mock test", "mock tests"]} items={mocks.items} query={query}
+      describe={(item) => ({ text: `${item.name} ${item.provider} ${item.scoring}`, skills: item.modules,
+        type: item.official ? "official" : "third-party", access: item.access })}
+      row={(item) => <Row key={item.id} external title={item.name} href={item.url}
+        meta={`${item.provider}, ${item.official ? "official IELTS provider" : "third-party provider"}, ${libraryLabel(item.variant)}`}>
+        <p>{item.modules.map(humanize).join(", ")}{item.durationMinutes ? `, ${item.durationMinutes} minutes` : ""}</p>
+        <p>{accessLabel(item.access, item.registrationRequired)}</p>
+        <details>
+          <summary>Scoring and explanations<span className="sr-only">: {item.name}</span></summary>
+          <p>{item.scoring}</p><p>{item.explanations ?? "Answer explanations unverified."}</p>
+        </details>
+      </Row>} />
   </>;
 
   const ai = section === "ai-tools";
@@ -112,12 +155,11 @@ export function IeltsLibrary({ section }: { section: keyof typeof libraryTitles 
       description={ai ? "Explore publisher tools that offer automated feedback for IELTS or general English practice." : "Browse study guides, sample tasks and practice materials at their original publisher."}
       date={resources.verifiedOn} />
     {ai && <p className="notice">In-app AI feedback is not built yet. External services may collect practice drafts or recordings. Use fictional details in your submissions.</p>}
-    {ai ? <ResourceList items={resources.items.filter((item) => aiResourceIds.includes(item.id))} /> :
-      [["Academic", "academic"], ["Shared by both test types", "both"], ["General Training", "general_training"]].map(([title, variant]) =>
-        <section key={variant} className="detail-section">
-          <h2>{title}</h2>
-          <ResourceList nested items={resources.items.filter((item) => item.variant === variant)} />
-        </section>,
-      )}
+    {ai ? <ResourceList items={resources.items.filter((item) => aiResourceIds.includes(item.id))} />
+      : <Library path="/ielts/resources" noun={["resource", "resources"]} query={query}
+        items={[...resources.items].sort((a, b) => variants.indexOf(a.variant) - variants.indexOf(b.variant))}
+        describe={(item) => ({ text: `${item.name} ${item.provider} ${item.description} ${item.outcome}`,
+          skills: [item.module], type: item.category, access: item.access })}
+        row={(item) => <ResourceRow key={item.id} item={item} />} />}
   </>;
 }

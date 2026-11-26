@@ -36,7 +36,7 @@ export function Row({ title, href, external, meta, children, nested }: {
 export function Sources({ items }: { items: {url: string; covers: string}[] }) {
   return <section className="detail-section">
     <h2>Sources</h2>
-    <ul>{items.map(({ url, covers }, index) => <li key={`${url}-${index}`}><a href={url}>{covers}</a> <span className="host">({new URL(url).hostname})</span></li>)}</ul>
+    <ul className="sources">{items.map(({ url, covers }, index) => <li key={`${url}-${index}`}><a href={url}>{covers} <span className="host">({new URL(url).hostname})</span></a></li>)}</ul>
   </section>;
 }
 

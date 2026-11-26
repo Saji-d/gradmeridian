@@ -20,4 +20,6 @@ test("records and plays back locally after navigating from the academy", async (
   await expect(audio).toHaveAttribute("src", /^data:audio\//);
   await page.getByRole("button", { name: "Remove recording" }).click();
   await expect(audio).toHaveCount(0);
+  await page.getByRole("button", { name: "Undo" }).click();
+  await expect(audio).toHaveAttribute("src", /^data:audio\//);
 });

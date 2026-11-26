@@ -5,6 +5,8 @@ import type { FormEvent } from "react";
 import { Button } from "@/components/ui/button";
 import { LocalBackup, useLocalRecord } from "@/features/workspace/local-record";
 import { refocus } from "@/features/workspace/unsaved";
+import { useUndo } from "@/features/workspace/undo";
+import { ShowMore } from "@/components/show-more";
 import { dhakaDate, formatDate } from "@/lib/format-date";
 
 import { emptyStudy, planSchema, schedule, skills, studySchema } from "./study-record";
@@ -20,6 +22,7 @@ export function useStudyRecord() {
 export function StudyWorkspace({ page }: { page: "plan" | "progress" }) {
   const storage = useStudyRecord();
   const { record, save } = storage;
+  const undo = useUndo();
   if (!record) return <p role="status">Loading browser data…</p>;
   const { plan, sessions, completed } = record;
   const totals = skills.map((skill) => {
@@ -30,6 +33,14 @@ export function StudyWorkspace({ page }: { page: "plan" | "progress" }) {
   });
   const measured = totals.filter(({ total }) => total > 0);
   const priority = [...measured].sort((a, b) => a.correct / a.total - b.correct / b.total)[0]?.skill;
+
+  function removeSession(session: (typeof sessions)[number]) {
+    const index = sessions.findIndex(({ id }) => id === session.id);
+    if (!save((previous) => ({ ...previous, sessions: previous.sessions.filter(({ id }) => id !== session.id) }))) return;
+    undo.offer({ message: `${humanize(session.skill)} session of ${formatDate(session.date)} removed.`, restore: () =>
+      save((previous) => previous.sessions.some(({ id }) => id === session.id) ? previous
+        : { ...previous, sessions: previous.sessions.toSpliced(index, 0, session) }) });
+  }
 
   function savePlan(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -65,8 +76,9 @@ export function StudyWorkspace({ page }: { page: "plan" | "progress" }) {
   }
 
   return <div className="workspace-narrow">
-    <nav className="workspace-links" aria-label="IELTS study workspace">
-      <Link href="/ielts/study-plan">Study plan</Link><Link href="/ielts/progress">Practice history</Link>
+    <nav className="chips tabs" aria-label="IELTS study workspace">
+      <Link className="chip" href="/ielts/study-plan" aria-current={page === "plan" ? "page" : undefined}>Study plan</Link>
+      <Link className="chip" href="/ielts/progress" aria-current={page === "progress" ? "page" : undefined}>Practice history</Link>
     </nav>
     {page === "plan" ? <>
       <form key={JSON.stringify(plan)} onSubmit={savePlan} className="workspace-panel workspace-form">
@@ -85,12 +97,12 @@ export function StudyWorkspace({ page }: { page: "plan" | "progress" }) {
       {priority && <p className="workspace-notice">Based on logged accuracy, spend your next review on {priority}.</p>}
       {plan && schedule(plan).map((days, index) => days.length > 0 && <details key={index} className="workspace-panel" open={index === 0}>
         <summary>Week {index + 1} · {days.filter(({ date }) => completed.includes(date)).length} of {days.length} complete</summary>
-        <ul>{days.map(({ date, skill, task }) => <li key={date}>
+        <ul className="workspace-event-list">{days.map(({ date, skill, task }) => <li key={date}>
           <label><input type="checkbox" checked={completed.includes(date)} onChange={(event) => {
             const checked = event.target.checked;
             save((previous) => ({ ...previous, completed: checked
               ? [...new Set([...previous.completed, date])] : previous.completed.filter((value) => value !== date) }));
-          }} /> {formatDate(date)} · {task} · {plan.minutes} min</label> · <Link href={task === "Timed mock" ? "/ielts/mock-tests" : `/ielts/${skill}`}>{humanize(skill)}</Link>
+          }} /> {formatDate(date)} · {task} · {plan.minutes} min</label> <Link href={task === "Timed mock" ? "/ielts/mock-tests" : `/ielts/${skill}`}>{humanize(skill)}</Link>
         </li>)}</ul>
       </details>)}
       {plan?.exam && plan.exam <= plan.start && <p className="workspace-notice">Use an exam date after your start date to schedule practice.</p>}
@@ -111,18 +123,19 @@ export function StudyWorkspace({ page }: { page: "plan" | "progress" }) {
         <Button>Save session</Button>
       </form>
       <section className="workspace-panel"><h2>Practice by skill</h2>
-        <ul>{totals.map(({ skill, minutes, correct, total }) => <li key={skill}>{humanize(skill)} · {minutes} min
+        <ul className="workspace-event-list">{totals.map(({ skill, minutes, correct, total }) => <li key={skill}>{humanize(skill)} · {minutes} min
           {total > 0 && <> · {correct}/{total} correct <meter min={0} max={total} value={correct} aria-label={`${skill} accuracy`} /></>}</li>)}</ul>
       </section>
       <section className="workspace-panel"><h2>Session history</h2>
         {sessions.length === 0 && <p>Log your first practice session to start tracking your work.</p>}
-        {[...sessions].sort((a, b) => b.date.localeCompare(a.date)).map((entry) => <article className="workspace-panel" key={entry.id}>
+        {undo.notice}
+        <ShowMore noun="sessions" step={5}>{[...sessions].sort((a, b) => b.date.localeCompare(a.date)).map((entry) => <article className="session" key={entry.id}>
           <h3>{humanize(entry.skill)} · {formatDate(entry.date)}</h3>
           <p>{humanize(entry.kind)} · {entry.minutes} min{entry.band !== undefined && ` · Band ${entry.band}`}</p>
           <p className="workspace-note">{entry.notes}</p>
-          <Button variant="outline" onClick={() => save((previous) => ({ ...previous,
-            sessions: previous.sessions.filter(({ id }) => id !== entry.id) }))}>Remove session</Button>
-        </article>)}
+          <Button variant="outline" aria-label={`Remove session: ${entry.skill}, ${formatDate(entry.date)}`}
+            onClick={() => removeSession(entry)}>Remove session</Button>
+        </article>)}</ShowMore>
       </section>
     </>}
     <LocalBackup storage={storage} name="gradmeridian-ielts" />

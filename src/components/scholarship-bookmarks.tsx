@@ -125,7 +125,7 @@ export function BookmarkLibrary({ items, compare }: { items: SavedScholarship[];
     {!compare && saved.length > 1 && <p className="linked-action"><Link href="/compare">Compare saved scholarships</Link></p>}
     {compare && <p className="linked-action"><Link href="/bookmarks">← Bookmarks</Link></p>}
     <div className="listing">{saved.map((item) => <Row key={item.slug} title={item.name}
-      href={`/scholarships/${item.slug}`} meta={`${item.destination} / ${item.funding}`}>
+      href={`/scholarships/${item.slug}`} meta={`${item.destination}, funding: ${item.funding.toLowerCase()}`}>
       <div className="bookmark-controls">
         <BookmarkButton slug={item.slug} name={item.name} />
         {compare && saved.length > 1 && <label>

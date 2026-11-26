@@ -22,3 +22,8 @@ __pycache__/
 # Worker checkpoints and review reports
 /.worker-state/
 /worker-review.json
+
+# Impeccable per-developer state
+.impeccable/config.local.json
+.impeccable/hook.cache.json
+.claude/settings.local.json

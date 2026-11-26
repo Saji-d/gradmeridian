@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { fieldGroups, profileFromForm } from "./fields";
 import { useUnsavedWarning } from "@/features/workspace/unsaved";
@@ -77,7 +78,12 @@ function ProfileForm({ profile: saved, defaults, onSave }: {
       const names = result.error.issues.map(({ path }) => path[0] === "tuitionBudget"
         ? path[1] === "currency" ? "budgetCurrency" : "budgetAmount" : String(path[0]));
       const fields = names.flatMap((name) => form.elements.namedItem(name) as HTMLInputElement | null ?? []);
-      fields.forEach((field) => field.setAttribute("aria-invalid", "true"));
+      fields.forEach((field) => {
+        field.setAttribute("aria-invalid", "true");
+        // A closed section is opened so the field can be seen and focused.
+        const section = field.closest("details");
+        if (section) section.open = true;
+      });
       const labels = [...new Set(fields.map((field) => field.closest("label")?.firstChild?.textContent?.trim()))];
       setError(`Check the format and ranges of your profile fields${labels.length ? `: ${labels.join(", ")}` : ""}.`);
       setStatus("");
@@ -91,9 +97,16 @@ function ProfileForm({ profile: saved, defaults, onSave }: {
   }} className="workspace-form" autoComplete="off" spellCheck={false}>
     {prefilled && <p className="workspace-notice">Nationality and residence are pre-filled for Bangladesh. Change them if needed;
       nothing is saved until you press Save profile.</p>}
-    {fieldGroups.filter(({ country }) => !country || country === nationality).map(({ title, fields }) => <fieldset key={title} className="workspace-panel">
-      <legend>{title}</legend>
-      <div className="workspace-grid">
+    <p className="muted">Open a section to edit it. Saving keeps every section, open or closed.</p>
+    {fieldGroups.filter(({ country }) => !country || country === nationality).map(({ title, fields }, index) => {
+      const filled = fields.filter(({ name }) => saved[name] != null).length;
+      return <details key={title} className="workspace-panel profile-section" open={index === 0 || undefined}>
+      <summary>
+        <h2 id={`section-${index}`}>{title}</h2>
+        <span>{filled ? `${filled} of ${fields.length} saved` : "Nothing saved"}</span>
+        <ChevronDown size={18} aria-hidden="true" />
+      </summary>
+      <div className="workspace-grid" role="group" aria-labelledby={`section-${index}`}>
         {fields.map(({ name, label, kind }) => {
           const value = profile[name];
           return <label key={name}>{label}
@@ -118,7 +131,8 @@ function ProfileForm({ profile: saved, defaults, onSave }: {
           <label>Tuition budget currency <input name="budgetCurrency" placeholder="Three-letter currency code" maxLength={3} defaultValue={profile.tuitionBudget?.currency} /></label>
         </>}
       </div>
-    </fieldset>)}
+    </details>;
+    })}
     <Button type="submit">Save profile</Button>
     {error && <p className="workspace-notice field-error" role="alert">{error}</p>}
     {status && <p className="workspace-notice" role="status">{status}</p>}
