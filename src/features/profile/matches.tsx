@@ -13,10 +13,10 @@ const regions = new Intl.DisplayNames(["en"], { type: "region" });
 export function Matches({ awards, now: instant }: { awards: Scholarship[]; now: string }) {
   const storage = useProfileStorage();
   const [ordering, setOrdering] = useState("alignment");
-  if (!storage) return <p>Loading browser matches…</p>;
+  if (!storage) return <p>Loading matches…</p>;
   const { profile, preferences } = storage.record;
   if (!Object.values(profile).some((value) => value != null)) {
-    return <p className="empty">No profile is saved in this browser. <Link href="/profile">Add profile details</Link> to
+    return <p className="empty">No profile is saved in {storage.account ? "your account" : "this browser"}. <Link href="/profile">Add profile details</Link> to
       compare awards, or <Link href="/scholarships">browse all scholarships</Link>.</p>;
   }
   const now = new Date(instant);
