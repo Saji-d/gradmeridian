@@ -1,3 +1,4 @@
+import { AwardPersonalStatus } from "@/features/profile/catalogue-check";
 import Link from "next/link";
 import { BookmarkButton } from "./scholarship-bookmarks";
 import { FamilySummary } from "./family-details";
@@ -52,6 +53,7 @@ export function ScholarshipCard({ item, now, universities }: {
       {shortDeadline(item.cycle) && <span>Deadline {shortDeadline(item.cycle)}</span>}
       {left && <strong>{left}</strong>}
     </p>
+    <AwardPersonalStatus award={item} today={dhakaDate(now)} />
     <dl className="key-facts">
       <Fact label="Funding" value={item.fundingType && humanize(item.fundingType)} />
       <Fact label="Tuition covered" value={tuitionText(funding)} sourceUrl={funding.tuitionCoverage.sourceUrl}

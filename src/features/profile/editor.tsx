@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { feeAwards } from "./eligibility-rules";
 import { fieldGroups, profileFromForm } from "./fields";
 import { useUnsavedWarning } from "@/features/workspace/unsaved";
 import { bangladeshProfile, maxImportBytes, ownerDefaults, profileImportSchema, profileSchema, type Profile } from "./profile";
@@ -58,8 +59,15 @@ export function ProfileEditor() {
   </>;
 }
 
-function ProfileForm({ profile: saved, defaults, onSave }: {
-  profile: Profile; defaults: Profile; onSave: (profile: Profile) => Promise<string>;
+const temporaryFields = new Set<keyof Profile>([
+  "nationality", "residenceCountry", "birthDate", "cgpa", "gradingScale", "plannedApplicationCountry",
+  "allDegreesCompletedInBangladesh", "ugcRecognizedDegree", "englishProficiency",
+  "relevantFullTimeExperienceMonths", "courseBuildsOnPriorStudy", "daadApplicationDate",
+  "cheveningReturnCommitment", "ethMastersEnrolledOrCompleted", "onsiteMastersStudy",
+]);
+
+export function ProfileForm({ profile: saved, defaults, onSave, temporary = false }: {
+  profile: Profile; defaults: Profile; temporary?: boolean; onSave: (profile: Profile) => Promise<string>;
 }) {
   const prefilled = !Object.keys(saved).length;
   const profile: Profile = prefilled ? defaults : saved;
@@ -67,7 +75,7 @@ function ProfileForm({ profile: saved, defaults, onSave }: {
   const [error, setError] = useState("");
   const [status, setStatus] = useState("");
   const [dirty, setDirty] = useState(false);
-  useUnsavedWarning(dirty);
+  useUnsavedWarning(dirty && !temporary);
   // A client action keeps native form submission disabled. onSubmit preserves invalid drafts.
   return <form action={() => {}} noValidate onChange={() => { setDirty(true); setStatus(""); }} onSubmit={async (event) => {
     event.preventDefault();
@@ -93,12 +101,14 @@ function ProfileForm({ profile: saved, defaults, onSave }: {
     setError("");
     const message = await onSave(result.data);
     setStatus(message);
-    setDirty(message !== "Profile saved.");
+    setDirty(!temporary && message !== "Profile saved.");
   }} className="workspace-form" autoComplete="off" spellCheck={false}>
-    {prefilled && <p className="workspace-notice">Nationality and residence are pre-filled for Bangladesh. Change them if needed;
+    {prefilled && !temporary && <p className="workspace-notice">Nationality and residence are pre-filled for Bangladesh. Change them if needed;
       nothing is saved until you press Save profile.</p>}
     <p className="muted">Open a section to edit it. Saving keeps every section, open or closed.</p>
-    {fieldGroups.filter(({ country }) => !country || country === nationality).map(({ title, fields }, index) => {
+    {fieldGroups.filter(({ title, country }) =>
+      (!country || country === nationality) && (!temporary || title !== "Research and activities"),
+    ).map(({ title, fields }, index) => {
       const filled = fields.filter(({ name }) => saved[name] != null).length;
       return <details key={title} className="workspace-panel profile-section" open={index === 0 || undefined}>
       <summary>
@@ -107,7 +117,7 @@ function ProfileForm({ profile: saved, defaults, onSave }: {
         <ChevronDown size={18} aria-hidden="true" />
       </summary>
       <div className="workspace-grid" role="group" aria-labelledby={`section-${index}`}>
-        {fields.map(({ name, label, kind }) => {
+        {fields.filter(({ name }) => !temporary || temporaryFields.has(name)).map(({ name, label, kind }) => {
           const value = profile[name];
           return <label key={name}>{label}
             {kind === "list" ? <textarea name={name} rows={2} placeholder="One entry per line" defaultValue={Array.isArray(value) ? value.join("\n") : ""} />
@@ -117,23 +127,36 @@ function ProfileForm({ profile: saved, defaults, onSave }: {
                   : <option value="completed">Completed</option>}
                 <option value="pending">Pending</option>
               </select> : <input name={name} defaultValue={value ?? ""} onChange={name === "nationality" ? (event) => setNationality(event.target.value.trim().toUpperCase()) : undefined} placeholder={kind === "country" ? "Two-letter country code" : "Unknown"}
-                type={kind === "number" || kind === "band" ? "number" : "text"}
+                type={kind === "number" || kind === "band" ? "number" : kind === "date" ? "date" : "text"}
                 min={kind === "band" ? 0 : undefined} max={kind === "band" ? 9 : undefined}
                 step={kind === "band" ? 0.5 : "any"} maxLength={kind === "country" ? 2 : 300} />}
+          </label>;
+        })}
+        {title === "Work and skills" && <label>DAAD EPOS related professional work after your first degree
+          <textarea name="relevantWorkPeriods" rows={3} defaultValue={profile.relevantWorkPeriods?.map(({ start, end }) => `${start} ${end}`).join("\n")} />
+          <small>One period per line. Enter the first full month and the first month to exclude as YYYY-MM YYYY-MM. Overlapping months count once.</small>
+        </label>}
+        {title === "Study goals" && Object.entries(feeAwards).map(([slug, university]) => {
+          const paying = profile.feePayingAwards?.includes(slug);
+          const exempt = profile.feeExemptAwards?.includes(slug);
+          return <label key={slug}>{university} tuition fee status for your chosen programme
+            <select name={slug} defaultValue={paying && !exempt ? "paying" : exempt && !paying ? "exempt" : ""}>
+              <option value="">Unknown</option><option value="paying">Fee-paying</option><option value="exempt">Exempt</option>
+            </select>
           </label>;
         })}
         {title === "Research and activities" && <label>Research publications
           <textarea name="publications" rows={3} defaultValue={profile.publications?.map(({ title, status }) => `${status ?? ""} | ${title}`).join("\n")} />
           <small>One per line, using status | title. Statuses are planned, submitted, under-review, accepted and published. Leave status blank if unknown.</small>
         </label>}
-        {title === "Study goals" && <>
+        {title === "Study goals" && !temporary && <>
           <label>Tuition budget amount <input name="budgetAmount" type="number" min={0} step="any" defaultValue={profile.tuitionBudget?.amount} /></label>
           <label>Tuition budget currency <input name="budgetCurrency" placeholder="Three-letter currency code" maxLength={3} defaultValue={profile.tuitionBudget?.currency} /></label>
         </>}
       </div>
     </details>;
     })}
-    <Button type="submit">Save profile</Button>
+    <Button type="submit">{temporary ? "Check eligibility" : "Save profile"}</Button>
     {error && <p className="workspace-notice field-error" role="alert">{error}</p>}
     {status && <p className="workspace-notice" role="status">{status}</p>}
   </form>;

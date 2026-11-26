@@ -1,46 +1,6 @@
-import fallbackData from "../../../../data/seeds/currency-rates-fallback.json";
-import {
-  dailyBdtRates, dailyQuotes, rateAssumptions, rateIsFresh, type CurrencyRatePayload,
-} from "@/lib/currency-rates";
-
-const revalidate = 6 * 60 * 60;
-
-const apiUrl = `https://api.frankfurter.dev/v2/rates?base=BDT&quotes=${dailyQuotes}`;
-const fallback = fallbackData as {
-  rateDate: string;
-  sourceUrl: string;
-  sourceName: string;
-  unitsPerUSD: Record<string, number>;
-};
-
-function fallbackPayload(now = new Date()): CurrencyRatePayload {
-  const units = fallback.unitsPerUSD;
-  const rates = rateIsFresh(fallback.rateDate, now)
-    ? Object.fromEntries(Object.entries(units).map(([currency, value]) => [currency, units.BDT / value]))
-    : {};
-  return {
-    rateDate: Object.keys(rates).length ? fallback.rateDate : null,
-    sourceName: fallback.sourceName,
-    sourceUrl: fallback.sourceUrl,
-    mode: Object.keys(rates).length ? "manual-fallback" : "unavailable",
-    rates,
-    stale: true,
-    assumptions: rateAssumptions(),
-  };
-}
+import { getCurrencyRates } from "@/lib/currency-rate-service";
 
 export async function GET() {
-  try {
-    const response = await fetch(apiUrl, {
-      next: { revalidate },
-      signal: AbortSignal.timeout(8_000),
-    });
-    if (!response.ok) throw new Error("Rate request failed");
-    const payload = dailyBdtRates(await response.json());
-    if (payload && !payload.stale) return Response.json(payload);
-    const backup = fallbackPayload();
-    return Response.json(payload && (!backup.rateDate || payload.rateDate! >= backup.rateDate) ? payload : backup);
-  } catch {
-    return Response.json(fallbackPayload(), { headers: { "X-Rate-Source": "manual-fallback" } });
-  }
+  const { payload, requestFailed } = await getCurrencyRates();
+  return Response.json(payload, requestFailed ? { headers: { "X-Rate-Source": "manual-fallback" } } : undefined);
 }
