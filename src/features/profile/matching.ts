@@ -1,3 +1,5 @@
+import { deadlineOrder, deadlinePassed } from "../../lib/deadline";
+import { dhakaDate } from "../../lib/format-date";
 import type { Scholarship } from "@/lib/scholarship-schema";
 import type { Preferences, Profile } from "./profile";
 
@@ -97,6 +99,7 @@ const rulebook: Record<string, ReviewedRules> = {
 };
 
 export function mandatoryStatus(requirements: Result[]) {
+  if (!requirements.length) return "Needs verification";
   if (requirements.some(({ state }) => state === "not satisfied")) return "Mandatory requirement unmet";
   if (requirements.every(({ state }) => state === "not applicable")) return "Needs verification";
   if (requirements.some(({ state }) => state === "unknown" || state === "pending")) return "Needs verification";
@@ -144,7 +147,10 @@ function evaluate(award: Scholarship, profile: Profile, today: string) {
   if (award.english && !requirements.some(({ label }) => label === "English proficiency")) {
     requirements.push({ label: "English proficiency", state: "unknown", reason: award.english });
   }
-  requirements.push({ label: "Full official criteria", state: "unknown", reason: "Verify the complete current call and any programme or route exceptions." });
+  if (award.bangladeshEligibility?.startsWith("not_eligible") && profile.nationality === "BD") {
+    requirements.push({ label: "Bangladeshi citizenship", state: "not satisfied",
+      reason: "Bangladeshi citizenship alone does not qualify. Check the official call for other qualifying status." });
+  }
 
   const gaps = requirements.filter(({ state }) => state !== "satisfied" && state !== "not applicable");
   const applicable = requirements.filter(({ state }) => state !== "not applicable");
@@ -164,7 +170,8 @@ export const matchSorts = {
   recent: "Recently reviewed",
 };
 
-export function sortMatches(awards: Scholarship[], profile: Profile, preferences: Preferences, sort: string, today: string) {
+export function sortMatches(awards: Scholarship[], profile: Profile, preferences: Preferences, sort: string, now: Date) {
+  const today = dhakaDate(now);
   const disciplines = new Set((profile.preferredDisciplines ?? []).map((field) => field.toLowerCase()));
   const items = awards.filter(({ countryCode }) =>
     !preferences.excludedCountries.includes(countryCode) &&
@@ -173,20 +180,27 @@ export function sortMatches(awards: Scholarship[], profile: Profile, preferences
     const rank = preferences.prioritizedCountries.indexOf(award.countryCode);
     const evaluation = evaluate(award, profile, today);
     const fields = evaluation.routeAvailable ? award.fields.filter((field) => disciplines.has(field.toLowerCase())) : [];
-    const closed = award.cycle?.confirmedClosed === true || Boolean(award.cycle?.closes && award.cycle.closes < today);
-    const deadline = evaluation.routeAvailable && !closed ? award.cycle?.closes : null;
-    return { award, fields, closed, priority: rank < 0 ? Infinity : rank, deadline, ...evaluation };
+    const closed = deadlinePassed(award.cycle, now);
+    const unmet = evaluation.routeAvailable && mandatoryStatus(evaluation.requirements) === "Mandatory requirement unmet";
+    // Open possibilities come first, then awards that do not fit, then closed cycles, whatever the chosen sort.
+    const tier = closed ? 2 : !evaluation.routeAvailable || unmet ? 1 : 0;
+    // A score beside a failed requirement or a closed cycle would mislead.
+    const score = tier === 0 ? evaluation.alignment.score : null;
+    const deadline = evaluation.routeAvailable && !closed ? award.cycle?.closes ?? null : null;
+    const order = deadline ? deadlineOrder(award.cycle, now) : Number.MAX_SAFE_INTEGER;
+    return { award, fields, closed, unmet, tier, score, priority: rank < 0 ? Infinity : rank, deadline, order, ...evaluation };
   });
   type Compare = (a: (typeof items)[number], b: (typeof items)[number]) => number;
   const compare: Record<keyof typeof matchSorts, Compare> = {
-    alignment: (a, b) => (b.alignment.score ?? -1) - (a.alignment.score ?? -1),
+    alignment: (a, b) => (b.score ?? -1) - (a.score ?? -1),
     funding: (a, b) => Number(b.award.fundingType === "full") - Number(a.award.fundingType === "full"),
-    deadline: (a, b) => (a.deadline ?? "~").localeCompare(b.deadline ?? "~"),
+    deadline: (a, b) => a.order - b.order,
     country: (a, b) => a.priority - b.priority,
     fields: (a, b) => b.fields.length - a.fields.length,
     gaps: (a, b) => a.gaps.length - b.gaps.length,
     recent: (a, b) => b.award.verifiedOn.localeCompare(a.award.verifiedOn),
   };
-  const order = Object.hasOwn(compare, sort) ? compare[sort as keyof typeof compare] : compare.alignment;
-  return items.sort((a, b) => order(a, b) || a.award.name.localeCompare(b.award.name) || a.award.slug.localeCompare(b.award.slug));
+  const chosen = Object.hasOwn(compare, sort) ? compare[sort as keyof typeof compare] : compare.alignment;
+  return items.sort((a, b) => a.tier - b.tier || chosen(a, b) ||
+    a.award.name.localeCompare(b.award.name) || a.award.slug.localeCompare(b.award.slug));
 }
