@@ -1,6 +1,6 @@
 import { z } from "zod";
-import { applicationsSchema } from "../applications/record";
-import { studySchema } from "../ielts/study-record";
+import { applicationsSchema, emptyApplications } from "../applications/record";
+import { emptyStudy, studySchema } from "../ielts/study-record";
 
 const slug = z.string().max(180).regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
 const list = z.array(slug).max(1000);
@@ -9,6 +9,10 @@ export const bookmarkSchema = z.object({ version: z.literal(1), scholarships: li
 export const recordSchemas = { applications: applicationsSchema, bookmarks: bookmarkSchema, ielts: studySchema };
 export type RecordName = keyof typeof recordSchemas;
 export const recordNames = Object.keys(recordSchemas) as RecordName[];
+
+export const emptyRecords: Record<RecordName, unknown> = {
+  applications: emptyApplications, bookmarks: { version: 1, scholarships: [], universities: [], programs: [] }, ielts: emptyStudy,
+};
 
 /** The browser storage key each account record replaces. */
 export const storageNames: Record<RecordName, string> = {

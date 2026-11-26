@@ -1,7 +1,9 @@
 "use client";
 
-import { loadRecords, saveRecord } from "./actions";
-import { recordNames, recordSchemas, type RecordName, type Stored } from "./records";
+import { deviceKey, loadRecords, saveRecord } from "./actions";
+import { canonical, merge3 } from "./merge3";
+import * as outbox from "./outbox";
+import { emptyRecords, recordNames, recordSchemas, type RecordName, type Stored } from "./records";
 
 // The signed-in owner's records, held in page memory only. Nothing here touches browser storage.
 type Update = (previous: unknown) => unknown;
@@ -13,6 +15,10 @@ const entries = Object.fromEntries(recordNames.map((name) => [name, fresh()])) a
 let phase: Phase = "loading";
 let version = 0;
 let onSignedOut = () => {};
+let unlocked = false;
+let recovering: Promise<void> | undefined;
+let clashed: outbox.Found[] = [];
+const handled = new Set<string>();
 const listeners = new Set<() => void>();
 
 function emit() {
@@ -29,6 +35,53 @@ export const currentPhase = () => phase;
 export const entry = (name: RecordName) => entries[name];
 export const unsaved = () => recordNames.some((name) => entries[name].pending.length > 0);
 export const failed = () => recordNames.some((name) => entries[name].failed);
+/** Recovered changes that clash with newer saved ones, waiting for the owner to look at them. */
+export const clashes = () => clashed;
+
+export function dismissClashes() {
+  for (const { id } of clashed) void outbox.forget(id);
+  clashed = [];
+  emit();
+}
+
+// The unsent state of a record, or nothing once the account holds it.
+function persist(name: RecordName) {
+  const target = entries[name];
+  return target.pending.length
+    ? outbox.keep(name, { base: target.stored?.record ?? emptyRecords[name], value: target.value })
+    : outbox.sent(name);
+}
+
+/** Applies changes left behind by a closed page on top of what the account holds now. */
+async function recover() {
+  if (!unlocked) {
+    const secret = await deviceKey().catch(() => null);
+    if (!secret) return;
+    await outbox.unlock(secret);
+    unlocked = true;
+    for (const name of recordNames) {
+      if (entries[name].pending.length) await persist(name);
+    }
+  }
+  for (const found of await outbox.abandoned()) {
+    const { id, name, base, value } = found;
+    if (handled.has(id) || entries[name].unreadable) continue;
+    handled.add(id);
+    const apply = (previous: unknown) => merge3(base, value, previous ?? emptyRecords[name]).value;
+    const current = entries[name].value ?? emptyRecords[name];
+    const result = merge3(base, value, current);
+    if (canonical(result.value) !== canonical(current) && !change<unknown>(name, undefined, apply)) {
+      // Left in the outbox and offered for download: it no longer fits the saved record.
+      clashed = [...clashed, found];
+      continue;
+    }
+    // Kept until this tab's own copy of the change is on disk.
+    await persist(name);
+    if (result.clashes.length) clashed = [...clashed, found];
+    else await outbox.forget(id);
+  }
+  emit();
+}
 
 function accept(name: RecordName, stored: Stored | null) {
   const target = entries[name];
@@ -56,6 +109,7 @@ export async function refresh(signedOut?: () => void) {
       if (!entries[name].pending.length) accept(name, result.records[name] ?? null);
     }
     phase = "account";
+    recovering ??= recover().finally(() => { recovering = undefined; });
   } else if (phase !== "account") {
     phase = result.state;
   }
@@ -75,6 +129,7 @@ async function send(name: RecordName) {
     if (result.state === "saved") {
       target.stored = { record: value, revision: result.revision };
       target.pending.splice(0, count);
+      void persist(name);
       target.status = target.pending.length ? "Saving…" : "Saved to your account.";
     } else if (result.state === "conflict" && conflicts++ < 3) {
       // Another device saved first: apply these changes again on top of its copy.
@@ -115,6 +170,7 @@ export function change<T>(name: RecordName, empty: T, update: (previous: T) => T
   target.empty = empty;
   target.pending.push(update as Update);
   target.status = "Saving…";
+  void persist(name);
   emit();
   void send(name);
   return true;
@@ -141,6 +197,10 @@ export function settled() {
 }
 
 export function clear() {
+  outbox.lock();
+  unlocked = false;
+  clashed = [];
+  handled.clear();
   for (const name of recordNames) entries[name] = fresh();
   phase = "loading";
   emit();

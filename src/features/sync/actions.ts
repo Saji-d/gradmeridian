@@ -25,7 +25,7 @@ async function ownerToken(): Promise<string | Refused> {
 }
 
 async function read(token: string, only?: RecordName) {
-  const response = await supabaseFetch(`/rest/v1/owner_record?select=key,record,revision${only ? `&key=eq.${only}` : ""}`, { token });
+  const response = await supabaseFetch(`/rest/v1/owner_record?select=key,record,revision${only ? `&key=eq.${only}` : "&key=neq.device-key"}`, { token });
   // The table does not exist yet: the code was deployed before its migration.
   if (response.status === 404) return null;
   if (!response.ok) throw new Error("Read failed.");
@@ -41,6 +41,27 @@ export async function loadRecords(): Promise<Loaded> {
     return { state: "account", records: Object.fromEntries(found.map(({ key, record, revision }) => [key, { record, revision }])) };
   } catch {
     return { state: "error" };
+  }
+}
+
+/** The key that encrypts unsent changes on this owner's devices. Made once and kept under row level security. */
+export async function deviceKey(): Promise<string | null> {
+  try {
+    const token = await ownerToken();
+    if (typeof token !== "string") return null;
+    const stored = async () => {
+      const response = await supabaseFetch("/rest/v1/owner_record?select=record&key=eq.device-key", { token });
+      if (!response.ok) return null;
+      return z.array(z.object({ record: z.object({ key: z.string() }) })).parse(await response.json())[0]?.record.key ?? null;
+    };
+    const existing = await stored();
+    if (existing) return existing;
+    const secret = Buffer.from(crypto.getRandomValues(new Uint8Array(32))).toString("base64");
+    // A second device may make it first; whichever was stored is the one used.
+    await supabaseFetch("/rest/v1/owner_record", { token, method: "POST", body: { key: "device-key", record: { key: secret } } });
+    return await stored();
+  } catch {
+    return null;
   }
 }
 
