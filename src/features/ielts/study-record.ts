@@ -38,10 +38,6 @@ export const studySchema = z.object({
 export type StudyRecord = z.infer<typeof studySchema>;
 export const emptyStudy: StudyRecord = { version: 1, completed: [], sessions: [], drafts: { task1: "", task2: "" } };
 
-export function localDate(date = new Date()) {
-  return [date.getFullYear(), date.getMonth() + 1, date.getDate()].map((part) => String(part).padStart(2, "0")).join("-");
-}
-
 export function schedule(plan: StudyPlan, priority = plan.weakest) {
   const cycle = [priority, ...skills.filter((skill) => skill !== priority)];
   const start = Date.parse(plan.start + "T00:00:00Z");
