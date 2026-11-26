@@ -12,7 +12,7 @@ export const livingCategories = {
 
 type LivingCategory = keyof typeof livingCategories;
 const sourceAmount = z.object({
-  minimum: z.number().positive(),
+  minimum: z.number().nonnegative(),
   maximum: z.number().positive().optional(),
   basis: z.enum(["single student", "single adult", "couple", "family"]),
   period: z.enum(["week", "month", "year"]),
@@ -26,7 +26,7 @@ const source = z.object({
   url,
   accessedOn: date,
   currency: z.string().regex(/^[A-Z]{3}$/),
-  costs: z.partialRecord(z.enum(livingCategories), sourceAmount),
+  costs: z.partialRecord(z.enum(Object.keys(livingCategories) as LivingCategory[]), sourceAmount),
 });
 
 export const livingCostSources = z.array(source).parse(evidence);

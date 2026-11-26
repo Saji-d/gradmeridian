@@ -281,7 +281,7 @@ function makeLines(awardSlug: string, universitySlug: string, legacyLiving: bool
     livingLines.push(line(id, livingCategories[id], estimate?.amount ?? null,
       estimate?.currency ?? (countryCurrency || null), estimate || id !== "insurance" ? "monthly" : "unknown",
       estimate?.sourceUrl ?? null, estimate?.accessedOn ?? null, "cost",
-      estimate?.note ?? "Enter the amount you expect to pay for both people."));
+      estimate?.note ?? "No estimate available. Enter the amount you expect to pay for both people."));
   }
   if (legacyLiving) livingLines.push(line("living", "Living costs for two", null, countryCurrency || null, "monthly",
     null, null, "cost", "This saved combined entry covers food, local transport and other living costs."));
@@ -428,7 +428,7 @@ function Scenario({
                 ? "I confirmed this allowance applies to us"
                 : "I confirmed this stipend and amount in my award terms"}
             </label>}
-            <p className="planner-line-note">{stored && config.sourceUrl && config.id in livingCategories && "Your entry · Published baseline: "}{config.note ?? "Enter the amount that applies to your application."}</p>
+            <p className="planner-line-note">{stored && config.sourceUrl && config.id in livingCategories && "Your entry · Evidence baseline: "}{config.note ?? "Enter the amount that applies to your application."}</p>
             {config.sourceUrl && <p className="planner-source">
               <a href={config.sourceUrl}>Evidence source</a>
               {config.checkedOn && <> · checked {formatDate(config.checkedOn)}</>}

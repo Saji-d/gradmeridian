@@ -120,7 +120,7 @@
   {
     "country": "CA",
     "publisher": "EduCanada",
-    "url": "https://www.educanada.ca/study-plan-etudes/before-avant/budget.aspx?lang=eng",
+    "url": "https://www.educanada.ca/live-work-vivre-travailler/prepare-budget-preparer.aspx?lang=eng",
     "accessedOn": "2026-11-27",
     "currency": "CAD",
     "costs": {
@@ -155,11 +155,288 @@
     "country": "AE",
     "university": "mbzuai",
     "publisher": "Mohamed bin Zayed University of Artificial Intelligence",
-    "url": "https://mbzuai.ac.ae/student-life/accommodation/off-campus-living/",
+    "url": "https://mbzuai.ac.ae/campus-community/housing/off-campus-living",
     "accessedOn": "2026-11-27",
     "currency": "AED",
     "costs": {
       "accommodation": {"minimum": 57000, "maximum": 100000, "basis": "family", "period": "year", "detail": "One private one-bedroom apartment in Masdar City shared by two adults. Extra rental fees may apply."}
+    }
+  },
+  {
+    "country": "SE",
+    "publisher": "Swedish Consumer Agency",
+    "url": "https://publikationer.konsumentverket.se/downloads/beraknade-hushallskostnader/2640/view",
+    "accessedOn": "2026-11-27",
+    "currency": "SEK",
+    "costs": {
+      "food": {"minimum": 2730, "basis": "single adult", "period": "month", "detail": "2026 budget for an adult age 25–50 cooking every meal at home."},
+      "other-living": {"minimum": 2190, "basis": "couple", "period": "month", "detail": "Shared two-person consumables (300), home equipment (1,030), media (690) and home contents insurance (170). Add personal expenses and any utilities excluded from rent."}
+    }
+  },
+  {
+    "country": "SE",
+    "university": "kth-royal-institute-of-technology",
+    "publisher": "KTH",
+    "url": "https://www.kth.se/en/studies/student-life/cost-of-living-in-stockholm-and-student-budget-1.1341975",
+    "accessedOn": "2026-11-27",
+    "currency": "SEK",
+    "costs": {
+      "food": {"minimum": 2000, "maximum": 3000, "basis": "single student", "period": "month", "detail": "Range across three international student budgets reported in 2026."},
+      "transport": {"minimum": 650, "basis": "single student", "period": "month", "detail": "2026 example uses a discounted Stockholm student pass. Check the adult fare for your spouse."}
+    }
+  },
+  {
+    "country": "SE",
+    "university": "lulea-university-of-technology",
+    "publisher": "Luleå University of Technology",
+    "url": "https://www.ltu.se/en/student-web/new-student/pre-arrival-information-for-international-students",
+    "accessedOn": "2026-11-27",
+    "currency": "SEK",
+    "costs": {
+      "food": {"minimum": 3500, "basis": "single student", "period": "month", "detail": "University prospective student sample budget."},
+      "transport": {"minimum": 300, "basis": "single student", "period": "month", "detail": "University student local travel allowance."},
+      "other-living": {"minimum": 2000, "basis": "single student", "period": "month", "detail": "Course literature (800), phone and newspapers (400), and clothes, hobbies and entertainment (800)."}
+    }
+  },
+  {
+    "country": "SE",
+    "university": "lund-university",
+    "publisher": "Lund University",
+    "url": "https://www.lunduniversity.lu.se/sites/www.lunduniversity.lu.se/files/2025-08/Lund-university-international-student-prospectus-26-27.pdf",
+    "accessedOn": "2026-11-27",
+    "currency": "SEK",
+    "costs": {
+      "food": {"minimum": 3000, "basis": "single student", "period": "month", "detail": "2026/27 international student prospectus budget."},
+      "other-living": {"minimum": 1900, "maximum": 2500, "basis": "single student", "period": "month", "detail": "Books (400–1,000) and clothing, phone and leisure (1,500)."}
+    }
+  },
+  {
+    "country": "FI",
+    "university": "university-of-jyvaskyla",
+    "publisher": "KOAS",
+    "url": "https://www.koas.fi/en/housinglocations/heikinsilta/",
+    "accessedOn": "2026-11-27",
+    "currency": "EUR",
+    "costs": {
+      "accommodation": {"minimum": 748, "maximum": 786, "basis": "family", "period": "month", "detail": "One two-room family apartment at Heikinsilta. Range spans the listed two-room rates."}
+    }
+  },
+  {
+    "country": "FI",
+    "university": "university-of-vaasa",
+    "publisher": "VOAS",
+    "url": "https://voas.fi/en/asuntohaku/q-talo/",
+    "accessedOn": "2026-11-27",
+    "currency": "EUR",
+    "costs": {
+      "accommodation": {"minimum": 488.93, "maximum": 707.09, "basis": "family", "period": "month", "detail": "One Q-talo two-room apartment. Water is billed separately. Check accommodation availability."}
+    }
+  },
+  {
+    "country": "FR",
+    "publisher": "Campus France",
+    "url": "https://www.campusfrance.org/system/files/medias/documents/2025-01/Cout_vie_etudiante_EN.pdf",
+    "accessedOn": "2026-11-27",
+    "currency": "EUR",
+    "costs": {
+      "food": {"minimum": 150, "maximum": 200, "basis": "single student", "period": "month", "detail": "Student supermarket range for regions outside Île-de-France, July 2024."},
+      "transport": {"minimum": 20, "maximum": 35, "basis": "single student", "period": "month", "detail": "Student monthly transit range for regions outside Île-de-France, July 2024. Check both fares."}
+    }
+  },
+  {
+    "country": "GB",
+    "publisher": "British Council Study UK",
+    "url": "https://study-uk.britishcouncil.org/moving-uk/cost-studying",
+    "accessedOn": "2026-11-27",
+    "currency": "GBP",
+    "costs": {
+      "transport": {"minimum": 54, "basis": "single student", "period": "month", "detail": "Average monthly public transport outside London."}
+    }
+  },
+  {
+    "country": "GB",
+    "university": "university-of-oxford",
+    "publisher": "University of Oxford",
+    "url": "https://www.ox.ac.uk/students/fees-funding/living-costs?wssl=1",
+    "accessedOn": "2026-11-27",
+    "currency": "GBP",
+    "costs": {
+      "food": {"minimum": 315, "maximum": 545, "basis": "single student", "period": "month", "detail": "Oxford 2026/27 student living cost range."},
+      "other-living": {"minimum": 265, "maximum": 570, "basis": "single student", "period": "month", "detail": "2026/27 personal items (160–310), social activities (50–130), study costs (35–90) and other costs (20–40)."}
+    }
+  },
+  {
+    "country": "IE",
+    "publisher": "University College Dublin",
+    "url": "https://www.ucd.ie/global/t4media/UCD%20Offer%20Pack%202025.pdf",
+    "accessedOn": "2026-11-27",
+    "currency": "EUR",
+    "costs": {
+      "food": {"minimum": 500, "basis": "single student", "period": "month", "detail": "Dublin student median from University College Dublin’s table based on 2024 costs."}
+    }
+  },
+  {
+    "country": "HU",
+    "publisher": "Budapest Transport Centre (BKK)",
+    "url": "https://bkk.hu/en/tickets-and-passes/prices/",
+    "accessedOn": "2026-11-27",
+    "currency": "HUF",
+    "costs": {
+      "transport": {"minimum": 8950, "basis": "single adult", "period": "month", "detail": "A regular monthly Budapest pass for each adult. Adjust if you qualify for a cheaper fare."}
+    }
+  },
+  {
+    "country": "AU",
+    "university": "university-of-melbourne",
+    "publisher": "University of Melbourne",
+    "url": "https://study.unimelb.edu.au/student-life/cost-of-living",
+    "accessedOn": "2026-11-27",
+    "currency": "AUD",
+    "costs": {
+      "accommodation": {"minimum": 475, "basis": "family", "period": "week", "detail": "One one-bedroom flat in metropolitan Melbourne, shared by two adults."}
+    }
+  },
+  {
+    "country": "JP",
+    "publisher": "Japan Student Services Organization",
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2025/08/sgtj2025_en.pdf",
+    "accessedOn": "2026-11-27",
+    "currency": "JPY",
+    "costs": {
+      "food": {"minimum": 32000, "basis": "single student", "period": "month", "detail": "National average from the 2023 privately financed international student survey."},
+      "transport": {"minimum": 4000, "basis": "single student", "period": "month", "detail": "Commuting in the 2023 privately financed international student survey."},
+      "other-living": {"minimum": 17000, "basis": "single student", "period": "month", "detail": "Entertainment (8,000) and other daily expenses (9,000) in the 2023 survey. Add utilities if excluded from rent."}
+    }
+  },
+  {
+    "country": "KR",
+    "publisher": "Study in Korea",
+    "url": "https://studyinkorea.go.kr/ko/life/livingExpense.do",
+    "accessedOn": "2026-11-27",
+    "currency": "KRW",
+    "costs": {
+      "food": {"minimum": 200000, "maximum": 300000, "basis": "single student", "period": "month", "detail": "Korean government international student food estimate."},
+      "transport": {"minimum": 50000, "maximum": 100000, "basis": "single student", "period": "month", "detail": "Korean government international student transport estimate."}
+    }
+  },
+  {
+    "country": "TR",
+    "publisher": "Middle East Technical University",
+    "url": "https://iso.metu.edu.tr/en/cost-living",
+    "accessedOn": "2026-11-27",
+    "currency": "TRY",
+    "costs": {
+      "transport": {"minimum": 400, "maximum": 600, "basis": "single student", "period": "month", "detail": "2026 Ankara student monthly pass. Check the adult fare for your spouse."},
+      "other-living": {"minimum": 400, "maximum": 800, "basis": "single student", "period": "month", "detail": "2026 Ankara mobile bill benchmark. Add other personal expenses and activities."}
+    }
+  },
+  {
+    "country": "FI",
+    "publisher": "University of Helsinki Centre for Consumer Society Research",
+    "url": "https://helda.helsinki.fi/server/api/core/bitstreams/3790704c-2d4a-42e2-807b-c5c5bc5c9498/content",
+    "accessedOn": "2026-11-27",
+    "currency": "EUR",
+    "costs": {
+      "food": {"minimum": 567, "basis": "couple", "period": "month", "detail": "2025 reference budget for two adults aged 50."},
+      "transport": {"minimum": 114, "maximum": 144, "basis": "couple", "period": "month", "detail": "Reference-budget public transport for a childless couple aged 50, from other university cities to the capital region."}
+    }
+  },
+  {
+    "country": "FI",
+    "university": "university-of-helsinki",
+    "publisher": "University of Helsinki Centre for Consumer Society Research",
+    "url": "https://helda.helsinki.fi/server/api/core/bitstreams/3790704c-2d4a-42e2-807b-c5c5bc5c9498/content",
+    "accessedOn": "2026-11-27",
+    "currency": "EUR",
+    "costs": {
+      "transport": {"minimum": 144, "basis": "couple", "period": "month", "detail": "2025 capital-region public transit budget for two adults aged 50."}
+    }
+  },
+  {
+    "country": "CA",
+    "publisher": "EduCanada",
+    "url": "https://www.educanada.ca/live-work-vivre-travailler/prepare-budget-preparer.aspx?lang=eng",
+    "accessedOn": "2026-11-27",
+    "currency": "CAD",
+    "costs": {
+      "insurance": {"minimum": 75, "maximum": 120, "basis": "single student", "period": "month", "detail": "Assumes two separately priced policies at student-budget rates. Check provincial eligibility and the actual spouse premium."}
+    }
+  },
+  {
+    "country": "FI",
+    "publisher": "University of Helsinki Centre for Consumer Society Research",
+    "url": "https://helda.helsinki.fi/server/api/core/bitstreams/3790704c-2d4a-42e2-807b-c5c5bc5c9498/content",
+    "accessedOn": "2026-11-27",
+    "currency": "EUR",
+    "costs": {
+      "accommodation": {"minimum": 844, "maximum": 1406, "basis": "couple", "period": "month", "detail": "One rental in the 2025 reference budget for a couple aged 50, from other Finland to Helsinki."},
+      "other-living": {"minimum": 493, "basis": "couple", "period": "month", "detail": "2025 couple benchmark: clothes (111), communications and electronics (132), household durables (39), consumables (32), personal care (82), and leisure (97)."}
+    }
+  },
+  {
+    "country": "FI",
+    "university": "university-of-oulu",
+    "publisher": "PSOAS",
+    "url": "https://www.psoas.fi/en/apartment/yliopistokatu-40-a-630/",
+    "accessedOn": "2026-11-27",
+    "currency": "EUR",
+    "costs": {
+      "accommodation": {"minimum": 629, "basis": "family", "period": "month", "detail": "Example campus-area family apartment at Yliopistokatu 40. Verify current availability."}
+    }
+  },
+  {
+    "country": "US",
+    "publisher": "MIT Office of Graduate Education",
+    "url": "https://oge.mit.edu/graduate-admissions/costs-funding/estimated-living-expenses-for-12-months/",
+    "accessedOn": "2026-11-27",
+    "currency": "USD",
+    "costs": {
+      "accommodation": {"minimum": 32256, "basis": "couple", "period": "year", "detail": "One bedroom in Cambridge, Massachusetts for a student and spouse. Benchmark for this city."},
+      "food": {"minimum": 8467, "basis": "couple", "period": "year", "detail": "MIT student and nonworking spouse budget for Cambridge, Massachusetts."},
+      "other-living": {"minimum": 6350, "basis": "couple", "period": "year", "detail": "Utilities (2,822), books and supplies (706), and personal spending (2,822) in the MIT couple budget."}
+    }
+  },
+  {
+    "country": "GB",
+    "university": "university-of-cambridge",
+    "publisher": "Jesus College, University of Cambridge",
+    "url": "https://www.jesus.cam.ac.uk/college/postgraduate/postgraduate-accommodation/postgraduate-rents-and-whats-included",
+    "accessedOn": "2026-11-27",
+    "currency": "GBP",
+    "costs": {
+      "accommodation": {"minimum": 15048, "maximum": 18834, "basis": "couple", "period": "year", "detail": "Partner accommodation licence for 2026/27, spread across twelve planning months. Check eligibility, dates and contract availability."}
+    }
+  },
+  {
+    "country": "NL",
+    "university": "delft-university-of-technology",
+    "publisher": "TU Delft",
+    "url": "https://www.tudelft.nl/over-tu-delft/werken-bij-tu-delft/nederland-tu-delft/support-for-international-employees/short-stay-accommodation",
+    "accessedOn": "2026-11-27",
+    "currency": "EUR",
+    "costs": {
+      "accommodation": {"minimum": 800, "maximum": 1100, "basis": "couple", "period": "month", "detail": "Delft short-stay couple studio benchmark for eligible PhD researchers and guests. Degree students should check the private market."}
+    }
+  },
+  {
+    "country": "CH",
+    "publisher": "Zurich Transport Network (ZVV)",
+    "url": "https://www.zvv.ch/en/travelcards-and-tickets/travelcards/network-pass.html",
+    "accessedOn": "2026-11-27",
+    "currency": "CHF",
+    "costs": {
+      "transport": {"minimum": 88, "basis": "single adult", "period": "month", "detail": "Zurich adult second-class 1–2-zone monthly pass. Check zones and prices for your dates."}
+    }
+  },
+  {
+    "country": "SA",
+    "university": "kaust",
+    "publisher": "KAUST Graduate Admissions",
+    "url": "https://admissions.kaust.edu.sa/onboarding",
+    "accessedOn": "2026-11-27",
+    "currency": "SAR",
+    "costs": {
+      "insurance": {"minimum": 0, "basis": "family", "period": "month", "detail": "KAUST covers the student and a legal spouse under KAUST sponsorship from campus arrival. Enter your own premium if this coverage does not apply."}
     }
   }
 ]
