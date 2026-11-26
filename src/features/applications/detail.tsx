@@ -4,7 +4,8 @@ import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import type { useLocalRecord } from "@/features/workspace/local-record";
-import { formatDate } from "@/lib/format-date";
+import { refocus } from "@/features/workspace/unsaved";
+import { dhakaDate, formatDate } from "@/lib/format-date";
 import { applicationFields, documentTypes, statuses, type Application, type ApplicationsRecord } from "./record";
 
 type Props = {
@@ -15,6 +16,7 @@ type Props = {
 
 export function ApplicationDetail({ item, documents, save }: Props) {
   const [error, setError] = useState("");
+  const [saved, setSaved] = useState("");
   const router = useRouter();
   const titleRef = useRef<HTMLHeadingElement>(null);
   useEffect(() => { titleRef.current?.focus(); }, [item.id]);
@@ -30,8 +32,10 @@ export function ApplicationDetail({ item, documents, save }: Props) {
       const result = applicationFields.safeParse(Object.fromEntries(new FormData(event.currentTarget)));
       if (!result.success) { setError("Check the application name, dates and field lengths."); return; }
       setError("");
-      update((previous) => ({ ...previous, ...result.data, history: result.data.status === previous.status
+      const stored = update((previous) => ({ ...previous, ...result.data, history: result.data.status === previous.status
         ? previous.history : [...previous.history.slice(-99), { at: new Date().toISOString(), status: result.data.status }] }));
+      setSaved(stored ? "Application saved." : "Could not save. Check browser storage and the record limits.");
+      refocus("save-application");
     }}>
       <div className="workspace-grid">
         <label>Application name<input name="name" required maxLength={180} defaultValue={item.name} /></label>
@@ -43,8 +47,9 @@ export function ApplicationDetail({ item, documents, save }: Props) {
       <label>Notes<textarea name="notes" maxLength={4000} defaultValue={item.notes} /></label>
       <label>Interview preparation<textarea name="interviewNotes" maxLength={4000} defaultValue={item.interviewNotes} /></label>
       {error && <p role="alert">{error}</p>}
-      <Button>Save application</Button>
+      <Button id="save-application">Save application</Button>
     </form>
+    {saved && <p className="workspace-notice" role="status">{saved}</p>}
     <section className="workspace-panel">
       <h2>Application tasks</h2>
       <form className="workspace-form" onSubmit={(event) => {
@@ -86,7 +91,7 @@ export function ApplicationDetail({ item, documents, save }: Props) {
     <section className="workspace-panel">
       <h2>Status history</h2>
       <ol>{[...item.history].reverse().map(({ at, status }, index) => <li key={`${at}-${index}`}>
-        <time dateTime={at}>{formatDate(at)}</time> · {status}
+        <time dateTime={at}>{formatDate(dhakaDate(new Date(at)))}</time> · {status}
       </li>)}</ol>
       <Button variant="outline" onClick={() => {
         if (window.confirm("Delete this application and its notes and tasks?")
