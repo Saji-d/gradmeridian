@@ -37,3 +37,34 @@ export function mergeRecords(name: RecordName, account: unknown, browser: unknow
     recording: a.recording ?? b.recording,
   });
 }
+
+const canonical = (value: unknown): string => JSON.stringify(value, (_, entry) =>
+  entry && typeof entry === "object" && !Array.isArray(entry)
+    ? Object.fromEntries(Object.entries(entry).sort(([a], [b]) => a.localeCompare(b))) : entry);
+
+const differing = <T extends { id: string }>(account: T[], browser: T[]) => browser.filter((row) => {
+  const held = account.find(({ id }) => id === row.id);
+  return held && canonical(held) !== canonical(row);
+}).length;
+
+/** What the browser holds that the account's merged copy does not, in words for the owner. */
+export function differences(name: RecordName, merged: unknown, browser: unknown): string[] {
+  const local = recordSchemas[name].parse(browser);
+  const found: string[] = [];
+  if (name === "applications") {
+    const a = recordSchemas.applications.parse(merged);
+    const b = local as ApplicationsRecord;
+    if (differing(a.applications, b.applications)) found.push("a different version of an application");
+    if (a.reminderDays !== b.reminderDays) found.push("a different reminder setting");
+  } else if (name === "ielts") {
+    const a = recordSchemas.ielts.parse(merged);
+    const b = local as StudyRecord;
+    for (const task of ["task1", "task2"] as const) {
+      if (b.drafts[task] && a.drafts[task] !== b.drafts[task]) found.push(`a different writing draft for ${task === "task1" ? "Task 1" : "Task 2"}`);
+    }
+    if (b.plan && canonical(a.plan) !== canonical(b.plan)) found.push("a different study plan");
+    if (b.recording && a.recording !== b.recording) found.push("a different speaking recording");
+    if (differing(a.sessions, b.sessions)) found.push("a different version of a practice session");
+  }
+  return found;
+}

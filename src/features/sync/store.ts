@@ -5,10 +5,10 @@ import { recordNames, recordSchemas, type RecordName, type Stored } from "./reco
 
 // The signed-in owner's records, held in page memory only. Nothing here touches browser storage.
 type Update = (previous: unknown) => unknown;
-type Entry = { value: unknown; empty: unknown; stored: Stored | null; pending: Update[]; sending: boolean; status: string; unreadable: boolean };
+type Entry = { value: unknown; empty: unknown; stored: Stored | null; pending: Update[]; sending: boolean; status: string; unreadable: boolean; failed: boolean };
 export type Phase = "loading" | "account" | "unavailable" | "error";
 
-const fresh = (): Entry => ({ value: undefined, empty: undefined, stored: null, pending: [], sending: false, status: "", unreadable: false });
+const fresh = (): Entry => ({ value: undefined, empty: undefined, stored: null, pending: [], sending: false, status: "", unreadable: false, failed: false });
 const entries = Object.fromEntries(recordNames.map((name) => [name, fresh()])) as Record<RecordName, Entry>;
 let phase: Phase = "loading";
 let version = 0;
@@ -28,6 +28,7 @@ export const snapshot = () => version;
 export const currentPhase = () => phase;
 export const entry = (name: RecordName) => entries[name];
 export const unsaved = () => recordNames.some((name) => entries[name].pending.length > 0);
+export const failed = () => recordNames.some((name) => entries[name].failed);
 
 function accept(name: RecordName, stored: Stored | null) {
   const target = entries[name];
@@ -65,6 +66,7 @@ async function send(name: RecordName) {
   const target = entries[name];
   if (target.sending) return;
   target.sending = true;
+  target.failed = false;
   let conflicts = 0;
   while (target.pending.length) {
     const count = target.pending.length;
@@ -91,6 +93,7 @@ async function send(name: RecordName) {
       return onSignedOut();
     } else {
       target.status = "Not saved to your account yet. Check the connection; it will be retried.";
+      target.failed = true;
       break;
     }
     emit();

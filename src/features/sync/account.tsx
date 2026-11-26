@@ -5,11 +5,32 @@ import { Button } from "@/components/ui/button";
 import { signedOutKey } from "@/features/profile/storage";
 import { backupBrowserData } from "@/features/workspace/browser-data";
 import { bookmarkBackup } from "@/components/scholarship-bookmarks";
-import { mergeRecords } from "./merge";
+import { differences, mergeRecords } from "./merge";
 import { recordNames, storageNames, type RecordName } from "./records";
 import * as store from "./store";
 
 const SignedIn = createContext(false);
+const unsavedKey = "gradmeridian-unsaved";
+
+/** Whether this tab or another one still holds changes the account has not taken. */
+export function anyUnsaved() {
+  if (store.unsaved()) return Promise.resolve(true);
+  if (typeof BroadcastChannel === "undefined") return Promise.resolve(false);
+  return new Promise<boolean>((resolve) => {
+    const channel = new BroadcastChannel(unsavedKey);
+    const finish = (found: boolean) => {
+      channel.close();
+      resolve(found);
+    };
+    const timer = window.setTimeout(() => finish(false), 400);
+    channel.addEventListener("message", ({ data }) => {
+      if (data !== "yes") return;
+      window.clearTimeout(timer);
+      finish(true);
+    });
+    channel.postMessage("ask");
+  });
+}
 
 /**
  * "browser": visitors, and an owner whose account has no record table yet.
@@ -50,12 +71,22 @@ export function AccountData({ signedIn, children }: { signedIn: boolean; childre
     } catch {
       // The storage event covers browsers without BroadcastChannel.
     }
+    let asking: BroadcastChannel | undefined;
+    try {
+      asking = new BroadcastChannel(unsavedKey);
+      asking.addEventListener("message", ({ data }) => {
+        if (data === "ask" && store.unsaved()) asking?.postMessage("yes");
+      });
+    } catch {
+      // Without BroadcastChannel only the signing-out tab can be checked.
+    }
     window.addEventListener("focus", again);
     window.addEventListener("online", again);
     window.addEventListener("beforeunload", warn);
     window.addEventListener("storage", sync);
     return () => {
       channel?.close();
+      asking?.close();
       window.removeEventListener("focus", again);
       window.removeEventListener("online", again);
       window.removeEventListener("beforeunload", warn);
@@ -99,10 +130,18 @@ export function AccountNotice() {
       <Button type="button" variant="outline" onClick={() => void store.refresh()}>Try again</Button>
     </div>;
   }
+  if (mode === "browser") {
+    return <p className="workspace-notice" role="status">Saving to your account is not set up yet. Anything you save now stays
+      in this browser, where anyone using it can see it.</p>;
+  }
   if (mode !== "account") return null;
+  const unsent = store.failed() && <div className="workspace-notice" role="alert">
+    <p>Some changes are not saved to your account yet. They stay on this page until they are sent.</p>
+    <Button type="button" variant="outline" onClick={store.retry}>Retry saving</Button>
+  </div>;
   const found = waiting();
   const report = message && <p role="status">{message}</p>;
-  if (hidden || !found.length) return message ? <div className="workspace-notice">{report}</div> : null;
+  if (hidden || !found.length) return <>{unsent}{message && <div className="workspace-notice">{report}</div>}</>;
 
   async function move() {
     setBusy(true);
@@ -119,12 +158,17 @@ export function AccountNotice() {
       if (!await store.settled()) throw new Error("Not saved");
       // Read it back from the account before anything is removed here: merging again must add nothing.
       await store.refresh();
+      const kept: string[] = [];
       for (const name of moving) {
         const held = store.entry(name).value;
         if (held === undefined || canonical(mergeRecords(name, held, local[name])) !== canonical(held)) throw new Error("Not verified");
+        kept.push(...differences(name, held, local[name]));
       }
+      const warning = kept.length
+        ? `Your account already had its own copy of some items and kept it. This browser has ${kept.join(", ")}, which will exist only in the backup file. `
+        : "";
       const files = backupBrowserData();
-      if (!window.confirm(`Your account now holds this data. Check your downloads for: ${files.join(", ")}. Remove the copy in this browser?`)) {
+      if (!window.confirm(`${warning || "Your account now holds this data. "}Check your downloads for: ${files.join(", ")}. Remove the copy in this browser?`)) {
         setMessage("Added to your account. The copy in this browser was kept.");
         return;
       }
@@ -138,7 +182,7 @@ export function AccountNotice() {
     }
   }
 
-  return <div className="workspace-notice">
+  return <>{unsent}<div className="workspace-notice">
     <p>This browser still holds {found.map((name) => labels[name]).join(", ")} saved before you signed in.
       Adding them keeps what your account already has; a backup file is downloaded before anything is removed here.</p>
     <p className="bookmark-controls">
@@ -146,5 +190,5 @@ export function AccountNotice() {
       <Button type="button" variant="outline" disabled={busy} onClick={() => setHidden(true)}>Not now</Button>
     </p>
     {report}
-  </div>;
+  </div></>;
 }
