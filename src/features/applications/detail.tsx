@@ -41,8 +41,13 @@ export function ApplicationDetail({ item, documents, save }: Props) {
       const result = applicationFields.safeParse(Object.fromEntries(new FormData(event.currentTarget)));
       if (!result.success) { setError("Check the application name, dates and field lengths."); return; }
       setError("");
-      const stored = update((previous) => ({ ...previous, ...result.data, history: result.data.status === previous.status
-        ? previous.history : [...previous.history.slice(-99), { at: new Date().toISOString(), status: result.data.status }] }));
+      // Only the fields edited here are saved, so an older view cannot revert another device's changes.
+      const shown = applicationFields.parse(item);
+      const changed: Partial<typeof shown> = Object.fromEntries(Object.entries(result.data)
+        .filter(([field, value]) => shown[field as keyof typeof shown] !== value));
+      const at = new Date().toISOString();
+      const stored = update((previous) => ({ ...previous, ...changed, history: !changed.status || changed.status === previous.status
+        ? previous.history : [...previous.history.slice(-99), { at, status: changed.status }] }));
       setSaved(stored ? "Application saved." : "Could not save. Check browser storage and the record limits.");
       refocus("save-application");
     }}>
@@ -67,8 +72,8 @@ export function ApplicationDetail({ item, documents, save }: Props) {
         const fields = new FormData(form);
         const title = String(fields.get("title")).trim();
         if (!title) return;
-        if (update((previous) => ({ ...previous, tasks: [...previous.tasks,
-          { id: crypto.randomUUID(), title, due: String(fields.get("due")), done: false }] }))) form.reset();
+        const task = { id: crypto.randomUUID(), title, due: String(fields.get("due")), done: false };
+        if (update((previous) => ({ ...previous, tasks: [...previous.tasks, task] }))) form.reset();
       }}>
         <div className="workspace-grid">
           <label>Task name<input name="title" required maxLength={180} pattern=".*\S.*" /></label>
