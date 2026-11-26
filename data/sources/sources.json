@@ -454,6 +454,19 @@
       "crawlPermission": "unknown",
       "refreshDays": 30,
       "extraction": "manual"
+    },
+    {
+      "id": "tampere-university",
+      "name": "Tampere University",
+      "owner": "Tampere University",
+      "countryCode": "FI",
+      "type": "university",
+      "baseUrl": "https://www.tuni.fi/",
+      "trust": "official_institution",
+      "accessRestrictions": "Checked 2026-11-26. Robots policy and automated-use terms not reviewed; use cited public pages for manual verification only.",
+      "crawlPermission": "unknown",
+      "refreshDays": 30,
+      "extraction": "manual"
     }
   ]
 }
