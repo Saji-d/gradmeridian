@@ -10,10 +10,11 @@ Accepted by the owner on 2026-11-26. This amends [decision 0005](0005-owner-sign
 - A write succeeds only against the revision it started from. On a conflict the change is applied again to the newer copy. Edits describe their intent (bookmark or unbookmark, the fields changed) so replaying them is safe.
 - Browser data from before sign-in moves only when the owner approves. It is merged, read back from the account, downloaded as a backup and only then offered for removal. Where both hold different values the account's stays and the difference is named.
 - Sign-out hides the data and keeps it saved. It warns first if any tab has unsaved changes.
+- Changes not yet sent are also kept in IndexedDB, encrypted (AES-GCM) with a random key stored in the owner-only `device-key` row. Without a signed-in owner the key cannot be fetched, so the copy cannot be read. After a page was closed, they are merged three ways on the next sign-in; where both sides changed the same value the saved one stays and the unsent version is offered for download.
 
 ## Consequences and limits
 
-- Saved work depends on Supabase being reachable. While a save fails the page says so and keeps the change in memory; closing the page loses it.
+- Saved work depends on Supabase being reachable. While a save fails the page says so and keeps the change. If the device blocks or fills IndexedDB, closing the page can still lose it. Recovery needs the site to load, which needs a connection.
 - Conflict handling is per change within one record, not field-level merging of two edits to the same field: the later save wins.
 - A speaking recording counts toward the 4 MB record limit and the free database size.
 - Before the migration is applied, the signed-in owner is told that saving still uses the browser.
