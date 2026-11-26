@@ -8,7 +8,7 @@ type Facet = typeof libraryFacets[number];
 
 const labels: Record<string, string> = {
   "ai-tools": "AI tools", pdf: "PDF", official: "Official IELTS provider", "third-party": "Third-party provider",
-  free_registration: "Free with registration",
+  free_registration: "Free with registration", both: "Academic and General Training",
 };
 
 export function libraryLabel(value: string) {

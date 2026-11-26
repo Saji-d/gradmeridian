@@ -16,14 +16,16 @@ import { ShowMore } from "./show-more";
 const aiResourceIds = ["bc-ready", "cam-write-improve", "elsa-speak"];
 
 function accessLabel(access: string, registration: boolean | null) {
-  return `${libraryLabel(access)}, ${registration === null ? "registration unverified" : registration ? "registration required" : "no registration required"}`;
+  const note = registration === null ? "registration unverified" : registration ? "registration required" : "no registration required";
+  // "Free with registration" already says that registering is needed.
+  return access === "free_registration" && registration ? libraryLabel(access) : `${libraryLabel(access)}, ${note}`;
 }
 
 type Resource = typeof resources.items[number];
 
 function ResourceRow({ item, nested }: { item: Resource; nested?: boolean }) {
   return <Row external nested={nested} title={item.name} href={item.url}
-    meta={`${item.provider}, ${item.official ? "official IELTS resource" : "third-party resource"}, ${humanize(item.variant)}`}>
+    meta={`${item.provider}, ${item.official ? "official IELTS resource" : "third-party resource"}, ${libraryLabel(item.variant)}`}>
     <p>{accessLabel(item.access, item.registrationRequired)}</p>
     <details>
       <summary>About this resource<span className="sr-only">: {item.name}</span></summary>
@@ -137,7 +139,7 @@ export function IeltsLibrary({ section, query = {} }: { section: keyof typeof li
       describe={(item) => ({ text: `${item.name} ${item.provider} ${item.scoring}`, skills: item.modules,
         type: item.official ? "official" : "third-party", access: item.access })}
       row={(item) => <Row key={item.id} external title={item.name} href={item.url}
-        meta={`${item.provider}, ${item.official ? "official IELTS provider" : "third-party provider"}, ${humanize(item.variant)}`}>
+        meta={`${item.provider}, ${item.official ? "official IELTS provider" : "third-party provider"}, ${libraryLabel(item.variant)}`}>
         <p>{item.modules.map(humanize).join(", ")}{item.durationMinutes ? `, ${item.durationMinutes} minutes` : ""}</p>
         <p>{accessLabel(item.access, item.registrationRequired)}</p>
         <details>
