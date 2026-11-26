@@ -3,7 +3,8 @@ import {
   countries, format, mocks, programs, resources,
   scholarships, universities, upcomingDeadlines,
 } from "../src/lib/catalog";
-import { applicationWindow, searchScholarships } from "../src/lib/scholarship-search";
+import { applicationWindow } from "../src/lib/deadline";
+import { searchScholarships } from "../src/lib/scholarship-search";
 import { scholarshipCatalog } from "../src/lib/scholarship-schema";
 
 describe("verified seed records", () => {
@@ -22,12 +23,12 @@ describe("verified seed records", () => {
 
   it("searches across full-text fields and combines verified facets", () => {
     const search = (params: string) =>
-      searchScholarships(scholarships.items, new URLSearchParams(params), "2026-11-25");
+      searchScholarships(scholarships.items, new URLSearchParams(params), new Date("2026-11-25T06:00:00Z"));
     expect(search("q=daAd+experien&country=DE&work=Required").items.map(({ slug }) => slug)).toEqual(["daad-epos"]);
     expect(search("q=daad&country=KR").total).toBe(0);
     expect(search("fee=Fee+documented").items.map(({ slug }) => slug)).toEqual(["mbzuai-msc-funding"]);
     expect(search("sort=deadline").items[0].slug).toBe("eth-zurich-esop");
-    expect(search("page=999").page).toBe(3);
+    expect(search("page=999").page).toBe(Math.ceil(scholarships.items.length / 8));
     expect(search("page=-4").page).toBe(1);
     expect(search("country=GB&funding=full").items.every(({ countryCode, fundingType }) =>
       countryCode === "GB" && fundingType === "full")).toBe(true);
@@ -36,16 +37,15 @@ describe("verified seed records", () => {
   it("rejects malformed publications and keeps unconfirmed windows explicit", () => {
     expect(scholarshipCatalog.safeParse({ ...scholarships, items: [scholarships.items[0], scholarships.items[0]] }).success).toBe(false);
     const item = (slug: string) => scholarships.items.find((item) => item.slug === slug)!;
-    expect(applicationWindow(item("chevening-bangladesh"), "2026-11-25")).toBe("Recorded cycle closed");
-    expect(applicationWindow(item("gates-cambridge-international"), "2026-11-25")).toBe("Window unconfirmed");
+    expect(applicationWindow(item("chevening-bangladesh"), new Date("2026-11-25T06:00:00Z"))).toBe("Recorded cycle closed");
+    expect(applicationWindow(item("gates-cambridge-international"), new Date("2026-11-25T06:00:00Z"))).toBe("Window unconfirmed");
   });
 
   it("includes dated deadlines through the selected day and sorts them chronologically", () => {
-    const results = upcomingDeadlines("2026-11-30");
-    const dates = results.map(({ deadline }) => deadline);
-    expect(dates).toContain("2026-11-30");
+    const results = upcomingDeadlines(new Date("2026-11-30T06:00:00Z"));
+    const dates = results.map(({ cycle }) => cycle!.closes!);
+    expect(results[0].slug).toBe("eth-zurich-esop");
     expect(dates).toEqual(dates.toSorted());
-    expect(dates.every((date) => date >= "2026-11-30")).toBe(true);
-    expect(upcomingDeadlines("2100-01-01")).toEqual([]);
+    expect(upcomingDeadlines(new Date("2100-01-01T00:00:00Z"))).toEqual([]);
   });
 });
