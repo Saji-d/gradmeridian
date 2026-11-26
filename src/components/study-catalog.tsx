@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
+import { Loading } from "./loading";
 import { Crumbs, Facts, Heading, Row, Sources } from "@/components/editorial";
 import { countries, destination, humanize } from "@/lib/catalog";
 
@@ -18,7 +20,18 @@ const descriptions = {
   universities: "Explore institution profiles with links to postgraduate admissions and funding.",
   programs: "Find postgraduate degrees with details on teaching language, tuition and entry requirements.",
 };
+async function AcademicIndex({ kind, query }: { kind: "universities" | "programs"; query?: DiscoveryQuery }) {
+  const catalogue = await getAcademics();
+  return <>
+    <SnapshotNotice />
+    <Heading title={studyTitles[kind]} description={descriptions[kind]} date={catalogue.verifiedOn} />
+    <AcademicDiscovery catalogue={catalogue} kind={kind} query={query} />
+  </>;
+}
+
 export async function StudyCatalog({ section, slug, query }: { section: Section; slug?: string; query?: DiscoveryQuery }) {
+  // Lists have no missing-page case, so they can stream behind a loading state. Details must not, to keep 404 status codes.
+  if (!slug && section !== "countries") return <Suspense fallback={<Loading />}><AcademicIndex kind={section} query={query} /></Suspense>;
   const catalogue = await getAcademics();
   const academicCodes = [...new Set(catalogue.universities.map(({ countryCode }) => countryCode))];
   const extraCodes = academicCodes.filter((code) => !countries.items.some((country) => country.code === code));
@@ -30,11 +43,6 @@ export async function StudyCatalog({ section, slug, query }: { section: Section;
     ? { verifiedOn: countries.verifiedOn, items: countryItems }
     : { verifiedOn: catalogue.verifiedOn, items: catalogue[section] };
   const awards = section === "countries" || slug ? (await getScholarships()).items : [];
-  if (!slug && section !== "countries") return <>
-    <SnapshotNotice />
-    <Heading title={studyTitles[section]} description={descriptions[section]} date={verifiedOn} />
-    <AcademicDiscovery catalogue={catalogue} kind={section} query={query} />
-  </>;
   const destinationAwards = (code: string) => awards.filter((award) => award.countryCode === code);
 
   const additionalDestinations = [...new Set(awards.map(({ countryCode }) => countryCode))]
