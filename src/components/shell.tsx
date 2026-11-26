@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ChevronDown, Moon, Settings, Target, Sun, UserRound } from "lucide-react";
 import type { ReactNode } from "react";
+import { JumpPalette } from "./jump-palette";
 import { ieltsNav, ieltsPractice, modules, studyNav, studyWorkspace } from "@/lib/navigation";
 
 function toggleTheme() {
@@ -58,10 +59,13 @@ export function Shell({ children }: { children: ReactNode }) {
           <Icon size={16} aria-hidden="true" /> {label}
         </Link>)}
       </nav>
-      <button type="button" className="theme" aria-label="Switch color theme" onClick={toggleTheme}>
-        <Moon size={18} className="moon" aria-hidden="true" />
-        <Sun size={18} className="sun" aria-hidden="true" />
-      </button>
+      <div className="top-actions">
+        <JumpPalette />
+        <button type="button" className="theme" aria-label="Switch color theme" onClick={toggleTheme}>
+          <Moon size={18} className="moon" aria-hidden="true" />
+          <Sun size={18} className="sun" aria-hidden="true" />
+        </button>
+      </div>
     </header>
     <div className="shell">
       <aside className="sidebar">
