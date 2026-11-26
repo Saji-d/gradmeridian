@@ -5,14 +5,26 @@ Phases A to F come from the improvement specification. The owner added requireme
 | Phase | State | Size | Scope and exit focus |
 |---|---|---:|---|
 | **A: audit and critical fixes** | Done | M | Audit, confirmed fixes, owner sign-in and private profile. |
-| **B: design and listings** | Built; second part awaiting merge | L | Design system, navigation, scholarship, university and programme listings, overview, resource filters and shorter pages. |
-| **E1: owner data everywhere** | Built; awaiting migration and merge | M | Store bookmarks, applications, documents, IELTS plans and progress in Supabase under the owner's row-level policies. Import existing browser data once, with approval, and never delete it before the server copy is verified. Sign-out clears the device. Guests keep browser storage. |
-| **E2: eligibility** | Planned | L | Source-backed rules for every award, government, fully funded, Swedish and Finnish first, then CSE and Information Systems programmes. Personal status on listing rows. Temporary manual check for guests. |
-| **C1: spouse, visa and cost evidence** | Spouse and visa evidence built; awaiting merge | L | Eighteen destinations have source-linked dependant eligibility, joint-application timing, spouse work rights, proof of funds, fees, processing information, insurance, accommodation, family allowances and approval statistics. Record unavailability; keep immigration separate from academic eligibility and award funding. Couple living-cost estimates are not built. |
-| **E3: money** | Planned | M | BDT conversion from a free cached source with a manual fallback and dated rates. Compare fees, remaining tuition, two people's travel, housing, living and insurance against stipends and confirmed allowances. Proof of funds shown apart from costs. Spouse suitability in My Matches. |
-| **C2: data expansion** | Planned | L | More awards, programmes and universities, rankings only where reuse is permitted, application fees and refundability. |
-| **D: IELTS learning** | Planned | L | Learning paths, resources, mock tests, diagnostics. |
+| **B: design and listings** | Deployed 2026-11-26 | L | Design system, navigation, scholarship, university and programme listings, overview, resource filters and shorter pages. |
+| **E1: owner data everywhere** | Deployed 2026-11-26 | M | Store bookmarks, applications, documents, IELTS plans and progress in Supabase under the owner's row-level policies. Import existing browser data once, with approval, and never delete it before the server copy is verified. Sign-out clears the device. Guests keep browser storage. |
+| **C1: spouse, visa and cost evidence** | Spouse and visa evidence deployed 2026-11-26 | L | Eighteen destinations have source-linked dependant eligibility, joint-application timing, spouse work rights, proof of funds, fees, processing information, insurance, accommodation, family allowances and approval statistics. Record unavailability; keep immigration separate from academic eligibility and award funding. Couple living-cost estimates are not built. |
+| **E2: eligibility** | Planned (phase 6 below) | L | Source-backed rules for every award, government, fully funded, Swedish and Finnish first, then CSE and Information Systems programmes. Personal status on listing rows. Temporary manual check for guests. |
+| **E3: money** | Planned (phase 2 below) | M | BDT conversion from a free cached source with a manual fallback and dated rates. Compare fees, remaining tuition, two people's travel, housing, living and insurance against stipends and confirmed allowances. Proof of funds shown apart from costs. Spouse suitability in My Matches. |
+| **C2: data expansion** | Planned (phases 1, 3, 4 and 5 below) | L | Application fees and funding details; Bangladesh visa statistics; scholarship expansion and automated discovery; rankings and programmes, only where reuse is permitted. |
+| **D: IELTS learning** | Planned (phase 7 below) | L | Learning paths, resources, mock tests, diagnostics. |
 | **F: hardening** | Continuous | M | Regression, security, accessibility, performance, data integrity and free-tier measurement before releases. |
+
+## Owner-approved next-phase order
+
+The spouse and visa phase is deployed. The next phases are, in order:
+
+1. Application fees and funding details.
+2. BDT conversion and two-person planning.
+3. Bangladesh visa statistics.
+4. Scholarship expansion and automated discovery.
+5. Rankings and programmes.
+6. Eligibility matching.
+7. IELTS.
 
 ## Filters that wait for data
 
