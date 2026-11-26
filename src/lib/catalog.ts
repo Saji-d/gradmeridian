@@ -1,4 +1,7 @@
 import { z } from "zod";
+import { deadlineOrder, deadlinePassed } from "./deadline";
+import { formatDate } from "./format-date";
+import { eligibilityLabel } from "./scholarship-text";
 import { academicCatalog } from "./academic-schema";
 import { countryCode, date, record, slug, sources, str, url } from "./catalog-schema";
 import { scholarshipCatalog, type Scholarship } from "./scholarship-schema";
@@ -49,15 +52,11 @@ export function destination(code: string) {
     ?? new Intl.DisplayNames(["en"], { type: "region" }).of(code) ?? code;
 }
 
-export function humanize(value: string) {
-  return value.charAt(0).toUpperCase() + value.slice(1).replaceAll("_", " ");
-}
+export { eligibilityLabel as humanize };
 
-export { formatDate } from "./format-date";
+export { formatDate };
 
-export function upcomingDeadlines(today: string, items: Scholarship[] = scholarships.items) {
-  return items.flatMap((item) => {
-    const deadline = item.cycle?.closes;
-    return deadline && !item.cycle?.confirmedClosed && deadline >= today ? [{ item, deadline }] : [];
-  }).sort((a, b) => a.deadline.localeCompare(b.deadline));
+export function upcomingDeadlines(now: Date, items: Scholarship[] = scholarships.items) {
+  return items.filter((item) => item.cycle?.closes && !deadlinePassed(item.cycle, now))
+    .sort((a, b) => deadlineOrder(a.cycle, now) - deadlineOrder(b.cycle, now));
 }
