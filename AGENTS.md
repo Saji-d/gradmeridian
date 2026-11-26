@@ -6,6 +6,18 @@ GradMeridian helps students discover international graduate funding and prepare 
 
 Use the Next.js App Router and TypeScript for the app. Keep reusable UI in `src/components/`, shared utilities in `src/lib/` and feature logic together as it grows. Use `data/` for reviewed JSON, `supabase/migrations/` for versioned Postgres policies and schema, `workers/` for Python validation, and `docs/` for product and architecture decisions. Read [architecture](docs/SYSTEM_ARCHITECTURE.md) and [implementation status](docs/IMPLEMENTATION_STATUS.md).
 
+## Owner requirements
+
+These hold in every session. Details and phase order are in the [improvement roadmap](docs/IMPROVEMENT_ROADMAP.md).
+
+- The site is the owner's personal platform: exactly one account, public sign-up disabled, no multi-user or SaaS infrastructure. Two or three friends browse without accounts and may run a temporary eligibility check.
+- The owner's profile, preferences, bookmarks, applications, checklists, study plans and progress should live in Supabase and load on any device. Signing out clears the session and private data on that device, never the saved records. Preserve existing browser data when migrating. (Planned; today only profile and preferences are stored.)
+- The owner is from Bangladesh and will study with a spouse. Spouse visa and work rights are a major decision factor. Keep academic eligibility, funding suitability and immigration eligibility as separate assessments. A fully funded award does not imply spouse funding.
+- Visa statistics need official sources with period, visa category, nationality and sample size. Never mix tourist with student figures or present a rate as a personal probability.
+- Show original currencies with estimated BDT, the rate date and assumptions. Proof of funds is not an expense. Unknown cost is never zero or free.
+- Never fabricate requirements, double-count overlapping employment, quote outdated research accuracy or call unpublished work published. Flag conflicts between profile sources for the owner.
+- Permanent $0 additional infrastructure cost.
+
 ## Safety and data quality
 
 Keep private profile inputs, academic records and credentials out of the repository. Never read `.private/profile.md` or `portfolio-raw.txt` as part of this work. Every database table needs RLS with least-privilege grants. Keep visitor profiles and matching in the browser. Only the single database-designated owner has a server-side profile ([decision 0005](docs/decisions/0005-owner-sign-in.md)): add no sign-up or other account flow, use no service key in the app, and never log or cache private values. Preserve RLS on existing migrations. See [security and privacy](docs/SECURITY_AND_PRIVACY.md).
