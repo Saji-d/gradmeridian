@@ -3,21 +3,15 @@ import { dhakaDate } from "../../lib/format-date";
 import type { Scholarship } from "@/lib/scholarship-schema";
 import type { Preferences, Profile } from "./profile";
 
-export type State = "satisfied" | "not satisfied" | "unknown" | "pending" | "not applicable";
-type Result = { state: State; reason: string };
-type Evidence = { url: string; reviewedOn: string; cycle: string };
-type Rule = {
-  label: string;
-  evidence: Evidence;
-  evaluate: (profile: Profile) => Result;
-};
-type Factor = Rule & { weight: number };
+import { expandedRules, type State, type Result, type Evidence, type Factor, type ReviewedRules } from "./eligibility-rules";
+export type { State } from "./eligibility-rules";
+
 type Requirement = Result & { label: string; evidence?: Evidence };
-type ReviewedRules = { mandatory: Rule[]; alignment?: Factor[] };
 
 const australia: Evidence = {
   url: "https://www.dfat.gov.au/sites/default/files/australia-awards-bangladesh-information-for-intake.pdf",
-  reviewedOn: "2026-11-25",
+  reviewedOn: "2026-11-27",
+  catalogueReviewedOn: "2026-11-25",
   cycle: "2027 entry",
 };
 
@@ -27,17 +21,31 @@ const bangladeshRoutes = new Set([
   "mext-research-bangladesh", "stipendium-hungaricum",
 ]);
 
+const mext: Evidence = {
+  url: "https://www.bd.emb-japan.go.jp/itpr_ja/00_000706.html",
+  reviewedOn: "2026-11-27",
+  catalogueReviewedOn: "2026-11-25",
+  cycle: "2027 Embassy recommendation",
+};
+
 const rulebook: Record<string, ReviewedRules> = {
+  ...expandedRules,
   "mext-research-bangladesh": {
-    mandatory: [{
-      label: "Citizenship",
-      evidence: {
-        url: "https://www.bd.emb-japan.go.jp/itpr_ja/00_000706.html",
-        reviewedOn: "2026-11-25",
-        cycle: "2027 Embassy recommendation",
+    mandatory: [
+      {
+        label: "Citizenship",
+        evidence: mext,
+        evaluate: () => ({ state: "satisfied", reason: "Your citizenship meets the Bangladesh embassy route condition." }),
       },
-      evaluate: () => ({ state: "satisfied", reason: "Your citizenship meets the Bangladesh embassy route condition." }),
-    }],
+      {
+        label: "Age",
+        evidence: mext,
+        evaluate: ({ birthDate }) => !birthDate
+          ? { state: "unknown", reason: "Add your date of birth to check the age criterion." }
+          : { state: birthDate >= "1992-04-02" ? "satisfied" : "unknown",
+            reason: "The published standard cutoff is 2 April 1992. Check the full guidelines for exceptions." },
+      },
+    ],
   },
   "australia-awards-bangladesh": {
     mandatory: [
@@ -85,12 +93,12 @@ const rulebook: Record<string, ReviewedRules> = {
       label: "Experience preference",
       evidence: australia,
       weight: 1,
-      evaluate: ({ relevantFullTimeExperienceMonths, courseBuildsOnPriorStudy }) => {
-        if (relevantFullTimeExperienceMonths == null || !courseBuildsOnPriorStudy) {
+      evaluate: ({ relevantFullTimeExperienceMonths: months, courseBuildsOnPriorStudy }) => {
+        if (months == null || !courseBuildsOnPriorStudy) {
           return { state: "unknown", reason: "Record relevant full-time work and whether the course builds on your prior study." };
         }
         if (courseBuildsOnPriorStudy === "pending") return { state: "pending", reason: "The proposed course is pending." };
-        return relevantFullTimeExperienceMonths >= 60 && courseBuildsOnPriorStudy === "yes"
+        return months >= 60 && courseBuildsOnPriorStudy === "yes"
           ? { state: "satisfied", reason: "The proposed course builds on prior study and you reported at least five years of relevant, consistent full-time work." }
           : { state: "not satisfied", reason: "The combined prior study and five-year experience preference is unmet." };
       },
@@ -106,8 +114,8 @@ export function mandatoryStatus(requirements: Result[]) {
   return "Evaluated requirements satisfied";
 }
 
-export function evaluateAlignment(factors: Factor[], profile: Profile) {
-  const results = factors.map(({ label, evidence, weight, evaluate }) => ({ label, evidence, weight, ...evaluate(profile) }));
+export function evaluateAlignment(factors: Factor[], profile: Profile, today = dhakaDate(new Date())) {
+  const results = factors.map(({ label, evidence, weight, evaluate }) => ({ label, evidence, weight, ...evaluate(profile, today) }));
   const applicable = results.filter(({ state }) => state !== "not applicable");
   const total = applicable.reduce((sum, { weight }) => sum + weight, 0);
   const score = total > 0 && applicable.every(({ state }) => state === "satisfied" || state === "not satisfied")
@@ -118,11 +126,11 @@ export function evaluateAlignment(factors: Factor[], profile: Profile) {
 
 function matchesEvidence(award: Scholarship, evidence: Evidence, today: string) {
   const age = Date.parse(today) - Date.parse(evidence.reviewedOn);
-  return award.cycle?.label === evidence.cycle && award.verifiedOn === evidence.reviewedOn &&
+  return award.cycle?.label === evidence.cycle && award.verifiedOn === (evidence.catalogueReviewedOn ?? evidence.reviewedOn) &&
     age >= 0 && age <= 366 * 86400000;
 }
 
-function evaluate(award: Scholarship, profile: Profile, today: string) {
+export function evaluate(award: Scholarship, profile: Profile, today: string) {
   if (bangladeshRoutes.has(award.slug) && profile.nationality !== "BD") {
     const requirement: Requirement = {
       label: "Route citizenship",
@@ -139,7 +147,7 @@ function evaluate(award: Scholarship, profile: Profile, today: string) {
   const reviewed = Object.hasOwn(rulebook, award.slug) ? rulebook[award.slug] : undefined;
   const rules = (reviewed?.mandatory ?? []).filter(({ evidence }) => matchesEvidence(award, evidence, today));
   const requirements: Requirement[] = rules.map(({ label, evidence, evaluate }) =>
-    ({ label, evidence, ...evaluate(profile) }));
+    ({ label, evidence, ...evaluate(profile, today) }));
   for (const { label, detail, mandatory } of award.eligibility) {
     if (mandatory === false || requirements.some((entry) => entry.label === label)) continue;
     requirements.push({ label, state: "unknown", reason: detail });
@@ -147,17 +155,19 @@ function evaluate(award: Scholarship, profile: Profile, today: string) {
   if (award.english && !requirements.some(({ label }) => label === "English proficiency")) {
     requirements.push({ label: "English proficiency", state: "unknown", reason: award.english });
   }
-  if (award.bangladeshEligibility?.startsWith("not_eligible") && profile.nationality === "BD") {
-    requirements.push({ label: "Bangladeshi citizenship", state: "not satisfied",
-      reason: "Bangladeshi citizenship alone does not qualify. Check the official call for other qualifying status." });
-  }
+  requirements.push({ label: "Full call", state: "unknown", reason: "Confirm the remaining award and programme requirements with the provider." });
 
   const gaps = requirements.filter(({ state }) => state !== "satisfied" && state !== "not applicable");
   const applicable = requirements.filter(({ state }) => state !== "not applicable");
   const completeness = applicable.filter(({ state }) => state === "satisfied" || state === "not satisfied").length;
   const alignment = evaluateAlignment((reviewed?.alignment ?? [])
-    .filter(({ evidence }) => matchesEvidence(award, evidence, today)), profile);
+    .filter(({ evidence }) => matchesEvidence(award, evidence, today)), profile, today);
   return { routeAvailable: true, requirements, gaps, completeness, applicable: applicable.length, alignment };
+}
+
+export function personalStatus({ routeAvailable, requirements }: ReturnType<typeof evaluate>) {
+  if (routeAvailable) return mandatoryStatus(requirements);
+  return requirements[0].state === "unknown" ? "Citizenship needed" : "Route does not apply";
 }
 
 export const matchSorts = {
@@ -181,7 +191,8 @@ export function sortMatches(awards: Scholarship[], profile: Profile, preferences
     const evaluation = evaluate(award, profile, today);
     const fields = evaluation.routeAvailable ? award.fields.filter((field) => disciplines.has(field.toLowerCase())) : [];
     const closed = deadlinePassed(award.cycle, now);
-    const unmet = evaluation.routeAvailable && mandatoryStatus(evaluation.requirements) === "Mandatory requirement unmet";
+    const unmet = evaluation.routeAvailable && (mandatoryStatus(evaluation.requirements) === "Mandatory requirement unmet" ||
+      award.bangladeshEligibility?.startsWith("not_eligible") && profile.nationality === "BD");
     // Open possibilities come first, then awards that do not fit, then closed cycles, whatever the chosen sort.
     const tier = closed ? 2 : !evaluation.routeAvailable || unmet ? 1 : 0;
     // A score beside a failed requirement or a closed cycle would mislead.

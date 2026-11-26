@@ -1,14 +1,16 @@
+import { feeAwards } from "./eligibility-rules";
 import type { Profile } from "./profile";
 
 type Field = {
-  name: keyof Omit<Profile, "publications" | "tuitionBudget">;
+  name: keyof Omit<Profile, "publications" | "tuitionBudget" | "relevantWorkPeriods" | "feePayingAwards" | "feeExemptAwards">;
   label: string;
-  kind?: "list" | "number" | "country" | "band" | "progress" | "choice";
+  kind?: "list" | "number" | "country" | "band" | "progress" | "choice" | "date";
 };
 
 export const fieldGroups: { title: string; country?: string; fields: Field[] }[] = [
   { title: "Identity and education", fields: [
     { name: "nationality", label: "Nationality", kind: "country" },
+    { name: "birthDate", label: "Date of birth (optional for age checks)", kind: "date" },
     { name: "residenceCountry", label: "Country of residence", kind: "country" },
     { name: "educationalBackground", label: "Educational background", kind: "list" },
     { name: "university", label: "University" },
@@ -51,10 +53,15 @@ export const fieldGroups: { title: string; country?: string; fields: Field[] }[]
     { name: "careerInterests", label: "Career interests", kind: "list" },
     { name: "plannedApplicationCountry", label: "Country you plan to apply from", kind: "country" },
   ] },
+  { title: "Award-specific checks", fields: [
+    { name: "daadApplicationDate", label: "DAAD EPOS application date for your chosen course", kind: "date" },
+    { name: "cheveningReturnCommitment", label: "For Chevening, can you commit to returning to your country of award for two years?", kind: "choice" },
+    { name: "onsiteMastersStudy", label: "For MAECI, will you attend the chosen master’s programme onsite in Italy?", kind: "choice" },
+  ] },
   { title: "Australia Awards Bangladesh", country: "BD", fields: [
     { name: "allDegreesCompletedInBangladesh", label: "All degrees completed in Bangladesh", kind: "choice" },
     { name: "ugcRecognizedDegree", label: "At least one degree from a university recognized by the Bangladesh University Grants Commission", kind: "choice" },
-    { name: "relevantFullTimeExperienceMonths", label: "Relevant, consistent full-time work in months", kind: "number" },
+    { name: "relevantFullTimeExperienceMonths", label: "Relevant, consistent full-time work in months, excluding overlap", kind: "number" },
     { name: "courseBuildsOnPriorStudy", label: "Proposed course builds on prior study", kind: "choice" },
   ] },
 ];
@@ -73,6 +80,13 @@ export function profileFromForm(form: FormData) {
       : value;
     return [name, parsed];
   })));
+  const relevantWorkPeriods = formText(form, "relevantWorkPeriods").split(/\r?\n/).filter((line) => line.trim())
+    .map((line) => {
+      const [start, end, extra] = line.trim().split(/\s+/);
+      return { start, end: extra ? "" : end };
+    });
+  const feePayingAwards = Object.keys(feeAwards).filter((slug) => form.get(slug) === "paying");
+  const feeExemptAwards = Object.keys(feeAwards).filter((slug) => form.get(slug) === "exempt");
   const publicationLines = formText(form, "publications").split(/\r?\n/).filter((line) => line.trim());
   const publications = publicationLines.map((line) => {
     const separator = line.indexOf("|");
@@ -82,5 +96,7 @@ export function profileFromForm(form: FormData) {
   const budget = formText(form, "budgetAmount");
   const currency = formText(form, "budgetCurrency");
   const tuitionBudget = budget || currency ? { amount: budget ? Number(budget) : null, currency } : null;
-  return { ...values, publications: publications.length ? publications : null, tuitionBudget };
+  return { ...values, relevantWorkPeriods: relevantWorkPeriods.length ? relevantWorkPeriods : null,
+    feePayingAwards: feePayingAwards.length ? feePayingAwards : null, feeExemptAwards: feeExemptAwards.length ? feeExemptAwards : null,
+    publications: publications.length ? publications : null, tuitionBudget };
 }

@@ -33,6 +33,16 @@ export const preferencesSchema = z.strictObject({
 
 export const profileSchema = z.strictObject({
   nationality: country.nullish(),
+  daadApplicationDate: z.iso.date().nullish(),
+  cheveningReturnCommitment: z.enum(["yes", "no", "pending"]).nullish(),
+  birthDate: z.iso.date().nullish(),
+  onsiteMastersStudy: z.enum(["yes", "no", "pending"]).nullish(),
+  feePayingAwards: entries,
+  feeExemptAwards: entries,
+  relevantWorkPeriods: z.array(z.strictObject({
+    start: z.string().regex(/^(19|20|21)\d{2}-(0[1-9]|1[0-2])$/),
+    end: z.string().regex(/^(19|20|21)\d{2}-(0[1-9]|1[0-2])$/),
+  }).refine(({ start, end }) => start < end, "The end month must follow the start month.")).max(30).nullish(),
   residenceCountry: country.nullish(),
   educationalBackground: entries,
   university: text.nullish(),

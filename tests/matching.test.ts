@@ -3,7 +3,7 @@ import { scholarships } from "../src/lib/catalog";
 import { mandatoryStatus, matchSorts, sortMatches, type State } from "../src/features/profile/matching";
 import { defaultExcludedCountries, isCountryCode, preferencesSchema, profileImportSchema, type Profile } from "../src/features/profile/profile";
 
-const today = new Date("2026-11-26T06:00:00Z");
+const today = new Date("2026-11-27T06:00:00Z");
 const preferences = preferencesSchema.parse({});
 const australia = scholarships.items.find(({ slug }) => slug === "australia-awards-bangladesh")!;
 const qualified: Profile = {

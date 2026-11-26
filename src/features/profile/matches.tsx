@@ -28,12 +28,10 @@ export function Matches({ awards, now: instant, spouseStatuses }: {
   const items = sortMatches(awards, profile, preferences, ordering, now);
   return <>
     <div className="workspace-notice">
-      <p>Open possibilities are listed first. IELTS bands, CGPA and budget are not evaluated.</p>
+      <p>Open possibilities are listed first. Programme admission, funding suitability and spouse immigration each require a separate review.</p>
       <details className="disclosure">
         <summary>What matching reads</summary>
-        <p>Only the MEXT Bangladesh and Australia Awards calls have structured rules; for other awards, check the listed
-          requirements yourself. Matching reads citizenship, residence, application country, degree recognition, English
-          status, relevant work experience, the course question and preferred disciplines.</p>
+        <p>Reviewed rules check selected conditions for supported award cycles. Open the requirements below to see which conditions were checked and which still need verification.</p>
       </details>
     </div>
     <div className="workspace-form workspace-panel workspace-narrow">
@@ -54,6 +52,9 @@ export function Matches({ awards, now: instant, spouseStatuses }: {
             ? [`Deadline ${shortDeadline(award.cycle)}`, countdown(award.cycle, now), award.cycle?.tentative && "tentative"].filter(Boolean).join(", ")
             : "Deadline needs verification"}</span>
         </p>
+        <p><strong>Funding suitability.</strong> {award.fundingType === "full"
+          ? "The catalogue lists full student funding. Verify the award’s actual coverage and your household costs."
+          : "Confirm the award’s coverage and your household costs."} <Link href="/planner">Compare costs</Link></p>
         <details>
           <summary>Spouse, visa and costs<span className="sr-only"> for {award.name}</span></summary>
           <p>Immigration information only; it does not change academic eligibility or scholarship funding.</p>
@@ -80,7 +81,7 @@ export function Matches({ awards, now: instant, spouseStatuses }: {
           : "Review the official call and verify the unresolved criteria before applying."}</p>
           <h3>Mandatory requirements</h3>
           <ul>{requirements.map(({ label, state, reason, evidence }) => <li key={label}>
-            <strong>{label} · {state}</strong> {reason} {evidence && <a href={evidence.url}>Official evidence</a>}
+            <strong>{label} · {state}</strong> {reason} {evidence && <a href={evidence.url}>Official source ({evidence.cycle}, checked {evidence.reviewedOn})</a>}
           </li>)}</ul>
           <h3>Qualification gaps</h3>
           <p>{gaps.length ? gaps.map(({ label, state }) => `${label} (${state})`).join(", ") : "No gaps in the evaluated requirements."}</p>
@@ -90,7 +91,7 @@ export function Matches({ awards, now: instant, spouseStatuses }: {
             <p>Prepare the academic or professional documents listed for this call.</p>}
           <h3>Alignment factors</h3>
           {alignment.results.length ? <ul>{alignment.results.map(({ label, reason, weight, evidence, state }) =>
-            <li key={label}><strong>{label} · {state} · Weight {weight}</strong> {reason} <a href={evidence.url}>Official evidence</a></li>)}</ul>
+            <li key={label}><strong>{label} · {state} · Weight {weight}</strong> {reason} <a href={evidence.url}>Official source ({evidence.cycle}, checked {evidence.reviewedOn})</a></li>)}</ul>
             : <p>Structured alignment evidence is unavailable for this cycle.</p>}
           <h3>Document checklist</h3>
           {routeAvailable ? <TextList items={award.documents} /> : <p>Check documents for your local route.</p>}
