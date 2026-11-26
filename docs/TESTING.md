@@ -23,6 +23,18 @@ Inspect wide and narrow application views after UI changes. Verify links, keyboa
 
 Run the production build and Playwright suite in an isolated copy containing no dotenv files. Test once with both database variables unset and again with the loopback Data API and publishable key configured. The profile suite covers desktop Chromium and a mobile Chromium viewport, checks neutral defaults, edits, matches, valid and invalid JSON imports, export and confirmed clearing. It also checks that browser storage failures are reported and that requests carry no profile values. The existing migration check covers Phase 1–4 RLS and catalogue operations. Stop the local database stack after testing.
 
+## Owner sign-in
+
+`./scripts/check-migrations.sh` checks the owner policies for the owner, another account and anonymous callers. The browser suite `tests/owner.spec.ts` needs the local stack from [deployment](DEPLOYMENT.md). It creates two fictional users, designates one, removes both afterwards and also clears the local owner tables. Without a database it checks the unavailable state and skips the rest. It also checks that a blocked localStorage sign-out notification does not leave private profile data visible in another tab. In a copy with no dotenv files, export the local values from `supabase status`, then build and test.
+
+```bash
+export SUPABASE_URL=http://127.0.0.1:54321 SUPABASE_PUBLISHABLE_KEY=<local publishable key>
+export OWNER_TEST_SERVICE_KEY=<local service role key>
+pnpm build && pnpm test:e2e
+```
+
+Import the seed into the local database first, or catalogue pagination checks fail. The test refuses non-loopback addresses. The service key is used by the test process only.
+
 ## Cross-browser workspace checks
 
 Install Firefox with `pnpm exec playwright install firefox` and run this focused suite against a production build in the isolated copy.
