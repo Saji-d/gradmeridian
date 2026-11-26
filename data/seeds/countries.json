@@ -214,14 +214,14 @@
       "region": "Europe",
       "overview": null,
       "officialEducationUrl": "https://www.recognition.swiss/en/info/studying",
-      "immigrationUrl": "https://www.sem.admin.ch/sem/en/home/themen/einreise/faq.faq_9.html",
+      "immigrationUrl": "https://www.sem.admin.ch/en/faq-entry",
       "sources": [
         {
           "url": "https://www.recognition.swiss/en/info/studying",
           "covers": "Official study information"
         },
         {
-          "url": "https://www.sem.admin.ch/sem/en/home/themen/einreise/faq.faq_9.html",
+          "url": "https://www.sem.admin.ch/en/faq-entry",
           "covers": "Official entry information"
         }
       ]
@@ -247,11 +247,11 @@
       "name": "Saudi Arabia",
       "region": "Middle East",
       "overview": null,
-      "officialEducationUrl": "https://studyinsaudi.moe.gov.sa/",
+      "officialEducationUrl": "https://moe.gov.sa/en/updates-and-media/updates/study-saudi-arabia",
       "immigrationUrl": null,
       "sources": [
         {
-          "url": "https://studyinsaudi.moe.gov.sa/",
+          "url": "https://moe.gov.sa/en/updates-and-media/updates/study-saudi-arabia",
           "covers": "Official study information"
         }
       ]
