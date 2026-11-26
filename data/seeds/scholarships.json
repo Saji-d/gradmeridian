@@ -1792,6 +1792,81 @@
       "verifiedOn": "2026-11-26",
       "applicationProcedure": "Apply for a master’s programme through University Admissions as first priority, pay the application fee, then submit the KTH scholarship form while it is open. KTH asks for no additional scholarship documents; admission documents are due 1 February 2027.",
       "applicationFee": null
+    },
+    {
+      "slug": "uppsala-global-scholarship-2027",
+      "name": "Uppsala University Global Scholarship",
+      "provider": "Uppsala University",
+      "providerType": "university",
+      "countryCode": "SE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "International master's programmes except listed exclusions"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Tuition",
+          "detail": "Full tuition fee for the eligible master's programme."
+        },
+        {
+          "label": "Living costs",
+          "detail": "No living-cost support is provided."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Nationality",
+          "detail": "Open to citizens outside the EU/EEA and Switzerland, including Bangladeshi applicants.",
+          "mandatory": true
+        },
+        {
+          "label": "Programme priority",
+          "detail": "The Uppsala master's programme must be ranked as the applicant's first priority.",
+          "mandatory": true
+        },
+        {
+          "label": "Academic and admissions requirements",
+          "detail": "Demonstrate academic talent, meet programme entry requirements, and submit the application fee and complete supporting documents by the admissions deadline.",
+          "mandatory": true
+        }
+      ],
+      "english": "Meet the English and programme-specific entry requirements of the chosen master's programme.",
+      "documents": [],
+      "cycle": {
+        "label": "Autumn 2027 admission",
+        "opens": "2027-01-16",
+        "closes": "2027-02-01",
+        "notes": "Upcoming. The scholarship page gives dates without a cutoff time or time zone. Scholarship availability excludes several programmes listed on the official page.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "Competitive full-tuition scholarship for fee-paying international master's applicants whose first-priority programme is at Uppsala University.",
+      "officialUrl": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships",
+      "applicationUrl": null,
+      "sources": [
+        {
+          "url": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships",
+          "covers": "Autumn 2027 scholarship application dates, nationality scope, tuition-only coverage, first-priority rule and exclusions."
+        },
+        {
+          "url": "https://www.uu.se/en/study/masters-studies.html",
+          "covers": "Autumn 2027 master's application deadline and admission process."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "The scholarship page does not specify a cutoff time or time zone for the scholarship deadline.",
+        "The scholarship portal URL and a complete document checklist were not verified."
+      ],
+      "verifiedOn": "2026-11-26",
+      "applicationProcedure": "Apply to the master's programme through University Admissions before its deadline, then submit the separate Uppsala scholarship application.",
+      "applicationFee": null
     }
   ]
 }
