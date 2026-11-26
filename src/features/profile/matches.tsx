@@ -3,20 +3,29 @@
 import { useState } from "react";
 import Link from "next/link";
 import { Facts, TextList } from "@/components/editorial";
-import { formatDate } from "@/lib/format-date";
+import { countdown, describeDeadline } from "@/lib/deadline";
 import type { Scholarship } from "@/lib/scholarship-schema";
 import { mandatoryStatus, matchSorts, sortMatches } from "./matching";
 import { useProfileStorage } from "./storage";
 
-export function Matches({ awards, today }: { awards: Scholarship[]; today: string }) {
+const regions = new Intl.DisplayNames(["en"], { type: "region" });
+
+export function Matches({ awards, now: instant }: { awards: Scholarship[]; now: string }) {
   const storage = useProfileStorage();
   const [ordering, setOrdering] = useState("alignment");
   if (!storage) return <p>Loading browser matches…</p>;
   const { profile, preferences } = storage.record;
-  const items = sortMatches(awards, profile, preferences, ordering, today);
+  if (!Object.values(profile).some((value) => value != null)) {
+    return <p className="empty">No profile is saved in this browser. <Link href="/profile">Add profile details</Link> to
+      compare awards, or <Link href="/scholarships">browse all scholarships</Link>.</p>;
+  }
+  const now = new Date(instant);
+  const items = sortMatches(awards, profile, preferences, ordering, now);
   return <>
-    {!Object.values(profile).some((value) => value != null) &&
-      <p className="workspace-notice">Add profile details to evaluate requirements and see alignment where source evidence supports it.</p>}
+    <p className="workspace-notice">Open possibilities are listed first. Only the MEXT Bangladesh and Australia Awards
+      calls have structured rules; for other awards, check the listed requirements yourself. Matching reads citizenship,
+      residence, application country, degree recognition, English status, relevant work experience, the course question
+      and preferred disciplines. IELTS bands, CGPA and budget are not evaluated.</p>
     <div className="workspace-form workspace-panel workspace-narrow">
       <label>Sort opportunities
         <select value={ordering} onChange={(event) => setOrdering(event.target.value)}>
@@ -25,15 +34,18 @@ export function Matches({ awards, today }: { awards: Scholarship[]; today: strin
       </label>
     </div>
     {items.length === 0 && <p>No opportunities match your destination settings.</p>}
-    {items.map(({ award, alignment, requirements, completeness, applicable, fields, priority, closed, deadline, gaps, routeAvailable }) =>
+    {items.map(({ award, alignment, score, tier, requirements, completeness, applicable, fields, priority, closed, deadline, gaps, routeAvailable }) =>
       <article key={award.slug} className="workspace-panel match-card">
-        <p className="row-meta">{award.countryCode} · {routeAvailable ? award.cycle?.label ?? "Cycle needs verification" : "Bangladesh route"}</p>
+        <p className="row-meta">{regions.of(award.countryCode)} · {routeAvailable ? award.cycle?.label ?? "Cycle needs verification" : "Bangladesh route"}</p>
         <h2><Link href={`/scholarships/${award.slug}`}>{award.name}</Link></h2>
         <Facts items={[
           ["Mandatory eligibility", routeAvailable ? mandatoryStatus(requirements) : requirements[0].state === "unknown" ? "Citizenship needed" : "Route does not apply"],
-          ["Profile alignment", alignment.score == null ? "Unavailable" : `${alignment.score}% of documented factors`],
+          ["Profile alignment", tier > 0 ? "Not shown for closed or ineligible awards" : score == null ? "Unavailable"
+            : `${alignment.results.filter(({ state }) => state === "satisfied").length} of ${alignment.results.filter(({ state }) => state !== "not applicable").length} documented preferences met`],
           ["Data completeness", `${completeness} of ${applicable} applicable mandatory checks resolved`],
-          ["Deadline", !routeAvailable ? "Check your local route" : closed ? "Recorded cycle closed" : deadline ? formatDate(deadline) : "Needs verification"],
+          ["Deadline", !routeAvailable ? "Check your local route" : closed ? "Recorded cycle closed" : deadline
+            ? [describeDeadline(award.cycle), countdown(award.cycle, now), award.cycle?.tentative && "Tentative"].filter(Boolean).join(" · ")
+            : "Needs verification"],
         ]} />
         {(fields.length > 0 || Number.isFinite(priority)) && <p>
           {Number.isFinite(priority) && "Prioritized destination. "}
