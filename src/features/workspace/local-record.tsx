@@ -80,7 +80,16 @@ export function useLocalRecord<T>(key: string, schema: ZodType<T>, empty: T) {
     }
   }
 
-  return { record, status, save, restore, clear };
+  // Export what is stored, even if it no longer validates, so it can be rescued.
+  function backup() {
+    try {
+      return localStorage.getItem(key) ?? JSON.stringify(record, null, 2);
+    } catch {
+      return JSON.stringify(record, null, 2);
+    }
+  }
+
+  return { record, status, save, restore, clear, backup };
 }
 
 export function LocalBackup<T>({ storage, name }: { storage: ReturnType<typeof useLocalRecord<T>>; name: string }) {
@@ -91,7 +100,7 @@ export function LocalBackup<T>({ storage, name }: { storage: ReturnType<typeof u
       <div className="workspace-form">
         <p>Data stays in this browser. Anyone using this browser profile can access it. Keep your backup private.</p>
         <Button type="button" variant="outline" onClick={() => downloadFile(name + ".json",
-          new Blob([JSON.stringify(storage.record, null, 2)], { type: "application/json" }))}>Export backup</Button>
+          new Blob([storage.backup()], { type: "application/json" }))}>Export backup</Button>
         <label>Import backup<input type="file" accept=".json,application/json" onChange={storage.restore} /></label>
         <Button type="button" variant="outline" onClick={storage.clear}>Clear saved data</Button>
       </div>
