@@ -1,0 +1,81 @@
+"use client";
+
+import { useState, type FormEvent } from "react";
+import { Button } from "@/components/ui/button";
+import { formText } from "@/features/profile/fields";
+import { signedOutKey } from "@/features/profile/storage";
+import { changePassword, signIn, signOut } from "./actions";
+
+// As elsewhere, there is no native submission path, so credentials never reach a URL.
+function useSubmit(run: (form: FormData, element: HTMLFormElement) => Promise<string>) {
+  const [message, setMessage] = useState("");
+  const [busy, setBusy] = useState(false);
+  async function onSubmit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    const element = event.currentTarget;
+    setBusy(true);
+    setMessage("");
+    setMessage(await run(new FormData(element), element).catch(() => "Could not reach the service. Try again."));
+    setBusy(false);
+  }
+  return { message, busy, onSubmit };
+}
+
+export function SignInForm() {
+  const { message, busy, onSubmit } = useSubmit(async (form) => {
+    const error = await signIn(formText(form, "email"), String(form.get("password") ?? ""));
+    // A full load drops every cached page from the previous session.
+    // eslint-disable-next-line @next/next/no-location-assign-relative-destination
+    if (!error) window.location.assign("/profile");
+    return error;
+  });
+  return <form action={() => {}} onSubmit={onSubmit} className="workspace-form workspace-panel">
+    <label>Email <input name="email" type="email" autoComplete="username" required /></label>
+    <label>Password <input name="password" type="password" autoComplete="current-password" required /></label>
+    <Button type="submit" disabled={busy}>Sign in</Button>
+    {message && <p className="workspace-notice" role="alert">{message}</p>}
+  </form>;
+}
+
+export function Account() {
+  const password = useSubmit(async (form, element) => {
+    const error = await changePassword(String(form.get("current") ?? ""), String(form.get("next") ?? ""));
+    if (!error) element.reset();
+    return error || "Password changed. Other sessions were signed out.";
+  });
+  const leave = useSubmit(async () => {
+    await signOut();
+    try {
+      if ("BroadcastChannel" in window) {
+        const channel = new BroadcastChannel(signedOutKey);
+        channel.postMessage("signed-out");
+        channel.close();
+      }
+    } catch {
+      // The storage event and focus fallback cover browsers without BroadcastChannel.
+    }
+    try {
+      // Tells other open tabs to drop the profile from the page. It holds only a time.
+      localStorage.setItem(signedOutKey, String(Date.now()));
+    } catch {
+      // Blocked storage: this tab still reloads signed out.
+    }
+    // eslint-disable-next-line @next/next/no-location-assign-relative-destination
+    window.location.assign("/owner");
+    return "";
+  });
+  return <>
+    <form action={() => {}} onSubmit={leave.onSubmit} className="workspace-form workspace-panel">
+      <p>Signed in as the owner.</p>
+      <Button type="submit" disabled={leave.busy}>Sign out</Button>
+      {leave.message && <p className="workspace-notice" role="alert">{leave.message}</p>}
+    </form>
+    <form action={() => {}} onSubmit={password.onSubmit} className="workspace-form workspace-panel">
+      <h2>Change password</h2>
+      <label>Current password <input name="current" type="password" autoComplete="current-password" required /></label>
+      <label>New password <input name="next" type="password" autoComplete="new-password" minLength={12} maxLength={72} required /></label>
+      <Button type="submit" variant="outline" disabled={password.busy}>Change password</Button>
+      {password.message && <p className="workspace-notice" role="status">{password.message}</p>}
+    </form>
+  </>;
+}
