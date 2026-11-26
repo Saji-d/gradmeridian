@@ -6,10 +6,19 @@ const country = z.string().trim().toUpperCase().regex(/^[A-Z]{2}$/);
 const countries = z.array(country).max(60).transform((codes) => [...new Set(codes)]);
 const band = z.number().min(0).max(9).multipleOf(0.5).nullish();
 const progress = z.enum(["completed", "pending"]).nullish();
+const currency = z.string().trim().toUpperCase().regex(/^[A-Z]{3}$/);
+const timeZone = z.string().trim().max(64).refine((value) => {
+  try {
+    return Boolean(new Intl.DateTimeFormat("en", { timeZone: value }));
+  } catch {
+    return false;
+  }
+});
 
 // Editable starting points for a visitor in Bangladesh. Neither is saved until the visitor saves.
 export const defaultExcludedCountries = ["IN", "PK", "LK", "BT", "NP", "AF"];
 export const bangladeshProfile = { nationality: "BD", residenceCountry: "BD" };
+export const ownerDefaults = { ...bangladeshProfile, timeZone: "Asia/Dhaka", comparisonCurrency: "BDT" };
 
 export function isCountryCode(code: string) {
   return /^[A-Z]{2}$/.test(code) && code !== "ZZ" &&
@@ -58,7 +67,7 @@ export const profileSchema = z.strictObject({
   fundingPreferences: entries,
   tuitionBudget: z.strictObject({
     amount: z.number().min(0).max(1e9),
-    currency: z.string().trim().toUpperCase().regex(/^[A-Z]{3}$/),
+    currency,
   }).nullish(),
   careerInterests: entries,
   allDegreesCompletedInBangladesh: z.enum(["yes", "no", "pending"]).nullish(),
@@ -66,14 +75,18 @@ export const profileSchema = z.strictObject({
   plannedApplicationCountry: country.nullish(),
   relevantFullTimeExperienceMonths: z.number().int().min(0).max(1200).nullish(),
   courseBuildsOnPriorStudy: z.enum(["yes", "no", "pending"]).nullish(),
+  timeZone: timeZone.nullish(),
+  comparisonCurrency: currency.nullish(),
+  preferredSpecialisation: text.nullish(),
 }).superRefine((profile, context) => {
   if (profile.cgpa != null && profile.gradingScale != null && profile.cgpa > profile.gradingScale) {
     context.addIssue({ code: "custom", path: ["cgpa"], message: "CGPA exceeds its original scale." });
   }
 });
 
+// Version 2 adds timeZone, comparisonCurrency and preferredSpecialisation. Version 1 files stay valid.
 export const profileImportSchema = z.strictObject({
-  version: z.literal(1),
+  version: z.union([z.literal(1), z.literal(2)]),
   profile: profileSchema,
   preferences: preferencesSchema.optional(),
 });
