@@ -1867,6 +1867,84 @@
       "verifiedOn": "2026-11-26",
       "applicationProcedure": "Apply to the master's programme through University Admissions before its deadline, then submit the separate Uppsala scholarship application.",
       "applicationFee": null
+    },
+    {
+      "slug": "lund-global-scholarship-2027",
+      "name": "Lund University Global Scholarship",
+      "provider": "Lund University",
+      "providerType": "university",
+      "countryCode": "SE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible Lund master's programmes"
+      ],
+      "fundingType": "varies",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Tuition",
+          "detail": "The award may cover part or all of tuition fees; the amount depends on programme/faculty budget."
+        },
+        {
+          "label": "Living costs",
+          "detail": "Living costs are not covered."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Nationality and fee status",
+          "detail": "Applicants must be citizens outside the EU/EEA and Switzerland and liable to pay tuition fees; Bangladesh meets the nationality scope.",
+          "mandatory": true
+        },
+        {
+          "label": "Programme priority",
+          "detail": "Apply in a regular master's admissions round and rank the Lund programme as first choice.",
+          "mandatory": true
+        },
+        {
+          "label": "Merit",
+          "detail": "Selection is based on academic merit; applicants must also be able to fund living expenses.",
+          "mandatory": true
+        }
+      ],
+      "english": "Meet the English and programme-specific entry requirements of the selected master's programme.",
+      "documents": [
+        "Scholarship motivation letter (maximum 600 words)"
+      ],
+      "cycle": {
+        "label": "Autumn 2027 admission",
+        "opens": null,
+        "closes": null,
+        "notes": "Upcoming; the provider says the scholarship application usually opens in early February but has not published the 2027 dates. The previous round closed 16 February 2026; that is not a 2027 deadline.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "Merit-based tuition grant for high-achieving fee-paying international master's students at Lund University; award size varies and living costs are excluded.",
+      "officialUrl": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+      "applicationUrl": null,
+      "sources": [
+        {
+          "url": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+          "covers": "Eligibility, Bangladesh-inclusive non-EU scope, partial/full tuition award, living-cost exclusion, application process, motivation letter and prior 2026 deadline."
+        },
+        {
+          "url": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards",
+          "covers": "Scholarship overview and Bangladesh among past recipient nationalities."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "The exact 2027 scholarship opening and closing dates have not been published.",
+        "Award value is programme-budget dependent; exact tuition percentage and number of awards are unknown.",
+        "A direct application portal is posted only after the scholarship round opens."
+      ],
+      "verifiedOn": "2026-11-26",
+      "applicationProcedure": "Apply to a master's programme through University Admissions and pay the application fee; submit a separate scholarship form when Lund opens its scholarship application round.",
+      "applicationFee": null
     }
   ]
 }
