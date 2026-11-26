@@ -321,6 +321,13 @@ a.month[aria-current] { background: var(--primary); border-color: var(--primary)
 .compare-tray ul { display: flex; flex-wrap: wrap; gap: .4rem; }
 .compare-tray .chip span { max-width: 13rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
+/* IELTS libraries */
+.library-filters { grid-template-columns: minmax(0, 1.6fr) repeat(3, minmax(0, 1fr)) auto; padding-bottom: .9rem; }
+.library-filters > button { grid-column: auto; grid-row: auto; }
+.row details { position: relative; z-index: 1; width: fit-content; max-width: 100%; }
+.row summary { min-height: 44px; align-content: center; color: var(--primary); font-weight: 700; }
+.row details p { padding-bottom: .35rem; }
+
 /* Detail pages */
 .crumbs { display: flex; flex-wrap: wrap; gap: .15rem .5rem; margin-bottom: .75rem; font-size: .88rem; color: var(--subtle); }
 .crumbs li { display: inline-flex; align-items: center; gap: .5rem; }
@@ -362,6 +369,8 @@ a.month[aria-current] { background: var(--primary); border-color: var(--primary)
   .scholarship-filters > label:first-of-type { grid-column: 1 / -1; }
   .academic-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .academic-filters > button { grid-column: 1 / -1; }
+  .library-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .library-filters > label:first-of-type, .library-filters > button { grid-column: 1 / -1; }
 }
 @media (max-width: 610px) {
   .top { position: static; }

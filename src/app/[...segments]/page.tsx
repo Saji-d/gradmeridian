@@ -27,7 +27,7 @@ function hasKey<T extends object>(object: T, key: PropertyKey): key is keyof T {
   return Object.hasOwn(object, key);
 }
 
-function route(segments: string[]) {
+function route(segments: string[], query: DiscoveryQuery = {}) {
   const [section, child] = segments;
   const key = segments.join("/");
   if (key === "disciplines") return { title: "Academic disciplines", page: <Disciplines /> };
@@ -40,7 +40,7 @@ function route(segments: string[]) {
   const skill = skillNav.find((entry) => entry.href === `/${key}`);
   if (skill) return { title: skill.label, page: <IeltsSkill skill={skill.id} /> };
   if (section === "ielts" && segments.length === 2 && hasKey(libraryTitles, child)) {
-    return { title: libraryTitles[child], page: <IeltsLibrary section={child} /> };
+    return { title: libraryTitles[child], page: <IeltsLibrary section={child} query={query} /> };
   }
 
   if (section === "ielts" && segments.length === 2 && hasKey(languageTitles, child)) {
@@ -106,10 +106,11 @@ export async function generateMetadata({ params }: Props) {
 export default async function CatalogPage({ params, searchParams }: Props) {
   const segments = (await params).segments;
   const [section, slug] = segments;
+  const query = await searchParams;
   if (segments.length <= 2 && hasKey(studyTitles, section)) {
-    return <StudyCatalog section={section} slug={slug} query={await searchParams} />;
+    return <StudyCatalog section={section} slug={slug} query={query} />;
   }
-  const result = route(segments);
+  const result = route(segments, query);
   if (!result?.title) notFound();
   return result.page;
 }
