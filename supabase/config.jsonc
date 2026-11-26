@@ -2,5 +2,5 @@
   "project_id": "GradMeridian",
   "api": { "port": 54321, "schemas": ["public", "graphql_public"] },
   "db": { "port": 54322, "major_version": 17, "seed": { "enabled": false } },
-  "auth": { "enabled": false, "enable_signup": false, "enable_anonymous_sign_ins": false }
+  "auth": { "enabled": true, "enable_signup": false, "enable_anonymous_sign_ins": false }
 }
