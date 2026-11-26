@@ -46,7 +46,7 @@ export function Account() {
     return error || "Password changed. Other sessions were signed out.";
   });
   const leave = useSubmit(async (form) => {
-    if (await anyUnsaved() && !window.confirm("Some changes are not saved to your account yet. Sign out and lose them?")) {
+    if (await anyUnsaved() && !window.confirm("Some changes are not saved to your account yet. This device keeps them encrypted and sends them after you sign in here again. Sign out?")) {
       return "You are still signed in. Wait for the changes to save, then sign out.";
     }
     const remove = form.get("remove") === "on";

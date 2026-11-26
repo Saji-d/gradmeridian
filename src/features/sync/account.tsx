@@ -4,6 +4,7 @@ import { createContext, useContext, useEffect, useState, useSyncExternalStore, t
 import { Button } from "@/components/ui/button";
 import { signedOutKey } from "@/features/profile/storage";
 import { backupBrowserData } from "@/features/workspace/browser-data";
+import { downloadFile } from "@/features/workspace/local-record";
 import { bookmarkBackup } from "@/components/scholarship-bookmarks";
 import { differences, mergeRecords } from "./merge";
 import { recordNames, storageNames, type RecordName } from "./records";
@@ -136,12 +137,24 @@ export function AccountNotice() {
   }
   if (mode !== "account") return null;
   const unsent = store.failed() && <div className="workspace-notice" role="alert">
-    <p>Some changes are not saved to your account yet. They stay on this page until they are sent.</p>
+    <p>Some changes are not saved to your account yet. They are kept encrypted on this device and sent when the connection returns.</p>
     <Button type="button" variant="outline" onClick={store.retry}>Retry saving</Button>
+  </div>;
+  const clashing = store.clashes();
+  const recovered = clashing.length > 0 && <div className="workspace-notice" role="alert">
+    <p>Some changes made while saving was not possible clash with newer saved ones. The newer ones were kept.</p>
+    <p className="bookmark-controls">
+      <Button type="button" variant="outline" onClick={() => downloadFile("gradmeridian-unsent-changes.json",
+        new Blob([JSON.stringify(clashing.map(({ name, value }) => ({ name, value })), null, 2)], { type: "application/json" }))}>
+        Download my unsent version</Button>
+      <Button type="button" variant="outline" onClick={() => {
+        if (window.confirm("Discard the unsent version? Download it first if you need it.")) store.dismissClashes();
+      }}>Discard it</Button>
+    </p>
   </div>;
   const found = waiting();
   const report = message && <p role="status">{message}</p>;
-  if (hidden || !found.length) return <>{unsent}{message && <div className="workspace-notice">{report}</div>}</>;
+  if (hidden || !found.length) return <>{recovered}{unsent}{message && <div className="workspace-notice">{report}</div>}</>;
 
   async function move() {
     setBusy(true);
@@ -182,7 +195,7 @@ export function AccountNotice() {
     }
   }
 
-  return <>{unsent}<div className="workspace-notice">
+  return <>{recovered}{unsent}<div className="workspace-notice">
     <p>This browser still holds {found.map((name) => labels[name]).join(", ")} saved before you signed in.
       Adding them keeps what your account already has; a backup file is downloaded before anything is removed here.</p>
     <p className="bookmark-controls">
