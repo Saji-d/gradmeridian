@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Show dates, countdowns and reminders in Asia/Dhaka, keeping each provider's date, time and zone, with no invented times.
+- List open possibilities before ineligible and closed awards in My Matches, and keep overdue tasks in Reminders.
+- Added editable Bangladesh defaults, field-level profile errors and warnings for unsaved edits.
+- Added nine Swedish and Finnish awards for 2027, corrected the Eiffel opening date and replaced broken source links.
+- Fixed academic search, stale filters, mobile menu layout, silent snapshot fallback and the review queue limit.
+- Added a migration that archives unpublished awards, keeps record review dates and removes unused signed-in write grants.
 - Added original IELTS exercises, writing drafts, consent-based local recording, study plans and practice history.
 - Added browser application tracking, document preparation, shortlists, reminders, validated backups and CSV and calendar downloads.
 - Expanded the bundled scholarship catalogue to 20 reviewed records and retained search during database outages.
