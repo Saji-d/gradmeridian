@@ -156,7 +156,9 @@
         }
       ],
       "verifiedOn": "2026-11-25",
-      "scholarshipSlugs": []
+      "scholarshipSlugs": [
+        "kth-scholarship-2027"
+      ]
     },
     {
       "slug": "aalto-university",
@@ -183,7 +185,9 @@
         }
       ],
       "verifiedOn": "2026-11-25",
-      "scholarshipSlugs": []
+      "scholarshipSlugs": [
+        "aalto-excellence-scholarship-2027"
+      ]
     },
     {
       "slug": "university-of-helsinki",
@@ -210,7 +214,9 @@
         }
       ],
       "verifiedOn": "2026-11-25",
-      "scholarshipSlugs": []
+      "scholarshipSlugs": [
+        "helsinki-scholarship-programme-2027"
+      ]
     },
     {
       "slug": "politecnico-di-milano",
@@ -532,7 +538,9 @@
       "fundingUrl": null,
       "rorId": null,
       "rankings": [],
-      "scholarshipSlugs": [],
+      "scholarshipSlugs": [
+        "liu-international-scholarship-2027"
+      ],
       "verifiedOn": "2026-11-25",
       "sources": [
         {
@@ -589,7 +597,9 @@
       "fundingUrl": null,
       "rorId": null,
       "rankings": [],
-      "scholarshipSlugs": [],
+      "scholarshipSlugs": [
+        "lund-global-scholarship-2027"
+      ],
       "verifiedOn": "2026-11-25",
       "sources": [
         {
