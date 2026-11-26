@@ -1,5 +1,5 @@
 import { expect, test } from "vitest";
-import { mergeRecords } from "../src/features/sync/merge";
+import { differences, mergeRecords } from "../src/features/sync/merge";
 
 const study = { version: 1, completed: [], sessions: [], drafts: { task1: "", task2: "" } };
 const id = (digit: number) => `0000000${digit}-0000-4000-8000-000000000000`;
@@ -19,4 +19,11 @@ test("adds what the browser holds without replacing what the account holds", () 
 test("takes the browser copy when the account is empty and rejects an invalid one", () => {
   expect(mergeRecords("ielts", undefined, study)).toEqual(study);
   expect(() => mergeRecords("applications", undefined, { version: 9 })).toThrow();
+});
+
+test("names whatever the browser holds that the account did not take", () => {
+  const account = { ...study, drafts: { task1: "account draft", task2: "" } };
+  const browser = { ...study, drafts: { task1: "browser draft", task2: "second" } };
+  expect(differences("ielts", mergeRecords("ielts", account, browser), browser)).toEqual(["a different writing draft for Task 1"]);
+  expect(differences("ielts", mergeRecords("ielts", undefined, browser), browser)).toEqual([]);
 });

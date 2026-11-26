@@ -264,6 +264,21 @@ test.describe("with the local stack", () => {
     await expect.poll(() => sql("select jsonb_array_length(record->'universities') from public.owner_record where key = 'bookmarks'")).toBe("1");
     expect(sql("select record->>'scholarships' from public.owner_record where key = 'bookmarks'")).toBe("[]");
 
+    // Both devices bookmark the same unsaved item from stale copies: it stays bookmarked.
+    await phone.goto("/programs");
+    await page.goto("/programs");
+    const programme = (target: Page) => target.getByRole("button", { name: /^Bookmark / }).first();
+    await expect(programme(page)).toBeVisible();
+    await expect(programme(phone)).toBeVisible();
+    const programmes = () => sql("select jsonb_array_length(record->'programs') from public.owner_record where key = 'bookmarks'");
+    await programme(phone).click();
+    await expect.poll(programmes).toBe("1");
+    await programme(page).click();
+    await expect(programme(page)).toHaveAttribute("aria-pressed", "true");
+    await page.reload();
+    await expect(programme(page)).toHaveAttribute("aria-pressed", "true");
+    expect(programmes()).toBe("1");
+
     // Visitors and other accounts get nothing.
     const rows = `${api}/rest/v1/owner_record?select=*`;
     expect((await request.get(rows, { headers: { apikey: key } })).status()).toBe(401);
