@@ -1,0 +1,432 @@
+{
+  "verifiedOn": "2026-11-26",
+  "items": [
+    {
+      "slug": "swedish-institute-global-professionals-2027",
+      "name": "Swedish Institute Scholarship for Global Professionals",
+      "provider": "Swedish Institute",
+      "providerType": "public_agency",
+      "countryCode": "SE",
+      "degreeLevels": ["masters"],
+      "fields": ["Eligible master's programmes"],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {"label": "Tuition", "detail": "Full tuition fees, paid directly to the Swedish university."},
+        {"label": "Living allowance", "detail": "SEK 12,000 per month."},
+        {"label": "Travel grant", "detail": "SEK 15,000 one-time grant; not paid to scholars already living in Sweden."}
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {"label": "Nationality", "detail": "Bangladesh is one of the eligible countries for the 2027/28 scholarship.", "mandatory": true},
+        {"label": "Work experience", "detail": "Applicants from Bangladesh need at least 3,000 hours of work experience before February 2027, accumulated from no more than three employers.", "mandatory": true},
+        {"label": "Programme and admission", "detail": "Apply to an eligible master's programme and be admitted or conditionally admitted to an eligible programme by 1 April 2027.", "mandatory": true}
+      ],
+      "english": "The scholarship has no single English threshold; meet the chosen master's programme's language requirements.",
+      "documents": [],
+      "cycle": {
+        "label": "Autumn 2027 / 2027-28",
+        "opens": "2027-02-08",
+        "closes": "2027-02-24",
+        "notes": "Upcoming as verified 2026-11-26. SI says the portal closes at 14:59 CET on 24 February 2027.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "Competitive Swedish Institute funding for eligible master's applicants, including Bangladeshi applicants who meet the work-experience and admission conditions.",
+      "officialUrl": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+      "applicationUrl": null,
+      "sources": [
+        {"url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/", "covers": "Bangladesh eligibility, work-experience threshold, eligible programmes, tuition, stipend, travel grant and 8-24 February 2027 application window."},
+        {"url": "https://si.se/en/apply/faq-scholarships-on-masters-level/", "covers": "Autumn 2027 admissions and scholarship timing, and the 1 April 2027 admission condition."}
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "SI's robots policy is restricted in the existing source register; the official pages were read directly for this review, but automated fetching should not be enabled without renewed permission.",
+        "The complete 2027 document checklist and a direct application-portal URL were not verified."
+      ],
+      "verifiedOn": "2026-11-26",
+      "applicationProcedure": "Apply for an eligible master's programme through University Admissions, then submit a separate scholarship application during SI's February window.",
+      "applicationFee": null
+    },
+    {
+      "slug": "si-pioneering-women-stem-2027",
+      "name": "Swedish Institute Scholarship for Pioneering Women in STEM",
+      "provider": "Swedish Institute",
+      "providerType": "public_agency",
+      "countryCode": "SE",
+      "degreeLevels": ["masters"],
+      "fields": ["Eligible STEM master's programmes"],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {"label": "Tuition", "detail": "Full tuition fees, paid directly to the Swedish university."},
+        {"label": "Living allowance", "detail": "SEK 12,000 per month."},
+        {"label": "Travel grant", "detail": "SEK 15,000 one-time grant; not paid to scholars already living in Sweden."}
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {"label": "Applicant", "detail": "For women applicants from the eligible countries, including Bangladesh, applying to an eligible STEM master's programme.", "mandatory": true},
+        {"label": "Work experience", "detail": "At least 3,000 hours before February 2027, accumulated from no more than three employers.", "mandatory": true},
+        {"label": "Programme and admission", "detail": "Applicants must be admitted or conditionally admitted to an eligible STEM master's programme by 1 April 2027.", "mandatory": true}
+      ],
+      "english": "The scholarship has no single English threshold; meet the chosen master's programme's language requirements.",
+      "documents": [],
+      "cycle": {
+        "label": "Autumn 2027 / 2027-28",
+        "opens": "2027-02-08",
+        "closes": "2027-02-24",
+        "notes": "Upcoming as verified 2026-11-26. SI says the portal closes at 14:59 CET on 24 February 2027.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "Full tuition and living support for eligible women applicants from Bangladesh and other listed countries pursuing selected STEM master's programmes in Sweden.",
+      "officialUrl": "https://si.se/en/apply/scholarships/pioneeringwomeninstem/",
+      "applicationUrl": null,
+      "sources": [
+        {"url": "https://si.se/en/apply/scholarships/pioneeringwomeninstem/", "covers": "Award benefits, 2027 dates, work experience, STEM programme and admission conditions."},
+        {"url": "https://www.kth.se/en/studies/master/admissions/scholarships", "covers": "Bangladesh is included among the countries eligible for the SI Pioneering Women in STEM scholarship."},
+        {"url": "https://si.se/en/apply/faq-scholarships-on-masters-level/", "covers": "Autumn 2027 programme admission requirements and scholarship timing."}
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "SI's robots policy is restricted in the existing source register; the official pages were read directly for this review, but automated fetching should not be enabled without renewed permission.",
+        "The complete 2027 document checklist and a direct application-portal URL were not verified."
+      ],
+      "verifiedOn": "2026-11-26",
+      "applicationProcedure": "Apply to an eligible STEM master's programme, then submit a separate SI scholarship application during the February window.",
+      "applicationFee": null
+    },
+    {
+      "slug": "kth-scholarship-2027",
+      "name": "KTH Scholarship",
+      "provider": "KTH Royal Institute of Technology",
+      "providerType": "university",
+      "countryCode": "SE",
+      "degreeLevels": ["masters"],
+      "fields": ["KTH master's programmes"],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {"label": "Tuition", "detail": "Full tuition fee for the first and second year, subject to satisfactory first-year study results."},
+        {"label": "Living costs", "detail": "No living-cost support is provided."}
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {"label": "Tuition status", "detail": "Applicants must be liable to pay tuition fees at KTH; Bangladeshi citizens are generally fee-paying unless an exemption applies.", "mandatory": true},
+        {"label": "Programme choice", "detail": "The KTH master's programme must be the applicant's first priority in the University Admissions application.", "mandatory": true},
+        {"label": "Selection", "detail": "Selection is competitive and based on academic excellence and the applicant's motivation and suitability.", "mandatory": true}
+      ],
+      "english": "Meet the English and programme-specific entry requirements of the chosen KTH master's programme.",
+      "documents": [],
+      "cycle": {
+        "label": "Autumn 2027 admission",
+        "opens": "2026-12-01",
+        "closes": "2027-01-15",
+        "notes": "Upcoming. The official scholarship page gives dates but does not state a deadline time or time zone.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "Competitive tuition-fee scholarship for prospective master's students at KTH; it does not fund living costs.",
+      "officialUrl": "https://www.kth.se/en/studies/master/kth-scholarship-1.72827",
+      "applicationUrl": null,
+      "sources": [
+        {"url": "https://www.kth.se/en/studies/master/kth-scholarship-1.72827", "covers": "2027 application dates, full tuition coverage, continuation condition and eligibility."},
+        {"url": "https://www.kth.se/en/studies/master/admissions/scholarships", "covers": "KTH's scholarship options and the fee-paying applicant scope."}
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "The public page does not specify a cutoff time or time zone for the scholarship deadline.",
+        "The separate scholarship application portal URL and a complete document checklist were not verified."
+      ],
+      "verifiedOn": "2026-11-26",
+      "applicationProcedure": "Apply for a master's programme through University Admissions and submit a separate KTH scholarship application within the stated scholarship window.",
+      "applicationFee": null
+    },
+    {
+      "slug": "uppsala-global-scholarship-2027",
+      "name": "Uppsala University Global Scholarship",
+      "provider": "Uppsala University",
+      "providerType": "university",
+      "countryCode": "SE",
+      "degreeLevels": ["masters"],
+      "fields": ["International master's programmes except listed exclusions"],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {"label": "Tuition", "detail": "Full tuition fee for the eligible master's programme."},
+        {"label": "Living costs", "detail": "No living-cost support is provided."}
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {"label": "Nationality", "detail": "Open to citizens outside the EU/EEA and Switzerland, including Bangladeshi applicants.", "mandatory": true},
+        {"label": "Programme priority", "detail": "The Uppsala master's programme must be ranked as the applicant's first priority.", "mandatory": true},
+        {"label": "Academic and admissions requirements", "detail": "Demonstrate academic talent, meet programme entry requirements, and submit the application fee and complete supporting documents by the admissions deadline.", "mandatory": true}
+      ],
+      "english": "Meet the English and programme-specific entry requirements of the chosen master's programme.",
+      "documents": [],
+      "cycle": {
+        "label": "Autumn 2027 admission",
+        "opens": "2027-01-16",
+        "closes": "2027-02-01",
+        "notes": "Upcoming. The scholarship page gives dates without a cutoff time or time zone. Scholarship availability excludes several programmes listed on the official page.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "Competitive full-tuition scholarship for fee-paying international master's applicants whose first-priority programme is at Uppsala University.",
+      "officialUrl": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships",
+      "applicationUrl": null,
+      "sources": [
+        {"url": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships", "covers": "Autumn 2027 scholarship application dates, nationality scope, tuition-only coverage, first-priority rule and exclusions."},
+        {"url": "https://www.uu.se/en/study/masters-studies.html", "covers": "Autumn 2027 master's application deadline and admission process."}
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "The scholarship page does not specify a cutoff time or time zone for the scholarship deadline.",
+        "The scholarship portal URL and a complete document checklist were not verified."
+      ],
+      "verifiedOn": "2026-11-26",
+      "applicationProcedure": "Apply to the master's programme through University Admissions before its deadline, then submit the separate Uppsala scholarship application.",
+      "applicationFee": null
+    },
+    {
+      "slug": "lund-global-scholarship-2027",
+      "name": "Lund University Global Scholarship",
+      "provider": "Lund University",
+      "providerType": "university",
+      "countryCode": "SE",
+      "degreeLevels": ["masters"],
+      "fields": ["Eligible Lund master's programmes"],
+      "fundingType": "varies",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {"label": "Tuition", "detail": "The award may cover part or all of tuition fees; the amount depends on programme/faculty budget."},
+        {"label": "Living costs", "detail": "Living costs are not covered."}
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {"label": "Nationality and fee status", "detail": "Applicants must be citizens outside the EU/EEA and Switzerland and liable to pay tuition fees; Bangladesh meets the nationality scope.", "mandatory": true},
+        {"label": "Programme priority", "detail": "Apply in a regular master's admissions round and rank the Lund programme as first choice.", "mandatory": true},
+        {"label": "Merit", "detail": "Selection is based on academic merit; applicants must also be able to fund living expenses.", "mandatory": true}
+      ],
+      "english": "Meet the English and programme-specific entry requirements of the selected master's programme.",
+      "documents": ["Scholarship motivation letter (maximum 600 words)"],
+      "cycle": {
+        "label": "Autumn 2027 admission",
+        "opens": null,
+        "closes": null,
+        "notes": "Upcoming; the provider says the scholarship application usually opens in early February but has not published the 2027 dates. The previous round closed 16 February 2026; that is not a 2027 deadline.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "Merit-based tuition grant for high-achieving fee-paying international master's students at Lund University; award size varies and living costs are excluded.",
+      "officialUrl": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+      "applicationUrl": null,
+      "sources": [
+        {"url": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship", "covers": "Eligibility, Bangladesh-inclusive non-EU scope, partial/full tuition award, living-cost exclusion, application process, motivation letter and prior 2026 deadline."},
+        {"url": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards", "covers": "Scholarship overview and Bangladesh among past recipient nationalities."}
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "The exact 2027 scholarship opening and closing dates have not been published.",
+        "Award value is programme-budget dependent; exact tuition percentage and number of awards are unknown.",
+        "A direct application portal is posted only after the scholarship round opens."
+      ],
+      "verifiedOn": "2026-11-26",
+      "applicationProcedure": "Apply to a master's programme through University Admissions and pay the application fee; submit a separate scholarship form when Lund opens its scholarship application round.",
+      "applicationFee": null
+    },
+    {
+      "slug": "liu-international-scholarship-2027",
+      "name": "LiU International Scholarship",
+      "provider": "Linköping University",
+      "providerType": "university",
+      "countryCode": "SE",
+      "degreeLevels": ["masters"],
+      "fields": ["Linköping University master's programmes"],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 50,
+      "benefits": [
+        {"label": "Tuition", "detail": "Tuition fees are normally reduced by 50%; the university may set the percentage and selection rules for a given round."},
+        {"label": "Living costs", "detail": "No living-cost support is described on the scholarship page."}
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {"label": "Tuition status", "detail": "For international master's students required to pay tuition fees; Bangladesh is outside the EU/EEA and Switzerland.", "mandatory": true},
+        {"label": "Selection", "detail": "A limited number of scholarships are offered to applicants with significant academic potential; eligible admitted students are invited to apply.", "mandatory": true},
+        {"label": "Continuation", "detail": "To retain the award for the following year, students must pass at least 75% of their first-year courses by 1 July.", "mandatory": true}
+      ],
+      "english": "Meet the English and programme-specific entry requirements of the chosen master's programme.",
+      "documents": [],
+      "cycle": {
+        "label": "Autumn 2027 admission",
+        "opens": null,
+        "closes": null,
+        "notes": "The university says the 2027 scholarship application opens in early April after admission results; exact dates and deadline time zone are not published. Do not use the 15 January 2027 programme deadline as the scholarship deadline.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "A competitive tuition reduction for high-potential fee-paying international master's students at Linköping University.",
+      "officialUrl": "https://liu.se/en/article/scholarships",
+      "applicationUrl": null,
+      "sources": [
+        {"url": "https://liu.se/en/article/scholarships", "covers": "LiU International Scholarship eligibility, normal 50% tuition reduction, continuation requirement and 2027 early-April application timing."},
+        {"url": "https://liu.se/en/education/degree-studies", "covers": "Fee-paying status and autumn 2027 master's application dates."}
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "Exact 2027 scholarship application dates and time zone are not yet published.",
+        "The 50% figure is the normal reduction; the exact award percentage for the 2027 round is not guaranteed.",
+        "The direct scholarship form URL and required documents were not verified."
+      ],
+      "verifiedOn": "2026-11-26",
+      "applicationProcedure": "Apply to an eligible master's programme through University Admissions. The scholarship form opens for eligible admitted applicants after selection results in early April.",
+      "applicationFee": null
+    },
+    {
+      "slug": "aalto-excellence-scholarship-2027",
+      "name": "Aalto University Excellence Scholarship",
+      "provider": "Aalto University",
+      "providerType": "university",
+      "countryCode": "FI",
+      "degreeLevels": ["masters"],
+      "fields": ["Aalto English-taught master's programmes in Finland"],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {"label": "Tuition", "detail": "A 100% tuition-fee waiver for the normative two-year master's study period."},
+        {"label": "Living costs", "detail": "Living costs are not covered."}
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {"label": "Tuition status", "detail": "Prospective students liable to pay tuition fees may apply; Bangladeshi applicants are generally fee-paying unless exempt under Finnish residence rules.", "mandatory": true},
+        {"label": "Programme application", "detail": "Apply to an eligible Aalto master's programme in the 2027 admission round.", "mandatory": true}
+      ],
+      "english": "Meet the English and programme-specific entry requirements of the selected master's programme.",
+      "documents": [],
+      "cycle": {
+        "label": "Autumn 2027 admission",
+        "opens": "2026-12-07",
+        "closes": "2027-01-05",
+        "notes": "Upcoming. The official application form closes at 23:59 UTC+2 on 5 January 2027; scholarship applicants use the same admission form.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false,
+        "closesTime": "23:59",
+        "timeZone": "Europe/Helsinki"
+      },
+      "summary": "Competitive full tuition-fee waiver for fee-paying master's applicants at Aalto; it does not cover living costs.",
+      "officialUrl": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+      "applicationUrl": "https://studyinfo.fi/",
+      "sources": [
+        {"url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees", "covers": "Tuition-fee liability, full tuition waiver, no living-cost support, scholarship application method and normative two-year duration."},
+        {"url": "https://www.aalto.fi/en/admission-services/apply-to-masters-programmes", "covers": "Autumn 2027 master's application window, 23:59 UTC+2 closing time and programme eligibility."}
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "The number of awards is not stated, and programme-level evaluation criteria vary."
+      ],
+      "verifiedOn": "2026-11-26",
+      "applicationProcedure": "Apply for the scholarship on the same form as the master's application during the application period.",
+      "applicationFee": null
+    },
+    {
+      "slug": "helsinki-scholarship-programme-2027",
+      "name": "University of Helsinki Scholarship Programme",
+      "provider": "University of Helsinki",
+      "providerType": "university",
+      "countryCode": "FI",
+      "degreeLevels": ["masters"],
+      "fields": ["International master's programmes in English"],
+      "fundingType": "varies",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {"label": "Tuition", "detail": "For the 2027 application round, tuition fee waivers cover either 50% or 100% of tuition; only a limited number are awarded and most cover 50%."},
+        {"label": "Living costs", "detail": "Living costs are not covered."}
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {"label": "Tuition status", "detail": "Scholarships are for applicants liable to pay tuition fees; Bangladeshi applicants are generally fee-paying unless a Finnish residence-status exemption applies.", "mandatory": true},
+        {"label": "Admission", "detail": "Apply to an eligible international master's programme; programme admission and scholarship selection are separate decisions.", "mandatory": true}
+      ],
+      "english": "Meet the English and programme-specific entry requirements of the selected master's programme.",
+      "documents": [],
+      "cycle": {
+        "label": "Autumn 2027 admission",
+        "opens": "2027-01-05",
+        "closes": "2027-01-19",
+        "notes": "Upcoming. International master's application and scholarship round: 5 January 2027 at 08:00 to 19 January 2027 at 23:59, UTC+2. Verify the programme-specific form and waiver conditions.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "Limited 50% or 100% tuition-fee waivers for fee-paying international master's applicants at the University of Helsinki.",
+      "officialUrl": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+      "applicationUrl": "https://studyinfo.fi/",
+      "sources": [
+        {"url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme", "covers": "2027 waiver types, fee-paying eligibility and living-cost exclusion."},
+        {"url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-international-masters-programmes/how-apply", "covers": "Autumn 2027 application window and UTC+2 opening and closing times."}
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "Programme-specific scholarship application steps and award-continuation conditions must be checked on the selected programme's current page.",
+        "Exact award numbers and the scholarship deadline's own time-zone statement were not separately verified."
+      ],
+      "verifiedOn": "2026-11-26",
+      "applicationProcedure": "Apply to an international master's programme in Studyinfo during the January application period and submit the scholarship request as part of that application.",
+      "applicationFee": null
+    },
+    {
+      "slug": "tampere-tuition-scholarship-2027",
+      "name": "Tampere University tuition fee scholarship",
+      "provider": "Tampere University",
+      "providerType": "university",
+      "countryCode": "FI",
+      "degreeLevels": ["masters"],
+      "fields": ["English-taught master's programmes"],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 50,
+      "benefits": [
+        {"label": "Tuition", "detail": "Tuition-fee scholarships awarded at admission cover 50% of tuition for the programme duration."},
+        {"label": "Living costs", "detail": "No living-cost allowance is described on the scholarship page."}
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {"label": "Tuition status", "detail": "Open to merited fee-paying students from outside the EU/EEA and Switzerland, including Bangladesh.", "mandatory": true},
+        {"label": "Selection", "detail": "Scholarships are awarded to high-achieving and motivated applicants; confirm any programme-specific criteria in the admission call.", "mandatory": true}
+      ],
+      "english": "Meet the English and programme-specific entry requirements of the selected master's programme.",
+      "documents": [],
+      "cycle": {
+        "label": "Autumn 2027 admission",
+        "opens": "2026-12-14",
+        "closes": "2027-01-07",
+        "notes": "Upcoming. The master's application window is 14 December 2026 at 08:00 to 7 January 2027 at 23:59, UTC+2. Scholarship timing is tied to admission; confirm the programme-specific scholarship form.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "A 50% tuition reduction for the programme duration for selected fee-paying master's applicants at Tampere University.",
+      "officialUrl": "https://www.tuni.fi/en/study-with-us/apply-to-tampere-university/financial-matters/tuition-fees",
+      "applicationUrl": "https://studyinfo.fi/",
+      "sources": [
+        {"url": "https://www.tuni.fi/en/study-with-us/apply-to-tampere-university/financial-matters/tuition-fees", "covers": "Tuition-fee liability and 50% at-admission scholarship for the programme duration."},
+        {"url": "https://www.tuni.fi/en/tau/masters-programmes/applying", "covers": "Autumn 2027 master's application window, time and time zone."}
+      ],
+      "status": "needs_review",
+      "missing": [
+        "Tampere's scholarship and application pages returned HTTP 406 during independent verification; re-confirm current 2027 terms and dates from the official pages before treating this record as verified.",
+        "A separate scholarship deadline or application form requirement was not verified.",
+        "Exact award count, programme-level criteria and documentation for the scholarship are not stated in the pages checked."
+      ],
+      "verifiedOn": "2026-11-26",
+      "applicationProcedure": "Apply through Studyinfo during the master's application period; Tampere states that the tuition-fee scholarship is awarded at admission.",
+      "applicationFee": null
+    }
+  ]
+}
