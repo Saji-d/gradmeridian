@@ -31,5 +31,6 @@ Use the semantic tokens in `src/app/globals.css`. Light mode is cool paper with 
 ## Verified data and states
 
 - Display dates and source links with the records they support. Unknown fields display “Not verified” alongside any recorded caveats. Treat dated application cycles as historical when their closing dates pass.
+- Visa outcome tables keep nationality, permit category and period explicit; show observed counts, the rate formula and denominator/sample size only when official counts match. Identify unavailable breakdowns rather than showing zero, flag small samples and reliability notes, and never frame an administrative rate as a personal probability. Keep wide tables keyboard-accessible and horizontally scrollable on narrow screens; use classes rather than inline styles under the CSP.
 - Show empty results with a recovery action. Use an accessible loading status, a retry for rendering errors and a return link for missing pages.
 - Explain unavailable Phase 1 features where users would expect to use them. The public catalogue includes all available verified destinations. Country exclusions are optional browser-local preferences and apply only to My Matches.

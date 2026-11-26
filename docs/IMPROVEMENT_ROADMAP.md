@@ -10,20 +10,27 @@ Phases A to F come from the improvement specification. The owner added requireme
 | **C1: spouse, visa and cost evidence** | Spouse and visa evidence deployed 2026-11-26 | L | Eighteen destinations have source-linked dependant eligibility, joint-application timing, spouse work rights, proof of funds, fees, processing information, insurance, accommodation, family allowances and approval statistics. Record unavailability; keep immigration separate from academic eligibility and award funding. Couple living-cost estimates are not built. |
 | **E2: eligibility** | Planned (phase 6 below) | L | Source-backed rules for every award, government, fully funded, Swedish and Finnish first, then CSE and Information Systems programmes. Personal status on listing rows. Temporary manual check for guests. |
 | **E3: money** | Implemented | M | Server-cached Treasury rates with a dated repository fallback. Two browser-local plans compare evidence-backed application and visa fees, remaining tuition, two-person travel, housing, living and insurance with stipend and confirmed family support. Proof of funds is separate. Unknown costs stay editable and keep the total incomplete; no two-person budget filter until destination cost evidence supports one. No database or sync changes. |
-| **C2: data expansion** | Funding and application-fee slice deployed 2026-11-27; remaining expansion planned | L | Application fees and funding details, with evidence-backed no-fee and tuition filters; Bangladesh visa statistics; scholarship expansion and automated discovery; rankings and programmes, only where reuse is permitted. The funding slice uses a separate bundled evidence catalogue, never a Supabase import or migration. |
+| **C2: data expansion** | Funding and application-fee slice deployed 2026-11-27; Bangladesh visa statistics independently verified, release tracked in GitHub | L | Application fees and funding details, with evidence-backed no-fee and tuition filters; sourced Bangladesh student and student-family visa evidence; scholarship expansion and automated discovery; rankings and programmes, only where reuse is permitted. The funding and visa-statistics slices use bundled evidence, never a Supabase import or migration. |
 | **D: IELTS learning** | Planned (phase 7 below) | L | Learning paths, resources, mock tests, diagnostics. |
 | **F: hardening** | Continuous | M | Regression, security, accessibility, performance, data integrity and free-tier measurement before releases. |
 
 ## Owner-approved next-phase order
 
-The spouse and visa phase and the application-fee/funding slice are deployed. The remaining phases are, in order:
+The spouse and visa phase, application-fee/funding slice, and BDT conversion/two-person planner are deployed. The next phase begins with the owner's additions from 2026-11-27.
 
-1. BDT conversion and two-person planning.
-2. Bangladesh visa statistics.
-3. Scholarship expansion and automated discovery.
-4. Rankings and programmes.
-5. Eligibility matching.
-6. IELTS.
+- Sync planner plans to the owner's account across devices.
+- Use a free daily BDT rate source with caching, rate timestamps and a manual fallback.
+- Prefill researched, editable two-person estimates by country and university for housing, food, transport, insurance and other living costs.
+- Continue filling gaps in fees, tuition coverage, stipends and family support.
+- Prioritise affordable, fully funded master's programmes that fit the owner's profile and have a viable spouse route.
+- Continue roadmap work without minor approvals. Codex may assist in later phases. Paid overages remain disabled.
+
+The remaining phases then continue in order.
+
+1. Scholarship expansion and automated discovery.
+2. Rankings and programmes.
+3. Eligibility matching.
+4. IELTS.
 
 ## Filters that wait for data
 
