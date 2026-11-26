@@ -230,7 +230,6 @@ h2 { font-size: clamp(1.3rem, 2vw, 1.6rem); letter-spacing: -.015em; }
 
 .workspace-narrow { max-width: 46rem; }
 .workspace-panel { padding: 1.15rem; border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shade); background: var(--surface); margin-bottom: 1rem; min-width: 0; }
-.workspace-panel legend { padding: 0 .5rem; font: 700 1.2rem var(--font-display), system-ui; }
 .workspace-panel summary { width: fit-content; padding-block: .6rem; font-weight: 650; }
 .workspace-inset { margin-top: .75rem; }
 .workspace-form, .workspace-grid { display: grid; gap: 1rem; }
@@ -327,6 +326,23 @@ a.month[aria-current] { background: var(--primary); border-color: var(--primary)
 .row details { position: relative; z-index: 1; width: fit-content; max-width: 100%; }
 .row summary { min-height: 44px; align-content: center; color: var(--primary); font-weight: 700; }
 .row details p { padding-bottom: .35rem; }
+
+/* Matches and profile */
+.match-card { padding-block: .9rem .5rem; }
+.match-card h2 { font-size: 1.1rem; line-height: 1.35; }
+.match-card h2 a { color: var(--ink); text-decoration: none; display: inline-block; padding-block: .15rem; }
+.match-card h2 a:hover { color: var(--primary); text-decoration: underline; }
+.match-status { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .75rem; font-size: .9rem; margin-top: .3rem; }
+.match-card summary, .disclosure summary { min-height: 44px; align-content: center; padding-block: 0; color: var(--primary); font-weight: 700; }
+.disclosure p { padding-bottom: .25rem; max-width: 76ch; }
+.profile-section { padding-block: .35rem; }
+.profile-section > summary { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1rem; width: 100%; min-height: 52px; list-style: none; }
+.profile-section > summary::-webkit-details-marker { display: none; }
+.profile-section > summary h2 { font-size: 1.15rem; }
+.profile-section > summary span { margin-left: auto; color: var(--subtle); font-size: .84rem; font-weight: 400; }
+.profile-section > summary svg { color: var(--primary); flex-shrink: 0; }
+.profile-section[open] > summary svg { transform: rotate(180deg); }
+.profile-section > div { padding-block: .5rem .8rem; }
 
 /* Detail pages */
 .crumbs { display: flex; flex-wrap: wrap; gap: .15rem .5rem; margin-bottom: .75rem; font-size: .88rem; color: var(--subtle); }
