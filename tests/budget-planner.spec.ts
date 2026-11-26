@@ -24,7 +24,7 @@ test("prefills sourced estimates on mobile while retaining saved edits and blank
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/planner");
   await page.getByRole("combobox", { name: "Plan 1 scholarship" }).selectOption("maeci-italian-government-grants");
-  const university = page.getByRole("combobox", { name: "Plan 1 university" });
+  const university = page.getByRole("combobox", { name: "Plan 1 university", exact: true });
   const food = page.getByRole("spinbutton", { name: "Plan 1 Food for two amount" });
   await expect(food).toHaveValue("520");
   const foodGroup = page.getByRole("group", { name: "Food for two", exact: true });
