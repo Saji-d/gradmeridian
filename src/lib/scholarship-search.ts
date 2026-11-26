@@ -1,5 +1,5 @@
 import { countries, destination, humanize } from "./catalog";
-import { applicationWindow, deadlineOrder, deadlinePassed } from "./deadline";
+import { applicationWindow, deadlineMonth, deadlineOrder, deadlinePassed, monthName, windowLabels } from "./deadline";
 import type { Scholarship } from "./scholarship-schema";
 
 import { eligibilityLabel, scholarshipRegion, scholarshipSearchText, searchWords } from "./scholarship-text";
@@ -14,7 +14,8 @@ export const filters: Filter[] = [
   { name: "tuition", label: "Tuition covered", values: (item) => [item.tuitionCoveragePct?.toString()], display: (value) => `${value}%` },
   { name: "degree", label: "Degree level", values: (item) => item.degreeLevels, display: humanize },
   { name: "field", label: "Discipline", values: (item) => item.fields },
-  { name: "window", label: "Recorded application dates", values: applicationOptions },
+  { name: "window", label: "Application dates", values: applicationOptions, display: (value) => windowLabels[value] ?? value },
+  { name: "month", label: "Deadline month", values: (item, now) => [deadlineMonth(item.cycle, now)], display: (value) => monthName(value) },
   { name: "year", label: "Academic year", values: (item) => [item.cycle?.academicYear] },
   { name: "intake", label: "Intake", values: (item) => [item.cycle?.intake] },
   { name: "work", label: "Work experience", values: (item) => item.eligibility

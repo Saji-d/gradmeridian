@@ -54,3 +54,32 @@ export function applicationWindow(item: Pick<Scholarship, "cycle">, now: Date) {
   if (cycle?.opens && cycle.closes) return "Within recorded dates";
   return "Window unconfirmed";
 }
+
+/** Plain wording for the window values that filters and links use. */
+export const windowLabels: Record<string, string> = {
+  "Recorded cycle closed": "Closed",
+  "Tentative dates": "Dates are tentative",
+  "Closing date reached, check the time": "Closing today, check the time",
+  Scheduled: "Opens later",
+  "Within recorded dates": "Open",
+  "Window unconfirmed": "Dates not confirmed",
+};
+
+/** The deadline in a few words, in Dhaka time only when the provider published a time. */
+export function shortDeadline(cycle: Cycle) {
+  if (!cycle?.closes) return null;
+  const instant = instantOf(cycle);
+  if (!instant) return `${formatDate(cycle.closes)}, time not published`;
+  return `${new Intl.DateTimeFormat("en", { dateStyle: "medium", timeStyle: "short", timeZone: siteZone }).format(instant)} Dhaka`;
+}
+
+/** The Dhaka month of a deadline that has not passed, as YYYY-MM. */
+export function deadlineMonth(cycle: Cycle, now: Date) {
+  if (!cycle?.closes || deadlinePassed(cycle, now)) return null;
+  const instant = instantOf(cycle);
+  return (instant ? dhakaDate(instant) : cycle.closes).slice(0, 7);
+}
+
+export function monthName(month: string, style: "short" | "long" = "long") {
+  return new Intl.DateTimeFormat("en-GB", { month: style, year: "numeric", timeZone: "UTC" }).format(new Date(`${month}-01T00:00:00Z`));
+}
