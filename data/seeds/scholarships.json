@@ -1553,6 +1553,86 @@
         "2027 dates, funding, requirements and application documents have not been published."
       ],
       "verifiedOn": "2026-11-26"
+    },
+    {
+      "slug": "swedish-institute-global-professionals-2027",
+      "name": "Swedish Institute Scholarship for Global Professionals",
+      "provider": "Swedish Institute",
+      "providerType": "public_agency",
+      "countryCode": "SE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible master's programmes"
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Tuition",
+          "detail": "Full tuition fees, paid directly to the Swedish university."
+        },
+        {
+          "label": "Living allowance",
+          "detail": "SEK 12,000 per month."
+        },
+        {
+          "label": "Travel grant",
+          "detail": "SEK 15,000 one-time grant; not paid to scholars already living in Sweden."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Nationality",
+          "detail": "Bangladesh is one of the eligible countries for the 2027/28 scholarship.",
+          "mandatory": true
+        },
+        {
+          "label": "Work experience",
+          "detail": "Applicants from Bangladesh need at least 3,000 hours of work experience before February 2027, accumulated from no more than three employers.",
+          "mandatory": true
+        },
+        {
+          "label": "Programme and admission",
+          "detail": "Apply to an eligible master's programme and be admitted or conditionally admitted to an eligible programme by 1 April 2027.",
+          "mandatory": true
+        }
+      ],
+      "english": "The scholarship has no single English threshold; meet the chosen master's programme's language requirements.",
+      "documents": [],
+      "cycle": {
+        "label": "Autumn 2027 / 2027-28",
+        "opens": "2027-02-08",
+        "closes": "2027-02-24",
+        "notes": "Upcoming as verified 2026-11-26. SI says the portal closes at 14:59 CET on 24 February 2027.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false,
+        "closesTime": "14:59",
+        "timeZone": "Europe/Stockholm"
+      },
+      "summary": "Competitive Swedish Institute funding for eligible master's applicants, including Bangladeshi applicants who meet the work-experience and admission conditions.",
+      "officialUrl": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+      "applicationUrl": null,
+      "sources": [
+        {
+          "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+          "covers": "Bangladesh eligibility, work-experience threshold, eligible programmes, tuition, stipend, travel grant and 8-24 February 2027 application window."
+        },
+        {
+          "url": "https://si.se/en/apply/faq-scholarships-on-masters-level/",
+          "covers": "Autumn 2027 admissions and scholarship timing, and the 1 April 2027 admission condition."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "The complete 2027 document checklist, eligible programme list and application portal link were not verified."
+      ],
+      "verifiedOn": "2026-11-26",
+      "applicationProcedure": "Apply for an eligible master's programme through University Admissions, then submit a separate scholarship application during SI's February window.",
+      "applicationFee": null
     }
   ]
 }
