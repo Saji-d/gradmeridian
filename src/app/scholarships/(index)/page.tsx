@@ -1,3 +1,6 @@
+import { loadOwner } from "@/features/owner/session";
+import { ProfileStorage } from "@/features/profile/storage";
+import { CatalogueCheck } from "@/features/profile/catalogue-check";
 import Link from "next/link";
 import { Search, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -25,7 +28,7 @@ export default async function ScholarshipList({ searchParams }: {
   const now = new Date();
   const params = new URLSearchParams();
   const query = typeof raw.q === "string" ? raw.q.trim().slice(0, 120) : "";
-  const catalog = await getScholarships();
+  const [catalog, owner] = await Promise.all([getScholarships(), loadOwner()]);
   if (query) params.set("q", query);
   const sort = typeof raw.sort === "string" && Object.hasOwn(sorts, raw.sort) ? raw.sort : "name";
   if (sort !== "name") params.set("sort", sort);
@@ -88,9 +91,7 @@ export default async function ScholarshipList({ searchParams }: {
       </select>
     </label>;
 
-  return <>
-    <Heading title="Scholarships" description="Browse funding opportunities and check award terms, eligibility and official application sources." date={catalog.verifiedOn ?? undefined} />
-    <SnapshotNotice />
+  const listing = <>
     <p><Link className="chip" href="/scholarships/family-shortlist">Spouse-friendly and fully funded shortlist</Link></p>
     <section className="runway" aria-labelledby="runway">
       <h2 id="runway">Deadlines in the next 12 months</h2>
@@ -139,5 +140,15 @@ export default async function ScholarshipList({ searchParams }: {
       <span>Page {page} of {pages}</span>
       {page < pages && <Link href={pageLink(page + 1)} rel="next">Next page</Link>}
     </nav>}
+  </>;
+  return <>
+    <Heading title="Scholarships" description="Browse funding opportunities and check award terms, eligibility and official application sources." date={catalog.verifiedOn ?? undefined} />
+    <SnapshotNotice />
+    {owner.state === "error" ? <>
+      <p role="status">Your account profile is unavailable. Try again later, or <Link href="/owner" prefetch={false}>manage sign-in</Link>.</p>
+      {listing}
+    </> : <ProfileStorage account={owner.state === "owner" ? { record: owner.record } : undefined}>
+      <CatalogueCheck>{listing}</CatalogueCheck>
+    </ProfileStorage>}
   </>;
 }

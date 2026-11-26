@@ -33,6 +33,17 @@ export const preferencesSchema = z.strictObject({
 
 export const profileSchema = z.strictObject({
   nationality: country.nullish(),
+  ethMastersEnrolledOrCompleted: z.enum(["yes", "no", "pending"]).nullish(),
+  daadApplicationDate: z.iso.date().nullish(),
+  cheveningReturnCommitment: z.enum(["yes", "no", "pending"]).nullish(),
+  birthDate: z.iso.date().nullish(),
+  onsiteMastersStudy: z.enum(["yes", "no", "pending"]).nullish(),
+  feePayingAwards: entries,
+  feeExemptAwards: entries,
+  relevantWorkPeriods: z.array(z.strictObject({
+    start: z.string().regex(/^(19|20|21)\d{2}-(0[1-9]|1[0-2])$/),
+    end: z.string().regex(/^(19|20|21)\d{2}-(0[1-9]|1[0-2])$/),
+  }).refine(({ start, end }) => start < end, "The end month must follow the start month.")).max(30).nullish(),
   residenceCountry: country.nullish(),
   educationalBackground: entries,
   university: text.nullish(),
@@ -93,4 +104,9 @@ export const profileImportSchema = z.strictObject({
 
 export type Profile = z.infer<typeof profileSchema>;
 export type Preferences = z.infer<typeof preferencesSchema>;
+export function hasProfile(profile?: Profile): profile is Profile {
+  return profile != null && Object.values(profile).some((value) => value != null &&
+    (!Array.isArray(value) || value.length > 0));
+}
+
 export const maxImportBytes = 1024 * 1024;
