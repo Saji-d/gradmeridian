@@ -33,7 +33,7 @@ export function AcademicList({ kind, items, savedOnly = false }: {
 
   return <>
     {visible.length > 1 && <p className="muted compare-hint">Tick two or three to compare them side by side.</p>}
-    <ShowMore noun={kind === "universities" ? "universities" : "programmes"} className="awards">
+    <ShowMore noun={kind === "universities" ? "universities" : "programmes"} step={6} className="awards">
       {visible.map((item) => <article className="award" key={item.slug}>
         <div className="award-head">
           <div>
