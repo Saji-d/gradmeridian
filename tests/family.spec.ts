@@ -23,7 +23,11 @@ test("compares spouse rules, filters strictly and links them from scholarships",
   const germany = page.getByRole("article").filter({ has: page.getByRole("heading", { name: "Germany" }) });
   await germany.getByText("Rules, money, statistics and sources").click();
   await expect(germany.getByText("Proof of funds (money to show, not money spent)")).toBeVisible();
-  await expect(germany.getByText("Past rates are not your chance of getting a visa.", { exact: false })).toBeVisible();
+  await expect(germany.getByText("not a personal probability", { exact: false })).toBeVisible();
+  const statistics = germany.getByRole("region", { name: "Visa statistics" });
+  await expect(statistics.getByRole("table", { name: "Student and dependant visa outcomes by category, nationality and period" })).toBeVisible();
+  await expect(statistics.getByText("Bangladeshi nationality", { exact: true })).toBeVisible();
+  await expect(statistics.getByText("1,209", { exact: false })).toBeVisible();
 
   await page.goto("/scholarships?country=DE");
   await expect(page.getByRole("article").first().getByText(/Spouse (can apply|allowed|visa)/)).toBeVisible();
