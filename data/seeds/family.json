@@ -1,5 +1,5 @@
 {
- "verifiedOn": "2026-11-26",
+ "verifiedOn": "2026-11-27",
  "items": [
   {
    "code": "AE",
@@ -48,7 +48,7 @@
    },
    "allowances": [],
    "statistics": [],
-   "statisticsNote": "Bangladesh-specific dependant statistics are not published in the official sources reviewed. Dubai's official open-data page lists aggregate residence transactions but not a student-spouse series by nationality, period, or decision measure.",
+   "statisticsNote": "No official Bangladesh-nationality student visa/permit decision counts or student-family decision series with matching all-nationality figures were located in the sources reviewed. Aggregate residence transactions are not substituted. Unavailable does not mean zero.",
    "recentChanges": [],
    "unknowns": [
     "Whether a spouse may apply and travel at the same time as the student, or only after arrival.",
@@ -171,79 +171,279 @@
    ],
    "statistics": [
     {
-     "category": "Subclass 500 secondary applicants (partners and children), all sectors, all lodgement locations",
+     "category": "Student visa primary applicants (students), all sectors and lodgement locations",
      "nationality": "BD",
-     "measure": "grant rate = granted/(granted+refused), computed from official pivot data",
-     "value": "90.3% (2,751 granted, 297 refused)",
-     "period": "FY 2024-25",
-     "sampleSize": "3,048 decisions",
-     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx"
+     "period": "2022-23",
+     "decidedCount": 8368,
+     "approvedCount": 7356,
+     "refusedCount": 1012,
+     "withdrawnCount": null,
+     "rate": 0.8790630975143403,
+     "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
+     "sampleSize": 8368,
+     "qualityFlags": [
+      "provisional"
+     ],
+     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
+     "accessedOn": "2026-11-27"
     },
     {
-     "category": "Subclass 500 secondary applicants (partners and children), all sectors, all lodgement locations",
-     "nationality": "BD",
-     "measure": "grant rate = granted/(granted+refused), computed from official pivot data",
-     "value": "79.6% (3,912 granted, 1,000 refused)",
-     "period": "FY 2025-26",
-     "sampleSize": "4,912 decisions",
-     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx"
-    },
-    {
-     "category": "Subclass 500 secondary applicants (partners and children), all sectors, all lodgement locations",
-     "nationality": "BD",
-     "measure": "grant rate = granted/(granted+refused), computed from official pivot data",
-     "value": "47.0% (302 granted, 341 refused)",
-     "period": "1 Jul-30 Sep 2026",
-     "sampleSize": "643 decisions",
-     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx"
-    },
-    {
-     "category": "Subclass 500 secondary applicants, Higher Education sector, lodged outside Australia",
-     "nationality": "BD",
-     "measure": "grant rate = granted/(granted+refused), computed from official pivot data",
-     "value": "72.5% (2,223 granted, 843 refused)",
-     "period": "FY 2025-26",
-     "sampleSize": "3,066 decisions",
-     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx"
-    },
-    {
-     "category": "Subclass 500 secondary applicants, Higher Education sector, lodged outside Australia",
-     "nationality": "BD",
-     "measure": "grant rate = granted/(granted+refused), computed from official pivot data",
-     "value": "20.5% (80 granted, 310 refused)",
-     "period": "1 Jul-30 Sep 2026",
-     "sampleSize": "390 decisions",
-     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx"
-    },
-    {
-     "category": "Subclass 500 primary applicants, Higher Education sector, lodged outside Australia",
-     "nationality": "BD",
-     "measure": "grant rate = granted/(granted+refused), computed from official pivot data",
-     "value": "66.6% (8,342 granted, 4,178 refused)",
-     "period": "FY 2025-26",
-     "sampleSize": "12,520 decisions",
-     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx"
-    },
-    {
-     "category": "Subclass 500 primary applicants, Higher Education sector, lodged outside Australia",
-     "nationality": "BD",
-     "measure": "grant rate = granted/(granted+refused), computed from official pivot data",
-     "value": "19.9% (193 granted, 779 refused)",
-     "period": "1 Jul-30 Sep 2026",
-     "sampleSize": "972 decisions",
-     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx"
-    },
-    {
-     "category": "Subclass 500 secondary applicants, all sectors, all lodgement locations",
+     "category": "Student visa primary applicants (students), all sectors and lodgement locations",
      "nationality": "ALL",
-     "measure": "grant rate = granted/(granted+refused), computed from official pivot data",
-     "value": "74.4% (45,991 granted, 15,785 refused)",
-     "period": "FY 2025-26",
-     "sampleSize": "61,776 decisions",
-     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx"
+     "period": "2022-23",
+     "decidedCount": 582940,
+     "approvedCount": 499696,
+     "refusedCount": 83244,
+     "withdrawnCount": null,
+     "rate": 0.8571997118056747,
+     "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
+     "sampleSize": 582940,
+     "qualityFlags": [
+      "provisional"
+     ],
+     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "Student visa secondary applicants (partners and children), all sectors and lodgement locations",
+     "nationality": "BD",
+     "period": "2022-23",
+     "decidedCount": 2164,
+     "approvedCount": 1982,
+     "refusedCount": 182,
+     "withdrawnCount": null,
+     "rate": 0.9158964879852126,
+     "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
+     "sampleSize": 2164,
+     "qualityFlags": [
+      "provisional"
+     ],
+     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "Student visa secondary applicants (partners and children), all sectors and lodgement locations",
+     "nationality": "ALL",
+     "period": "2022-23",
+     "decidedCount": 88365,
+     "approvedCount": 77599,
+     "refusedCount": 10766,
+     "withdrawnCount": null,
+     "rate": 0.8781644316188536,
+     "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
+     "sampleSize": 88365,
+     "qualityFlags": [
+      "provisional"
+     ],
+     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "Student visa primary applicants (students), all sectors and lodgement locations",
+     "nationality": "BD",
+     "period": "2023-24",
+     "decidedCount": 9241,
+     "approvedCount": 8274,
+     "refusedCount": 967,
+     "withdrawnCount": null,
+     "rate": 0.8953576452764852,
+     "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
+     "sampleSize": 9241,
+     "qualityFlags": [
+      "provisional"
+     ],
+     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "Student visa primary applicants (students), all sectors and lodgement locations",
+     "nationality": "ALL",
+     "period": "2023-24",
+     "decidedCount": 413761,
+     "approvedCount": 331775,
+     "refusedCount": 81986,
+     "withdrawnCount": null,
+     "rate": 0.8018517936683255,
+     "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
+     "sampleSize": 413761,
+     "qualityFlags": [
+      "provisional"
+     ],
+     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "Student visa secondary applicants (partners and children), all sectors and lodgement locations",
+     "nationality": "BD",
+     "period": "2023-24",
+     "decidedCount": 2120,
+     "approvedCount": 1869,
+     "refusedCount": 251,
+     "withdrawnCount": null,
+     "rate": 0.8816037735849057,
+     "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
+     "sampleSize": 2120,
+     "qualityFlags": [
+      "provisional"
+     ],
+     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "Student visa secondary applicants (partners and children), all sectors and lodgement locations",
+     "nationality": "ALL",
+     "period": "2023-24",
+     "decidedCount": 58467,
+     "approvedCount": 44956,
+     "refusedCount": 13511,
+     "withdrawnCount": null,
+     "rate": 0.7689123779225888,
+     "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
+     "sampleSize": 58467,
+     "qualityFlags": [
+      "provisional"
+     ],
+     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "Student visa primary applicants (students), all sectors and lodgement locations",
+     "nationality": "BD",
+     "period": "2024-25",
+     "decidedCount": 11760,
+     "approvedCount": 11070,
+     "refusedCount": 690,
+     "withdrawnCount": null,
+     "rate": 0.9413265306122449,
+     "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
+     "sampleSize": 11760,
+     "qualityFlags": [
+      "provisional"
+     ],
+     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "Student visa primary applicants (students), all sectors and lodgement locations",
+     "nationality": "ALL",
+     "period": "2024-25",
+     "decidedCount": 387743,
+     "approvedCount": 322773,
+     "refusedCount": 64970,
+     "withdrawnCount": null,
+     "rate": 0.8324405598553681,
+     "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
+     "sampleSize": 387743,
+     "qualityFlags": [
+      "provisional"
+     ],
+     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "Student visa secondary applicants (partners and children), all sectors and lodgement locations",
+     "nationality": "BD",
+     "period": "2024-25",
+     "decidedCount": 3048,
+     "approvedCount": 2751,
+     "refusedCount": 297,
+     "withdrawnCount": null,
+     "rate": 0.9025590551181102,
+     "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
+     "sampleSize": 3048,
+     "qualityFlags": [
+      "provisional"
+     ],
+     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "Student visa secondary applicants (partners and children), all sectors and lodgement locations",
+     "nationality": "ALL",
+     "period": "2024-25",
+     "decidedCount": 65733,
+     "approvedCount": 48791,
+     "refusedCount": 16942,
+     "withdrawnCount": null,
+     "rate": 0.7422603562898392,
+     "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
+     "sampleSize": 65733,
+     "qualityFlags": [
+      "provisional"
+     ],
+     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "Student visa primary applicants (students), all sectors and lodgement locations",
+     "nationality": "BD",
+     "period": "2025-26",
+     "decidedCount": 17217,
+     "approvedCount": 12275,
+     "refusedCount": 4942,
+     "withdrawnCount": null,
+     "rate": 0.7129581227856189,
+     "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
+     "sampleSize": 17217,
+     "qualityFlags": [
+      "provisional"
+     ],
+     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "Student visa primary applicants (students), all sectors and lodgement locations",
+     "nationality": "ALL",
+     "period": "2025-26",
+     "decidedCount": 370066,
+     "approvedCount": 291536,
+     "refusedCount": 78530,
+     "withdrawnCount": null,
+     "rate": 0.7877946096101777,
+     "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
+     "sampleSize": 370066,
+     "qualityFlags": [
+      "provisional"
+     ],
+     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "Student visa secondary applicants (partners and children), all sectors and lodgement locations",
+     "nationality": "BD",
+     "period": "2025-26",
+     "decidedCount": 4912,
+     "approvedCount": 3912,
+     "refusedCount": 1000,
+     "withdrawnCount": null,
+     "rate": 0.7964169381107492,
+     "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
+     "sampleSize": 4912,
+     "qualityFlags": [
+      "provisional"
+     ],
+     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "Student visa secondary applicants (partners and children), all sectors and lodgement locations",
+     "nationality": "ALL",
+     "period": "2025-26",
+     "decidedCount": 61776,
+     "approvedCount": 45991,
+     "refusedCount": 15785,
+     "withdrawnCount": null,
+     "rate": 0.7444800569800569,
+     "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
+     "sampleSize": 61776,
+     "qualityFlags": [
+      "provisional"
+     ],
+     "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
+     "accessedOn": "2026-11-27"
     }
    ],
-   "statisticsNote": "Official data.gov.au pivot (locked at 30 Sep 2026) gives grant/refusal counts by citizenship and primary/secondary applicant. 'Secondary' includes children, not spouses only; 'Higher Education' includes bachelor's and coursework master's. Q1 2026-27 mostly predates the 2 Oct ban and is no guide to chances now.",
+   "statisticsNote": "Australia’s Department of Home Affairs BP0015 groups student visa subclass 500 with legacy student subclasses. This table covers financial years of decision, all education sectors and all lodgement locations. The department treats the figures as provisional. Secondary applicants include partners and children. All-nationality figures sum the workbook’s citizenship rows. The department’s decision count includes grants and refusals.",
    "recentChanges": [
     {
      "date": "2026-10-02",
@@ -385,18 +585,8 @@
    },
    "accommodation": null,
    "allowances": [],
-   "statistics": [
-    {
-     "category": "New work permits issued to spouses of international students",
-     "nationality": "ALL",
-     "measure": "change in number, Jan-Dec 2025 vs Jan-Dec 2024",
-     "value": "73% drop",
-     "period": "2024 vs 2025",
-     "sampleSize": null,
-     "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/transparency/committees/cimm-mar-23-2026/temporary-foreign-workers.html"
-    }
-   ],
-   "statisticsNote": "IRCC publishes no approval rate or count for spouses of students from Bangladesh. The only dependant figure found is the all-nationality 73% drop in new spousal permits. Bangladesh-specific processing times are published for study and work permits in general.",
+   "statistics": [],
+   "statisticsNote": "No matching Bangladesh-nationality study-permit or student-family decision series was found in the official sources reviewed. IRCC’s published country breakdown is by country of residence, not applicant nationality, and its reported decline in spouses’ work permits is not a student visa decision rate; neither is substituted here. See the official policy changes above; absence of a figure is not zero.",
    "recentChanges": [
     {
      "date": "2025-01-21",
@@ -494,8 +684,105 @@
      "sourceUrl": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html"
     }
    ],
-   "statistics": [],
-   "statisticsNote": "No official figures on permits for students' spouses or for Bangladeshi dependants were found.",
+   "statistics": [
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "BD",
+     "period": "2022",
+     "decidedCount": null,
+     "approvedCount": 9,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [
+      "small-count"
+     ],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=BD&unit=PER&geo=CH&time=2022",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "ALL",
+     "period": "2022",
+     "decidedCount": null,
+     "approvedCount": 11223,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=TOTAL&unit=PER&geo=CH&time=2022",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "BD",
+     "period": "2023",
+     "decidedCount": null,
+     "approvedCount": 9,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [
+      "small-count"
+     ],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=BD&unit=PER&geo=CH&time=2023",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "ALL",
+     "period": "2023",
+     "decidedCount": null,
+     "approvedCount": 11393,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=TOTAL&unit=PER&geo=CH&time=2023",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "BD",
+     "period": "2024",
+     "decidedCount": null,
+     "approvedCount": 17,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [
+      "small-count"
+     ],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=BD&unit=PER&geo=CH&time=2024",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "ALL",
+     "period": "2024",
+     "decidedCount": null,
+     "approvedCount": 11327,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=TOTAL&unit=PER&geo=CH&time=2024",
+     "accessedOn": "2026-11-27"
+    }
+   ],
+   "statisticsNote": "Eurostat reports first residence permits issued for study by Bangladeshi citizenship and all nationalities (2022–2024), but not matching refusals or decision totals. Counts are not visa application decisions or personal probabilities. Bangladesh counts below 20 are flagged as small reported counts. No student-family decision breakdown by Bangladeshi nationality was found in the reviewed official sources.",
    "recentChanges": [],
    "unknowns": [
     "Student-spouse eligibility rules and spouse work rights could not be verified because the cited Federal Act page is JavaScript-only and the Zurich directive PDF was returned as unreadable binary.",
@@ -635,25 +922,97 @@
    ],
    "statistics": [
     {
-     "category": "National visas processed: spouse reunification (all sponsor types, not only students)",
-     "nationality": "ALL",
-     "measure": "visas processed at German Embassy Dhaka (applicants mainly Bangladeshi; not a count of approvals)",
-     "value": "654",
-     "period": "calendar 2025",
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "BD",
+     "period": "2022",
+     "decidedCount": null,
+     "approvedCount": 1209,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
      "sampleSize": null,
-     "sourceUrl": "https://www.auswaertiges-amt.de/resource/blob/2756162/ec04907290341d48d55566e631f9d533/statistik-2025-nationale-visa-data.pdf"
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=BD&unit=PER&geo=DE&time=2022",
+     "accessedOn": "2026-11-27"
     },
     {
-     "category": "National visas processed: study (incl. preparation and study applicants)",
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
      "nationality": "ALL",
-     "measure": "visas processed at German Embassy Dhaka",
-     "value": "1853",
-     "period": "calendar 2025",
+     "period": "2022",
+     "decidedCount": null,
+     "approvedCount": 64598,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
      "sampleSize": null,
-     "sourceUrl": "https://www.auswaertiges-amt.de/resource/blob/2756162/ec04907290341d48d55566e631f9d533/statistik-2025-nationale-visa-data.pdf"
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=TOTAL&unit=PER&geo=DE&time=2022",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "BD",
+     "period": "2023",
+     "decidedCount": null,
+     "approvedCount": 1125,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=BD&unit=PER&geo=DE&time=2023",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "ALL",
+     "period": "2023",
+     "decidedCount": null,
+     "approvedCount": 63017,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=TOTAL&unit=PER&geo=DE&time=2023",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "BD",
+     "period": "2024",
+     "decidedCount": null,
+     "approvedCount": 1042,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=BD&unit=PER&geo=DE&time=2024",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "ALL",
+     "period": "2024",
+     "decidedCount": null,
+     "approvedCount": 51421,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=TOTAL&unit=PER&geo=DE&time=2024",
+     "accessedOn": "2026-11-27"
     }
    ],
-   "statisticsNote": "The Federal Foreign Office publishes processed national visas by mission and purpose. It does not separate spouses of students, give outcomes, or give nationality, so no student-spouse approval rate is available.",
+   "statisticsNote": "Eurostat reports first residence permits issued for study by Bangladeshi citizenship and all nationalities (2022–2024), but not matching refusals or decision totals. Counts are not visa application decisions or personal probabilities. No student-family decision breakdown by Bangladeshi nationality was found in the reviewed official sources.",
    "recentChanges": [
     {
      "date": "2026-11-22",
@@ -773,43 +1132,127 @@
    "allowances": [],
    "statistics": [
     {
-     "category": "First residence permit applications by students' family members",
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
      "nationality": "BD",
-     "measure": "applications (count)",
-     "value": "1441 (2024: 1034; 2023: 787)",
-     "period": "calendar 2025",
+     "period": "2022",
+     "decidedCount": null,
+     "approvedCount": 657,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
      "sampleSize": null,
-     "sourceUrl": "https://avoindata.eduskunta.fi/api/v1/tables/VaskiData/rows?columnName=Eduskuntatunnus&columnValue=HE%20161/2026%20vp&perPage=10&page=0"
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=BD&unit=PER&geo=FI&time=2022",
+     "accessedOn": "2026-11-27"
     },
     {
-     "category": "First residence permits granted to students' family members",
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
      "nationality": "ALL",
-     "measure": "permits granted (count)",
-     "value": "7539 (2024: 5877)",
-     "period": "calendar 2025",
+     "period": "2022",
+     "decidedCount": null,
+     "approvedCount": 5202,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
      "sampleSize": null,
-     "sourceUrl": "https://avoindata.eduskunta.fi/api/v1/tables/VaskiData/rows?columnName=Eduskuntatunnus&columnValue=HE%20161/2026%20vp&perPage=10&page=0"
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=TOTAL&unit=PER&geo=FI&time=2022",
+     "accessedOn": "2026-11-27"
     },
     {
-     "category": "First family-ties permits granted to students' spouses",
-     "nationality": "ALL",
-     "measure": "permits granted (count)",
-     "value": "4089 (2024 full year: 3269)",
-     "period": "1 Jan-14 Sep 2025",
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "BD",
+     "period": "2023",
+     "decidedCount": null,
+     "approvedCount": 1511,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
      "sampleSize": null,
-     "sourceUrl": "https://avoindata.eduskunta.fi/api/v1/tables/VaskiData/rows?columnName=Eduskuntatunnus&columnValue=HE%20161/2026%20vp&perPage=10&page=0"
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=BD&unit=PER&geo=FI&time=2023",
+     "accessedOn": "2026-11-27"
     },
     {
-     "category": "First student residence permit decisions (students themselves)",
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
      "nationality": "ALL",
-     "measure": "share of negative decisions",
-     "value": "8.5%",
-     "period": "calendar 2025",
+     "period": "2023",
+     "decidedCount": null,
+     "approvedCount": 8853,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
      "sampleSize": null,
-     "sourceUrl": "https://avoindata.eduskunta.fi/api/v1/tables/VaskiData/rows?columnName=Eduskuntatunnus&columnValue=HE%20161/2026%20vp&perPage=10&page=0"
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=TOTAL&unit=PER&geo=FI&time=2023",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "BD",
+     "period": "2024",
+     "decidedCount": null,
+     "approvedCount": 1394,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=BD&unit=PER&geo=FI&time=2024",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "ALL",
+     "period": "2024",
+     "decidedCount": null,
+     "approvedCount": 8167,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=TOTAL&unit=PER&geo=FI&time=2024",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits granted to students’ family members (all nationalities)",
+     "nationality": "ALL",
+     "period": "2024",
+     "decidedCount": null,
+     "approvedCount": 5877,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://avoindata.eduskunta.fi/api/v1/tables/VaskiData/rows?columnName=Eduskuntatunnus&columnValue=HE%20161/2026%20vp&perPage=10&page=0",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits granted to students’ family members (all nationalities)",
+     "nationality": "ALL",
+     "period": "2025",
+     "decidedCount": null,
+     "approvedCount": 7539,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://avoindata.eduskunta.fi/api/v1/tables/VaskiData/rows?columnName=Eduskuntatunnus&columnValue=HE%20161/2026%20vp&perPage=10&page=0",
+     "accessedOn": "2026-11-27"
     }
    ],
-   "statisticsNote": "Figures come from Government bill HE 161/2026 (source: Migri). Bangladesh was among the two largest nationalities for students' family applications. No Bangladesh-specific approval or refusal rate for dependants was found; Migri's statistics service was not used.",
+   "statisticsNote": "Eurostat reports first residence permits issued for study by Bangladeshi citizenship and all nationalities (2022–2024); refusals and total decisions are unavailable there, so no rate or decision sample size is shown. The parliamentary record reports all-national grants for students’ family members in 2024–2025, but not matching Bangladesh-specific decisions; Bangladesh-specific student-family outcomes are unavailable in the reviewed sources.",
    "recentChanges": [
     {
      "date": "2026-09-10",
@@ -930,8 +1373,99 @@
      "sourceUrl": "https://www.campusfrance.org/system/files/medias/documents/2026-10/Engagement_boursier_eiffel_2027.pdf"
     }
    ],
-   "statistics": [],
-   "statisticsNote": "No official figures on visas for spouses of students, or for Bangladeshi dependants, were found.",
+   "statistics": [
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "BD",
+     "period": "2022",
+     "decidedCount": null,
+     "approvedCount": 156,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=BD&unit=PER&geo=FR&time=2022",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "ALL",
+     "period": "2022",
+     "decidedCount": null,
+     "approvedCount": 103917,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=TOTAL&unit=PER&geo=FR&time=2022",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "BD",
+     "period": "2023",
+     "decidedCount": null,
+     "approvedCount": 177,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=BD&unit=PER&geo=FR&time=2023",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "ALL",
+     "period": "2023",
+     "decidedCount": null,
+     "approvedCount": 110688,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=TOTAL&unit=PER&geo=FR&time=2023",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "BD",
+     "period": "2024",
+     "decidedCount": null,
+     "approvedCount": 177,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=BD&unit=PER&geo=FR&time=2024",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "ALL",
+     "period": "2024",
+     "decidedCount": null,
+     "approvedCount": 110914,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=TOTAL&unit=PER&geo=FR&time=2024",
+     "accessedOn": "2026-11-27"
+    }
+   ],
+   "statisticsNote": "Eurostat reports first residence permits issued for study by Bangladeshi citizenship and all nationalities (2022–2024), but not matching refusals or decision totals. Counts are not visa application decisions or personal probabilities. No student-family decision breakdown by Bangladeshi nationality was found in the reviewed official sources.",
    "recentChanges": [
     {
      "date": "2026-08-01",
@@ -1101,43 +1635,195 @@
    ],
    "statistics": [
     {
-     "category": "Entry clearance: Sponsored study, Student, dependants (partners and children)",
+     "category": "Sponsored study: Student dependants (partners and children; entry clearance)",
      "nationality": "BD",
-     "measure": "grant rate = issued/(issued+refused), computed from official outcome counts; withdrawals excluded",
-     "value": "83.1% (735 issued, 149 refused)",
-     "period": "Year ending Sep 2026",
-     "sampleSize": "884 decisions",
-     "sourceUrl": "https://assets.publishing.service.gov.uk/media/6afd7db5df17de35d3a44e5f/entry-clearance-visa-outcomes-datasets-sep-2026.xlsx"
+     "period": "year ending September 2024",
+     "decidedCount": 1635,
+     "approvedCount": 1377,
+     "refusedCount": 169,
+     "withdrawnCount": 89,
+     "rate": 0.8906856403622251,
+     "rateBasis": "Issued ÷ (issued + refused); withdrawals excluded.",
+     "sampleSize": 1546,
+     "qualityFlags": [],
+     "sourceUrl": "https://assets.publishing.service.gov.uk/media/6afd7db5df17de35d3a44e5f/entry-clearance-visa-outcomes-datasets-sep-2026.xlsx",
+     "accessedOn": "2026-11-27"
     },
     {
-     "category": "Entry clearance: Sponsored study, Student, dependants (partners and children)",
-     "nationality": "BD",
-     "measure": "grant rate = issued/(issued+refused), computed from official outcome counts; withdrawals excluded",
-     "value": "93.7% (1,468 issued, 98 refused)",
-     "period": "Year ending Sep 2025",
-     "sampleSize": "1,566 decisions",
-     "sourceUrl": "https://assets.publishing.service.gov.uk/media/6afd7db5df17de35d3a44e5f/entry-clearance-visa-outcomes-datasets-sep-2026.xlsx"
-    },
-    {
-     "category": "Entry clearance: Sponsored study, Student, dependants (partners and children)",
+     "category": "Sponsored study: Student dependants (partners and children; entry clearance)",
      "nationality": "ALL",
-     "measure": "grant rate = issued/(issued+refused), computed from official outcome counts; withdrawals excluded",
-     "value": "86.2% (13,514 issued, 2,169 refused)",
-     "period": "Year ending Sep 2026",
-     "sampleSize": "15,683 decisions",
-     "sourceUrl": "https://assets.publishing.service.gov.uk/media/6afd7db5df17de35d3a44e5f/entry-clearance-visa-outcomes-datasets-sep-2026.xlsx"
+     "period": "year ending September 2024",
+     "decidedCount": 53545,
+     "approvedCount": 46899,
+     "refusedCount": 5886,
+     "withdrawnCount": 760,
+     "rate": 0.8884910485933504,
+     "rateBasis": "Issued ÷ (issued + refused); withdrawals excluded.",
+     "sampleSize": 52785,
+     "qualityFlags": [],
+     "sourceUrl": "https://assets.publishing.service.gov.uk/media/6afd7db5df17de35d3a44e5f/entry-clearance-visa-outcomes-datasets-sep-2026.xlsx",
+     "accessedOn": "2026-11-27"
     },
     {
-     "category": "Entry clearance: Sponsored study, Student, main applicants (all course levels)",
+     "category": "Sponsored study: Student main applicants (all course levels; entry clearance)",
      "nationality": "BD",
-     "measure": "grant rate = issued/(issued+refused), computed from official outcome counts; withdrawals excluded",
-     "value": "74.6% (5,588 issued, 1,899 refused)",
-     "period": "Year ending Sep 2026",
-     "sampleSize": "7,487 decisions",
-     "sourceUrl": "https://assets.publishing.service.gov.uk/media/6afd7db5df17de35d3a44e5f/entry-clearance-visa-outcomes-datasets-sep-2026.xlsx"
+     "period": "year ending September 2024",
+     "decidedCount": 6782,
+     "approvedCount": 5626,
+     "refusedCount": 545,
+     "withdrawnCount": 611,
+     "rate": 0.9116836817371576,
+     "rateBasis": "Issued ÷ (issued + refused); withdrawals excluded.",
+     "sampleSize": 6171,
+     "qualityFlags": [],
+     "sourceUrl": "https://assets.publishing.service.gov.uk/media/6afd7db5df17de35d3a44e5f/entry-clearance-visa-outcomes-datasets-sep-2026.xlsx",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "Sponsored study: Student main applicants (all course levels; entry clearance)",
+     "nationality": "ALL",
+     "period": "year ending September 2024",
+     "decidedCount": 401107,
+     "approvedCount": 379006,
+     "refusedCount": 15710,
+     "withdrawnCount": 6391,
+     "rate": 0.9601992318527751,
+     "rateBasis": "Issued ÷ (issued + refused); withdrawals excluded.",
+     "sampleSize": 394716,
+     "qualityFlags": [],
+     "sourceUrl": "https://assets.publishing.service.gov.uk/media/6afd7db5df17de35d3a44e5f/entry-clearance-visa-outcomes-datasets-sep-2026.xlsx",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "Sponsored study: Student dependants (partners and children; entry clearance)",
+     "nationality": "BD",
+     "period": "year ending September 2025",
+     "decidedCount": 1625,
+     "approvedCount": 1468,
+     "refusedCount": 98,
+     "withdrawnCount": 59,
+     "rate": 0.9374201787994891,
+     "rateBasis": "Issued ÷ (issued + refused); withdrawals excluded.",
+     "sampleSize": 1566,
+     "qualityFlags": [],
+     "sourceUrl": "https://assets.publishing.service.gov.uk/media/6afd7db5df17de35d3a44e5f/entry-clearance-visa-outcomes-datasets-sep-2026.xlsx",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "Sponsored study: Student dependants (partners and children; entry clearance)",
+     "nationality": "ALL",
+     "period": "year ending September 2025",
+     "decidedCount": 22126,
+     "approvedCount": 20292,
+     "refusedCount": 1581,
+     "withdrawnCount": 253,
+     "rate": 0.9277191057468112,
+     "rateBasis": "Issued ÷ (issued + refused); withdrawals excluded.",
+     "sampleSize": 21873,
+     "qualityFlags": [],
+     "sourceUrl": "https://assets.publishing.service.gov.uk/media/6afd7db5df17de35d3a44e5f/entry-clearance-visa-outcomes-datasets-sep-2026.xlsx",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "Sponsored study: Student main applicants (all course levels; entry clearance)",
+     "nationality": "BD",
+     "period": "year ending September 2025",
+     "decidedCount": 13323,
+     "approvedCount": 11166,
+     "refusedCount": 1459,
+     "withdrawnCount": 698,
+     "rate": 0.8844356435643564,
+     "rateBasis": "Issued ÷ (issued + refused); withdrawals excluded.",
+     "sampleSize": 12625,
+     "qualityFlags": [],
+     "sourceUrl": "https://assets.publishing.service.gov.uk/media/6afd7db5df17de35d3a44e5f/entry-clearance-visa-outcomes-datasets-sep-2026.xlsx",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "Sponsored study: Student main applicants (all course levels; entry clearance)",
+     "nationality": "ALL",
+     "period": "year ending September 2025",
+     "decidedCount": 424204,
+     "approvedCount": 406897,
+     "refusedCount": 12104,
+     "withdrawnCount": 5203,
+     "rate": 0.9711122407822416,
+     "rateBasis": "Issued ÷ (issued + refused); withdrawals excluded.",
+     "sampleSize": 419001,
+     "qualityFlags": [],
+     "sourceUrl": "https://assets.publishing.service.gov.uk/media/6afd7db5df17de35d3a44e5f/entry-clearance-visa-outcomes-datasets-sep-2026.xlsx",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "Sponsored study: Student dependants (partners and children; entry clearance)",
+     "nationality": "BD",
+     "period": "year ending September 2026",
+     "decidedCount": 958,
+     "approvedCount": 735,
+     "refusedCount": 149,
+     "withdrawnCount": 74,
+     "rate": 0.831447963800905,
+     "rateBasis": "Issued ÷ (issued + refused); withdrawals excluded.",
+     "sampleSize": 884,
+     "qualityFlags": [
+      "provisional"
+     ],
+     "sourceUrl": "https://assets.publishing.service.gov.uk/media/6afd7db5df17de35d3a44e5f/entry-clearance-visa-outcomes-datasets-sep-2026.xlsx",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "Sponsored study: Student dependants (partners and children; entry clearance)",
+     "nationality": "ALL",
+     "period": "year ending September 2026",
+     "decidedCount": 16450,
+     "approvedCount": 13514,
+     "refusedCount": 2169,
+     "withdrawnCount": 767,
+     "rate": 0.8616973793279347,
+     "rateBasis": "Issued ÷ (issued + refused); withdrawals excluded.",
+     "sampleSize": 15683,
+     "qualityFlags": [
+      "provisional"
+     ],
+     "sourceUrl": "https://assets.publishing.service.gov.uk/media/6afd7db5df17de35d3a44e5f/entry-clearance-visa-outcomes-datasets-sep-2026.xlsx",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "Sponsored study: Student main applicants (all course levels; entry clearance)",
+     "nationality": "BD",
+     "period": "year ending September 2026",
+     "decidedCount": 8497,
+     "approvedCount": 5588,
+     "refusedCount": 1899,
+     "withdrawnCount": 1010,
+     "rate": 0.7463603579537865,
+     "rateBasis": "Issued ÷ (issued + refused); withdrawals excluded.",
+     "sampleSize": 7487,
+     "qualityFlags": [
+      "provisional"
+     ],
+     "sourceUrl": "https://assets.publishing.service.gov.uk/media/6afd7db5df17de35d3a44e5f/entry-clearance-visa-outcomes-datasets-sep-2026.xlsx",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "Sponsored study: Student main applicants (all course levels; entry clearance)",
+     "nationality": "ALL",
+     "period": "year ending September 2026",
+     "decidedCount": 346231,
+     "approvedCount": 312090,
+     "refusedCount": 20589,
+     "withdrawnCount": 13552,
+     "rate": 0.9381115128998223,
+     "rateBasis": "Issued ÷ (issued + refused); withdrawals excluded.",
+     "sampleSize": 332679,
+     "qualityFlags": [
+      "provisional"
+     ],
+     "sourceUrl": "https://assets.publishing.service.gov.uk/media/6afd7db5df17de35d3a44e5f/entry-clearance-visa-outcomes-datasets-sep-2026.xlsx",
+     "accessedOn": "2026-11-27"
     }
    ],
-   "statisticsNote": "Home Office quarterly data (published 26 Nov 2026; 2026 figures provisional) give Student dependant outcomes by nationality. 'Dependant' includes children as well as partners and does not separate master's students. Outcomes may relate to earlier applications.",
+   "statisticsNote": "The UK Home Office counts entry-clearance outcomes in the Student subgroup of sponsored study. Dependants include partners and children. Periods are years ending September. Outcomes recorded in 2026 Q1–Q3 are provisional and may relate to earlier applications. All-nationality counts sum the source’s nationality rows. The displayed decision subtotal includes issued, refused and withdrawn outcomes. Lapsed cases are excluded. The rate uses issued and refused outcomes only.",
    "recentChanges": [
     {
      "date": "2026-11-30",
@@ -1212,8 +1898,99 @@
      "sourceUrl": "https://stipendiumhungaricum.hu/wp-content/uploads/2025/10/BA_MA_OTM_Call_for_Applications_2026_27.pdf"
     }
    ],
-   "statistics": [],
-   "statisticsNote": "No dependant statistics apply or were found, since the student route does not provide family reunification.",
+   "statistics": [
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "BD",
+     "period": "2022",
+     "decidedCount": null,
+     "approvedCount": 223,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=BD&unit=PER&geo=HU&time=2022",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "ALL",
+     "period": "2022",
+     "decidedCount": null,
+     "approvedCount": 10148,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=TOTAL&unit=PER&geo=HU&time=2022",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "BD",
+     "period": "2023",
+     "decidedCount": null,
+     "approvedCount": 272,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=BD&unit=PER&geo=HU&time=2023",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "ALL",
+     "period": "2023",
+     "decidedCount": null,
+     "approvedCount": 11303,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=TOTAL&unit=PER&geo=HU&time=2023",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "BD",
+     "period": "2024",
+     "decidedCount": null,
+     "approvedCount": 707,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=BD&unit=PER&geo=HU&time=2024",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "ALL",
+     "period": "2024",
+     "decidedCount": null,
+     "approvedCount": 19633,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=TOTAL&unit=PER&geo=HU&time=2024",
+     "accessedOn": "2026-11-27"
+    }
+   ],
+   "statisticsNote": "Eurostat reports first residence permits issued for study by Bangladeshi citizenship and all nationalities (2022–2024), but not matching refusals or decision totals. Counts are not visa application decisions or personal probabilities. Student-family reunification is not available under the recorded route, so no dependant decision series is applicable.",
    "recentChanges": [
     {
      "date": "2024-01-01",
@@ -1300,8 +2077,111 @@
      "sourceUrl": "https://hea.ie/assets/uploads/2026/01/2026-GOI-IES-FAQs_Updated_28-January-2026.pdf"
     }
    ],
-   "statistics": [],
-   "statisticsNote": "No dependant statistics for students were found; the route is not open to master's students' spouses apart from the stated exceptions.",
+   "statistics": [
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "BD",
+     "period": "2022",
+     "decidedCount": null,
+     "approvedCount": 64,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [
+      "low-reliability"
+     ],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=BD&unit=PER&geo=IE&time=2022",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "ALL",
+     "period": "2022",
+     "decidedCount": null,
+     "approvedCount": 17646,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [
+      "low-reliability"
+     ],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=TOTAL&unit=PER&geo=IE&time=2022",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "BD",
+     "period": "2023",
+     "decidedCount": null,
+     "approvedCount": 116,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [
+      "low-reliability"
+     ],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=BD&unit=PER&geo=IE&time=2023",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "ALL",
+     "period": "2023",
+     "decidedCount": null,
+     "approvedCount": 19033,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [
+      "low-reliability"
+     ],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=TOTAL&unit=PER&geo=IE&time=2023",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "BD",
+     "period": "2024",
+     "decidedCount": null,
+     "approvedCount": 186,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [
+      "low-reliability"
+     ],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=BD&unit=PER&geo=IE&time=2024",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "ALL",
+     "period": "2024",
+     "decidedCount": null,
+     "approvedCount": 21907,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [
+      "low-reliability"
+     ],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=TOTAL&unit=PER&geo=IE&time=2024",
+     "accessedOn": "2026-11-27"
+    }
+   ],
+   "statisticsNote": "Eurostat reports first residence permits issued for study by Bangladeshi citizenship and all nationalities (2022–2024); its “u” flag marks low reliability. Matching refusals and decision totals are unavailable, so no rate or decision sample size is shown. Student-family access is limited to the recorded exceptions; no Bangladeshi student-family decision series was found.",
    "recentChanges": [
     {
      "date": "2026-06-12",
@@ -1428,8 +2308,99 @@
      "sourceUrl": "https://www.esteri.it/wp-content/uploads/2026/03/Bando-26-27-ENG.pdf"
     }
    ],
-   "statistics": [],
-   "statisticsNote": "No official figures on student-spouse visas or Bangladeshi student dependants were found. Not a sign of zero or low issuance.",
+   "statistics": [
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "BD",
+     "period": "2022",
+     "decidedCount": null,
+     "approvedCount": 68,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=BD&unit=PER&geo=IT&time=2022",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "ALL",
+     "period": "2022",
+     "decidedCount": null,
+     "approvedCount": 15039,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=TOTAL&unit=PER&geo=IT&time=2022",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "BD",
+     "period": "2023",
+     "decidedCount": null,
+     "approvedCount": 123,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=BD&unit=PER&geo=IT&time=2023",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "ALL",
+     "period": "2023",
+     "decidedCount": null,
+     "approvedCount": 16262,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=TOTAL&unit=PER&geo=IT&time=2023",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "BD",
+     "period": "2024",
+     "decidedCount": null,
+     "approvedCount": 41,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=BD&unit=PER&geo=IT&time=2024",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "ALL",
+     "period": "2024",
+     "decidedCount": null,
+     "approvedCount": 12045,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=TOTAL&unit=PER&geo=IT&time=2024",
+     "accessedOn": "2026-11-27"
+    }
+   ],
+   "statisticsNote": "Eurostat reports first residence permits issued for study by Bangladeshi citizenship and all nationalities (2022–2024), but not matching refusals or decision totals. Counts are not visa application decisions or personal probabilities. No student-family decision breakdown by Bangladeshi nationality was found in the reviewed official sources.",
    "recentChanges": [
     {
      "date": "2024-12",
@@ -1577,36 +2548,8 @@
      "sourceUrl": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf"
     }
    ],
-   "statistics": [
-    {
-     "category": "Certificate of Eligibility, status Family Stay (all sponsors, not only spouses of students)",
-     "nationality": "ALL",
-     "measure": "average days from application to issue",
-     "value": "76.5 days",
-     "period": "permits granted September 2026",
-     "sampleSize": null,
-     "sourceUrl": "https://www.moj.go.jp/isa/content/001474412.pdf"
-    },
-    {
-     "category": "Certificate of Eligibility, status Student",
-     "nationality": "ALL",
-     "measure": "average days from application to issue",
-     "value": "48.1 days",
-     "period": "permits granted September 2026",
-     "sampleSize": null,
-     "sourceUrl": "https://www.moj.go.jp/isa/content/001474412.pdf"
-    },
-    {
-     "category": "Certificate of Eligibility, status Family Stay",
-     "nationality": "ALL",
-     "measure": "average days from application to issue",
-     "value": "70.0 days",
-     "period": "permits granted July 2026",
-     "sampleSize": null,
-     "sourceUrl": "https://www.moj.go.jp/isa/content/001470530.pdf"
-    }
-   ],
-   "statisticsNote": "ISA publishes monthly average processing days by status (approved cases only; refusals and withdrawals excluded). No Bangladesh-specific figures, and no approval rate for spouses of students, were found.",
+   "statistics": [],
+   "statisticsNote": "No official Bangladesh-nationality decision counts or refusal rates for student residence status, and no student-family decision series by nationality, were located in the sources reviewed. Published processing-time averages for other statuses are not decisions and are not substituted. Unavailable does not mean zero.",
    "recentChanges": [
     {
      "date": "2026-10-01",
@@ -1701,7 +2644,7 @@
     }
    ],
    "statistics": [],
-   "statisticsNote": "No official count or approval rate for F-3 dependants of students, for Bangladesh or overall, was found. No statistic is given.",
+   "statisticsNote": "No official Bangladesh-nationality decision counts or refusal rates for student status, or a student-family decision series by nationality, were located in the sources reviewed. Unavailable does not mean zero.",
    "recentChanges": [
     {
      "date": "2026-04-26",
@@ -1814,8 +2757,99 @@
      "sourceUrl": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
     }
    ],
-   "statistics": [],
-   "statisticsNote": "IND's 2025 annual figures give overall family and student application totals, but no separate count for family of students and no Bangladesh dependant figures.",
+   "statistics": [
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "BD",
+     "period": "2022",
+     "decidedCount": null,
+     "approvedCount": 490,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=BD&unit=PER&geo=NL&time=2022",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "ALL",
+     "period": "2022",
+     "decidedCount": null,
+     "approvedCount": 21860,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=TOTAL&unit=PER&geo=NL&time=2022",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "BD",
+     "period": "2023",
+     "decidedCount": null,
+     "approvedCount": 441,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=BD&unit=PER&geo=NL&time=2023",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "ALL",
+     "period": "2023",
+     "decidedCount": null,
+     "approvedCount": 22912,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=TOTAL&unit=PER&geo=NL&time=2023",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "BD",
+     "period": "2024",
+     "decidedCount": null,
+     "approvedCount": 464,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=BD&unit=PER&geo=NL&time=2024",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "ALL",
+     "period": "2024",
+     "decidedCount": null,
+     "approvedCount": 21863,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=TOTAL&unit=PER&geo=NL&time=2024",
+     "accessedOn": "2026-11-27"
+    }
+   ],
+   "statisticsNote": "Eurostat reports first residence permits issued for study by Bangladeshi citizenship and all nationalities (2022–2024), but not matching refusals or decision totals. Counts are not visa application decisions or personal probabilities. IND’s published family totals do not isolate family members of students by Bangladeshi nationality.",
    "recentChanges": [],
    "unknowns": [
     "Master's-student spouse eligibility, simultaneous application, and work rights: the cited IND FAQ content was collapsed, the cited PDFs were unreadable, and attempted direct pages returned 404.",
@@ -1892,7 +2926,7 @@
     }
    ],
    "statistics": [],
-   "statisticsNote": "Bangladesh-specific dependant statistics are not published in the official sources reviewed; the Ministry of Education statistics pages opened did not provide spouse-visa counts by nationality, period, or decision outcome.",
+   "statisticsNote": "No official Bangladesh-nationality student visa/permit decision counts or student-family decision series with matching all-nationality figures were located in the sources reviewed. Unavailable does not mean zero.",
    "recentChanges": [],
    "unknowns": [
     "Specific spouse residence visa eligibility, application requirements, marriage-document rules, and whether a spouse can be included in the student's initial application.",
@@ -2017,70 +3051,187 @@
    ],
    "statistics": [
     {
-     "category": "Residence permits granted: relative of a student (first-time)",
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
      "nationality": "BD",
-     "measure": "permits granted (count)",
-     "value": "371",
-     "period": "calendar 2025",
+     "period": "2022",
+     "decidedCount": null,
+     "approvedCount": 244,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
      "sampleSize": null,
-     "sourceUrl": "https://www.migrationsverket.se/download/18.2cd2e409193b84c506a3321c/1789468403244/Beviljade%20uppeh%C3%A5llstillst%C3%A5nd%20Studier%202025.xlsx"
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=BD&unit=PER&geo=SE&time=2022",
+     "accessedOn": "2026-11-27"
     },
     {
-     "category": "Residence permits granted: higher education students (first-time)",
-     "nationality": "BD",
-     "measure": "permits granted (count)",
-     "value": "662",
-     "period": "calendar 2025",
-     "sampleSize": null,
-     "sourceUrl": "https://www.migrationsverket.se/download/18.2cd2e409193b84c506a3321c/1789468403244/Beviljade%20uppeh%C3%A5llstillst%C3%A5nd%20Studier%202025.xlsx"
-    },
-    {
-     "category": "Residence permits granted: relative of a student (extensions)",
-     "nationality": "BD",
-     "measure": "permits granted (count)",
-     "value": "104",
-     "period": "calendar 2025",
-     "sampleSize": null,
-     "sourceUrl": "https://www.migrationsverket.se/download/18.2cd2e409193b84c506a3321c/1789468403244/Beviljade%20uppeh%C3%A5llstillst%C3%A5nd%20Studier%202025.xlsx"
-    },
-    {
-     "category": "Residence permits granted: relative of a student (first-time)",
-     "nationality": "BD",
-     "measure": "permits granted (count)",
-     "value": "199",
-     "period": "January-October 2026",
-     "sampleSize": null,
-     "sourceUrl": "https://www.migrationsverket.se/download/18.f09188f19bb7cf3a2aa56/1794836697355/Beviljade%20uppeh%C3%A5llstillst%C3%A5nd%20p%C3%A5%20grund%20av%20studier.xlsx"
-    },
-    {
-     "category": "Residence permits granted: higher education students (first-time)",
-     "nationality": "BD",
-     "measure": "permits granted (count)",
-     "value": "202",
-     "period": "January-October 2026",
-     "sampleSize": null,
-     "sourceUrl": "https://www.migrationsverket.se/download/18.f09188f19bb7cf3a2aa56/1794836697355/Beviljade%20uppeh%C3%A5llstillst%C3%A5nd%20p%C3%A5%20grund%20av%20studier.xlsx"
-    },
-    {
-     "category": "Residence permits granted: relative of a student (first-time)",
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
      "nationality": "ALL",
-     "measure": "permits granted (count)",
-     "value": "2997",
-     "period": "January-October 2026",
+     "period": "2022",
+     "decidedCount": null,
+     "approvedCount": 9252,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
      "sampleSize": null,
-     "sourceUrl": "https://www.migrationsverket.se/om-migrationsverket/statistik/studier.html"
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=TOTAL&unit=PER&geo=SE&time=2022",
+     "accessedOn": "2026-11-27"
     },
     {
-     "category": "Residence permits granted: higher education students (first-time)",
-     "nationality": "ALL",
-     "measure": "permits granted (count)",
-     "value": "7716",
-     "period": "January-October 2026",
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "BD",
+     "period": "2023",
+     "decidedCount": null,
+     "approvedCount": 252,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
      "sampleSize": null,
-     "sourceUrl": "https://www.migrationsverket.se/om-migrationsverket/statistik/studier.html"
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=BD&unit=PER&geo=SE&time=2023",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "ALL",
+     "period": "2023",
+     "decidedCount": null,
+     "approvedCount": 9712,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=TOTAL&unit=PER&geo=SE&time=2023",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "BD",
+     "period": "2024",
+     "decidedCount": null,
+     "approvedCount": 431,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=BD&unit=PER&geo=SE&time=2024",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First residence permits issued for study (Eurostat reason=EDUC_STU; all durations)",
+     "nationality": "ALL",
+     "period": "2024",
+     "decidedCount": null,
+     "approvedCount": 11272,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resedu?lang=en&freq=A&reason=EDUC_STU&duration=TOTAL&citizen=TOTAL&unit=PER&geo=SE&time=2024",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First-time residence permits granted to relatives of students (spouses and children; all student types)",
+     "nationality": "BD",
+     "period": "2023",
+     "decidedCount": null,
+     "approvedCount": 183,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://www.migrationsverket.se/download/18.2cd2e409193b84c506a35391/1789468289394/Beviljade%20uppeh%C3%A5llstillst%C3%A5nd%20Studier%202023.xlsx",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First-time residence permits granted to relatives of students (spouses and children; all student types)",
+     "nationality": "ALL",
+     "period": "2023",
+     "decidedCount": null,
+     "approvedCount": 2476,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://www.migrationsverket.se/download/18.2cd2e409193b84c506a35391/1789468289394/Beviljade%20uppeh%C3%A5llstillst%C3%A5nd%20Studier%202023.xlsx",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First-time residence permits granted to relatives of students (spouses and children; all student types)",
+     "nationality": "BD",
+     "period": "2024",
+     "decidedCount": null,
+     "approvedCount": 347,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://www.migrationsverket.se/download/18.2cd2e409193b84c506a331e7/1789468346869/Beviljade%20uppeh%C3%A5llstillst%C3%A5nd%20Studier%202024.xlsx",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First-time residence permits granted to relatives of students (spouses and children; all student types)",
+     "nationality": "ALL",
+     "period": "2024",
+     "decidedCount": null,
+     "approvedCount": 3260,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://www.migrationsverket.se/download/18.2cd2e409193b84c506a331e7/1789468346869/Beviljade%20uppeh%C3%A5llstillst%C3%A5nd%20Studier%202024.xlsx",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First-time residence permits granted to relatives of students (spouses and children; all student types)",
+     "nationality": "BD",
+     "period": "2025",
+     "decidedCount": null,
+     "approvedCount": 371,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://www.migrationsverket.se/download/18.2cd2e409193b84c506a3321c/1789468403244/Beviljade%20uppeh%C3%A5llstillst%C3%A5nd%20Studier%202025.xlsx",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "First-time residence permits granted to relatives of students (spouses and children; all student types)",
+     "nationality": "ALL",
+     "period": "2025",
+     "decidedCount": null,
+     "approvedCount": 3214,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://www.migrationsverket.se/download/18.2cd2e409193b84c506a3321c/1789468403244/Beviljade%20uppeh%C3%A5llstillst%C3%A5nd%20Studier%202025.xlsx",
+     "accessedOn": "2026-11-27"
     }
    ],
-   "statisticsNote": "Official counts of granted permits by nationality exist. 'Relative of a student' mixes spouses and children and families of all student types, including doctoral, so it is not a spouse approval rate. No refusal or approval rate for Bangladeshi dependants was found.",
+   "statisticsNote": "Eurostat reports first residence permits issued for study by Bangladeshi citizenship and all nationalities (2022–2024); it does not publish matching refusals or decision totals. Swedish Migration Agency figures separately report first permits granted to “relatives of students” (2023–2025), which includes spouses and children of all student types; refusals and total applications are not published in that table. No family approval rate is calculated. Counts are historical administrative totals, not a personal probability. Counts below 20 are flagged; Eurostat’s “u” flag means low reliability.",
    "recentChanges": [
     {
      "date": "2026-06-11",
@@ -2155,7 +3306,7 @@
    },
    "allowances": [],
    "statistics": [],
-   "statisticsNote": "Bangladesh-specific dependant statistics are not published in the official sources readable in this review. The migration authority's residence-permit and fee pages could not be read, so no counts or fees are reported.",
+   "statisticsNote": "No official Bangladesh-nationality student visa/permit decision counts or student-family decision series with matching all-nationality figures were located in the sources reviewed. Unavailable does not mean zero.",
    "recentChanges": [
     {
      "date": "2023-11-29",
@@ -2234,8 +3385,69 @@
    "insurance": null,
    "accommodation": null,
    "allowances": [],
-   "statistics": [],
-   "statisticsNote": "The State Department publishes nonimmigrant visa issuance by nationality and class (including F-2), but travel.state.gov blocked automated access, so no figure was read. Issuance counts would not show refusal rates for F-2 in any case.",
+   "statistics": [
+    {
+     "category": "F-1 student visas issued",
+     "nationality": "BD",
+     "period": "U.S. fiscal year 2024",
+     "decidedCount": null,
+     "approvedCount": 6089,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://travel.state.gov/content/dam/visas/Statistics/Non-Immigrant-Statistics/NIVDetailTables/FY24NIVDetailTable.pdf",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "F-1 student visas issued",
+     "nationality": "ALL",
+     "period": "U.S. fiscal year 2024",
+     "decidedCount": null,
+     "approvedCount": 400737,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://travel.state.gov/content/dam/visas/Statistics/Non-Immigrant-Statistics/NIVDetailTables/FY24NIVDetailTable.pdf",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "F-2 visas issued to spouses and children of F-1 students",
+     "nationality": "BD",
+     "period": "U.S. fiscal year 2024",
+     "decidedCount": null,
+     "approvedCount": 2201,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://travel.state.gov/content/dam/visas/Statistics/Non-Immigrant-Statistics/NIVDetailTables/FY24NIVDetailTable.pdf",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "F-2 visas issued to spouses and children of F-1 students",
+     "nationality": "ALL",
+     "period": "U.S. fiscal year 2024",
+     "decidedCount": null,
+     "approvedCount": 24055,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://travel.state.gov/content/dam/visas/Statistics/Non-Immigrant-Statistics/NIVDetailTables/FY24NIVDetailTable.pdf",
+     "accessedOn": "2026-11-27"
+    }
+   ],
+   "statisticsNote": "The U.S. Department of State reports F-1 and F-2 visa issuances by nationality for fiscal year 2024. Matching Bangladesh-specific refusals and decision totals are unavailable in the reviewed tables, so no approval rate is shown.",
    "recentChanges": [
     {
      "date": "2026-11-16",
