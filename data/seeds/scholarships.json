@@ -1023,7 +1023,9 @@
         "notes": "AI deadline is 17:00 GST. Computational Biology opens 30 September 2026 and closes 22 January 2027 at 17:00 GST. Other programmes may differ.",
         "academicYear": null,
         "intake": "Fall 2027",
-        "confirmedClosed": false
+        "confirmedClosed": false,
+        "closesTime": "17:00",
+        "timeZone": "Asia/Dubai"
       },
       "summary": "MBZUAI funds eligible research MSc students through graduate admissions. The Master in Applied Artificial Intelligence is fee-paying.",
       "officialUrl": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions/",
