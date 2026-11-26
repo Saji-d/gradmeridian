@@ -171,7 +171,7 @@
    ],
    "statistics": [
     {
-     "category": "Subclass 500 primary applicants (students), all sectors and lodgement locations",
+     "category": "Student visa primary applicants (students), all sectors and lodgement locations",
      "nationality": "BD",
      "period": "2022-23",
      "decidedCount": 8368,
@@ -181,12 +181,14 @@
      "rate": 0.8790630975143403,
      "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
      "sampleSize": 8368,
-     "qualityFlags": [],
+     "qualityFlags": [
+      "provisional"
+     ],
      "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
      "accessedOn": "2026-11-27"
     },
     {
-     "category": "Subclass 500 primary applicants (students), all sectors and lodgement locations",
+     "category": "Student visa primary applicants (students), all sectors and lodgement locations",
      "nationality": "ALL",
      "period": "2022-23",
      "decidedCount": 582940,
@@ -196,12 +198,14 @@
      "rate": 0.8571997118056747,
      "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
      "sampleSize": 582940,
-     "qualityFlags": [],
+     "qualityFlags": [
+      "provisional"
+     ],
      "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
      "accessedOn": "2026-11-27"
     },
     {
-     "category": "Subclass 500 secondary applicants (partners and children), all sectors and lodgement locations",
+     "category": "Student visa secondary applicants (partners and children), all sectors and lodgement locations",
      "nationality": "BD",
      "period": "2022-23",
      "decidedCount": 2164,
@@ -211,12 +215,14 @@
      "rate": 0.9158964879852126,
      "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
      "sampleSize": 2164,
-     "qualityFlags": [],
+     "qualityFlags": [
+      "provisional"
+     ],
      "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
      "accessedOn": "2026-11-27"
     },
     {
-     "category": "Subclass 500 secondary applicants (partners and children), all sectors and lodgement locations",
+     "category": "Student visa secondary applicants (partners and children), all sectors and lodgement locations",
      "nationality": "ALL",
      "period": "2022-23",
      "decidedCount": 88365,
@@ -226,12 +232,14 @@
      "rate": 0.8781644316188536,
      "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
      "sampleSize": 88365,
-     "qualityFlags": [],
+     "qualityFlags": [
+      "provisional"
+     ],
      "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
      "accessedOn": "2026-11-27"
     },
     {
-     "category": "Subclass 500 primary applicants (students), all sectors and lodgement locations",
+     "category": "Student visa primary applicants (students), all sectors and lodgement locations",
      "nationality": "BD",
      "period": "2023-24",
      "decidedCount": 9241,
@@ -241,12 +249,14 @@
      "rate": 0.8953576452764852,
      "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
      "sampleSize": 9241,
-     "qualityFlags": [],
+     "qualityFlags": [
+      "provisional"
+     ],
      "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
      "accessedOn": "2026-11-27"
     },
     {
-     "category": "Subclass 500 primary applicants (students), all sectors and lodgement locations",
+     "category": "Student visa primary applicants (students), all sectors and lodgement locations",
      "nationality": "ALL",
      "period": "2023-24",
      "decidedCount": 413761,
@@ -256,12 +266,14 @@
      "rate": 0.8018517936683255,
      "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
      "sampleSize": 413761,
-     "qualityFlags": [],
+     "qualityFlags": [
+      "provisional"
+     ],
      "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
      "accessedOn": "2026-11-27"
     },
     {
-     "category": "Subclass 500 secondary applicants (partners and children), all sectors and lodgement locations",
+     "category": "Student visa secondary applicants (partners and children), all sectors and lodgement locations",
      "nationality": "BD",
      "period": "2023-24",
      "decidedCount": 2120,
@@ -271,12 +283,14 @@
      "rate": 0.8816037735849057,
      "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
      "sampleSize": 2120,
-     "qualityFlags": [],
+     "qualityFlags": [
+      "provisional"
+     ],
      "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
      "accessedOn": "2026-11-27"
     },
     {
-     "category": "Subclass 500 secondary applicants (partners and children), all sectors and lodgement locations",
+     "category": "Student visa secondary applicants (partners and children), all sectors and lodgement locations",
      "nationality": "ALL",
      "period": "2023-24",
      "decidedCount": 58467,
@@ -286,12 +300,14 @@
      "rate": 0.7689123779225888,
      "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
      "sampleSize": 58467,
-     "qualityFlags": [],
+     "qualityFlags": [
+      "provisional"
+     ],
      "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
      "accessedOn": "2026-11-27"
     },
     {
-     "category": "Subclass 500 primary applicants (students), all sectors and lodgement locations",
+     "category": "Student visa primary applicants (students), all sectors and lodgement locations",
      "nationality": "BD",
      "period": "2024-25",
      "decidedCount": 11760,
@@ -301,12 +317,14 @@
      "rate": 0.9413265306122449,
      "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
      "sampleSize": 11760,
-     "qualityFlags": [],
+     "qualityFlags": [
+      "provisional"
+     ],
      "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
      "accessedOn": "2026-11-27"
     },
     {
-     "category": "Subclass 500 primary applicants (students), all sectors and lodgement locations",
+     "category": "Student visa primary applicants (students), all sectors and lodgement locations",
      "nationality": "ALL",
      "period": "2024-25",
      "decidedCount": 387743,
@@ -316,12 +334,14 @@
      "rate": 0.8324405598553681,
      "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
      "sampleSize": 387743,
-     "qualityFlags": [],
+     "qualityFlags": [
+      "provisional"
+     ],
      "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
      "accessedOn": "2026-11-27"
     },
     {
-     "category": "Subclass 500 secondary applicants (partners and children), all sectors and lodgement locations",
+     "category": "Student visa secondary applicants (partners and children), all sectors and lodgement locations",
      "nationality": "BD",
      "period": "2024-25",
      "decidedCount": 3048,
@@ -331,12 +351,14 @@
      "rate": 0.9025590551181102,
      "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
      "sampleSize": 3048,
-     "qualityFlags": [],
+     "qualityFlags": [
+      "provisional"
+     ],
      "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
      "accessedOn": "2026-11-27"
     },
     {
-     "category": "Subclass 500 secondary applicants (partners and children), all sectors and lodgement locations",
+     "category": "Student visa secondary applicants (partners and children), all sectors and lodgement locations",
      "nationality": "ALL",
      "period": "2024-25",
      "decidedCount": 65733,
@@ -346,12 +368,14 @@
      "rate": 0.7422603562898392,
      "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
      "sampleSize": 65733,
-     "qualityFlags": [],
+     "qualityFlags": [
+      "provisional"
+     ],
      "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
      "accessedOn": "2026-11-27"
     },
     {
-     "category": "Subclass 500 primary applicants (students), all sectors and lodgement locations",
+     "category": "Student visa primary applicants (students), all sectors and lodgement locations",
      "nationality": "BD",
      "period": "2025-26",
      "decidedCount": 17217,
@@ -361,12 +385,14 @@
      "rate": 0.7129581227856189,
      "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
      "sampleSize": 17217,
-     "qualityFlags": [],
+     "qualityFlags": [
+      "provisional"
+     ],
      "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
      "accessedOn": "2026-11-27"
     },
     {
-     "category": "Subclass 500 primary applicants (students), all sectors and lodgement locations",
+     "category": "Student visa primary applicants (students), all sectors and lodgement locations",
      "nationality": "ALL",
      "period": "2025-26",
      "decidedCount": 370066,
@@ -376,12 +402,14 @@
      "rate": 0.7877946096101777,
      "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
      "sampleSize": 370066,
-     "qualityFlags": [],
+     "qualityFlags": [
+      "provisional"
+     ],
      "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
      "accessedOn": "2026-11-27"
     },
     {
-     "category": "Subclass 500 secondary applicants (partners and children), all sectors and lodgement locations",
+     "category": "Student visa secondary applicants (partners and children), all sectors and lodgement locations",
      "nationality": "BD",
      "period": "2025-26",
      "decidedCount": 4912,
@@ -391,12 +419,14 @@
      "rate": 0.7964169381107492,
      "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
      "sampleSize": 4912,
-     "qualityFlags": [],
+     "qualityFlags": [
+      "provisional"
+     ],
      "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
      "accessedOn": "2026-11-27"
     },
     {
-     "category": "Subclass 500 secondary applicants (partners and children), all sectors and lodgement locations",
+     "category": "Student visa secondary applicants (partners and children), all sectors and lodgement locations",
      "nationality": "ALL",
      "period": "2025-26",
      "decidedCount": 61776,
@@ -406,12 +436,14 @@
      "rate": 0.7444800569800569,
      "rateBasis": "Grants ÷ (grants + refusals), calculated from the official counts.",
      "sampleSize": 61776,
-     "qualityFlags": [],
+     "qualityFlags": [
+      "provisional"
+     ],
      "sourceUrl": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-09-30-v100.xlsx",
      "accessedOn": "2026-11-27"
     }
    ],
-   "statisticsNote": "Home Affairs BP0015 student-visa decision data are grouped by financial year of decision, subclass 500 applicant type, citizenship and all sectors/lodgement locations. Grants, refusals and decision totals are official counts; rates are calculated as grants ÷ (grants + refusals), and n is that denominator. Secondary applicants include partners and children, not spouses only. All-nationality rows sum official nationality rows and reconcile to the report’s published applicant-type totals. Most student applicants can no longer include family from 2 October 2026, so historical outcomes are not a guide to current dependant eligibility or personal chances.",
+   "statisticsNote": "Australia’s Department of Home Affairs BP0015 groups student visa subclass 500 with legacy student subclasses. This table covers financial years of decision, all education sectors and all lodgement locations. The department treats the figures as provisional. Secondary applicants include partners and children. All-nationality figures sum the workbook’s citizenship rows. The department’s decision count includes grants and refusals.",
    "recentChanges": [
     {
      "date": "2026-10-02",
@@ -1220,7 +1252,7 @@
      "accessedOn": "2026-11-27"
     }
    ],
-   "statisticsNote": "Eurostat reports first residence permits issued for study by Bangladeshi citizenship and all nationalities (2022–2024); refusals and total decisions are unavailable there, so no rate or decision sample size is shown. The parliamentary record reports all-national grants for students’ family members in 2024–2025, but not matching Bangladesh-specific decisions; Bangladesh’s reported 1,441 family applications in 2025 are applications, not decisions, and are not mixed into this table. No rate is a personal probability.",
+   "statisticsNote": "Eurostat reports first residence permits issued for study by Bangladeshi citizenship and all nationalities (2022–2024); refusals and total decisions are unavailable there, so no rate or decision sample size is shown. The parliamentary record reports all-national grants for students’ family members in 2024–2025, but not matching Bangladesh-specific decisions; Bangladesh-specific student-family outcomes are unavailable in the reviewed sources.",
    "recentChanges": [
     {
      "date": "2026-09-10",

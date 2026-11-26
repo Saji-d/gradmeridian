@@ -30,7 +30,7 @@ export function FamilySummary({ record }: { record: FamilyRecord }) {
 export function FamilyDetails({ record }: { record: FamilyRecord }) {
   return <div className="family">
     <p className="workspace-notice">{record.secondCheck
-      ? "The visa, timing and work answers were checked against official pages a second time, and set to not confirmed where a page could not be read. Amounts, fees, processing times and statistics were mostly read only once."
+      ? "The visa, timing and work answers were checked against official pages a second time, and set to not confirmed where a page could not be read. Amounts, fees and processing times were mostly read only once; statistics include source-specific access dates and limitations."
       : "Not yet checked a second time. Treat every detail here as a lead to confirm."}</p>
     {([["Spouse visa", record.spouseVisa], ["Applying together", record.together], ["Spouse work rights", record.workRights]] as const)
       .map(([label, claim]) => <p key={label}><strong>{label}.</strong> {claim.summary}<Source href={claim.sourceUrl} /></p>)}
@@ -59,27 +59,29 @@ export function FamilyDetails({ record }: { record: FamilyRecord }) {
     {record.allowances.length ? <ul>{record.allowances.map((item) => <li key={item.summary}>{item.summary}<Source href={item.sourceUrl} /></li>)}</ul>
       : <p>No family allowance confirmed. A fully funded award does not by itself pay for a spouse.</p>}
 
-    <h4>Approval statistics</h4>
-    <p>{record.statisticsNote} Any rate shown is approved/issued divided by approved/issued plus refused, using matching official counts; it is not a personal probability. The sample size is that denominator. A published decision total may also include withdrawals, which are excluded from the rate denominator.</p>
+    <h4>Student and dependant visa statistics</h4>
+    <p>{record.statisticsNote}</p>
+    {record.statistics.length > 0 && <p>Historical outcomes describe past applicants. Any rate shown is not a personal probability.</p>}
     {record.statistics.length > 0 && <div className="compare-scroll" tabIndex={0} role="region" aria-label="Visa statistics">
       <table className="compare-table visa-statistics-table">
         <caption className="sr-only">Student and dependant visa outcomes by category, nationality and period</caption>
         <thead><tr>{["Category", "Applicants", "Period", "Decisions", "Rate (n)", "Source"].map((head) => <th scope="col" key={head}>{head}</th>)}</tr></thead>
-        <tbody>{record.statistics.map((item, index) => <tr key={index}>
+        <tbody>{record.statistics.map((item) => <tr key={`${item.category}-${item.nationality}-${item.period}`}>
           <th scope="row">{item.category}</th>
           <td>{item.nationality === "BD" ? "Bangladeshi nationality" : "All nationalities"}</td>
           <td>{item.period}</td>
           <td>
-            <div>Decided: {item.decidedCount === null ? "not published" : item.decidedCount.toLocaleString("en")}</div>
-            <div>Approved/issued: {item.approvedCount === null ? "not published" : item.approvedCount.toLocaleString("en")}</div>
-            <div>Refused: {item.refusedCount === null ? "not published" : item.refusedCount.toLocaleString("en")}</div>
+            <div>Decided: {item.decidedCount === null ? "unavailable" : item.decidedCount.toLocaleString("en")}</div>
+            <div>Approved/issued: {item.approvedCount === null ? "unavailable" : item.approvedCount.toLocaleString("en")}</div>
+            <div>Refused: {item.refusedCount === null ? "unavailable" : item.refusedCount.toLocaleString("en")}</div>
             {item.withdrawnCount !== null && <div>Withdrawn: {item.withdrawnCount.toLocaleString("en")}</div>}
             {item.qualityFlags.map((flag) => <small className="visa-stat-flag" key={flag}>
               {flag === "small-count" ? "Small reported count (<20)" : flag === "low-reliability" ? "Low reliability (official flag)" : "Provisional"}
             </small>)}
           </td>
-          <td>{item.rate === null ? "Not published" : `${(item.rate * 100).toFixed(1)}%`}
-            <small className="visa-stat-flag">{item.sampleSize === null ? "n not published" : `n = ${item.sampleSize.toLocaleString("en")}`}</small></td>
+          <td>{item.rate === null ? "Unavailable" : `${(item.rate * 100).toFixed(1)}%`}
+            <small className="visa-stat-flag">{item.sampleSize === null ? "Decision sample unavailable" : `n = ${item.sampleSize.toLocaleString("en")}`}</small>
+            {item.rateBasis && <small className="visa-stat-flag">{item.rateBasis}</small>}</td>
           <td><a href={item.sourceUrl}>Official<span className="sr-only"> source for {item.category}</span></a>
             <small className="visa-stat-flag">Accessed {formatDate(item.accessedOn)}</small></td>
         </tr>)}</tbody>
