@@ -610,22 +610,6 @@
       "outcome": "Practice extending answers in all three parts."
     },
     {
-      "id": "adv-listen-guide",
-      "name": "IELTS Advantage Listening guide",
-      "provider": "IELTS Advantage",
-      "official": false,
-      "url": "https://www.ieltsadvantage.com/wp-content/uploads/2025/07/The-Complete-A-to-Z-Guide-to-IELTS-Listening.pdf",
-      "module": "listening",
-      "variant": "both",
-      "category": "pdf",
-      "level": "all",
-      "access": "free",
-      "registrationRequired": false,
-      "restrictions": null,
-      "description": "Provider-authored guide to preparing for IELTS Listening.",
-      "outcome": "Plan focused practice for weak question types."
-    },
-    {
       "id": "adv-courses",
       "name": "IELTS Advantage course directory",
       "provider": "IELTS Advantage",
