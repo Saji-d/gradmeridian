@@ -43,7 +43,10 @@ export const fieldGroups: { title: string; country?: string; fields: Field[] }[]
   ] },
   { title: "Study goals", fields: [
     { name: "preferredDisciplines", label: "Preferred academic disciplines", kind: "list" },
+    { name: "preferredSpecialisation", label: "Preferred specialisation" },
     { name: "targetIntake", label: "Target intake" },
+    { name: "comparisonCurrency", label: "Comparison currency" },
+    { name: "timeZone", label: "Time zone" },
     { name: "fundingPreferences", label: "Funding preferences", kind: "list" },
     { name: "careerInterests", label: "Career interests", kind: "list" },
     { name: "plannedApplicationCountry", label: "Country you plan to apply from", kind: "country" },
