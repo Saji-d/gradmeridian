@@ -3,7 +3,8 @@ import { expect, test } from "@playwright/test";
 test("shows key facts on each scholarship and filters from chips and the deadline strip", async ({ page }) => {
   await page.goto("/scholarships");
   const first = page.getByRole("article").first();
-  for (const label of ["Funding", "Tuition covered", "Bangladeshi applicants", "Application fee", "Sources checked"]) {
+  for (const label of ["Funding", "Tuition covered", "Bangladeshi applicants", "University application fee",
+    "Scholarship application fee", "Sources checked"]) {
     await expect(first.getByText(label, { exact: true })).toBeVisible();
   }
   // Unknown costs are never shown as free.
@@ -58,5 +59,56 @@ test("jumps to a record from the keyboard and never overflows a phone", async ({
   await expect(page.getByRole("dialog")).toBeHidden();
   await expect(page.getByRole("heading", { name: "Spouse, visa and costs" })).toBeVisible();
   await expect(page.getByRole("navigation", { name: "Breadcrumb" })).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
+});
+
+test("shows sourced funding terms and keeps unknown fees explicit on a phone", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/scholarships/daad-epos");
+  await expect(page.getByText("EUR 992-1,400 per month (varies by award type)").first()).toBeVisible();
+  await expect(page.getByText("Not verified", { exact: true }).first()).toBeVisible();
+  const source = page.getByRole("link", { name: "Official source for this funding detail" }).first();
+  await expect(source).toHaveAttribute("href", "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50076777");
+  const evidence = page.locator(".funding-disclosure");
+  await evidence.getByText("Funding and application fee evidence").click();
+  await expect(evidence.getByText("University or programme application", { exact: true })).toBeVisible();
+  await expect(page.getByText(/Refundability not verified/).first()).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
+});
+
+test("shows sourced variable tuition coverage without overflow on a phone", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/scholarships/helsinki-scholarship-programme-2027");
+  await expect(page.getByText("Varies by award").first()).toBeVisible();
+  const evidence = page.locator(".funding-disclosure");
+  await evidence.getByText("Funding and application fee evidence").click();
+  await expect(evidence.getByText(/50% or 100% tuition waivers/)).toBeVisible();
+  await expect(evidence.getByText(/does not cover living expenses/).first()).toBeVisible();
+  await expect(page.getByText("EUR 100 · Non-refundable").first()).toBeVisible();
+  await expect(evidence.getByText("Waiver eligibility")).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
+
+  await page.goto("/scholarships/gates-cambridge-international");
+  await expect(page.getByText("GBP (varies by course)").first()).toBeVisible();
+  const cambridgeEvidence = page.locator(".funding-disclosure");
+  await cambridgeEvidence.getByText("Funding and application fee evidence").click();
+  await expect(cambridgeEvidence).toContainText("GBP 85");
+  await expect(cambridgeEvidence).toContainText("GBP 20");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
+
+  await page.goto("/scholarships/kaust-fellowship");
+  await expect(page.getByText("USD 20,000-30,000 per year (varies by award type)").first()).toBeVisible();
+  const kaustEvidence = page.locator(".funding-disclosure");
+  await kaustEvidence.getByText("Funding and application fee evidence").click();
+  await expect(kaustEvidence).toContainText("Ph.D. students");
+  await expect(kaustEvidence).toContainText("USD 25,000-30,000 per year");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
+
+  await page.goto("/scholarships/commonwealth-masters");
+  await expect(page.getByText("GBP 1,712-2,000 per month (varies by award type)").first()).toBeVisible();
+  const commonwealthEvidence = page.locator(".funding-disclosure");
+  await commonwealthEvidence.getByText("Funding and application fee evidence").click();
+  await expect(commonwealthEvidence).toContainText("GBP 622 per month");
+  await expect(commonwealthEvidence).toContainText("GBP 154 per month");
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
 });

@@ -26,7 +26,7 @@ describe("verified seed records", () => {
       searchScholarships(scholarships.items, new URLSearchParams(params), new Date("2026-11-25T06:00:00Z"));
     expect(search("q=daAd+experien&country=DE&work=Required").items.map(({ slug }) => slug)).toEqual(["daad-epos"]);
     expect(search("q=daad&country=KR").total).toBe(0);
-    expect(search("fee=Fee+documented").items.map(({ slug }) => slug)).toEqual(["mbzuai-msc-funding"]);
+    expect(search("noappfee=none").total).toBe(0);
     expect(search("sort=deadline").items[0].slug).toBe("eth-zurich-esop");
     expect(search("page=999").page).toBe(Math.ceil(scholarships.items.length / 8));
     expect(search("page=-4").page).toBe(1);

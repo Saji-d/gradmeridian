@@ -7,14 +7,27 @@ import { applicationWindow, countdown, deadlinePassed, shortDeadline, windowLabe
 import { daysBetween, dhakaDate } from "@/lib/format-date";
 import { eligibilityLabel } from "@/lib/scholarship-text";
 import type { Scholarship } from "@/lib/scholarship-schema";
+import { fundingForDisplay, feeText, stipendText, tuitionText, universityApplicationFee } from "@/lib/scholarship-funding";
+import { FundingEvidence, ScholarshipFundingDetails } from "./scholarship-funding";
 
 const support = /stipend|living|allowance/i;
 
-function Fact({ label, value, missing = "Not verified" }: { label: string; value: string | null | undefined; missing?: string }) {
-  return <div><dt>{label}</dt><dd className={value ? undefined : "unknown"}>{value || missing}</dd></div>;
+function Fact({ label, value, missing = "Not verified", sourceUrl, verifiedOn }: {
+  label: string;
+  value: string | null | undefined;
+  missing?: string;
+  sourceUrl?: string | null;
+  verifiedOn?: string | null;
+}) {
+  return <div><dt>{label}</dt><dd className={value ? undefined : "unknown"}>{value || missing}</dd>
+    {sourceUrl !== undefined && <FundingEvidence sourceUrl={sourceUrl} verifiedOn={verifiedOn ?? null} />}</div>;
 }
 
-export function ScholarshipCard({ item, now, universities }: { item: Scholarship; now: Date; universities: string[] }) {
+export function ScholarshipCard({ item, now, universities }: {
+  item: Scholarship;
+  now: Date;
+  universities: { slug: string; name: string }[];
+}) {
   const window = applicationWindow(item, now);
   const closed = deadlinePassed(item.cycle, now);
   const closes = item.cycle?.closes;
@@ -23,12 +36,14 @@ export function ScholarshipCard({ item, now, universities }: { item: Scholarship
   const money = item.benefits.filter(({ label }) => support.test(label));
   const left = countdown(item.cycle, now);
   const spouse = familyFor(item.countryCode);
+  const funding = fundingForDisplay(item.slug, item.officialUrl, item.tuitionCoveragePct, item.verifiedOn);
+  const universityFee = universityApplicationFee(funding);
 
   return <article className="award">
     <div className="award-head">
       <div>
         <h3 className="award-title"><Link href={`/scholarships/${item.slug}`} prefetch={false}>{item.name}</Link></h3>
-        <p className="award-where">{destination(item.countryCode)}, {universities.length ? universities.join(", ") : item.provider}</p>
+        <p className="award-where">{destination(item.countryCode)}, {universities.length ? universities.map(({ name }) => name).join(", ") : item.provider}</p>
       </div>
       <BookmarkButton slug={item.slug} name={item.name} />
     </div>
@@ -39,10 +54,15 @@ export function ScholarshipCard({ item, now, universities }: { item: Scholarship
     </p>
     <dl className="key-facts">
       <Fact label="Funding" value={item.fundingType && humanize(item.fundingType)} />
-      <Fact label="Tuition covered" value={item.tuitionCoveragePct === null ? null : `${item.tuitionCoveragePct}%`} />
-      <Fact label="Stipend or living support" value={money.length ? "Listed, see details" : null} missing="Not listed separately" />
+      <Fact label="Tuition covered" value={tuitionText(funding)} sourceUrl={funding.tuitionCoverage.sourceUrl}
+        verifiedOn={funding.tuitionCoverage.verifiedOn} />
+      <Fact label="Stipend" value={stipendText(funding)} sourceUrl={funding.stipend.sourceUrl}
+        verifiedOn={funding.stipend.verifiedOn} />
       <Fact label="Bangladeshi applicants" value={item.bangladeshEligibility && eligibilityLabel(item.bangladeshEligibility)} />
-      <Fact label="Application fee" value={item.applicationFee && "Documented, see details"} />
+      <Fact label="University application fee" value={feeText(universityFee)} sourceUrl={universityFee.sourceUrl}
+        verifiedOn={universityFee.verifiedOn} />
+      <Fact label="Scholarship application fee" value={feeText(funding.scholarshipApplicationFee)}
+        sourceUrl={funding.scholarshipApplicationFee.sourceUrl} verifiedOn={funding.scholarshipApplicationFee.verifiedOn} />
       <Fact label="Sources checked" value={`${formatDate(item.verifiedOn)}${item.status === "needs_review" ? ", needs review" : ""}`} />
     </dl>
     {spouse ? <FamilySummary record={spouse} /> : <p className="award-status"><span className="pill">Spouse visa not researched</span></p>}
@@ -50,7 +70,8 @@ export function ScholarshipCard({ item, now, universities }: { item: Scholarship
       <summary>Details<span className="sr-only"> for {item.name}</span></summary>
       <p>{item.summary}</p>
       {money.map(({ label, detail }) => <p key={label + detail}><strong>{label}.</strong> {detail}</p>)}
-      {item.applicationFee && <p><strong>Application fee.</strong> {item.applicationFee}</p>}
+      <ScholarshipFundingDetails record={funding}
+        universityNames={Object.fromEntries(universities.map(({ slug, name }) => [slug, name]))} />
       {item.cycle?.notes && <p><strong>Dates.</strong> {item.cycle.notes}</p>}
       {spouse && <p><strong>Spouse.</strong> {spouse.spouseVisa.summary} <Link href={`/family#${item.countryCode}`} prefetch={false}>All spouse and visa details</Link></p>}
       <p><strong>Costs for two.</strong> Not calculated yet.</p>
