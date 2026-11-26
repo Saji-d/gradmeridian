@@ -110,6 +110,8 @@ h2 { font-size: clamp(1.3rem, 2vw, 1.6rem); letter-spacing: -.015em; }
 .directory-item, .deadline { display: flex; gap: .8rem; align-items: center; padding: .76rem .9rem; }
 .directory-item + .directory-item, .deadline + .deadline, .row + .row { border-top: 1px solid var(--line); }
 .directory-item:hover, .deadline:hover { background: var(--soft); }
+/* The rounded container clips, so focus is drawn inside the row. */
+.directory-item:focus-visible, .deadline:focus-visible { outline-offset: -3px; }
 .directory-item > svg { margin-left: auto; flex-shrink: 0; color: var(--primary); }
 .directory-item small, .deadline span, .deadline small, .row-meta { display: block; color: var(--subtle); font-size: .82rem; }
 .tile-icon { display: grid; place-items: center; width: 40px; height: 40px; flex: 0 0 auto; border-radius: 10px; color: var(--primary); background: var(--soft); }
@@ -251,9 +253,9 @@ h2 { font-size: clamp(1.3rem, 2vw, 1.6rem); letter-spacing: -.015em; }
 /* Twelve months of deadlines. Each month with a deadline is a filter. */
 .runway { margin-bottom: .75rem; }
 .runway h2 { font-size: 1.05rem; margin-bottom: .4rem; }
-.runway ol { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(4.4rem, 1fr); gap: .35rem; overflow-x: auto; padding-block: .25rem; }
+.runway ol { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(4.4rem, 1fr); gap: .35rem; overflow-x: auto; padding: 6px; margin-inline: -6px; }
 .month { display: grid; justify-items: center; align-content: center; min-height: 56px; padding: .2rem; border-radius: 10px; white-space: nowrap; border: 1px dashed var(--line); color: var(--subtle); font-size: .8rem; }
-a.month { border: 1px solid var(--line); background: var(--surface); color: var(--ink); }
+a.month { border: 1px solid var(--control); background: var(--surface); color: var(--ink); }
 a.month:hover { border-color: var(--primary); }
 .month strong { font: 700 1.25rem var(--font-display), system-ui; }
 a.month[aria-current] { background: var(--primary); border-color: var(--primary); color: var(--primary-foreground); }
