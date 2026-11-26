@@ -854,10 +854,12 @@
         "label": "Autumn 2027 entry",
         "opens": "2026-11-01",
         "closes": "2026-11-30",
-        "notes": "Apply within the first ETH master’s application window. Confirm the deadline time with ETH before submitting.",
+        "notes": "Apply within the first ETH master’s application window. ETH lists the window as 1 to 30 November 2026, 11:59 MEZ.",
         "academicYear": null,
         "intake": "Autumn 2027",
-        "confirmedClosed": false
+        "confirmedClosed": false,
+        "closesTime": "11:59",
+        "timeZone": "Europe/Zurich"
       },
       "summary": "ETH Zurich covers tuition and living costs for selected master’s applicants with strong bachelor’s results and a thesis pre-proposal.",
       "officialUrl": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html/",
@@ -872,7 +874,7 @@
       "missing": [
         "No separate Bangladesh rule or universal English score verified. Use the chosen course’s international admissions rules."
       ],
-      "verifiedOn": "2026-11-25",
+      "verifiedOn": "2026-11-26",
       "applicationProcedure": null,
       "applicationFee": null
     },
