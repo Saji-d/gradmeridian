@@ -59,7 +59,7 @@ export function applicationWindow(item: Pick<Scholarship, "cycle">, now: Date) {
 export const windowLabels: Record<string, string> = {
   "Recorded cycle closed": "Closed",
   "Tentative dates": "Dates are tentative",
-  "Closing date reached, check the time": "Closing today, check the time",
+  "Closing date reached, check the time": "Check the closing time",
   Scheduled: "Opens later",
   "Within recorded dates": "Open",
   "Window unconfirmed": "Dates not confirmed",
