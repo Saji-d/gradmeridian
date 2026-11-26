@@ -22,3 +22,13 @@ export function scholarshipSearchText(item: Scholarship, countries: { code: stri
     ...item.eligibility.flatMap(({ label, detail }) => [label, detail]), item.english, ...item.documents,
   ].join(" "));
 }
+
+const labels: Record<string, string> = {
+  not_eligible_on_bangladeshi_citizenship_alone: "Not eligible on Bangladeshi citizenship alone",
+  masters: "Master’s",
+  phd: "PhD",
+};
+
+export function eligibilityLabel(value: string) {
+  return labels[value] ?? value.charAt(0).toUpperCase() + value.slice(1).replaceAll("_", " ");
+}
