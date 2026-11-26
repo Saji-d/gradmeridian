@@ -136,7 +136,7 @@ export function ProfileForm({ profile: saved, defaults, onSave, temporary = fals
           <textarea name="relevantWorkPeriods" rows={3} defaultValue={profile.relevantWorkPeriods?.map(({ start, end }) => `${start} ${end}`).join("\n")} />
           <small>One period per line. Enter the first full month and the first month to exclude as YYYY-MM YYYY-MM. Overlapping months count once.</small>
         </label>}
-        {title === "Award-specific checks" && Object.entries(feeAwards).map(([slug, university]) => {
+        {title === "Study goals" && Object.entries(feeAwards).map(([slug, university]) => {
           const paying = profile.feePayingAwards?.includes(slug);
           const exempt = profile.feeExemptAwards?.includes(slug);
           return <label key={slug}>{university} tuition fee status for your chosen programme
