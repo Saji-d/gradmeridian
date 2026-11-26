@@ -22,7 +22,7 @@ export function AcademicDiscovery({ catalogue, kind, query = {}, savedOnly = fal
 
   return <>
     {!savedOnly && <>
-      <form className="filters scholarship-filters" action={`/${kind}`}>
+      <form key={JSON.stringify(query)} className="filters scholarship-filters" action={`/${kind}`}>
         <label>Search<input name="q" type="search" maxLength={120} defaultValue={field("q")} /></label>
         {select("country", "Country", [...new Set(catalogue.universities.map(({ countryCode }) => countryCode))]
           .sort((a, b) => destination(a).localeCompare(destination(b))), destination)}
