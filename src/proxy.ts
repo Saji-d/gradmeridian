@@ -1,6 +1,19 @@
 import { NextResponse, type NextRequest } from "next/server";
+import { accessCookie, refreshCookie, refreshSession, sessionCookies } from "@/features/owner/auth";
 
-export function proxy(request: NextRequest) {
+export async function proxy(request: NextRequest) {
+  const privatePage = /^\/(admin|owner|my-matches|applications|documents|calendar|bookmarks|compare|notifications|profile|settings)(\/|$)/
+    .test(request.nextUrl.pathname);
+  // Server Components cannot set cookies, so an expired owner session is renewed here.
+  const refresh = privatePage && !request.cookies.has(accessCookie) ? request.cookies.get(refreshCookie)?.value : undefined;
+  const session = refresh ? await refreshSession(refresh) : undefined;
+  const renewed = session ? sessionCookies(session) : session === null ? [accessCookie, refreshCookie]
+    .map((name) => ({ name, value: "", path: "/", maxAge: 0 })) : [];
+  for (const { name, value } of renewed) {
+    if (value) request.cookies.set(name, value);
+    else request.cookies.delete(name);
+  }
+
   const nonce = btoa(crypto.randomUUID());
   const dev = process.env.NODE_ENV === "development";
   const policy = [
@@ -21,7 +34,8 @@ export function proxy(request: NextRequest) {
   headers.set("Content-Security-Policy", policy);
   const response = NextResponse.next({ request: { headers } });
   response.headers.set(dev ? "Content-Security-Policy-Report-Only" : "Content-Security-Policy", policy);
-  if (/^\/(admin|my-matches|applications|documents|calendar|bookmarks|compare|notifications|profile|settings)(\/|$)/.test(request.nextUrl.pathname)) {
+  for (const cookie of renewed) response.cookies.set(cookie);
+  if (privatePage) {
     response.headers.set("Cache-Control", "private, no-store");
     response.headers.set("X-Robots-Tag", "noindex");
   }
