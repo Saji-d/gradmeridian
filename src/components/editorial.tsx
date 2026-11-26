@@ -7,6 +7,11 @@ export function Verify({ date }: { date: string }) {
   return <p className="verified"><span aria-hidden="true" />Sources checked <time dateTime={date}>{formatDate(date)}</time></p>;
 }
 
+export function Crumbs({ items }: { items: [string, string][] }) {
+  return <nav aria-label="Breadcrumb"><ol className="crumbs">{items.map(([href, label]) =>
+    <li key={href}><Link href={href} prefetch={false}>{label}</Link></li>)}</ol></nav>;
+}
+
 export function Heading({ title, description, date }: { title: string; description?: string; date?: string }) {
   return <header className="page-heading">
     <h1>{title}</h1>

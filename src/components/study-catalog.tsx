@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Facts, Heading, Row, Sources } from "@/components/editorial";
+import { Crumbs, Facts, Heading, Row, Sources } from "@/components/editorial";
 import { countries, destination, humanize } from "@/lib/catalog";
 
 import { getAcademics, getScholarships } from "@/lib/scholarship-data";
@@ -69,7 +69,7 @@ export async function StudyCatalog({ section, slug, query }: { section: Section;
 
   return <div className="detail">
     <SnapshotNotice />
-    <Link className="back" href={`/${section}`}>← {studyTitles[section]}</Link>
+    <Crumbs items={[[`/${section}`, studyTitles[section]]]} />
     <Heading title={item.name} date={"verifiedOn" in item ? item.verifiedOn : verifiedOn} />
     {section !== "countries" && <BookmarkButton kind={section} slug={item.slug} name={item.name} />}
     {"region" in item && <>
