@@ -4,8 +4,10 @@ import Link from "next/link";
 import type { FormEvent } from "react";
 import { Button } from "@/components/ui/button";
 import { LocalBackup, useLocalRecord } from "@/features/workspace/local-record";
+import { refocus } from "@/features/workspace/unsaved";
+import { dhakaDate, formatDate } from "@/lib/format-date";
 
-import { emptyStudy, localDate, planSchema, schedule, skills, studySchema } from "./study-record";
+import { emptyStudy, planSchema, schedule, skills, studySchema } from "./study-record";
 
 function humanize(value: string) {
   return value.charAt(0).toUpperCase() + value.slice(1);
@@ -39,6 +41,7 @@ export function StudyWorkspace({ page }: { page: "plan" | "progress" }) {
     });
     if (result.success) save((previous) => ({ ...previous, plan: result.data,
       completed: previous.plan?.start === result.data.start ? previous.completed : [] }));
+    refocus("save-plan");
   }
 
   function logSession(event: FormEvent<HTMLFormElement>) {
@@ -68,7 +71,7 @@ export function StudyWorkspace({ page }: { page: "plan" | "progress" }) {
     {page === "plan" ? <>
       <form key={JSON.stringify(plan)} onSubmit={savePlan} className="workspace-panel workspace-form">
         <div className="workspace-grid">
-          <label>Start date<input name="start" type="date" required defaultValue={plan?.start ?? localDate()} /></label>
+          <label>Start date<input name="start" type="date" required defaultValue={plan?.start ?? dhakaDate()} /></label>
           <label>Exam date<input name="exam" type="date" defaultValue={plan?.exam} /></label>
           <label>Weeks<input name="weeks" type="number" list="plan-lengths" required min="1" max="24" defaultValue={plan?.weeks ?? 4} /></label>
           <datalist id="plan-lengths">{[4, 6, 8, 12].map((weeks) => <option key={weeks} value={weeks} />)}</datalist>
@@ -77,7 +80,7 @@ export function StudyWorkspace({ page }: { page: "plan" | "progress" }) {
           <label>Target band<input name="target" type="number" required min="0" max="9" step=".5" defaultValue={plan?.target} /></label>
           <label>Priority skill<select name="weakest" defaultValue={plan?.weakest}>{skills.map((skill) => <option key={skill} value={skill}>{humanize(skill)}</option>)}</select></label>
         </div>
-        <Button>Save plan</Button>
+        <Button id="save-plan">Save plan</Button>
       </form>
       {priority && <p className="workspace-notice">Based on logged accuracy, spend your next review on {priority}.</p>}
       {plan && schedule(plan).map((days, index) => days.length > 0 && <details key={index} className="workspace-panel" open={index === 0}>
@@ -87,7 +90,7 @@ export function StudyWorkspace({ page }: { page: "plan" | "progress" }) {
             const checked = event.target.checked;
             save((previous) => ({ ...previous, completed: checked
               ? [...new Set([...previous.completed, date])] : previous.completed.filter((value) => value !== date) }));
-          }} /> {date} · {task} · {plan.minutes} min</label> · <Link href={task === "Timed mock" ? "/ielts/mock-tests" : `/ielts/${skill}`}>{humanize(skill)}</Link>
+          }} /> {formatDate(date)} · {task} · {plan.minutes} min</label> · <Link href={task === "Timed mock" ? "/ielts/mock-tests" : `/ielts/${skill}`}>{humanize(skill)}</Link>
         </li>)}</ul>
       </details>)}
       {plan?.exam && plan.exam <= plan.start && <p className="workspace-notice">Use an exam date after your start date to schedule practice.</p>}
@@ -95,7 +98,7 @@ export function StudyWorkspace({ page }: { page: "plan" | "progress" }) {
       <form onSubmit={logSession} className="workspace-panel workspace-form">
         <h2>Log a session</h2>
         <div className="workspace-grid">
-          <label>Date<input name="date" type="date" required defaultValue={localDate()} /></label>
+          <label>Date<input name="date" type="date" required defaultValue={dhakaDate()} /></label>
           <label>Skill<select name="skill">{skills.map((skill) => <option key={skill} value={skill}>{humanize(skill)}</option>)}</select></label>
           <label>Minutes<input name="minutes" type="number" min="1" max="600" required /></label>
           <label>Result type<select name="kind">{["practice", "self-assessment", "external mock", "official result"].map((kind) =>
@@ -114,7 +117,7 @@ export function StudyWorkspace({ page }: { page: "plan" | "progress" }) {
       <section className="workspace-panel"><h2>Session history</h2>
         {sessions.length === 0 && <p>Log your first practice session to start tracking your work.</p>}
         {[...sessions].sort((a, b) => b.date.localeCompare(a.date)).map((entry) => <article className="workspace-panel" key={entry.id}>
-          <h3>{humanize(entry.skill)} · {entry.date}</h3>
+          <h3>{humanize(entry.skill)} · {formatDate(entry.date)}</h3>
           <p>{humanize(entry.kind)} · {entry.minutes} min{entry.band !== undefined && ` · Band ${entry.band}`}</p>
           <p className="workspace-note">{entry.notes}</p>
           <Button variant="outline" onClick={() => save((previous) => ({ ...previous,
