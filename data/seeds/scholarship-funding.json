@@ -268,7 +268,45 @@
     },
     "global-korea-scholarship-graduate": {
       "sourceUrl": "https://overseas.mofa.go.kr/bd-en/brd/m_2124/view.do?seq=760090",
-      "checkedOn": "2026-11-27"
+      "checkedOn": "2026-11-27",
+      "tuitionCoverage": {
+        "status": "variable",
+        "detail": "The revised February 2026 guidelines list up to KRW 5 million in tuition support for the degree track. The university covers the admission fee. The separate research track has no tuition benefit.",
+        "sourceUrl": "https://studyinkorea.go.kr/ko/plan/gksNoticeRead.do?bbsId=BBSMSTR_000000000461&nttId=4420",
+        "verifiedOn": "2026-11-27"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The revised February 2026 guidelines give annual amounts for monthly support, subject to budget availability.",
+        "sourceUrl": "https://studyinkorea.go.kr/ko/plan/gksNoticeRead.do?bbsId=BBSMSTR_000000000461&nttId=4420",
+        "verifiedOn": "2026-11-27",
+        "variants": [
+          {
+            "amount": 14400000,
+            "currency": "KRW",
+            "period": "year",
+            "scope": "Korean language programme",
+            "sourceUrl": "https://studyinkorea.go.kr/ko/plan/gksNoticeRead.do?bbsId=BBSMSTR_000000000461&nttId=4420",
+            "verifiedOn": "2026-11-27"
+          },
+          {
+            "amount": 16560000,
+            "currency": "KRW",
+            "period": "year",
+            "scope": "Degree programme",
+            "sourceUrl": "https://studyinkorea.go.kr/ko/plan/gksNoticeRead.do?bbsId=BBSMSTR_000000000461&nttId=4420",
+            "verifiedOn": "2026-11-27"
+          },
+          {
+            "amount": 20880000,
+            "currency": "KRW",
+            "period": "year",
+            "scope": "Research programme",
+            "sourceUrl": "https://studyinkorea.go.kr/ko/plan/gksNoticeRead.do?bbsId=BBSMSTR_000000000461&nttId=4420",
+            "verifiedOn": "2026-11-27"
+          }
+        ]
+      }
     },
     "turkiye-scholarships-graduate": {
       "sourceUrl": "https://turkiyeburslari.gov.tr/fulltimeprograms",
