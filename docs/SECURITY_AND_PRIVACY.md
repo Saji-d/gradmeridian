@@ -9,7 +9,7 @@ The app is public. Visitors use the app without signup or sign-in. The server se
 - The app uses the publishable key with the owner's token and never a service key. Tokens are in HttpOnly, SameSite=Lax cookies, Secure in production. Requests to Supabase are uncached. Server Function logging is disabled, and credentials and profile values travel only in request bodies.
 - `/owner`, Profile, Settings and My Matches are dynamic, no-store and noindex. The profile reaches only a response to the signed-in owner and is held in page memory, never in browser storage.
 - Sign-out revokes the session, removes the cookies, reloads this tab and makes other open tabs drop the profile through a cross-tab message, with storage-event and focus fallbacks. A copied access token stays valid until it expires, at most the project's JWT lifetime.
-- Sign-out does not clear applications, shortlists or IELTS progress. Those stay in the browser, visible to anyone using that browser profile. Downloaded JSON files are the owner's to protect.
+- Applications, documents, shortlists and IELTS progress stay in the browser after sign-out, visible to anyone using that browser profile. The sign-out form says so and offers, unchecked by default, to download a backup of each and then remove them. An expired session removes nothing. Downloaded JSON files are the owner's to protect.
 - Sign-in attempts reach Supabase from the hosting server, so its rate limits are shared by all visitors. Use a long, unique password.
 
 ## Browser data lifecycle
