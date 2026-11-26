@@ -75,10 +75,10 @@ describe("scholarship funding evidence", () => {
 
   it("only calls an award fee-free when both application stages are confirmed", () => {
     expect(hasNoApplicationFee(fundingFor("chevening-bangladesh"))).toBe(false);
-    expect(hasNoApplicationFee(fundingFor("kaust-fellowship"))).toBe(false);
+    expect(hasNoApplicationFee(fundingFor("kaust-fellowship"))).toBe(true);
     expect(confirmedTuitionStatus(fundingFor("swedish-institute-global-professionals-2027"))).toBe("full");
     const results = searchScholarships(scholarships.items, new URLSearchParams("noappfee=none"), new Date("2026-11-27"));
-    expect(results.total).toBe(0);
+    expect(results.items.map(({ slug }) => slug)).toEqual(["kaust-fellowship", "turkiye-scholarships-graduate"]);
   });
 
   it("filters only by tuition coverage explicitly recorded in the evidence file", () => {
@@ -93,16 +93,16 @@ describe("scholarship funding evidence", () => {
 
   it("preserves previously verified catalogue tuition values without admitting them to the new evidence filter", () => {
     const catalogueValue = fundingForDisplay(
-      "erasmus-mundus-joint-masters",
-      "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
+      "chevening-bangladesh",
+      "https://www.chevening.org/scholarship/bangladesh/",
       100,
       "2026-11-25",
     );
     expect(tuitionText(catalogueValue)).toBe("Full tuition");
     expect(catalogueValue.tuitionCoverage.sourceUrl)
-      .toBe("https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters");
+      .toBe("https://www.chevening.org/scholarship/bangladesh/");
     expect(catalogueValue.tuitionCoverage.verifiedOn).toBe("2026-11-25");
-    expect(confirmedTuitionStatus(fundingFor("erasmus-mundus-joint-masters"))).toBeNull();
+    expect(confirmedTuitionStatus(fundingFor("chevening-bangladesh"))).toBeNull();
     expect(tuitionText(fundingForDisplay(
       "helsinki-scholarship-programme-2027",
       "https://catalogue.example/helsinki",
@@ -130,9 +130,12 @@ describe("scholarship funding evidence", () => {
     ]) {
       expect(stipendText(fundingFor(slug))).toBe("No living-cost stipend");
     }
-    for (const slug of ["chevening-bangladesh", "erasmus-mundus-joint-masters", "gates-cambridge-international"]) {
+    for (const slug of ["chevening-bangladesh", "gates-cambridge-international"]) {
       expect(stipendText(fundingFor(slug))).toBe("Stipend provided; amount not verified");
     }
+    expect(stipendText(fundingFor("erasmus-mundus-joint-masters"))).toBe("EUR 1,400 per month");
+    expect(tuitionText(fundingFor("daad-epos"))).toBe("No tuition coverage");
+    expect(fundingFor("mext-research-bangladesh").familyAllowance.status).toBe("not-included");
     expect(tuitionText(fundingFor("helsinki-scholarship-programme-2027"))).toBe("Varies by award");
     expect(fundingFor("helsinki-scholarship-programme-2027").tuitionCoverage.detail).toMatch(/50% or 100%/);
     expect(fundingFor("daad-epos").scholarshipApplicationFee.verifiedOn).toBeNull();
