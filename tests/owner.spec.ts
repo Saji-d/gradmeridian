@@ -1,0 +1,242 @@
+import { devices, expect, test, type APIRequestContext, type Page } from "@playwright/test";
+import { execFileSync } from "node:child_process";
+import { readdirSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+
+// Needs the local stack and fictional users. See docs/TESTING.md. Never point this at a hosted project.
+const api = process.env.SUPABASE_URL ?? "";
+const key = process.env.SUPABASE_PUBLISHABLE_KEY ?? "";
+const serviceKey = process.env.OWNER_TEST_SERVICE_KEY ?? "";
+const local = /^http:\/\/(127\.0\.0\.1|localhost):\d+\/?$/.test(api) && Boolean(key && serviceKey);
+const privatePaths = ["/profile", "/settings", "/my-matches", "/owner"];
+
+test("shows a plain unavailable state without a database", async ({ page }) => {
+  test.skip(Boolean(api || key), "A database is configured.");
+  await page.goto("/owner");
+  await expect(page.getByText("Owner sign-in is unavailable.")).toBeVisible();
+  await expect(page.locator("input[type=password]")).toHaveCount(0);
+});
+
+test("keeps the sign-in page private and without sign-up", async ({ page }) => {
+  const response = await page.goto("/owner");
+  const headers = await response!.allHeaders();
+  expect(headers["cache-control"]).toContain("no-store");
+  expect(headers["x-robots-tag"]).toBe("noindex");
+  await expect(page.getByText(/sign up|create account|forgot|reset password/i)).toHaveCount(0);
+});
+
+const suffix = Date.now().toString(36);
+const password = `Fictional-${suffix}-passphrase`;
+const owner = { email: `owner-${suffix}@example.test`, id: "" };
+const other = { email: `other-${suffix}@example.test`, id: "" };
+const secret = `FictionalOwnerSentinel${suffix}`;
+const guest = "FictionalGuestSentinel";
+
+function sql(statement: string) {
+  return execFileSync("docker", ["exec", "-i", "supabase_db_GradMeridian", "psql", "-X", "-qtA", "-v", "ON_ERROR_STOP=1",
+    "-U", "postgres"], { input: statement }).toString().trim();
+}
+
+async function tokenFor(request: APIRequestContext, email: string) {
+  const response = await request.post(`${api}/auth/v1/token?grant_type=password`, { headers: { apikey: key }, data: { email, password } });
+  expect(response.status()).toBe(200);
+  return (await response.json()).access_token as string;
+}
+
+async function signIn(page: Page, email: string, secretWord = password) {
+  await page.goto("/owner");
+  await page.getByLabel("Email").fill(email);
+  await page.getByLabel("Password", { exact: true }).fill(secretWord);
+  await page.getByRole("button", { name: "Sign in" }).click();
+}
+
+function files(directory: string): string[] {
+  return readdirSync(directory, { withFileTypes: true }).flatMap((entry) =>
+    entry.isDirectory() ? files(join(directory, entry.name)) : [join(directory, entry.name)]);
+}
+
+test.describe("with the local stack", () => {
+  test.skip(!local, "Set the loopback database variables to run owner sign-in tests.");
+  test.describe.configure({ mode: "serial" });
+
+  test.beforeAll(async ({ playwright }) => {
+    const request = await playwright.request.newContext();
+    for (const user of [owner, other]) {
+      const response = await request.post(`${api}/auth/v1/admin/users`, {
+        headers: { apikey: serviceKey, Authorization: `Bearer ${serviceKey}` },
+        data: { email: user.email, password, email_confirm: true },
+      });
+      expect(response.status()).toBe(200);
+      user.id = (await response.json()).id;
+    }
+    await request.dispose();
+    sql("delete from owner_private.owner; delete from public.owner_profile;");
+  });
+
+  test.afterAll(() => {
+    if (owner.id) sql(`delete from auth.users where id in ('${owner.id}', '${other.id}');`);
+  });
+
+  test("is unavailable before an owner is designated", async ({ page, context }) => {
+    await signIn(page, owner.email);
+    await expect(page.getByText("Owner sign-in is unavailable.")).toBeVisible();
+    expect(await context.cookies()).toEqual([]);
+    sql(`insert into owner_private.owner (user_id) values ('${owner.id}');`);
+  });
+
+  for (const device of ["Desktop Chrome", "Pixel 7"] as const) {
+    test(`${device}: signs in, imports, saves and signs out without leaving private data`, async ({ browser, baseURL }) => {
+      sql("delete from public.owner_profile;");
+      const { viewport, userAgent, deviceScaleFactor, isMobile, hasTouch } = devices[device];
+      const context = await browser.newContext({ baseURL, viewport, userAgent, deviceScaleFactor, isMobile, hasTouch });
+      const page = await context.newPage();
+      const logs: string[] = [];
+      const urls: string[] = [];
+      page.on("console", (message) => logs.push(message.text()));
+      context.on("request", (request) => urls.push(request.url()));
+
+      // A guest profile already in this browser stays separate until the owner approves an import.
+      await page.goto("/profile");
+      await page.getByLabel("University", { exact: true }).fill(guest);
+      await page.getByRole("button", { name: "Save profile" }).click();
+      await expect(page.getByText("Profile saved.")).toBeVisible();
+
+      await signIn(page, owner.email, "Wrong-fictional-passphrase");
+      await expect(page.getByText("Email or password is incorrect.")).toBeVisible();
+      await signIn(page, owner.email);
+      await expect(page).toHaveURL(/\/profile$/);
+      await expect(page.getByText(/saved privately\s+to your account/)).toBeVisible();
+      for (const cookie of await context.cookies()) expect(cookie).toMatchObject({ httpOnly: true, sameSite: "Lax" });
+      await expect(page.getByLabel("University", { exact: true })).toHaveValue("");
+      await expect(page.getByLabel("Nationality")).toHaveValue("BD");
+      await expect(page.getByLabel("Time zone")).toHaveValue("Asia/Dhaka");
+      await expect(page.getByLabel("Comparison currency")).toHaveValue("BDT");
+      for (const unknown of ["IELTS overall band", "Tuition budget amount", "Target intake", "Preferred specialisation"]) {
+        await expect(page.getByLabel(unknown)).toHaveValue("");
+      }
+
+      page.once("dialog", (dialog) => dialog.dismiss());
+      await page.getByRole("button", { name: "Import this browser’s profile" }).click();
+      await expect(page.getByLabel("University", { exact: true })).toHaveValue("");
+      expect(sql("select count(*) from public.owner_profile")).toBe("0");
+      page.once("dialog", (dialog) => dialog.accept());
+      await page.getByRole("button", { name: "Import this browser’s profile" }).click();
+      await expect(page.getByText(/Browser profile imported/)).toBeVisible();
+      await expect(page.getByLabel("University", { exact: true })).toHaveValue(guest);
+      expect(await page.evaluate(() => localStorage.getItem("gradmeridian-profile"))).toBeNull();
+
+      await page.getByText("Import profile JSON", { exact: true }).click();
+      await page.getByLabel("Profile JSON file").setInputFiles({
+        name: "fictional.json", mimeType: "application/json",
+        buffer: Buffer.from(JSON.stringify({ version: 1, profile: { university: secret, nationality: "BD" } })),
+      });
+      await expect(page.getByText("Profile imported.")).toBeVisible();
+      await page.getByLabel("Preferred specialisation").fill("Fictional specialisation");
+      await page.getByRole("button", { name: "Save profile" }).click();
+      await expect(page.getByText("Profile saved.")).toBeVisible();
+      await page.reload();
+      await expect(page.getByLabel("University", { exact: true })).toHaveValue(secret);
+      await page.goto("/my-matches");
+      await expect(page.getByRole("article").first()).toBeVisible();
+      await page.goto("/settings");
+      await page.getByLabel("Prioritize these countries").fill("FI");
+      await page.getByRole("button", { name: "Save destinations" }).click();
+      await expect(page.getByText("Destination preferences saved.")).toBeVisible();
+      const download = page.waitForEvent("download");
+      await page.getByRole("button", { name: "Download JSON" }).click();
+      expect(readFileSync(await (await download).path(), "utf8")).toContain(secret);
+      expect(await page.evaluate(() => JSON.stringify([{ ...localStorage }, { ...sessionStorage }, document.cookie])))
+        .not.toContain(secret);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(viewport.width);
+
+      // Signed out visitors, other accounts and anonymous API calls get nothing.
+      const stranger = await browser.newContext({ baseURL });
+      for (const path of [...privatePaths, "/", "/scholarships"]) {
+        for (const headers of [{}, { RSC: "1" }] as Record<string, string>[]) {
+          const body = await (await stranger.request.get(path, { headers })).text();
+          for (const value of [secret, owner.email, owner.id]) expect(body, path).not.toContain(value);
+        }
+      }
+      const anonymous = await stranger.request.get(`${api}/rest/v1/owner_profile`, { headers: { apikey: key } });
+      expect(anonymous.status()).toBe(401);
+      const headers = { apikey: key, Authorization: `Bearer ${await tokenFor(stranger.request, other.email)}` };
+      const rows = `${api}/rest/v1/owner_profile?select=*`;
+      expect(await (await stranger.request.get(rows, { headers })).json()).toEqual([]);
+      for (const user_id of [owner.id, other.id]) {
+        const forged = await stranger.request.post(rows, {
+          headers: { ...headers, Prefer: "resolution=merge-duplicates" }, data: { user_id, record: {} },
+        });
+        expect(forged.status()).toBe(403);
+      }
+      const changes = { headers: { ...headers, Prefer: "return=representation" } };
+      const target = `${api}/rest/v1/owner_profile?user_id=eq.${owner.id}`;
+      expect(await (await stranger.request.patch(target, { ...changes, data: { record: {} } })).json()).toEqual([]);
+      expect(await (await stranger.request.delete(target, changes)).json()).toEqual([]);
+      expect(sql("select count(*) from public.owner_profile")).toBe("1");
+      const visitor = await stranger.newPage();
+      await signIn(visitor, other.email);
+      await expect(visitor.getByText("Owner sign-in is unavailable.")).toBeVisible();
+      expect(await stranger.cookies()).toEqual([]);
+      await stranger.close();
+
+      // An expired access cookie is renewed from the refresh cookie.
+      await context.clearCookies({ name: "gm-owner-access" });
+      await page.goto("/profile");
+      await expect(page.getByLabel("University", { exact: true })).toHaveValue(secret);
+
+      const second = await context.newPage();
+      await second.goto("/profile");
+      await expect(second.getByLabel("University", { exact: true })).toHaveValue(secret);
+      await second.getByLabel("University", { exact: true }).fill(`${secret}-unsaved`);
+      await page.goto("/owner");
+      // Patched after navigation: a new document would discard it.
+      await page.evaluate(() => {
+        const setItem = Storage.prototype.setItem;
+        Storage.prototype.setItem = function (key, value) {
+          if (key === "gradmeridian-signed-out") throw new DOMException("Storage blocked", "SecurityError");
+          return setItem.call(this, key, value);
+        };
+      });
+      await page.getByRole("button", { name: "Sign out" }).click();
+      await expect(page.getByRole("button", { name: "Sign in" })).toBeVisible();
+      expect(await context.cookies()).toEqual([]);
+      await expect(second.getByLabel("University", { exact: true })).toHaveValue("");
+      expect(await page.evaluate(() => localStorage.getItem("gradmeridian-signed-out"))).toBeNull();
+      await page.goBack();
+      await page.goto("/profile");
+      await expect(page.getByLabel("University", { exact: true })).toHaveValue("");
+      expect(await page.content()).not.toContain(secret);
+      expect(await page.evaluate(() => JSON.stringify([{ ...localStorage }, { ...sessionStorage }]))).not.toContain(secret);
+      expect([...logs, ...urls].join("\n")).not.toMatch(new RegExp(`${secret}|${password}|${suffix}%40|${suffix}@`));
+      await context.close();
+    });
+  }
+
+  test("changes the password while signed in", async ({ page }) => {
+    const changed = `${password}-changed`;
+    await signIn(page, owner.email);
+    await expect(page).toHaveURL(/\/profile$/);
+    await page.goto("/owner");
+    await page.getByLabel("Current password").fill("Wrong-fictional-passphrase");
+    await page.getByLabel("New password").fill(changed);
+    await page.getByRole("button", { name: "Change password" }).click();
+    await expect(page.getByText("Current password is incorrect.")).toBeVisible();
+    await page.getByLabel("Current password").fill(password);
+    await page.getByRole("button", { name: "Change password" }).click();
+    await expect(page.getByText(/Password changed/)).toBeVisible();
+    await page.getByRole("button", { name: "Sign out" }).click();
+    await expect(page.getByRole("button", { name: "Sign in" })).toBeVisible();
+    await signIn(page, owner.email, changed);
+    await expect(page).toHaveURL(/\/profile$/);
+  });
+
+  test("builds no private value or secret key into the app", () => {
+    const built = [...files(".next/static"), ...files(".next/server")];
+    expect(built.length).toBeGreaterThan(0);
+    for (const file of built) {
+      const content = readFileSync(file, "utf8");
+      for (const value of [secret, owner.email, owner.id, password, serviceKey]) expect(content.includes(value), file).toBe(false);
+    }
+    for (const file of files(".next/static")) expect(readFileSync(file, "utf8").includes(key), file).toBe(false);
+  });
+});
