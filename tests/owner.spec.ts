@@ -131,6 +131,7 @@ test.describe("with the local stack", () => {
         buffer: Buffer.from(JSON.stringify({ version: 1, profile: { university: secret, nationality: "BD" } })),
       });
       await expect(page.getByText("Profile imported.")).toBeVisible();
+      await page.getByRole("heading", { name: "Study goals" }).click();
       await page.getByLabel("Preferred specialisation").fill("Fictional specialisation");
       await page.getByRole("button", { name: "Save profile" }).click();
       await expect(page.getByText("Profile saved.")).toBeVisible();
