@@ -2,7 +2,6 @@ import { cache } from "react";
 import { academics, scholarships } from "./catalog";
 import { scholarshipCatalog } from "./scholarship-schema";
 import { academicCatalog } from "./academic-schema";
-import { searchWords } from "./scholarship-text";
 
 function isPublishableKey(key: string) {
   if (key.startsWith("sb_publishable_")) return true;
@@ -29,40 +28,35 @@ function publicEndpoint(rpc: string) {
   return { url, headers: { apikey: SUPABASE_PUBLISHABLE_KEY } };
 }
 
+// One cached copy of each catalogue serves lists, search and detail pages alike.
+async function readCatalog(rpc: string) {
+  const endpoint = publicEndpoint(rpc);
+  if (!endpoint) return null;
+  const response = await fetch(endpoint.url, {
+    headers: endpoint.headers, redirect: "error", signal: AbortSignal.timeout(5000),
+    next: { revalidate: 300 },
+  });
+  if (!response.ok) throw new Error("Catalogue request failed.");
+  const data: unknown = await response.json();
+  if (data === null) throw new Error("Catalogue is unpublished.");
+  return data;
+}
+
 export const getAcademics = cache(async () => {
   try {
-    const endpoint = publicEndpoint("read_academic_catalog");
-    if (!endpoint) return academics;
-    const response = await fetch(endpoint.url, {
-      headers: endpoint.headers, redirect: "error", signal: AbortSignal.timeout(5000),
-      next: { revalidate: 300 },
-    });
-    if (!response.ok) return academics;
-    return academicCatalog.parse((await response.json()) ?? academics);
+    const data = await readCatalog("read_academic_catalog");
+    return { ...(data === null ? academics : academicCatalog.parse(data)), usingSnapshot: false };
   } catch {
-    return academics;
+    return { ...academics, usingSnapshot: true };
   }
 });
 
-export const getScholarships = cache(async (query = "") => {
+export const getScholarships = cache(async () => {
   try {
-    const endpoint = publicEndpoint("read_scholarship_catalog");
-    if (!endpoint) return { ...scholarships, usingSnapshot: false };
-    const { url, headers } = endpoint;
-    const terms = searchWords(query.slice(0, 120));
-    if (terms.length) url.searchParams.set("search_terms", `{${terms.join(",")}}`);
-    const response = await fetch(url, {
-      headers,
-      ...(terms.length ? { cache: "no-store" as const } : { next: { revalidate: 300 } }),
-      redirect: "error",
-      signal: AbortSignal.timeout(5000),
-    });
-    if (response.ok) {
-      const data = scholarshipCatalog.parse(await response.json());
-      if (!terms.length || data.matchedSlugs) return { ...data, usingSnapshot: false };
-    }
+    const data = await readCatalog("read_scholarship_catalog");
+    return { ...(data === null ? scholarships : scholarshipCatalog.parse(data)), usingSnapshot: false };
   } catch {
     // The reviewed snapshot keeps discovery available during a catalogue outage.
+    return { ...scholarships, usingSnapshot: true };
   }
-  return { ...scholarships, usingSnapshot: true };
 });
