@@ -128,4 +128,4 @@ The review worker has a weekly schedule and manual dispatch on the default branc
 
 ## Owner saved work
 
-Apply `supabase/migrations/20261128000000_owner_records.sql` (dry run first, as above) before or soon after deploying. It only adds `public.owner_record` and its policy. Until it exists, the signed-in owner is told that saving still uses the browser. After applying, sign in, and use **Add to my account** if the browser offers it.
+Apply `supabase/migrations/20261128000000_owner_records.sql` (dry run first, as above) before or soon after deploying. It only adds `public.owner_record` and its policy. Until it exists, a signed-in owner cannot see or change saved work, so apply it before deploying. After applying, sign in, and use **Add to my account** if the browser offers it.

@@ -17,4 +17,4 @@ Accepted by the owner on 2026-11-26. This amends [decision 0005](0005-owner-sign
 - Saved work depends on Supabase being reachable. While a save fails the page says so and keeps the change. If the device blocks or fills IndexedDB, closing the page can still lose it. Recovery needs the site to load, which needs a connection.
 - Conflict handling is per change within one record, not field-level merging of two edits to the same field: the later save wins.
 - A speaking recording counts toward the 4 MB record limit and the free database size.
-- Before the migration is applied, the signed-in owner is told that saving still uses the browser.
+- Before the migration is applied, a signed-in owner is told saved work is unavailable; nothing is written to browser storage or removed.
