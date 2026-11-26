@@ -1717,6 +1717,81 @@
       "verifiedOn": "2026-11-26",
       "applicationProcedure": "Apply to an eligible STEM master's programme, then submit a separate SI scholarship application during the February window.",
       "applicationFee": null
+    },
+    {
+      "slug": "kth-scholarship-2027",
+      "name": "KTH Scholarship",
+      "provider": "KTH Royal Institute of Technology",
+      "providerType": "university",
+      "countryCode": "SE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "KTH master's programmes"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Tuition",
+          "detail": "Full tuition fee for the first and second year, subject to satisfactory first-year study results."
+        },
+        {
+          "label": "Living costs",
+          "detail": "No living-cost support is provided."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Tuition status",
+          "detail": "Applicants must be liable to pay tuition fees at KTH; Bangladeshi citizens are generally fee-paying unless an exemption applies.",
+          "mandatory": true
+        },
+        {
+          "label": "Programme choice",
+          "detail": "The KTH master's programme must be the applicant's first priority in the University Admissions application.",
+          "mandatory": true
+        },
+        {
+          "label": "Selection",
+          "detail": "Selection is competitive and based on academic excellence and the applicant's motivation and suitability.",
+          "mandatory": true
+        }
+      ],
+      "english": "Meet the English and programme-specific entry requirements of the chosen KTH master's programme.",
+      "documents": [],
+      "cycle": {
+        "label": "Autumn 2027 admission",
+        "opens": "2026-12-01",
+        "closes": "2027-01-15",
+        "notes": "Upcoming. The official scholarship page gives dates but does not state a deadline time or time zone.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "Competitive tuition-fee scholarship for prospective master's students at KTH; it does not fund living costs.",
+      "officialUrl": "https://www.kth.se/en/studies/master/kth-scholarship-1.72827",
+      "applicationUrl": null,
+      "sources": [
+        {
+          "url": "https://www.kth.se/en/studies/master/kth-scholarship-1.72827",
+          "covers": "2027 application dates, full tuition coverage, continuation condition and eligibility."
+        },
+        {
+          "url": "https://www.kth.se/en/studies/master/admissions/scholarships",
+          "covers": "KTH's scholarship options and the fee-paying applicant scope."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "KTH states no cutoff time or time zone for the scholarship deadline.",
+        "The direct scholarship form address was not verified."
+      ],
+      "verifiedOn": "2026-11-26",
+      "applicationProcedure": "Apply for a master’s programme through University Admissions as first priority, pay the application fee, then submit the KTH scholarship form while it is open. KTH asks for no additional scholarship documents; admission documents are due 1 February 2027.",
+      "applicationFee": null
     }
   ]
 }
