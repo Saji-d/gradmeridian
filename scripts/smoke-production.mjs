@@ -20,6 +20,7 @@ const pages = [
   ["/bookmarks", "Bookmarks", true],
   ["/profile", "Profile", true],
   ["/settings", "Settings", true],
+  ["/owner", "Owner sign-in", true],
   ["/admin", "Administration is unavailable in this release.", true],
 ];
 
