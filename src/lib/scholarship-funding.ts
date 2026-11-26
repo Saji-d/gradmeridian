@@ -130,4 +130,3 @@ export function stipendText(record: FundingRecord) {
   }[period];
   return `${currency} ${new Intl.NumberFormat("en").format(amount)}${suffix ? ` ${suffix}` : ""}`;
 }
-

@@ -187,4 +187,3 @@ export function ScholarshipFundingDetails({ record, universityNames = {} }: {
     </dl>
   </div>;
 }
-
