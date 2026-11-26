@@ -4,15 +4,15 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { fieldGroups, profileFromForm } from "./fields";
 import { useUnsavedWarning } from "@/features/workspace/unsaved";
-import { bangladeshProfile, maxImportBytes, profileImportSchema, profileSchema, type Profile } from "./profile";
+import { bangladeshProfile, maxImportBytes, ownerDefaults, profileImportSchema, profileSchema, type Profile } from "./profile";
 import { useProfileStorage } from "./storage";
 
 export function ProfileEditor() {
   const storage = useProfileStorage();
   const [message, setMessage] = useState("");
-  if (!storage) return <p>Loading browser profile…</p>;
+  if (!storage) return <p>Loading profile…</p>;
 
-  const { save } = storage;
+  const { save, failure, account, browserCopy } = storage;
 
   async function importFile(file: File) {
     let imported;
@@ -20,17 +20,26 @@ export function ProfileEditor() {
       if (file.size > maxImportBytes) throw new Error();
       imported = profileImportSchema.parse(JSON.parse(await file.text()));
     } catch {
-      setMessage("Choose a valid version 1 profile JSON file up to 1 MiB.");
+      setMessage("Choose a valid version 1 or 2 profile JSON file up to 1 MiB.");
       return;
     }
-    const saved = save({
+    const saved = await save({
       profile: imported.profile,
       ...(imported.preferences && { preferences: imported.preferences }),
     }, true);
-    setMessage(saved ? "Profile imported." : "Could not import. Browser storage is blocked or full.");
+    setMessage(saved ? "Profile imported." : `Could not import. ${failure}`);
+  }
+
+  async function importBrowserCopy() {
+    if (!browserCopy || !window.confirm("Replace your account profile with the profile saved in this browser, then remove the browser copy?")) return;
+    setMessage(await browserCopy() ? "Browser profile imported and removed from this browser." : `Could not import. ${failure}`);
   }
 
   return <>
+    {browserCopy && <div className="workspace-panel workspace-narrow">
+      <p>This browser also holds a profile saved without signing in. It is not part of your account.</p>
+      <Button type="button" variant="outline" onClick={importBrowserCopy}>Import this browser’s profile</Button>
+    </div>}
     <details className="workspace-panel workspace-narrow">
       <summary>Import profile JSON</summary>
       <div className="workspace-form workspace-inset">
@@ -43,21 +52,23 @@ export function ProfileEditor() {
       </div>
     </details>
     {message && <p className="workspace-notice" role="status">{message}</p>}
-    <ProfileForm key={storage.revision} profile={storage.record.profile} onSave={(profile) =>
-      save({ profile }) ? "Profile saved." : "Could not save. Browser storage is blocked or full."} />
+    <ProfileForm key={storage.revision} profile={storage.record.profile} defaults={account ? ownerDefaults : bangladeshProfile}
+      onSave={async (profile) => await save({ profile }) ? "Profile saved." : `Could not save. ${failure}`} />
   </>;
 }
 
-function ProfileForm({ profile: saved, onSave }: { profile: Profile; onSave: (profile: Profile) => string }) {
+function ProfileForm({ profile: saved, defaults, onSave }: {
+  profile: Profile; defaults: Profile; onSave: (profile: Profile) => Promise<string>;
+}) {
   const prefilled = !Object.keys(saved).length;
-  const profile: Profile = prefilled ? bangladeshProfile : saved;
+  const profile: Profile = prefilled ? defaults : saved;
   const [nationality, setNationality] = useState(profile.nationality ?? "");
   const [error, setError] = useState("");
   const [status, setStatus] = useState("");
   const [dirty, setDirty] = useState(false);
   useUnsavedWarning(dirty);
   // A client action keeps native form submission disabled. onSubmit preserves invalid drafts.
-  return <form action={() => {}} noValidate onChange={() => { setDirty(true); setStatus(""); }} onSubmit={(event) => {
+  return <form action={() => {}} noValidate onChange={() => { setDirty(true); setStatus(""); }} onSubmit={async (event) => {
     event.preventDefault();
     const form = event.currentTarget;
     form.querySelectorAll("[aria-invalid]").forEach((field) => field.removeAttribute("aria-invalid"));
@@ -74,7 +85,7 @@ function ProfileForm({ profile: saved, onSave }: { profile: Profile; onSave: (pr
       return;
     }
     setError("");
-    const message = onSave(result.data);
+    const message = await onSave(result.data);
     setStatus(message);
     setDirty(message !== "Profile saved.");
   }} className="workspace-form" autoComplete="off" spellCheck={false}>
