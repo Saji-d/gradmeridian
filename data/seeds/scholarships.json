@@ -1,5 +1,5 @@
 {
-  "verifiedOn": "2026-11-25",
+  "verifiedOn": "2026-11-26",
   "items": [
     {
       "slug": "daad-epos",
@@ -287,7 +287,9 @@
         "notes": "Closed at 16:00 BST. Nominator deadlines are separate.",
         "academicYear": "2027/28",
         "intake": null,
-        "confirmedClosed": true
+        "confirmedClosed": true,
+        "closesTime": "16:00",
+        "timeZone": "Europe/London"
       },
       "summary": "Agency-nominated scholarships fund full-time taught UK master’s study under Commonwealth development themes.",
       "officialUrl": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
