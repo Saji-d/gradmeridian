@@ -1,13 +1,13 @@
 import Link from "next/link";
-import { Search } from "lucide-react";
+import { Search, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Heading, Row } from "@/components/editorial";
-import { BookmarkButton } from "@/components/scholarship-bookmarks";
+import { Heading } from "@/components/editorial";
+import { ScholarshipCard } from "@/components/scholarship-card";
 import { SnapshotNotice } from "@/components/snapshot-notice";
-import { destination, humanize } from "@/lib/catalog";
-import { applicationWindow, countdown, describeDeadline } from "@/lib/deadline";
+import { deadlineMonth, monthName } from "@/lib/deadline";
+import { dhakaDate } from "@/lib/format-date";
 import { redirect } from "next/navigation";
-import { getScholarships } from "@/lib/scholarship-data";
+import { getAcademics, getScholarships } from "@/lib/scholarship-data";
 import { filters, searchScholarships, sorts } from "@/lib/scholarship-search";
 
 export const metadata = { title: "Scholarships" };
@@ -33,7 +33,9 @@ export default async function ScholarshipList({ searchParams }: {
     const options = [...new Set(catalog.items.flatMap((item) => values(item, now))
       .filter((value): value is string => Boolean(value)))].sort((a, b) => display(a).localeCompare(display(b), "en", { numeric: true }));
     const selected = raw[name];
-    if (typeof selected === "string" && (options.includes(selected) || name === "country" && /^[A-Z]{2}$/.test(selected))) {
+    if (typeof selected === "string" && (options.includes(selected) || name === "country" && /^[A-Z]{2}$/.test(selected)
+      // A shared month link must keep filtering after its last deadline passes.
+      || name === "month" && /^\d{4}-(0[1-9]|1[0-2])$/.test(selected))) {
       params.set(name, selected);
       if (!options.includes(selected)) options.push(selected);
     }
@@ -49,6 +51,31 @@ export default async function ScholarshipList({ searchParams }: {
     return next.size ? `/scholarships?${next}` : "/scholarships";
   }
 
+  const { universities } = await getAcademics();
+  // A link that keeps the other filters, sets or clears one, and returns to the first page.
+  function withFilter(name: string, value: string | null) {
+    const next = new URLSearchParams(params);
+    next.delete("page");
+    if (value === null) next.delete(name);
+    else next.set(name, value);
+    return next.size ? `/scholarships?${next}` : "/scholarships";
+  }
+  const quick = [
+    ["funding", "full", "Fully funded"],
+    ["window", "Upcoming deadline", "Deadline ahead"],
+    ["bangladesh", "eligible", "Open to Bangladeshis"],
+    ["tuition", "100", "All tuition covered"],
+  ].filter(([name, value]) => facets.find((entry) => entry.name === name)?.options.includes(value));
+  const active = facets.flatMap(({ name, label, display }) => {
+    const value = params.get(name);
+    return value ? [{ name, text: `${label}: ${display(value)}` }] : [];
+  });
+  const [year, firstMonth] = dhakaDate(now).split("-").map(Number);
+  const months = Array.from({ length: 12 }, (_, offset) => {
+    const month = new Date(Date.UTC(year, firstMonth - 1 + offset)).toISOString().slice(0, 7);
+    return { month, count: catalog.items.filter((item) => deadlineMonth(item.cycle, now) === month).length };
+  });
+
   const facet = ({ name, label, display, options }: typeof facets[number]) =>
     <label key={name}>{label}
       <select name={name} defaultValue={params.get(name) ?? ""}>
@@ -60,6 +87,23 @@ export default async function ScholarshipList({ searchParams }: {
   return <>
     <Heading title="Scholarships" description="Browse funding opportunities and check award terms, eligibility and official application sources." date={catalog.verifiedOn ?? undefined} />
     <SnapshotNotice />
+    <section className="runway" aria-labelledby="runway">
+      <h2 id="runway">Deadlines in the next 12 months</h2>
+      <ol>{months.map(({ month, count }) => {
+        const selected = params.get("month") === month;
+        const content = <><span>{monthName(month, "short")}</span><strong>{count}</strong></>;
+        return <li key={month}>{count || selected
+          ? <Link className="month" prefetch={false} aria-current={selected ? "true" : undefined}
+              aria-label={`${monthName(month)}: ${count} ${count === 1 ? "deadline" : "deadlines"}`}
+              href={withFilter("month", selected ? null : month)}>{content}</Link>
+          : <span className="month">{content}</span>}</li>;
+      })}</ol>
+    </section>
+    <nav className="chips" aria-label="Quick filters">{quick.map(([name, value, label]) => {
+      const selected = params.get(name) === value;
+      return <Link key={name} className="chip" prefetch={false} aria-current={selected ? "true" : undefined}
+        href={withFilter(name, selected ? null : value)}>{label}</Link>;
+    })}</nav>
     <form key={pageLink(1)} action="/scholarships" method="get" className="filters scholarship-filters" aria-label="Filter scholarships">
       <label>Search <input name="q" placeholder="Name, provider or field" defaultValue={query} maxLength={120} /></label>
       {facets.filter(({ name }) => name === "country" || name === "funding").map(facet)}
@@ -74,19 +118,17 @@ export default async function ScholarshipList({ searchParams }: {
       <Button type="submit"><Search size={16} aria-hidden="true" /> Search</Button>
     </form>
     <div className="section-heading results"><h2>{total} {total === 1 ? "scholarship" : "scholarships"}</h2>
+      <p className="muted">Closed cycles are listed last.</p>
       {filtered && <Link href="/scholarships">Clear filters</Link>}
     </div>
-    {items.length ? <div className="listing">{items.map((item) => <Row nested key={item.slug} title={item.name}
-      href={`/scholarships/${item.slug}`} meta={`${destination(item.countryCode)} / ${item.fundingType ? `${humanize(item.fundingType)} funding` : "Funding category unverified"}`}>
-      <p>{item.summary}</p>
-      <p className="muted">{applicationWindow(item, now)}
-        {item.cycle?.closes && ` · ${describeDeadline(item.cycle)}`}
-        {countdown(item.cycle, now) && ` · ${countdown(item.cycle, now)}`}
-        {item.cycle?.notes && ` · ${item.cycle.notes}`}</p>
-      <BookmarkButton slug={item.slug} name={item.name} />
-    </Row>)}</div> : <p className="empty">{catalog.items.length
-      ? "No scholarships match these filters. Try a different search or clear the filters."
-      : "No scholarships are published in the catalogue yet."}</p>}
+    {active.length > 0 && <ul className="chips" aria-label="Active filters">{active.map(({ name, text }) =>
+      <li key={name}><Link className="chip" prefetch={false} href={withFilter(name, null)}>
+        <span className="sr-only">Remove filter </span>{text} <X size={14} aria-hidden="true" /></Link></li>)}</ul>}
+    {items.length ? <div className="awards">{items.map((item) => <ScholarshipCard key={item.slug} item={item} now={now}
+      universities={universities.filter((entry) => entry.scholarshipSlugs.includes(item.slug)).map((entry) => entry.name)} />)}</div>
+      : <p className="empty">{catalog.items.length
+        ? "No scholarships match these filters. Try a different search or clear the filters."
+        : "No scholarships are published in the catalogue yet."}</p>}
     {pages > 1 && <nav className="pagination" aria-label="Scholarship pages">
       {page > 1 && <Link href={pageLink(page - 1)} rel="prev">Previous page</Link>}
       <span>Page {page} of {pages}</span>

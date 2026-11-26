@@ -151,7 +151,7 @@ test.describe("with the local stack", () => {
 
       // Signed out visitors, other accounts and anonymous API calls get nothing.
       const stranger = await browser.newContext({ baseURL });
-      for (const path of [...privatePaths, "/", "/scholarships"]) {
+      for (const path of [...privatePaths, "/", "/scholarships", "/search-index"]) {
         for (const headers of [{}, { RSC: "1" }] as Record<string, string>[]) {
           const body = await (await stranger.request.get(path, { headers })).text();
           for (const value of [secret, owner.email, owner.id]) expect(body, path).not.toContain(value);
