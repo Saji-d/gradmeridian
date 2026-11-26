@@ -1823,7 +1823,7 @@
      "accessedOn": "2026-11-27"
     }
    ],
-   "statisticsNote": "Home Office entry-clearance data cover sponsored-study Student main applicants (all course levels) and student dependants (partners and children). Periods are year ending September; 2026 Q1–Q3 are provisional, and a decision may relate to an earlier application. All-nationality counts sum the source’s nationality rows. The rate is issued ÷ (issued + refused); withdrawals are reported in the decided total but excluded from n. Dependant totals do not isolate spouses or master’s students, and historical rates are not personal probabilities.",
+   "statisticsNote": "The UK Home Office counts entry-clearance outcomes in the Student subgroup of sponsored study. Dependants include partners and children. Periods are years ending September. Outcomes recorded in 2026 Q1–Q3 are provisional and may relate to earlier applications. All-nationality counts sum the source’s nationality rows. The displayed decision subtotal includes issued, refused and withdrawn outcomes. Lapsed cases are excluded. The rate uses issued and refused outcomes only.",
    "recentChanges": [
     {
      "date": "2026-11-30",
@@ -3385,8 +3385,69 @@
    "insurance": null,
    "accommodation": null,
    "allowances": [],
-   "statistics": [],
-   "statisticsNote": "The State Department’s accessible official tables report F-1/F-2 visa issuances by nationality, but no matching student-class refusal counts and decision denominator were verified for a consistent multi-year series in this review. Issuances alone are not approval rates. No visitor-class data are included.",
+   "statistics": [
+    {
+     "category": "F-1 student visas issued",
+     "nationality": "BD",
+     "period": "U.S. fiscal year 2024",
+     "decidedCount": null,
+     "approvedCount": 6089,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://travel.state.gov/content/dam/visas/Statistics/Non-Immigrant-Statistics/NIVDetailTables/FY24NIVDetailTable.pdf",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "F-1 student visas issued",
+     "nationality": "ALL",
+     "period": "U.S. fiscal year 2024",
+     "decidedCount": null,
+     "approvedCount": 400737,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://travel.state.gov/content/dam/visas/Statistics/Non-Immigrant-Statistics/NIVDetailTables/FY24NIVDetailTable.pdf",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "F-2 visas issued to spouses and children of F-1 students",
+     "nationality": "BD",
+     "period": "U.S. fiscal year 2024",
+     "decidedCount": null,
+     "approvedCount": 2201,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://travel.state.gov/content/dam/visas/Statistics/Non-Immigrant-Statistics/NIVDetailTables/FY24NIVDetailTable.pdf",
+     "accessedOn": "2026-11-27"
+    },
+    {
+     "category": "F-2 visas issued to spouses and children of F-1 students",
+     "nationality": "ALL",
+     "period": "U.S. fiscal year 2024",
+     "decidedCount": null,
+     "approvedCount": 24055,
+     "refusedCount": null,
+     "withdrawnCount": null,
+     "rate": null,
+     "rateBasis": null,
+     "sampleSize": null,
+     "qualityFlags": [],
+     "sourceUrl": "https://travel.state.gov/content/dam/visas/Statistics/Non-Immigrant-Statistics/NIVDetailTables/FY24NIVDetailTable.pdf",
+     "accessedOn": "2026-11-27"
+    }
+   ],
+   "statisticsNote": "The U.S. Department of State reports F-1 and F-2 visa issuances by nationality for fiscal year 2024. Matching Bangladesh-specific refusals and decision totals are unavailable in the reviewed tables, so no approval rate is shown.",
    "recentChanges": [
     {
      "date": "2026-11-16",

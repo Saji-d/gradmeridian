@@ -26,8 +26,11 @@ test("compares spouse rules, filters strictly and links them from scholarships",
   await expect(germany.getByText("not a personal probability", { exact: false })).toBeVisible();
   const statistics = germany.getByRole("region", { name: "Visa statistics" });
   await expect(statistics.getByRole("table", { name: "Student and dependant visa outcomes by category, nationality and period" })).toBeVisible();
-  await expect(statistics.getByText("Bangladeshi nationality", { exact: true })).toBeVisible();
-  await expect(statistics.getByText("1,209", { exact: false })).toBeVisible();
+  const germany2022 = statistics.getByRole("row").filter({ hasText: /Bangladeshi nationality.*2022/ });
+  await expect(germany2022.getByText("Approved/issued: 1,209")).toBeVisible();
+  await expect(germany2022.getByText("Decision sample unavailable")).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
+  expect(await statistics.evaluate((element) => element.scrollWidth > element.clientWidth)).toBe(true);
 
   await page.goto("/scholarships?country=DE");
   await expect(page.getByRole("article").first().getByText(/Spouse (can apply|allowed|visa)/)).toBeVisible();

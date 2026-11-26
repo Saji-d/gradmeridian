@@ -30,12 +30,14 @@ test("keeps decision rates tied to official counts, categories, and periods", ()
       expect(item.category, `${record.code} ${item.category}`).not.toMatch(/visitor|tourist/i);
       if (item.rate === null) {
         expect(item.rateBasis, `${record.code} ${item.category}`).toBeNull();
+        expect(item.sampleSize).toBeNull();
         continue;
       }
       expect(item.approvedCount, `${record.code} ${item.category}`).not.toBeNull();
       expect(item.refusedCount, `${record.code} ${item.category}`).not.toBeNull();
       expect(item.sampleSize, `${record.code} ${item.category}`).toBe(item.approvedCount! + item.refusedCount!);
       expect(item.rateBasis, `${record.code} ${item.category}`).toBeTruthy();
+      expect(item.decidedCount).toBe(item.sampleSize! + (item.withdrawnCount ?? 0));
       expect(item.rate, `${record.code} ${item.category}`).toBeCloseTo(item.approvedCount! / item.sampleSize!, 8);
     }
   }
@@ -53,6 +55,7 @@ test("includes matched nationality trends and states where decision data is unav
     approvedCount: 3912,
     refusedCount: 1000,
     sampleSize: 4912,
+    qualityFlags: ["provisional"],
   }));
   expect(familyFor("GB")?.statistics).toContainEqual(expect.objectContaining({
     nationality: "BD",
