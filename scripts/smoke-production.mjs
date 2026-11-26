@@ -8,6 +8,7 @@ assert(!base.username && !base.password && base.pathname === "/" && !base.search
 const pages = [
   ["/", "Your world of academic opportunities."],
   ["/scholarships?q=daad", "Development-Related Postgraduate Courses"],
+  ["/scholarships/family-shortlist", "Spouse-friendly and fully funded shortlist"],
   ["/universities", "Universities"],
   ["/programs", "Programs"],
   ["/ielts", "IELTS Academy"],

@@ -91,6 +91,7 @@ export default async function ScholarshipList({ searchParams }: {
   return <>
     <Heading title="Scholarships" description="Browse funding opportunities and check award terms, eligibility and official application sources." date={catalog.verifiedOn ?? undefined} />
     <SnapshotNotice />
+    <p><Link className="chip" href="/scholarships/family-shortlist">Spouse-friendly and fully funded shortlist</Link></p>
     <section className="runway" aria-labelledby="runway">
       <h2 id="runway">Deadlines in the next 12 months</h2>
       <ol>{months.map(({ month, count }) => {

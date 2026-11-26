@@ -47,6 +47,12 @@
         "detail": "A monthly allowance for accompanying family members may be available under certain circumstances; amount not stated on this page.",
         "sourceUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50076777",
         "verifiedOn": "2026-11-27"
+      },
+      "tuitionCoverage": {
+        "status": "none",
+        "detail": "DAAD does not pay tuition fees. Ask the chosen programme whether it charges tuition or grants its own exemption. Registration and semester charges can still apply.",
+        "sourceUrl": "https://www.daad.de/en/studying-in-germany/scholarships/information-for-scholarship-applicants/",
+        "verifiedOn": "2026-11-27"
       }
     },
     "erasmus-mundus-joint-masters": {
@@ -60,8 +66,24 @@
       },
       "stipend": {
         "status": "provided",
-        "detail": "Full scholarships contribute to a living allowance; no amount or payment period is stated on this page.",
-        "sourceUrl": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
+        "amount": 1400,
+        "currency": "EUR",
+        "period": "month",
+        "detail": "Programme Guide rate over the funded master’s duration. This contribution also covers travel, visa and installation costs.",
+        "sourceUrl": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus-action",
+        "verifiedOn": "2026-11-27"
+      },
+      "universityApplicationFee": {
+        "status": "no-fee",
+        "detail": "Selected Erasmus Mundus Joint Masters projects cannot charge student application fees.",
+        "sourceUrl": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus-action",
+        "verifiedOn": "2026-11-27"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Scholarship holders are exempt from tuition and other mandatory participation costs.",
+        "sourceUrl": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus-action",
         "verifiedOn": "2026-11-27"
       }
     },
@@ -156,18 +178,135 @@
         "detail": "A collective MAECI health policy covers illness or accident expenses only during the scholarship period.",
         "sourceUrl": "https://www.esteri.it/wp-content/uploads/2026/03/Bando-26-27-ENG.pdf",
         "verifiedOn": "2026-11-27"
+      },
+      "tuitionCoverage": {
+        "status": "variable",
+        "detail": "Under Article 9 of the 2026–27 call, some institutions waive enrolment and tuition fees. MAECI does not reimburse tuition if charged or cover regional fees.",
+        "sourceUrl": "https://www.esteri.it/wp-content/uploads/2026/03/Bando-26-27-ENG.pdf",
+        "verifiedOn": "2026-11-27"
       }
     },
     "stipendium-hungaricum": {
       "sourceUrl": "https://stipendiumhungaricum.hu/apply/",
-      "checkedOn": "2026-11-27"
+      "checkedOn": "2026-11-27",
+      "scholarshipApplicationFee": {
+        "status": "no-fee",
+        "detail": "The online application and participation in admission examinations are free.",
+        "sourceUrl": "https://stipendiumhungaricum.hu/apply/",
+        "verifiedOn": "2026-11-27"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "The 2026–27 call confirms a tuition exemption.",
+        "sourceUrl": "https://stipendiumhungaricum.hu/wp-content/uploads/2025/10/BA_MA_OTM_Call_for_Applications_2026_27.pdf",
+        "verifiedOn": "2026-11-27"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": 43700,
+        "currency": "HUF",
+        "period": "month",
+        "detail": "Master’s contribution for 12 months per year until completion under the 2026–27 call. The programme warns that the benefits may fall short of total living costs.",
+        "sourceUrl": "https://stipendiumhungaricum.hu/wp-content/uploads/2025/10/BA_MA_OTM_Call_for_Applications_2026_27.pdf",
+        "verifiedOn": "2026-11-27"
+      },
+      "familyAllowance": {
+        "status": "not-included",
+        "detail": "The 2026–27 call excludes extra contributions for accompanying family members.",
+        "sourceUrl": "https://stipendiumhungaricum.hu/wp-content/uploads/2025/10/BA_MA_OTM_Call_for_Applications_2026_27.pdf",
+        "verifiedOn": "2026-11-27"
+      }
     },
     "mext-research-bangladesh": {
-      "sourceUrl": "https://www.bd.emb-japan.go.jp/itpr_ja/00_000706.html"
+      "sourceUrl": "https://www.bd.emb-japan.go.jp/itpr_ja/00_000706.html",
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "The 2027 call waives tuition and matriculation fees. Entrance examination fees may be payable if the student cannot advance or gain admission.",
+        "sourceUrl": "https://www.bd.emb-japan.go.jp/files/101020577.pdf",
+        "verifiedOn": "2026-11-27"
+      },
+      "stipend": {
+        "status": "provided",
+        "variants": [
+          {
+            "amount": 143000,
+            "currency": "JPY",
+            "period": "month",
+            "scope": "Preparatory or non-regular status",
+            "sourceUrl": "https://www.bd.emb-japan.go.jp/files/101020577.pdf",
+            "verifiedOn": "2026-11-27"
+          },
+          {
+            "amount": 144000,
+            "currency": "JPY",
+            "period": "month",
+            "scope": "Regular master’s or professional degree",
+            "sourceUrl": "https://www.bd.emb-japan.go.jp/files/101020577.pdf",
+            "verifiedOn": "2026-11-27"
+          },
+          {
+            "amount": 145000,
+            "currency": "JPY",
+            "period": "month",
+            "scope": "Regular doctorate",
+            "sourceUrl": "https://www.bd.emb-japan.go.jp/files/101020577.pdf",
+            "verifiedOn": "2026-11-27"
+          }
+        ],
+        "detail": "The 2027 rates vary by stage and may change with the fiscal budget. Designated regions add JPY 2,000 or 3,000 per month.",
+        "sourceUrl": "https://www.bd.emb-japan.go.jp/files/101020577.pdf",
+        "verifiedOn": "2026-11-27"
+      },
+      "familyAllowance": {
+        "status": "not-included",
+        "detail": "The 2027 application form makes the grantee responsible for dependant expenses and advises students to arrive first and secure housing.",
+        "sourceUrl": "https://www.studyinjapan.go.jp/en/_mt/2026/04/03-2027_Research_Application.pdf",
+        "verifiedOn": "2026-11-27"
+      }
     },
     "global-korea-scholarship-graduate": {
       "sourceUrl": "https://overseas.mofa.go.kr/bd-en/brd/m_2124/view.do?seq=760090",
-      "checkedOn": "2026-11-27"
+      "checkedOn": "2026-11-27",
+      "tuitionCoverage": {
+        "status": "variable",
+        "detail": "The revised February 2026 guidelines list up to KRW 5 million in tuition support for the degree track. The university covers the admission fee. The separate research track has no tuition benefit.",
+        "sourceUrl": "https://studyinkorea.go.kr/ko/plan/gksNoticeRead.do?bbsId=BBSMSTR_000000000461&nttId=4420",
+        "verifiedOn": "2026-11-27"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The revised February 2026 guidelines give annual amounts for monthly support, subject to budget availability.",
+        "sourceUrl": "https://studyinkorea.go.kr/ko/plan/gksNoticeRead.do?bbsId=BBSMSTR_000000000461&nttId=4420",
+        "verifiedOn": "2026-11-27",
+        "variants": [
+          {
+            "amount": 14400000,
+            "currency": "KRW",
+            "period": "year",
+            "scope": "Korean language programme",
+            "sourceUrl": "https://studyinkorea.go.kr/ko/plan/gksNoticeRead.do?bbsId=BBSMSTR_000000000461&nttId=4420",
+            "verifiedOn": "2026-11-27"
+          },
+          {
+            "amount": 16560000,
+            "currency": "KRW",
+            "period": "year",
+            "scope": "Degree programme",
+            "sourceUrl": "https://studyinkorea.go.kr/ko/plan/gksNoticeRead.do?bbsId=BBSMSTR_000000000461&nttId=4420",
+            "verifiedOn": "2026-11-27"
+          },
+          {
+            "amount": 20880000,
+            "currency": "KRW",
+            "period": "year",
+            "scope": "Research programme",
+            "sourceUrl": "https://studyinkorea.go.kr/ko/plan/gksNoticeRead.do?bbsId=BBSMSTR_000000000461&nttId=4420",
+            "verifiedOn": "2026-11-27"
+          }
+        ]
+      }
     },
     "turkiye-scholarships-graduate": {
       "sourceUrl": "https://turkiyeburslari.gov.tr/fulltimeprograms",
@@ -212,11 +351,53 @@
         "detail": "Health insurance is included.",
         "sourceUrl": "https://turkiyeburslari.gov.tr/fulltimeprograms",
         "verifiedOn": "2026-11-27"
+      },
+      "scholarshipApplicationFee": {
+        "status": "no-fee",
+        "detail": "The government scholarship accepts online applications free of charge.",
+        "sourceUrl": "https://arsiv.turkiyeburslari.gov.tr/Content/Upload/files/TB%20Kitap%C3%A7%C4%B1k_ENG.pdf",
+        "verifiedOn": "2026-11-27"
+      },
+      "universityApplicationFee": {
+        "status": "not-required",
+        "detail": "University placement is part of the government scholarship application.",
+        "sourceUrl": "https://arsiv.turkiyeburslari.gov.tr/Content/Upload/files/TB%20Kitap%C3%A7%C4%B1k_ENG.pdf",
+        "verifiedOn": "2026-11-27"
       }
     },
     "france-excellence-eiffel": {
       "sourceUrl": "https://www.campusfrance.org/fr/le-programme-de-bourses-france-excellence-eiffel",
-      "checkedOn": "2026-11-27"
+      "checkedOn": "2026-11-27",
+      "tuitionCoverage": {
+        "status": "variable",
+        "detail": "French government award holders receive a statutory tuition exemption for eligible degrees at qualifying public institutions. Other programme charges are outside the Eiffel award.",
+        "sourceUrl": "https://www.campusfrance.org/system/files/medias/documents/2025-12/reglementation_bourse_eiffel_2026_FR_V2.pdf",
+        "verifiedOn": "2026-11-27"
+      },
+      "stipend": {
+        "status": "provided",
+        "variants": [
+          {
+            "amount": 1200,
+            "currency": "EUR",
+            "period": "month",
+            "scope": "Master’s",
+            "sourceUrl": "https://www.campusfrance.org/system/files/medias/documents/2025-12/reglementation_bourse_eiffel_2026_FR_V2.pdf",
+            "verifiedOn": "2026-11-27"
+          },
+          {
+            "amount": 2000,
+            "currency": "EUR",
+            "period": "month",
+            "scope": "Doctorate",
+            "sourceUrl": "https://www.campusfrance.org/system/files/medias/documents/2025-12/reglementation_bourse_eiffel_2026_FR_V2.pdf",
+            "verifiedOn": "2026-11-27"
+          }
+        ],
+        "detail": "Campus France publishes separate master’s and doctoral rates from January 2026.",
+        "sourceUrl": "https://www.campusfrance.org/system/files/medias/documents/2025-12/reglementation_bourse_eiffel_2026_FR_V2.pdf",
+        "verifiedOn": "2026-11-27"
+      }
     },
     "eth-zurich-esop": {
       "sourceUrl": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html/",
@@ -252,14 +433,57 @@
       }
     },
     "australia-awards-bangladesh": {
-      "sourceUrl": "https://www.dfat.gov.au/people-to-people/australia-awards/participating-countries/bangladesh-information-for-intake"
+      "sourceUrl": "https://www.dfat.gov.au/people-to-people/australia-awards/participating-countries/bangladesh-information-for-intake",
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "DFAT includes full tuition in its standard award entitlements.",
+        "sourceUrl": "https://www.dfat.gov.au/sites/default/files/aus-awards-scholarships-policy-handbook.pdf",
+        "verifiedOn": "2026-11-27"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "Paid fortnightly. DFAT lists AUD 99.26 per day from 1 January 2026 (about AUD 36,230 in a 365-day year). Confirm the applicable rate for the intake.",
+        "sourceUrl": "https://www.dfat.gov.au/sites/default/files/aus-awards-scholarships-policy-handbook.pdf",
+        "verifiedOn": "2026-11-27"
+      },
+      "familyAllowance": {
+        "status": "not-included",
+        "detail": "DFAT excludes financial support for dependants. Award holders pay for accompanying family.",
+        "sourceUrl": "https://www.dfat.gov.au/sites/default/files/aus-awards-scholarships-policy-handbook.pdf",
+        "verifiedOn": "2026-11-27"
+      }
     },
     "mbzuai-msc-funding": {
       "sourceUrl": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions/",
       "linkedUniversities": {
         "mbzuai": {
-          "sourceUrl": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions/"
+          "status": "fee",
+          "amount": 200,
+          "currency": "AED",
+          "refundability": "conditional",
+          "waiver": "available",
+          "waiverDetails": "At least 75% overall on the screening exam. Reimbursed upon enrolment.",
+          "detail": "AED 200 after the screening exam. MBZUAI waives the fee for an overall screening score of at least 75% and reimburses it upon enrolment.",
+          "sourceUrl": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions/",
+          "verifiedOn": "2026-11-27"
         }
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Full tuition applies to funded MSc awards. The fee-paying Master in Applied Artificial Intelligence is excluded.",
+        "sourceUrl": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions/",
+        "verifiedOn": "2026-11-27"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": 15500,
+        "currency": "AED",
+        "period": "month",
+        "detail": "Listed international MSc rate. Confirm the scholarship package in the offer.",
+        "sourceUrl": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions/",
+        "verifiedOn": "2026-11-27"
       }
     },
     "kaust-fellowship": {
@@ -321,14 +545,68 @@
           "sourceUrl": "https://admissions.kaust.edu.sa/info-and-contact/faqs",
           "verifiedOn": "2026-11-27"
         }
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "detail": "KAUST considers applicants through graduate admission. External funding or partnership arrangements can change fellowship terms.",
+        "sourceUrl": "https://admissions.kaust.edu.sa/info-and-contact/faqs",
+        "verifiedOn": "2026-11-27"
+      },
+      "familyAllowance": {
+        "status": "conditional",
+        "detail": "Onboarding confirms insurance for legal dependants under KAUST sponsorship. Housing pages differ on potential family housing charges. Confirm charges with KAUST. A separate cash allowance is unverified.",
+        "sourceUrl": "https://admissions.kaust.edu.sa/onboarding",
+        "verifiedOn": "2026-11-27"
       }
     },
     "oxford-clarendon": {
       "sourceUrl": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants",
       "linkedUniversities": {
         "university-of-oxford": {
-          "sourceUrl": "https://www.ox.ac.uk/admissions/graduate/application-guide/declaration-and-payment/application-fee"
+          "status": "fee",
+          "variants": [
+            {
+              "amount": 75,
+              "currency": "GBP",
+              "scope": "Taught graduate course",
+              "refundability": "non-refundable",
+              "waiver": "available",
+              "sourceUrl": "https://www.ox.ac.uk/admissions/graduate/application-guide/declaration-and-payment/application-fee",
+              "verifiedOn": "2026-11-27"
+            },
+            {
+              "amount": 20,
+              "currency": "GBP",
+              "scope": "Research graduate course",
+              "refundability": "non-refundable",
+              "waiver": "available",
+              "sourceUrl": "https://www.ox.ac.uk/admissions/graduate/application-guide/declaration-and-payment/application-fee",
+              "verifiedOn": "2026-11-27"
+            }
+          ],
+          "detail": "Oxford charges by course type. Confirm the course classification and any waiver before submitting.",
+          "sourceUrl": "https://www.ox.ac.uk/admissions/graduate/application-guide/declaration-and-payment/application-fee",
+          "verifiedOn": "2026-11-27"
         }
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "detail": "Oxford automatically considers graduate applications submitted by the relevant course funding deadline.",
+        "sourceUrl": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants",
+        "verifiedOn": "2026-11-27"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Clarendon covers full course fees during the fee-liability period.",
+        "sourceUrl": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants",
+        "verifiedOn": "2026-11-27"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "Full-time award holders receive an annual grant at least equal to the UKRI minimum doctoral stipend. Oxford lists GBP 20,780 for 2025–26. Confirm the rate for the intended intake.",
+        "sourceUrl": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants",
+        "verifiedOn": "2026-11-27"
       }
     },
     "gates-cambridge-international": {
@@ -496,7 +774,22 @@
     },
     "ireland-international-education-scholarship": {
       "sourceUrl": "https://hea.ie/policy/internationalisation/goi-ies/",
-      "checkedOn": "2026-11-27"
+      "checkedOn": "2026-11-27",
+      "tuitionCoverage": {
+        "status": "variable",
+        "detail": "Full fee waiver for one funded year in the 2026 call. Coverage of any further years is unverified.",
+        "sourceUrl": "https://hea.ie/assets/uploads/2026/01/2026-GOI-IES-FAQs_Updated_28-January-2026.pdf",
+        "verifiedOn": "2026-11-27"
+      },
+      "stipend": {
+        "status": "conditional",
+        "amount": 10000,
+        "currency": "EUR",
+        "period": "one-time",
+        "detail": "The 2026 call provides EUR 10,000 for one funded year. Verify the rate for the intended intake.",
+        "sourceUrl": "https://hea.ie/assets/uploads/2026/01/2026-GOI-IES-FAQs_Updated_28-January-2026.pdf",
+        "verifiedOn": "2026-11-27"
+      }
     },
     "swedish-institute-global-professionals-2027": {
       "sourceUrl": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
@@ -684,8 +977,8 @@
         "verifiedOn": "2026-11-27"
       },
       "tuitionCoverage": {
-        "status": "unknown",
-        "detail": "The university says grants may cover part or all of tuition; the percentage depends on the programme and faculty.",
+        "status": "variable",
+        "detail": "The award covers part or all of tuition. The share depends on the programme and faculty budget.",
         "sourceUrl": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
         "verifiedOn": "2026-11-27"
       },
@@ -699,6 +992,12 @@
           "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
           "verifiedOn": "2026-11-27"
         }
+      },
+      "stipend": {
+        "status": "not-included",
+        "detail": "The scholarship is tuition-only. Recipients fund their own living costs.",
+        "sourceUrl": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+        "verifiedOn": "2026-11-27"
       }
     },
     "liu-international-scholarship-2027": {
@@ -845,6 +1144,25 @@
         "waiverSourceUrl": "https://studyinfo.fi/konfo/sv/sivu/fragor-och-svar-om-ansokan-till-hogskolor",
         "waiverVerifiedOn": "2026-11-27",
         "sourceUrl": "https://studyinfo.fi/konfo/sv/sivu/ansoekningsavgift",
+        "verifiedOn": "2026-11-27"
+      },
+      "tuitionCoverage": {
+        "status": "partial",
+        "percentage": 50,
+        "detail": "The 2027 admission scholarship covers 50% of tuition for the programme duration.",
+        "sourceUrl": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
+        "verifiedOn": "2026-11-27"
+      },
+      "stipend": {
+        "status": "not-included",
+        "detail": "Students must fund their living costs.",
+        "sourceUrl": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
+        "verifiedOn": "2026-11-27"
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "detail": "Applicants request the scholarship on the same Studyinfo admission application.",
+        "sourceUrl": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
         "verifiedOn": "2026-11-27"
       }
     }

@@ -67,7 +67,7 @@ test("shows sourced funding terms and keeps unknown fees explicit on a phone", a
   await page.goto("/scholarships/daad-epos");
   await expect(page.getByText("EUR 992-1,400 per month (varies by award type)").first()).toBeVisible();
   await expect(page.getByText("Not verified", { exact: true }).first()).toBeVisible();
-  const source = page.getByRole("link", { name: "Official source for this funding detail" }).first();
+  const source = page.locator(".funding-summary").getByRole("link", { name: "Official source for this funding detail" }).nth(1);
   await expect(source).toHaveAttribute("href", "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50076777");
   const evidence = page.locator(".funding-disclosure");
   await evidence.getByText("Funding and application fee evidence").click();
@@ -110,5 +110,23 @@ test("shows sourced variable tuition coverage without overflow on a phone", asyn
   await commonwealthEvidence.getByText("Funding and application fee evidence").click();
   await expect(commonwealthEvidence).toContainText("GBP 622 per month");
   await expect(commonwealthEvidence).toContainText("GBP 154 per month");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
+});
+
+test("shortlists master’s awards using sourced spouse, funding and couple-cost evidence", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/scholarships");
+  await page.getByRole("link", { name: "Spouse-friendly and fully funded shortlist" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Spouse-friendly and fully funded shortlist");
+  const sweden = page.getByRole("article").filter({ hasText: "Swedish Institute Scholarship for Global Professionals" });
+  await expect(sweden.getByRole("link", { name: "Full tuition", exact: true })).toBeVisible();
+  await expect(sweden.getByRole("link", { name: "Spouse can apply", exact: true })).toBeVisible();
+  await expect(sweden.getByText("Food for two.", { exact: true })).toBeVisible();
+  await expect(sweden).toContainText("SEK 5,460");
+  await expect(sweden).toContainText("Monthly costs still unknown");
+  await expect(sweden).toContainText("No additional grants for family members");
+  await expect(page.getByRole("article").filter({ hasText: "DAAD" })).toHaveCount(0);
+  await expect(page.getByRole("article").filter({ hasText: "Aalto" })).toHaveCount(0);
+  await expect(page.getByRole("article").filter({ hasText: "Chevening" })).toHaveCount(0);
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
 });
