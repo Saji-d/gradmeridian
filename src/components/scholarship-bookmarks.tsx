@@ -91,19 +91,20 @@ export function BookmarkButton({ slug, name, kind }: { slug: string; name?: stri
   const saved = useBookmarks(kind).includes(slug);
   const mode = useAccountMode();
   const [error, setError] = useState(false);
-  const toggle = (current: Bookmarks) => {
+  // The intent is fixed at the click, so replaying it on a newer saved copy cannot undo it.
+  const set = (wanted: boolean) => (current: Bookmarks) => {
     const group = kind ?? "scholarships";
-    const items = current[group];
-    return { ...current, [group]: items.includes(slug) ? items.filter((entry) => entry !== slug) : [...items, slug] };
+    const others = current[group].filter((entry) => entry !== slug);
+    return { ...current, [group]: wanted ? [...others, slug] : others };
   };
   return <div className="bookmark-action">
     <Button type="button" variant="outline" aria-pressed={saved} aria-label={name ? `Bookmark ${name}` : "Bookmark"} onClick={() => {
       try {
         if (mode !== "browser") {
-          setError(!store.change("bookmarks", empty, toggle));
+          setError(!store.change("bookmarks", empty, set(!saved)));
           return;
         }
-        writeBookmarks(toggle(currentBookmarks()));
+        writeBookmarks(set(!currentBookmarks()[kind ?? "scholarships"].includes(slug))(currentBookmarks()));
         setError(false);
       } catch {
         setError(true);
