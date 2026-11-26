@@ -37,7 +37,7 @@ export function ScholarshipCard({ item, now, universities }: { item: Scholarship
     <dl className="key-facts">
       <Fact label="Funding" value={item.fundingType && humanize(item.fundingType)} />
       <Fact label="Tuition covered" value={item.tuitionCoveragePct === null ? null : `${item.tuitionCoveragePct}%`} />
-      <Fact label="Stipend or living support" value={money.length ? "Listed, see details" : null} missing="None recorded" />
+      <Fact label="Stipend or living support" value={money.length ? "Listed, see details" : null} missing="Not listed separately" />
       <Fact label="Bangladeshi applicants" value={item.bangladeshEligibility && eligibilityLabel(item.bangladeshEligibility)} />
       <Fact label="Application fee" value={item.applicationFee && "Documented, see details"} />
       <Fact label="Sources checked" value={`${formatDate(item.verifiedOn)}${item.status === "needs_review" ? ", needs review" : ""}`} />
