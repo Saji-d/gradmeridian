@@ -8,8 +8,8 @@ declare
     "items": [{
       "slug": "phase-two-test", "name": "Test Scholarship", "provider": "Test Provider",
       "providerType": "university", "countryCode": "GB", "degreeLevels": ["masters"], "fields": [],
-      "summary": "A database fixture.", "status": "officially_sourced", "missing": [],
-      "officialUrl": "https://example.org", "verifiedOn": "2026-11-25",
+        "summary": "A database fixture.", "status": "officially_sourced", "missing": [],
+        "officialUrl": "https://example.org", "verifiedOn": "2026-11-24",
       "cycle": {"label": "2026/27", "opens": "2026-02-01", "closes": null, "notes": "Fixture dates."},
       "sources": [{"url": "https://example.org", "covers": "Cycle dates."}],
       "benefits": [{"label": "Tuition", "detail": "Tuition coverage."}],
@@ -42,8 +42,11 @@ begin
 
   if exists (select from public.scholarship_cycles where label = '2026/27' and scholarship_id =
     (select id from public.scholarships where slug = 'phase-two-test')
-    and (closes_on is not null or last_verified_at::date is distinct from date '2026-11-25')) then
+    and (closes_on is not null or last_verified_at::date is distinct from date '2026-11-24')) then
     raise exception 'Import lost verification date or known null';
+  end if;
+  if (select verified_on from public.scholarship_catalog where slug = 'phase-two-test') <> date '2026-11-24' then
+    raise exception 'Record-level publication review date was replaced by the catalogue date';
   end if;
 
   perform public.import_scholarship_catalog(jsonb_build_object('verifiedOn', '2026-11-25', 'items', (
@@ -53,6 +56,22 @@ begin
   if (select count(*) from public.scholarship_cycles where scholarship_id =
     (select id from public.scholarships where slug = 'phase-two-test')) <> 2 then
     raise exception 'Cycle rollover removed the prior call';
+  end if;
+
+  perform public.import_scholarship_catalog(jsonb_build_object('verifiedOn', '2026-11-26', 'items', (
+    select jsonb_agg(record || '{"slug":"second-test","name":"Second Test"}'::jsonb)
+    from public.scholarship_catalog where slug = 'phase-two-test'
+  )));
+  if (select verification_status from public.scholarships where slug = 'phase-two-test') <> 'archived'
+      or (select verified_on from public.scholarship_catalog where slug = 'second-test') <> date '2026-11-24' then
+    raise exception 'Unpublished record not archived or review date lost';
+  end if;
+  perform public.import_scholarship_catalog(jsonb_build_object('verifiedOn', '2026-11-26', 'items', (
+    select jsonb_agg(record || '{"slug":"phase-two-test","name":"Test Scholarship"}'::jsonb)
+    from public.scholarship_catalog where slug = 'second-test'
+  )));
+  if (select verification_status from public.scholarships where slug = 'phase-two-test') = 'archived' then
+    raise exception 'Republished record stayed archived';
   end if;
 end $$;
 
