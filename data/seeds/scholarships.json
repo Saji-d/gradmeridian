@@ -769,9 +769,9 @@
       "documents": [],
       "cycle": {
         "label": "2027 institutional campaign",
-        "opens": "2026-10-02",
+        "opens": null,
         "closes": "2027-01-06",
-        "notes": "Campaign dates apply to French institutions. Their deadlines for candidates may be earlier.",
+        "notes": "Campus France says the campaign opened in October 2026 and receives institutional submissions until 6 January 2027 inclusive. Deadlines French institutions set for candidates may be earlier.",
         "academicYear": null,
         "intake": null,
         "confirmedClosed": false
@@ -805,7 +805,7 @@
       "missing": [
         "Institution-level dates, English criteria and supporting documents not captured."
       ],
-      "verifiedOn": "2026-11-25",
+      "verifiedOn": "2026-11-26",
       "applicationProcedure": "Contact the French institution about nomination and its internal deadline. The institution submits the application to Campus France.",
       "applicationFee": null
     },
