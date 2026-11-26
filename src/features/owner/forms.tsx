@@ -4,7 +4,7 @@ import { useState, type FormEvent } from "react";
 import { Button } from "@/components/ui/button";
 import { formText } from "@/features/profile/fields";
 import { signedOutKey } from "@/features/profile/storage";
-import { anyUnsaved } from "@/features/sync/account";
+import { unsentChanges } from "@/features/sync/account";
 import { backupBrowserData, removeBrowserData } from "@/features/workspace/browser-data";
 import { changePassword, signIn, signOut } from "./actions";
 
@@ -46,7 +46,10 @@ export function Account() {
     return error || "Password changed. Other sessions were signed out.";
   });
   const leave = useSubmit(async (form) => {
-    if (await anyUnsaved() && !window.confirm("Some changes are not saved to your account yet. This device keeps them encrypted and sends them after you sign in here again. Sign out?")) {
+    const unsent = await unsentChanges();
+    if (unsent !== "none" && !window.confirm(unsent === "kept"
+      ? "Some changes are not saved to your account yet. This device keeps them encrypted and sends them after you sign in here again. Sign out?"
+      : "Some changes are not saved to your account and could not be kept on this device. Signing out will lose them. Sign out anyway?")) {
       return "You are still signed in. Wait for the changes to save, then sign out.";
     }
     const remove = form.get("remove") === "on";

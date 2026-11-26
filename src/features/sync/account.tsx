@@ -8,43 +8,53 @@ import { downloadFile } from "@/features/workspace/local-record";
 import { bookmarkBackup } from "@/components/scholarship-bookmarks";
 import { differences, mergeRecords } from "./merge";
 import { recordNames, storageNames, type RecordName } from "./records";
+import * as outbox from "./outbox";
 import * as store from "./store";
 
 const SignedIn = createContext(false);
 const unsavedKey = "gradmeridian-unsaved";
+type Held = "none" | "kept" | "lost";
 
-/** Whether this tab or another one still holds changes the account has not taken. */
-export function anyUnsaved() {
-  if (store.unsaved()) return Promise.resolve(true);
-  if (typeof BroadcastChannel === "undefined") return Promise.resolve(false);
-  return new Promise<boolean>((resolve) => {
+const holding = async (): Promise<Held> => !store.unsaved() ? "none" : await store.keptOnDevice() ? "kept" : "lost";
+
+/**
+ * What every open tab still holds that the account has not taken: nothing, changes kept on this device, or
+ * changes that signing out would lose (including when a tab does not answer).
+ */
+export async function unsentChanges(): Promise<Held> {
+  const own = await holding();
+  if (typeof BroadcastChannel === "undefined") return own;
+  const tabs = await outbox.openTabs().catch(() => null);
+  return new Promise((resolve) => {
     const channel = new BroadcastChannel(unsavedKey);
-    const finish = (found: boolean) => {
-      channel.close();
-      resolve(found);
-    };
-    const timer = window.setTimeout(() => finish(false), 400);
-    channel.addEventListener("message", ({ data }) => {
-      if (data !== "yes") return;
+    const answers: Held[] = [];
+    const finish = () => {
       window.clearTimeout(timer);
-      finish(true);
+      channel.close();
+      const all = [own, ...answers];
+      const silent = tabs !== null && answers.length < tabs;
+      resolve(all.includes("lost") || silent ? "lost" : all.includes("kept") ? "kept" : "none");
+    };
+    // Without a tab count, a short wait is all that can be done.
+    const timer = window.setTimeout(finish, tabs === null ? 500 : 3000);
+    channel.addEventListener("message", ({ data }) => {
+      if (data === "ask") return;
+      answers.push(data as Held);
+      // This tab answers through its own listener too, so the count covers it.
+      if (tabs !== null && answers.length >= tabs) finish();
     });
     channel.postMessage("ask");
   });
 }
 
-/**
- * "browser": visitors, and an owner whose account has no record table yet.
- * Anything else is the signed-in owner, whose records never fall back to browser storage.
- */
+/** "browser" is visitors only. A signed-in owner's records never fall back to browser storage. */
 export function useAccountMode(): "browser" | store.Phase {
   const signedIn = useContext(SignedIn);
   const version = useSyncExternalStore(store.subscribe, store.snapshot, () => 0);
   if (!signedIn) return "browser";
   // Version 0 is what React uses while hydrating. A part that hydrates after the records arrive must first match
   // the server's markup, or React keeps the stale attributes.
-  const phase = version ? store.currentPhase() : "loading";
-  return phase === "unavailable" ? "browser" : phase;
+  return version ? store.currentPhase() : "loading";
 }
 
 export function AccountData({ signedIn, children }: { signedIn: boolean; children: ReactNode }) {
@@ -76,7 +86,7 @@ export function AccountData({ signedIn, children }: { signedIn: boolean; childre
     try {
       asking = new BroadcastChannel(unsavedKey);
       asking.addEventListener("message", ({ data }) => {
-        if (data === "ask" && store.unsaved()) asking?.postMessage("yes");
+        if (data === "ask") void holding().then((state) => asking?.postMessage(state));
       });
     } catch {
       // Without BroadcastChannel only the signing-out tab can be checked.
@@ -131,13 +141,15 @@ export function AccountNotice() {
       <Button type="button" variant="outline" onClick={() => void store.refresh()}>Try again</Button>
     </div>;
   }
-  if (mode === "browser") {
-    return <p className="workspace-notice" role="status">Saving to your account is not set up yet. Anything you save now stays
-      in this browser, where anyone using it can see it.</p>;
+  if (mode === "unavailable") {
+    return <p className="workspace-notice" role="status">Account storage is not set up yet, so saved work is unavailable while you
+      are signed in. Nothing has been changed or removed.</p>;
   }
   if (mode !== "account") return null;
   const unsent = store.failed() && <div className="workspace-notice" role="alert">
-    <p>Some changes are not saved to your account yet. They are kept encrypted on this device and sent when the connection returns.</p>
+    <p>Some changes are not saved to your account yet. {store.allDurable()
+      ? "They are kept encrypted on this device and sent when the connection returns."
+      : "This device could not keep a copy, so keep this page open until they are saved."}</p>
     <Button type="button" variant="outline" onClick={store.retry}>Retry saving</Button>
   </div>;
   const clashing = store.clashes();
@@ -160,8 +172,10 @@ export function AccountNotice() {
     setBusy(true);
     setMessage("");
     try {
-      await store.refresh();
+      if (!await store.refresh()) throw new Error("Account not reachable");
       const moving = waiting();
+      // What is being moved, exactly as it is now, so a later edit in another tab is not deleted.
+      const taken = new Map(moving.map((name) => [name, readBrowser(name)]));
       const local = Object.fromEntries(moving.map((name) => [name, JSON.parse(readBrowser(name)!) as unknown]));
       // Every record is checked against its limits before any is sent.
       for (const name of moving) mergeRecords(name, store.entry(name).value, local[name]);
@@ -170,7 +184,7 @@ export function AccountNotice() {
       }
       if (!await store.settled()) throw new Error("Not saved");
       // Read it back from the account before anything is removed here: merging again must add nothing.
-      await store.refresh();
+      if (!await store.refresh()) throw new Error("Not verified");
       const kept: string[] = [];
       for (const name of moving) {
         const held = store.entry(name).value;
@@ -185,9 +199,13 @@ export function AccountNotice() {
         setMessage("Added to your account. The copy in this browser was kept.");
         return;
       }
-      for (const name of moving) localStorage.removeItem(storageNames[name]);
-      for (const kind of ["scholarship", "universities", "programs"]) localStorage.removeItem(`gradmeridian.${kind}-bookmarks`);
-      setMessage("Added to your account and removed from this browser.");
+      const unchanged = moving.filter((name) => readBrowser(name) === taken.get(name));
+      for (const name of unchanged) localStorage.removeItem(storageNames[name]);
+      if (unchanged.includes("bookmarks")) {
+        for (const kind of ["scholarship", "universities", "programs"]) localStorage.removeItem(`gradmeridian.${kind}-bookmarks`);
+      }
+      setMessage(unchanged.length === moving.length ? "Added to your account and removed from this browser."
+        : "Added to your account. Something in this browser changed meanwhile, so that copy was kept.");
     } catch {
       setMessage("Could not add everything to your account. The copy in this browser was not changed.");
     } finally {

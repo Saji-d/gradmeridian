@@ -60,3 +60,12 @@ test("never replaces a saved record it cannot read", async () => {
   expect(store.change("bookmarks", empty, wanted("x"))).toBe(false);
   expect(server.record).toEqual({ version: 99 });
 });
+
+test("keeps a signed-in owner off browser storage when the table is missing", async () => {
+  vi.doMock("../src/features/sync/actions", () => ({ deviceKey: async () => null, loadRecords: async () => ({ state: "unavailable" }), saveRecord: vi.fn() }));
+  const store = await import("../src/features/sync/store");
+  expect(await store.refresh()).toBe(false);
+  expect(store.currentPhase()).toBe("unavailable");
+  expect(store.change("bookmarks", empty, wanted("x"))).toBe(false);
+  vi.doUnmock("../src/features/sync/actions");
+});
