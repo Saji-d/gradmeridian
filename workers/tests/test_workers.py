@@ -28,6 +28,24 @@ class SeedTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "unknown universitySlug"):
                 validate(data)
 
+    def test_invalid_dst_closing_times_are_rejected(self):
+        for date, clock in (("2026-03-29", "01:30"), ("2026-10-25", "01:30")):
+            with self.subTest(date=date), tempfile.TemporaryDirectory() as tmp:
+                data = Path(tmp) / "data"
+                shutil.copytree(DATA, data)
+                path = data / "seeds" / "scholarships.json"
+                records = json.loads(path.read_text())
+                record = next(item for item in records["items"] if item["cycle"] is not None)
+                record["cycle"].update({
+                    "opens": None,
+                    "closes": date,
+                    "closesTime": clock,
+                    "timeZone": "Europe/London",
+                })
+                path.write_text(json.dumps(records))
+                with self.assertRaisesRegex(ValueError, "ambiguous or nonexistent"):
+                    validate(data)
+
 
 class FetchTests(unittest.TestCase):
     source = Source("fixture", "https://example.org/catalog/", "allowed", "html")
