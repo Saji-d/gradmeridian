@@ -4,10 +4,10 @@ GradMeridian runs with checked-in data by default. Scholarship and academic cata
 
 ## Local catalogue database
 
-Use Docker, the Node and pnpm versions declared in the project, and the CLI version below. From the repository root, start the local API and PostgreSQL services.
+Use Docker, the Node and pnpm versions declared in the project, and the CLI version below. From the repository root, start the local API, Auth and PostgreSQL services. An existing local volume needs `npx --yes supabase@3.4.0 migration up --local` for newer migrations.
 
 ```bash
-npx --yes supabase@3.4.0 start -x studio,mailpit,realtime,storage-api,imgproxy,edge-runtime,logflare,vector,postgres-meta,supavisor,gotrue
+npx --yes supabase@3.4.0 start -x studio,mailpit,realtime,storage-api,imgproxy,edge-runtime,logflare,vector,postgres-meta,supavisor
 ```
 
 Use the local API URL and secret key from `npx --yes supabase@3.4.0 status`. Enter the key at the prompt in your private shell. The import validates the checked-in scholarship and academic JSON. It publishes each catalogue in a separate transaction. An unchanged re-import leaves the academic snapshot, scholarship rows, linked cycle content and source evidence stable.
@@ -63,9 +63,56 @@ See the [Supabase CLI reference](https://supabase.com/docs/reference/cli/introdu
 
 Before connecting the repository or uploading content to Vercel, verify that Model Training is disabled in the team's settings. Keep the deployment local until the opt-out is confirmed. Configure `SUPABASE_URL` and `SUPABASE_PUBLISHABLE_KEY` as server-side app environment variables for the intended Vercel environment and redeploy after changing them. Use the project URL, with no Data API path appended, and its publishable key. Set Preview separately if previews need database access. The app uses the publishable key and the public catalogue policy. Production deployment follows pushes to the connected main branch. Verify headers, cache behavior and environment separation after each release. [Vercel environment variables](https://vercel.com/docs/environment-variables), [Vercel terms](https://vercel.com/legal/terms)
 
+## Owner sign-in
+
+The code is safe to deploy before these steps: the public site is unaffected and sign-in reports that it is unavailable. Never commit or share the owner's email, password or user id.
+
+1. In the Supabase dashboard open **Authentication → Users → Add user → Create new user**. Enter your email and a long unique password, and tick **Auto Confirm User**.
+2. Apply the migration `supabase/migrations/20261127000000_owner_profile.sql` from the repository root. Inspect the dry run first. It lists every pending migration, so confirm each one is expected.
+
+   ```bash
+   npx --yes supabase@3.4.0 login
+   read -r -p 'Supabase project reference: ' gradmeridian_project_ref
+   npx --yes supabase@3.4.0 link --project-ref "$gradmeridian_project_ref"
+   npx --yes supabase@3.4.0 db push --remote --dry-run
+   npx --yes supabase@3.4.0 db push --remote
+   unset gradmeridian_project_ref
+   ```
+
+3. In the dashboard **SQL editor**, designate the owner. Replace the placeholder in the editor only. This statement refuses to proceed unless the email matches exactly one Auth user and the owner slot is empty.
+
+   ```sql
+   do $owner$
+   declare
+     matches integer;
+     target_id uuid;
+   begin
+     select count(*), (array_agg(id))[1] into matches, target_id
+     from auth.users
+     where lower(email) = lower('YOUR-EMAIL');
+     if matches <> 1 then
+       raise exception 'Expected exactly one Auth user matching the supplied email';
+     end if;
+     if exists (select from owner_private.owner) then
+       raise exception 'An owner is already designated; review before changing it';
+     end if;
+     insert into owner_private.owner (user_id) values (target_id);
+     if (select count(*) from owner_private.owner) <> 1 then
+       raise exception 'Owner designation did not produce exactly one owner';
+     end if;
+   end $owner$;
+   ```
+
+   To change the owner later, first download the profile JSON and verify the replacement user's exact Auth email. Then run `delete from public.owner_profile; delete from owner_private.owner;` and execute the designation block again. Confirm the resulting owner row in the SQL editor before deploying changes.
+4. Confirm `SUPABASE_URL` and `SUPABASE_PUBLISHABLE_KEY` are set for the app's Production environment, with the Data API enabled for the `public` schema, and deploy this version. Do not add a service key to the app.
+5. Open `/owner` on the site, sign in, then use **Profile → Import profile JSON** with your private file and check the result.
+6. In the dashboard open **Authentication → Sign In / Providers**. Turn off **Allow new users to sign up** and keep anonymous sign-ins off. Leave the **Email** provider enabled, or you cannot sign in. Remove any account you do not recognise under **Users**.
+
+A forgotten password is reset in the dashboard. Keep a downloaded profile JSON as a backup.
+
 ## Browser personalization
 
-The app uses the public catalogue without visitor identities. Open Profile, Settings, My Matches, Bookmarks, Applications and IELTS progress in a temporary browser context to verify editing, export, import and clearing.
+Visitors use the public catalogue without identities. Open Profile, Settings, My Matches, Bookmarks, Applications and IELTS progress in a temporary browser context to verify editing, export, import and clearing.
 
 ## Release verification
 
