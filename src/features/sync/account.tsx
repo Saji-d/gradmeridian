@@ -6,6 +6,7 @@ import { signedOutKey } from "@/features/profile/storage";
 import { backupBrowserData } from "@/features/workspace/browser-data";
 import { downloadFile } from "@/features/workspace/local-record";
 import { bookmarkBackup } from "@/components/scholarship-bookmarks";
+import { legacyPlannerSchema } from "../planner/record";
 import { differences, mergeRecords } from "./merge";
 import { recordNames, storageNames, type RecordName } from "./records";
 import * as outbox from "./outbox";
@@ -25,24 +26,23 @@ export async function unsentChanges(): Promise<Held> {
   const own = await holding();
   if (typeof BroadcastChannel === "undefined") return own;
   const tabs = await outbox.openTabs().catch(() => null);
+  const outstanding = tabs ? new Set(tabs.filter((tab) => tab !== outbox.tab)) : null;
+  if (outstanding?.size === 0) return own;
   return new Promise((resolve) => {
     const channel = new BroadcastChannel(unsavedKey);
-    const answers: Held[] = [];
+    const answers: Held[] = [own];
     const finish = () => {
       window.clearTimeout(timer);
       channel.close();
-      const all = [own, ...answers];
-      // Where tabs cannot be counted, a silent one cannot be ruled out.
-      const silent = tabs === null || answers.length < tabs;
-      resolve(all.includes("lost") || silent ? "lost" : all.includes("kept") ? "kept" : "none");
+      const silent = outstanding === null || outstanding.size > 0;
+      resolve(answers.includes("lost") || silent ? "lost" : answers.includes("kept") ? "kept" : "none");
     };
-    // Without a tab count, a short wait is all that can be done.
-    const timer = window.setTimeout(finish, tabs === null ? 500 : 3000);
+    const timer = window.setTimeout(finish, outstanding === null ? 500 : 3000);
     channel.addEventListener("message", ({ data }) => {
-      if (data === "ask") return;
-      answers.push(data as Held);
-      // This tab answers through its own listener too, so the count covers it.
-      if (tabs !== null && answers.length >= tabs) finish();
+      if (!data || data === "ask" || data.tab === outbox.tab) return;
+      if (outstanding && !outstanding.delete(data.tab)) return;
+      answers.push(data.state as Held);
+      if (outstanding?.size === 0) finish();
     });
     channel.postMessage("ask");
   });
@@ -61,6 +61,7 @@ export function useAccountMode(): "browser" | store.Phase {
 export function AccountData({ signedIn, children }: { signedIn: boolean; children: ReactNode }) {
   useEffect(() => {
     if (!signedIn) return;
+    outbox.trackTab();
     const leave = () => {
       store.clear();
       window.location.reload();
@@ -87,7 +88,7 @@ export function AccountData({ signedIn, children }: { signedIn: boolean; childre
     try {
       asking = new BroadcastChannel(unsavedKey);
       asking.addEventListener("message", ({ data }) => {
-        if (data === "ask") void holding().then((state) => asking?.postMessage(state));
+        if (data === "ask") void holding().then((state) => asking?.postMessage({ tab: outbox.tab, state }));
       });
     } catch {
       // Without BroadcastChannel only the signing-out tab can be checked.
@@ -109,7 +110,7 @@ export function AccountData({ signedIn, children }: { signedIn: boolean; childre
   return <SignedIn.Provider value={signedIn}>{children}</SignedIn.Provider>;
 }
 
-const labels: Record<RecordName, string> = { applications: "applications and documents", bookmarks: "bookmarks", ielts: "IELTS progress" };
+const labels: Record<RecordName, string> = { applications: "applications and documents", bookmarks: "bookmarks", ielts: "IELTS progress", planner: "financial plans" };
 
 function readBrowser(name: RecordName) {
   return name === "bookmarks" ? bookmarkBackup() : localStorage.getItem(storageNames[name]);
@@ -117,7 +118,7 @@ function readBrowser(name: RecordName) {
 
 function waiting() {
   try {
-    return recordNames.filter((name) => readBrowser(name) !== null);
+    return recordNames.filter((name) => store.recordAvailable(name) && readBrowser(name) !== null);
   } catch {
     return [];
   }
@@ -177,7 +178,12 @@ export function AccountNotice() {
       const moving = waiting();
       // What is being moved, exactly as it is now, so a later edit in another tab is not deleted.
       const taken = new Map(moving.map((name) => [name, readBrowser(name)]));
-      const local = Object.fromEntries(moving.map((name) => [name, JSON.parse(readBrowser(name)!) as unknown]));
+      const local = Object.fromEntries(moving.map((name) => {
+        const parsed: unknown = JSON.parse(taken.get(name)!);
+        if (name !== "planner") return [name, parsed];
+        const [first, second] = legacyPlannerSchema.parse(parsed);
+        return [name, { first, second }];
+      }));
       // Every record is checked against its limits before any is sent.
       for (const name of moving) mergeRecords(name, store.entry(name).value, local[name]);
       for (const name of moving) {
@@ -196,6 +202,12 @@ export function AccountNotice() {
         ? `Your account already had its own copy of some items and kept it. This browser has ${kept.join(", ")}, which will exist only in the backup file. `
         : "";
       const files = backupBrowserData();
+      const plannerBackup = taken.get("planner");
+      if (plannerBackup !== undefined && plannerBackup !== null) {
+        const file = `${storageNames.planner}.json`;
+        downloadFile(file, new Blob([plannerBackup], { type: "application/json" }));
+        files.push(file);
+      }
       if (!window.confirm(`${warning || "Your account now holds this data. "}Check your downloads for: ${files.join(", ")}. Remove the copy in this browser?`)) {
         setMessage("Added to your account. The copy in this browser was kept.");
         return;

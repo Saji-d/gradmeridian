@@ -13,7 +13,14 @@ import type { FeeEvidence, FundingBenefit, FundingRecord } from "@/lib/scholarsh
 import { livingCategories, livingCost } from "@/lib/living-costs";
 import { formatDate } from "@/lib/format-date";
 
-const STORAGE_KEY = "gradmeridian.budget-planner.v1";
+import { useAccountMode } from "@/features/sync/account";
+import * as account from "@/features/sync/store";
+import {
+  blankScenario, emptyPlanner, legacyPlannerSchema, plannerSchema, plannerSlots,
+  plannerStorageKey as STORAGE_KEY, type DraftValue, type ScenarioDraft,
+} from "@/features/planner/record";
+
+const subscribeNothing = () => () => {};
 const STORAGE_UNAVAILABLE = "__planner-storage-unavailable__";
 let memorySnapshot = "";
 const plannerListeners = new Set<() => void>();
@@ -38,39 +45,8 @@ const defaultRateState: CurrencyRatePayload = {
   assumptions: [],
 };
 
-type DraftValue = {
-  amount: string;
-  currency: string;
-  period: BudgetPeriod;
-  confirmed: boolean;
-  referenceUrl?: string;
-  referenceDate?: string;
-};
-type ScenarioDraft = { awardSlug: string; universitySlug?: string; months: string; values: Record<string, DraftValue> };
 type LineConfig = BudgetLine & { note?: string; category: "cost" | "funding" };
-
-function blankScenario(): ScenarioDraft {
-  return { awardSlug: "", months: "", values: {} };
-}
-
-function isDraftValue(entry: unknown): entry is DraftValue {
-  if (!entry || typeof entry !== "object") return false;
-  const value = entry as Record<string, unknown>;
-  return typeof value.amount === "string" && typeof value.currency === "string"
-    && typeof value.period === "string" && periodOptions.includes(value.period as BudgetPeriod)
-    && typeof value.confirmed === "boolean"
-    && (value.referenceUrl === undefined || typeof value.referenceUrl === "string")
-    && (value.referenceDate === undefined || typeof value.referenceDate === "string");
-}
-
-function validDraft(value: unknown): value is ScenarioDraft[] {
-  if (!Array.isArray(value) || value.length !== 2) return false;
-  return value.every((scenario) => scenario && typeof scenario === "object"
-    && (scenario.universitySlug === undefined || typeof scenario.universitySlug === "string")
-    && typeof scenario.awardSlug === "string" && typeof scenario.months === "string"
-    && scenario.values && typeof scenario.values === "object"
-    && Object.values(scenario.values).every(isDraftValue));
-}
+type EditPlan = (previous: ScenarioDraft) => ScenarioDraft;
 
 function subscribePlanner(listener: () => void) {
   plannerListeners.add(listener);
@@ -325,7 +301,7 @@ function Scenario({
   index: number;
   draft: ScenarioDraft;
   rateData: CurrencyRatePayload;
-  setDraft: (next: ScenarioDraft) => void;
+  setDraft: (edit: EditPlan) => void;
 }) {
   const award = scholarships.items.find(({ slug }) => slug === draft.awardSlug);
   const universitySlug = draft.universitySlug ?? "";
@@ -343,19 +319,14 @@ function Scenario({
   const proofs = proofAmounts(award?.countryCode ?? "");
 
   const replace = (id: string, key: keyof DraftValue, value: string | boolean) => {
-    const config = configs.find((item) => item.id === id);
-    const current = draft.values[id] ?? {
-      amount: config?.amount === null || config?.amount === undefined ? "" : String(config.amount),
-      currency: config?.currency ?? "",
-      period: config?.period ?? "unknown",
-      confirmed: config?.confirmed ?? false,
-      referenceUrl: "",
-      referenceDate: "",
-    };
-    setDraft({ ...draft, values: { ...draft.values, [id]: { ...current, [key]: value } } });
+    setDraft((previous) => {
+      if (previous.awardSlug !== draft.awardSlug) throw new Error("Plan scholarship changed");
+      const current = previous.values[id];
+      return { ...previous, values: { ...previous.values, [id]: { ...current, [key]: value } } };
+    });
   };
 
-  const changeAward = (slug: string) => setDraft({ ...blankScenario(), awardSlug: slug });
+  const changeAward = (slug: string) => setDraft(() => ({ ...blankScenario(), awardSlug: slug }));
   const grouped: [string, LineConfig[]][] = [
     ["Application and visa fees", configs.filter(({ id }) => id.includes("fee") || id.startsWith("visa-"))],
     ["Tuition, travel and living", configs.filter(({ id }) => ["tuition", "travel", "living"].includes(id) || id in livingCategories)],
@@ -375,7 +346,13 @@ function Scenario({
       <p className="planner-country">{destination(award.countryCode)} · {award.name}</p>
       <label className="planner-award">University (optional)
         <select aria-label={`Plan ${index} university`} value={universitySlug}
-          onChange={(event) => setDraft({ ...draft, universitySlug: event.target.value })}>
+          onChange={(event) => {
+            const universitySlug = event.target.value;
+            setDraft((previous) => {
+              if (previous.awardSlug !== draft.awardSlug) throw new Error("Plan scholarship changed");
+              return { ...previous, universitySlug };
+            });
+          }}>
           <option value="">Use destination estimates</option>
           {universities.items.filter((item) => item.countryCode === award.countryCode).map((item) =>
             <option key={item.slug} value={item.slug}>{item.name}</option>)}
@@ -384,7 +361,13 @@ function Scenario({
       </label>
       <label className="planner-duration">Study duration in months
         <input aria-label={`Plan ${index} study duration in months`} type="number" min="1" step="1"
-          value={draft.months} onChange={(event) => setDraft({ ...draft, months: event.target.value })} />
+          value={draft.months} onChange={(event) => {
+            const months = event.target.value;
+            setDraft((previous) => {
+              if (previous.awardSlug !== draft.awardSlug) throw new Error("Plan scholarship changed");
+              return { ...previous, months };
+            });
+          }} />
         <small>Required to total monthly and yearly amounts. No duration is assumed.</small>
       </label>
       {grouped.map(([heading, items]) => <section className="planner-input-group" key={heading}>
@@ -442,7 +425,7 @@ function Scenario({
                 <input type="date" aria-label={`Plan ${index} ${config.label} reference date`}
                   value={stored?.referenceDate ?? ""} onChange={(event) => replace(config.id, "referenceDate", event.target.value)} />
               </label>
-              <small>Your entry is not independently verified. These details stay in this browser.</small>
+              <small>Verify your reference before using it to make a decision.</small>
             </div>}
             <RateEstimate line={effective} months={validMonths} rates={rateData} />
           </fieldset>;
@@ -478,29 +461,35 @@ function Scenario({
 }
 
 export function BudgetPlanner() {
-  const storedDraft = useSyncExternalStore(subscribePlanner, plannerSnapshot, serverPlannerSnapshot);
-  const scenarios = useMemo(() => {
-    if (!storedDraft || storedDraft === STORAGE_UNAVAILABLE) return [blankScenario(), blankScenario()];
+  const mode = useAccountMode();
+  const visitor = mode === "browser";
+  const storedDraft = useSyncExternalStore(visitor ? subscribePlanner : subscribeNothing,
+    visitor ? plannerSnapshot : serverPlannerSnapshot, serverPlannerSnapshot);
+  const browserPlans = useMemo(() => {
+    if (!storedDraft || storedDraft === STORAGE_UNAVAILABLE) return null;
     try {
-      const parsed: unknown = JSON.parse(storedDraft);
-      return validDraft(parsed) ? parsed : [blankScenario(), blankScenario()];
+      const parsed = legacyPlannerSchema.safeParse(JSON.parse(storedDraft));
+      return parsed.success ? parsed.data : null;
     } catch {
-      return [blankScenario(), blankScenario()];
+      return null;
     }
   }, [storedDraft]);
+  const saved = mode === "account" ? account.entry("planner") : undefined;
+  const ready = mode === "account" && account.recordAvailable("planner") && !saved?.unreadable;
+  const accountPlans = ready ? plannerSchema.parse(saved?.value ?? emptyPlanner) : emptyPlanner;
+  const scenarios = visitor ? browserPlans ?? [emptyPlanner.first, emptyPlanner.second]
+    : plannerSlots.map((slot) => accountPlans[slot]);
   const [rateData, setRateData] = useState(defaultRateState);
   const [storageMessage, setStorageMessage] = useState("");
   const [rateMessage, setRateMessage] = useState("");
-  const invalidStoredDraft = storedDraft !== "" && storedDraft !== STORAGE_UNAVAILABLE && (() => {
-    try {
-      return !validDraft(JSON.parse(storedDraft) as unknown);
-    } catch {
-      return true;
-    }
-  })();
-  const storageNotice = storageMessage || (storedDraft === STORAGE_UNAVAILABLE
-    ? "Browser storage is unavailable. Inputs will not persist after you leave this page."
-    : invalidStoredDraft ? "Saved planner data could not be read. Clear it to start a new plan." : "");
+  const storageNotice = visitor
+    ? storageMessage || (storedDraft === STORAGE_UNAVAILABLE
+      ? "Browser storage is unavailable. Inputs will not persist after you leave this page."
+      : storedDraft && !browserPlans ? "Saved planner data could not be read. Clear it to start a new plan." : "")
+    : saved?.unreadable ? saved.status
+      : mode === "loading" ? "Loading your saved plans…"
+        : !ready ? "Planner account storage is unavailable. Browser plans will stay on this device."
+          : saved?.status;
 
   useEffect(() => {
     void fetch("/api/currency-rates")
@@ -519,26 +508,37 @@ export function BudgetPlanner() {
       .catch((error: unknown) => setRateMessage(error instanceof Error ? error.message : "Rate service is unavailable."));
   }, []);
 
-  const saveScenarios = (next: ScenarioDraft[]) => {
-    const serialized = JSON.stringify(next);
-    if (!writePlannerSnapshot(serialized)) {
-      setStorageMessage("Browser storage could not save these inputs; keep a copy before leaving.");
+  const saveScenario = (index: number, edit: EditPlan) => {
+    if (ready) {
+      const slot = plannerSlots[index];
+      account.change("planner", emptyPlanner, (previous) => ({ ...previous, [slot]: edit(previous[slot]) }));
+    } else if (visitor) {
+      const next = scenarios.map((item, itemIndex) => itemIndex === index ? edit(item) : item);
+      if (!writePlannerSnapshot(JSON.stringify(next))) {
+        setStorageMessage("Browser storage could not save these inputs; keep a copy before leaving.");
+      }
     }
   };
 
   const reset = () => {
-    try {
-      clearPlannerSnapshot();
-      setStorageMessage("");
-    } catch {
-      setStorageMessage("Browser storage could not clear the saved inputs.");
+    if (ready) {
+      if (window.confirm("Clear both plans from your account on every device?")) {
+        account.change("planner", emptyPlanner, () => emptyPlanner);
+      }
+    } else if (visitor) {
+      try {
+        clearPlannerSnapshot();
+        setStorageMessage("");
+      } catch {
+        setStorageMessage("Browser storage could not clear the saved inputs.");
+      }
     }
   };
 
   return <>
     <Heading title="Plan the cost of studying as two"
       description="Compare two awards for a student and spouse. Use source-linked monthly living estimates where available and edit them to fit your household. Proof of funds is shown apart from spending." />
-    <p className="workspace-notice">Plans are saved only in this browser, including for a signed-in owner. They are not sent to an account or database.</p>
+    <p className="workspace-notice">{visitor ? "Plans are saved only in this browser." : "Your saved plans are private to your account."} Enter your own living and travel figures and verify them with the relevant institution or provider.</p>
     {storageNotice && <p role="status" className="workspace-notice">{storageNotice}</p>}
     <section className="planner-rates" aria-label="BDT conversion source">
       <p><strong>BDT conversion.</strong> Rate date: <time dateTime={rateData.rateDate ?? undefined}>{rateData.rateDate ?? "not available"}</time>
@@ -550,11 +550,13 @@ export function BudgetPlanner() {
       </details>}
       {rateData.mode === "unavailable" && <p>Original currency amounts are shown without a BDT estimate.</p>}
     </section>
-    <div className="planner-scenarios">
-      {scenarios.map((scenario, index) => <Scenario key={index} index={index + 1} draft={scenario} rateData={rateData}
-        setDraft={(next) => saveScenarios(scenarios.map((item, itemIndex) => itemIndex === index ? next : item))} />)}
-    </div>
-    <div className="planner-actions"><button type="button" className="button" onClick={reset}>Clear browser plans</button></div>
+    {(visitor || ready) && <>
+      <div className="planner-scenarios">
+        {scenarios.map((scenario, index) => <Scenario key={index} index={index + 1} draft={scenario} rateData={rateData}
+          setDraft={(edit) => saveScenario(index, edit)} />)}
+      </div>
+      <div className="planner-actions"><button type="button" className="button" onClick={reset}>{visitor ? "Clear browser plans" : "Clear account plans"}</button></div>
+    </>}
     <p className="planner-disclaimer">Planning aid only. Costs, fees, scholarship terms, immigration rules and exchange rates can change. Confirm each value with its linked source before making a decision.</p>
   </>;
 }

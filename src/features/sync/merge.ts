@@ -1,3 +1,4 @@
+import { blankScenario, plannerSchema, plannerSlots, type PlannerRecord } from "../planner/record";
 import type { ApplicationsRecord } from "../applications/record";
 import type { StudyRecord } from "../ielts/study-record";
 import { recordSchemas, type RecordName } from "./records";
@@ -14,6 +15,15 @@ export function mergeRecords(name: RecordName, account: unknown, browser: unknow
   const local = recordSchemas[name].parse(browser);
   if (account === undefined || account === null) return local;
   const saved = recordSchemas[name].parse(account);
+  if (name === "planner") {
+    const a = saved as PlannerRecord;
+    const b = local as PlannerRecord;
+    const merged = { ...a };
+    for (const slot of plannerSlots) {
+      if (canonical(a[slot]) === canonical(blankScenario())) merged[slot] = b[slot];
+    }
+    return merged;
+  }
   if (name === "bookmarks") {
     const a = saved as { scholarships: string[]; universities: string[]; programs: string[] };
     const b = local as typeof a;
@@ -56,6 +66,14 @@ export function differences(name: RecordName, merged: unknown, browser: unknown)
     const b = local as ApplicationsRecord;
     if (differing(a.applications, b.applications)) found.push("a different version of an application");
     if (a.reminderDays !== b.reminderDays) found.push("a different reminder setting");
+  } else if (name === "planner") {
+    const a = plannerSchema.parse(merged);
+    const b = local as PlannerRecord;
+    for (const [index, slot] of plannerSlots.entries()) {
+      if (canonical(b[slot]) !== canonical(blankScenario()) && canonical(a[slot]) !== canonical(b[slot])) {
+        found.push(`a different version of Plan ${index + 1}`);
+      }
+    }
   } else if (name === "ielts") {
     const a = recordSchemas.ielts.parse(merged);
     const b = local as StudyRecord;

@@ -2,7 +2,7 @@ import { NextResponse, type NextRequest } from "next/server";
 import { accessCookie, refreshCookie, refreshSession, sessionCookies } from "@/features/owner/auth";
 
 export async function proxy(request: NextRequest) {
-  const privatePage = /^\/(admin|owner|my-matches|applications|documents|calendar|bookmarks|compare|notifications|profile|settings)(\/|$)/
+  const privatePage = /^\/(admin|owner|my-matches|applications|documents|calendar|bookmarks|compare|notifications|planner|profile|settings)(\/|$)/
     .test(request.nextUrl.pathname);
   // Server Components cannot set cookies, so an expired owner session is renewed here. Every page can show
   // the owner's bookmarks and progress, so renewal is not limited to private pages.

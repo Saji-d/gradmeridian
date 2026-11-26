@@ -10,7 +10,7 @@ import { recordNames, recordSchemas, type RecordName, type Stored } from "./reco
 // Row level security refuses every account but the owner. Nothing here is logged.
 
 type Refused = { state: "signed-out" } | { state: "unavailable" } | { state: "error" };
-export type Loaded = Refused | { state: "account"; records: Partial<Record<RecordName, Stored>> };
+export type Loaded = Refused | { state: "account"; plannerAvailable: boolean; records: Partial<Record<RecordName, Stored>> };
 export type Saved = Refused | { state: "saved"; revision: number } | { state: "conflict"; stored: Stored | null };
 
 const name = z.enum(recordNames as [RecordName, ...RecordName[]]);
@@ -36,9 +36,14 @@ export async function loadRecords(): Promise<Loaded> {
   try {
     const token = await ownerToken();
     if (typeof token !== "string") return token;
-    const found = await read(token);
+    const [found, plannerAvailable] = await Promise.all([
+      read(token),
+      supabaseFetch("/rest/v1/rpc/owner_planner_available", { token })
+        .then(async (response) => response.ok && await response.json() === true)
+        .catch(() => false),
+    ]);
     if (!found) return { state: "unavailable" };
-    return { state: "account", records: Object.fromEntries(found.map(({ key, record, revision }) => [key, { record, revision }])) };
+    return { state: "account", plannerAvailable, records: Object.fromEntries(found.map(({ key, record, revision }) => [key, { record, revision }])) };
   } catch {
     return { state: "error" };
   }

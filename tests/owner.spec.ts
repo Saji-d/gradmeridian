@@ -373,6 +373,111 @@ test.describe("with the local stack", () => {
     await second.close();
   });
 
+  const plannerKey = "gradmeridian.budget-planner.v1";
+  const travel = (page: Page) => page.getByRole("spinbutton", { name: "Plan 1 Travel for both people amount" });
+  const award = (page: Page) => page.getByRole("combobox", { name: "Plan 1 scholarship", exact: true });
+  const planner = (path: string) => sql(`select jsonb_path_query_first(record, '${path}') #>> '{}' from public.owner_record where key = 'planner'`);
+
+  test("protects browser plans before the planner migration", async ({ page }) => {
+    test.skip(process.env.OWNER_TEST_BEFORE_PLANNER_MIGRATION !== "1", "Run against the pre-planner local schema.");
+    sql(`insert into owner_private.owner (user_id) values ('${owner.id}') on conflict do nothing`);
+    await page.goto("/planner");
+    await award(page).selectOption("chevening-bangladesh");
+    await travel(page).fill("719321");
+    const savedBrowser = () => page.evaluate((key) => localStorage.getItem(key), plannerKey);
+    await expect.poll(savedBrowser).toContain("719321");
+    await signIn(page, owner.email);
+    await expect(page).toHaveURL(/\/profile$/);
+    await page.goto("/planner");
+    await expect(page.getByText("Planner account storage is unavailable.", { exact: false })).toBeVisible();
+    await expect(award(page)).toHaveCount(0);
+    await expect(page.getByRole("button", { name: "Add to my account" })).toHaveCount(0);
+    expect(await savedBrowser()).toContain("719321");
+    expect(planner("$.first.awardSlug")).toBe("");
+  });
+
+  test("imports plans with approval, syncs both slots, and recovers an offline edit", async ({ browser, baseURL }) => {
+    const first = await browser.newContext({ baseURL });
+    const second = await browser.newContext({ baseURL });
+    const laptop = await first.newPage();
+    const phone = await second.newPage();
+    const secondAward = (page: Page) => page.getByRole("combobox", { name: "Plan 2 scholarship", exact: true });
+    const currency = (page: Page) => page.getByRole("textbox", { name: "Plan 1 Travel for both people currency" });
+    await laptop.goto("/planner");
+    await award(laptop).selectOption("chevening-bangladesh");
+    await secondAward(laptop).selectOption("maeci-italian-government-grants");
+    await travel(laptop).fill("719324");
+    const savedBrowser = () => laptop.evaluate((key) => localStorage.getItem(key), plannerKey);
+    await expect.poll(savedBrowser).toContain("719324");
+    await signIn(laptop, owner.email);
+    await expect(laptop).toHaveURL(/\/profile$/);
+    await expect(laptop.getByText(/still holds financial plans/)).toBeVisible();
+    expect(planner("$.first.awardSlug")).toBe("");
+    await laptop.goto("/planner");
+    await expect(award(laptop)).toHaveValue("");
+
+    const download = laptop.waitForEvent("download");
+    laptop.once("dialog", async (dialog) => {
+      expect(planner("$.first.values.travel.amount")).toBe("719324");
+      await dialog.accept();
+    });
+    await laptop.getByRole("button", { name: "Add to my account" }).click();
+    expect(readFileSync(await (await download).path(), "utf8")).toContain("719324");
+    await expect(laptop.getByText("Added to your account and removed from this browser.")).toBeVisible();
+    expect(await savedBrowser()).toBeNull();
+
+    await signIn(phone, owner.email);
+    await expect(phone).toHaveURL(/\/profile$/);
+    const html = await second.request.get("/planner");
+    expect(html.headers()["cache-control"]).toContain("no-store");
+    expect(await html.text()).not.toContain("719324");
+    await phone.goto("/planner");
+    await expect(travel(phone)).toHaveValue("719324");
+    await expect(secondAward(phone)).toHaveValue("maeci-italian-government-grants");
+    const food = (page: Page) => page.getByRole("spinbutton", { name: "Plan 2 Food for two amount", exact: true });
+    const university = (page: Page) => page.getByRole("combobox", { name: "Plan 2 university", exact: true });
+    await expect(food(phone)).toHaveValue("520");
+    expect(planner("$.second.values.food")).toBe("");
+    await university(phone).selectOption("politecnico-di-milano");
+    await expect(food(phone)).toHaveValue("350");
+    await expect.poll(() => planner("$.second.universitySlug")).toBe("politecnico-di-milano");
+    expect(planner("$.second.values.food")).toBe("");
+    await food(phone).fill("425");
+    await expect.poll(() => planner("$.second.values.food")).toBe('{"amount": "425"}');
+    await laptop.reload();
+    await expect(university(laptop)).toHaveValue("politecnico-di-milano");
+    await expect(food(laptop)).toHaveValue("425");
+    await university(laptop).selectOption("");
+    await expect(food(laptop)).toHaveValue("425");
+    await currency(phone).fill("EUR");
+    await expect.poll(() => planner("$.first.values.travel.currency")).toBe("EUR");
+    await travel(laptop).fill("719325");
+    await expect.poll(() => planner("$.first.values.travel.amount")).toBe("719325");
+    expect(planner("$.first.values.travel.currency")).toBe("EUR");
+
+    await cut(laptop);
+    await travel(laptop).fill("719326");
+    await expect(laptop.getByText(/They are kept encrypted on this device/)).toBeVisible();
+    await laptop.close();
+    expect(planner("$.first.values.travel.amount")).toBe("719325");
+    const reopened = await first.newPage();
+    await reopened.goto("/planner");
+    await expect.poll(() => planner("$.first.values.travel.amount")).toBe("719326");
+    await expect(travel(reopened)).toHaveValue("719326");
+    await expect(currency(reopened)).toHaveValue("EUR");
+    expect(await reopened.evaluate((key) => localStorage.getItem(key), plannerKey)).toBeNull();
+
+    await phone.goto("/owner");
+    await phone.getByRole("button", { name: "Sign out" }).click();
+    await expect(phone.getByRole("button", { name: "Sign in" })).toBeVisible();
+    await phone.goto("/planner");
+    await expect(award(phone)).toHaveValue("");
+    expect(await phone.content()).not.toContain("719326");
+    expect(planner("$.first.values.travel.amount")).toBe("719326");
+    await first.close();
+    await second.close();
+  });
+
   test("removes browser data at sign-out only after a backup is approved", async ({ page }) => {
     const stored = () => page.evaluate(() =>
       ["gradmeridian-applications-v1", "gradmeridian-ielts-v1", "gradmeridian-theme"].map((key) => localStorage.getItem(key)));
