@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
-import { localDate } from "./study-record";
+import { dhakaDate } from "@/lib/format-date";
 import { useStudyRecord } from "./study";
 
 const drills = {
@@ -71,7 +71,7 @@ export function ObjectivePractice({ skill }: { skill: keyof typeof drills }) {
         <Button type="button" variant="outline" disabled={!record || saved} onClick={() => {
           const minutes = Math.max(1, Math.min(600, Math.ceil((Date.now() - (start || Date.now())) / 60_000)));
           setSaved(save((previous) => ({ ...previous, sessions: [...previous.sessions, {
-            id: crypto.randomUUID(), date: localDate(), skill, kind: "practice",
+            id: crypto.randomUUID(), date: dhakaDate(), skill, kind: "practice",
             minutes, correct, total: drill.questions.length, notes: "Short practice exercise",
           }] })));
         }}>Save result to progress</Button>
