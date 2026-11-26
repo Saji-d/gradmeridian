@@ -61,6 +61,18 @@ test("never replaces a saved record it cannot read", async () => {
   expect(server.record).toEqual({ version: 99 });
 });
 
+test("offers a change for download when the newer copy leaves no room for it", async () => {
+  const store = await import("../src/features/sync/store");
+  await store.refresh();
+  const full = Array.from({ length: 1000 }, (_, index) => `s-${index}`);
+  Object.assign(server, { record: { ...empty, scholarships: full }, revision: 1 });
+  store.change("bookmarks", empty, wanted("one-too-many"));
+  await store.settled();
+  expect(store.clashes()).toMatchObject([{ name: "bookmarks", value: { scholarships: ["one-too-many"] } }]);
+  expect((server.record as Bookmarks).scholarships).toHaveLength(1000);
+});
+
+// Last: unmocking here also removes the shared mock above.
 test("keeps a signed-in owner off browser storage when the table is missing", async () => {
   vi.doMock("../src/features/sync/actions", () => ({ deviceKey: async () => null, loadRecords: async () => ({ state: "unavailable" }), saveRecord: vi.fn() }));
   const store = await import("../src/features/sync/store");

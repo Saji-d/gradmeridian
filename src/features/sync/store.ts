@@ -18,6 +18,7 @@ let onSignedOut = () => {};
 let unlocked = false;
 let recovering: Promise<void> | undefined;
 let clashed: outbox.Found[] = [];
+let rejected = 0;
 const handled = new Set<string>();
 const listeners = new Set<() => void>();
 
@@ -81,6 +82,7 @@ async function recover() {
       if (handled.has(id) || entries[name].unreadable) continue;
       handled.add(id);
       let clash = false;
+      const before = rejected;
       // Runs again if another device saves first, so a clash that appears then is still noticed.
       const apply = (previous: unknown) => {
         const result = merge3(base, value, previous ?? emptyRecords[name]);
@@ -93,7 +95,7 @@ async function recover() {
         if (!change<unknown>(name, undefined, apply)) clash = true;
         else if (!await settled()) continue;
       }
-      if (clash) clashed = [...clashed, found];
+      if (clash || rejected !== before) clashed = [...clashed, found];
       else await outbox.forget(id);
     }
   });
@@ -157,9 +159,13 @@ async function send(name: RecordName) {
       const changes = target.pending;
       accept(name, result.stored);
       if (target.unreadable) break;
+      const mine = value;
       try {
         target.value = changes.reduce((current, update) => recordSchemas[name].parse(update(current)), target.value);
       } catch {
+        // The combined record breaks a limit. The unsent version is offered for download and its device copy stays.
+        rejected += 1;
+        clashed = [...clashed, { id: outbox.rowId(name), name, base: null, value: mine }];
         target.status = "This change no longer fits the newer saved data. Reload to see it.";
         target.pending = [];
       }
