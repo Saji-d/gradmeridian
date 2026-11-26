@@ -5,6 +5,9 @@ test("compares spouse rules, filters strictly and links them from scholarships",
   await expect(page.getByRole("heading", { name: "Moving with a spouse" })).toBeVisible();
   const all = await page.getByRole("article").count();
   expect(all).toBeGreaterThan(5);
+  const finland = page.locator("#FI");
+  await expect(finland.getByText("Passed, not in force.", { exact: false })).toBeVisible();
+  await expect(finland.locator(".workspace-notice").filter({ hasText: "Effective date not confirmed." })).toBeVisible();
   for (const code of ["AU", "GB"]) {
     await expect(page.locator(`#${code}`).getByText("Not for most master’s students", { exact: true })).toBeVisible();
   }

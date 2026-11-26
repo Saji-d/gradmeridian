@@ -63,13 +63,13 @@
    "reviewedOn": "2026-11-26",
    "spouseVisa": {
     "status": "exception",
-    "summary": "Applications from 2 Oct 2026: a master's student CANNOT bring a spouse unless exempt (DFAT/Defence-sponsored, e.g. Australia Awards; fully funding foreign government scholarship; Pacific/ASEAN nationality). Bangladesh is not an exempt nationality.",
-    "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+    "summary": "For applications lodged from 2 Oct 2026, a Bangladeshi master's student generally cannot include a spouse unless a stated exemption applies. Home Affairs lists PhD students, DFAT/Defence-sponsored students, foreign-government scholarship recipients and eligible Pacific/ASEAN students; check whether a specific scholarship qualifies.",
+    "sourceUrl": "https://immi.homeaffairs.gov.au/Visa-subsite/files/changes-to-student-visa-applications-factsheet.pdf"
    },
    "together": {
     "status": "conditional",
     "summary": "Only exempt students may include a spouse, and only in the same application, lodged from the same location. No one can add a spouse after the visa is granted (no subsequent entrants, no exceptions).",
-    "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-student-visa-application-rules-500-590/family-members"
+    "sourceUrl": "https://immi.homeaffairs.gov.au/Visa-subsite/files/changes-to-student-visa-applications-factsheet.pdf"
    },
    "workRights": {
     "status": "unknown",
@@ -78,24 +78,16 @@
    },
    "restrictions": [
     {
-     "text": "From 2 October 2026 partners and children cannot be included unless an exemption applies. Applications lodged earlier are assessed under the old rules.",
+     "text": "For applications lodged from 2 October 2026, partners and children may be included only if the student studies a PhD, is sponsored by DFAT or Defence, receives a foreign-government scholarship, or is an eligible Pacific/ASEAN student. Earlier applications are assessed under the rules in force when lodged.",
      "sourceUrl": "https://immi.homeaffairs.gov.au/Visa-subsite/files/changes-to-student-visa-applications-factsheet.pdf"
     },
     {
-     "text": "A Master's by Research does not qualify under the PhD exemption. Coursework master's students without a qualifying sponsor have no route to bring a spouse on a dependant student visa.",
-     "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+     "text": "The Home Affairs fact sheet lists receiving a foreign-government scholarship; it does not say the scholarship must fully fund the studies. Whether any particular Bangladeshi scholarship qualifies was not confirmed.",
+     "sourceUrl": "https://immi.homeaffairs.gov.au/Visa-subsite/files/changes-to-student-visa-applications-factsheet.pdf"
     },
     {
-     "text": "The foreign-government-scholarship exemption requires a scholarship that fully funds the studies in Australia.",
-     "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
-    },
-    {
-     "text": "Married: marriage certificate or other evidence the marriage is valid in Australia. De facto: at least 12 months before applying, or a registered relationship.",
-     "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
-    },
-    {
-     "text": "A student visa can only be applied for from outside Australia by most newcomers; a Visitor visa holder cannot apply for a student visa in Australia.",
-     "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+     "text": "Current student visa holders cannot add family after grant; the fact sheet says there are no exemptions to this subsequent-entrant rule.",
+     "sourceUrl": "https://immi.homeaffairs.gov.au/Visa-subsite/files/changes-to-student-visa-applications-factsheet.pdf"
     }
    ],
    "funds": [
@@ -255,7 +247,7 @@
    "recentChanges": [
     {
      "date": "2026-10-02",
-     "text": "Most student visa applicants can no longer include family members; adding family after grant is abolished for everyone; most onshore student applications restricted.",
+     "text": "In force from 2 October 2026: most student visa applicants cannot include family; only the listed exemptions may do so, and no student may add family after grant.",
      "sourceUrl": "https://minister.homeaffairs.gov.au/JulianHill/Pages/student-visa-integrity-reforms-take-effect-today.aspx"
     },
     {
@@ -271,8 +263,9 @@
    ],
    "unknowns": [
     "Processing time for subclass 500, Bangladesh or general: the interactive tool was not read.",
+    "Marriage evidence and the onshore Student 500 application rules could not be rechecked because the Student 500 page returned only a loading shell.",
     "The June 2026 Australia Awards handbook still advises scholars to bring families after approval, which conflicts with the 2 Oct 2026 no-subsequent-entrant rule; confirm with DFAT before relying on it.",
-    "Whether the foreign-government exemption covers any particular Bangladeshi government scholarship: not stated.",
+    "Whether the PhD exemption covers any particular master's by research, or a particular Bangladeshi foreign-government scholarship, was not confirmed; the Student 500 page returned only a loading shell.",
     "Spouse's own visa (e.g. visitor) as an alternative: deliberately not covered (student/dependant figures only).",
     "Spouse work conditions for a coursework master's, including in-session and out-of-session hours: the cited Student visa page did not load and the family-members page does not state them."
    ],
@@ -524,7 +517,7 @@
    },
    "together": {
     "status": "no",
-    "summary": "Normally only after the student: Dhaka requires the student's German residence permit and address registration for the spouse's application, and reunion is usually considered only once the student holds a permit. Then the family-visa queue and processing take many months.",
+    "summary": "For the current Dhaka family-reunion route, the spouse applies after the student has a German residence permit and address registration. A student-visa portal announced for 1 Jan 2027 will accept joint family applications where applicable, but does not confirm that a master's spouse can qualify before the student arrives.",
     "sourceUrl": "https://dhaka.diplo.de/bd-en/service/2684978-2684978"
    },
    "workRights": {
@@ -601,13 +594,13 @@
    "processing": [
     {
      "applies": "spouse",
-     "text": "Dhaka, official pages disagree: family page says usually up to 6 months; linked July 2026 checklist says minimum about 8 months; national visa page says 12-16 months, excluding waiting time for an appointment. Plan for the longest.",
-     "sourceUrl": "https://dhaka.diplo.de/bd-en/service/2682868-2682868"
+     "text": "Dhaka's family-reunion page dated 22 Nov 2026 says processing is usually up to 6 months; the appointment wait is separate.",
+     "sourceUrl": "https://dhaka.diplo.de/bd-en/service/2684978-2684978"
     },
     {
      "applies": "spouse",
-     "text": "Dhaka: old family waiting list is processed completely before new portal registrations; the embassy says waiting is long and still increasing and no reduction is expected.",
-     "sourceUrl": "https://dhaka.diplo.de/bd-en/service/2754528-2754528"
+     "text": "The July 2026 Dhaka family-reunion checklist instead gives a minimum processing time of about 8 months, excluding the old-list/appointment wait. The official pages conflict; the current estimate is uncertain.",
+     "sourceUrl": "https://dhaka.diplo.de/resource/blob/2684980/3a0143d4653f218e91a51ddb77c22faf/p-checklist-family-reunion-data.pdf"
     },
     {
      "applies": "student",
@@ -663,13 +656,13 @@
    "statisticsNote": "The Federal Foreign Office publishes processed national visas by mission and purpose. It does not separate spouses of students, give outcomes, or give nationality, so no student-spouse approval rate is available.",
    "recentChanges": [
     {
-     "date": "2026-02-01",
-     "text": "Dhaka moved family reunion applications to the Consular Services Portal with a new waiting list; the old list is processed first.",
-     "sourceUrl": "https://dhaka.diplo.de/bd-en/service/2754528-2754528"
+     "date": "2026-11-22",
+     "text": "Current Dhaka family-reunion instructions say the old waiting list is closed and will be processed before new portal registrations; expedited appointments are unavailable.",
+     "sourceUrl": "https://dhaka.diplo.de/bd-en/service/2684978-2684978"
     },
     {
-     "date": "2026-11-15",
-     "text": "Dhaka announced a Consular Services Portal for bachelor's/master's student visas from 1 January 2027; the old student waiting list ends by end-2026. The embassy mentions joint family applications 'where applicable'.",
+     "date": "2027-01-01",
+     "text": "Upcoming: Dhaka's student-visa portal is scheduled to start for bachelor's/master's applications. It says joint family applications may be submitted 'where applicable'; this does not establish spouse eligibility.",
      "sourceUrl": "https://dhaka.diplo.de/bd-en/service/2682868-2682868"
     }
    ],
@@ -686,26 +679,32 @@
    "reviewedOn": "2026-11-26",
    "spouseVisa": {
     "status": "conditional",
-    "summary": "A spouse can get a family-ties permit under the current rule. Parliament passed an amended bill on 25 Nov 2026 that would require a student to hold a permit for 1 year before the spouse applies; it was not yet in force on 26 Nov.",
-    "sourceUrl": "https://avoindata.eduskunta.fi/api/v1/tables/VaskiData/rows?columnName=Eduskuntatunnus&columnValue=HE%20161/2026%20vp&perPage=10&page=0"
+    "summary": "Under the current rule, a spouse may apply for a family-ties permit if relationship and income conditions are met. Parliament passed a bill on 25 Nov 2026 that would require the student to live in Finland for one year before the spouse applies; it was not in force on 26 Nov and no start date had been confirmed.",
+    "sourceUrl": "https://infofinland.fi/en/moving-to-finland/non-eu-citizens/family-member-in-finland"
    },
    "together": {
     "status": "unknown",
-    "summary": "The passed-but-not-yet-in-force bill adds a 1-year permit-residence wait before a spouse may apply, with a transition for applications filed before commencement. I could not confirm from a readable official page whether current applications may be lodged together.",
-    "sourceUrl": "https://avoindata.eduskunta.fi/api/v1/tables/VaskiData/rows?columnName=Eduskuntatunnus&columnValue=HaVM%2032/2026%20vp&perPage=10&page=0"
+    "summary": "The readable official pages did not confirm whether a master's student's spouse can currently lodge together. The bill passed by Parliament would require one year of the student's residence before the spouse may apply, with a transition for applications filed before commencement; that rule is not yet in force.",
+    "sourceUrl": null
    },
    "workRights": {
     "status": "full",
-    "summary": "Once a family-ties permit is granted, the spouse has an unrestricted right to work while it is valid. No work while the first application is pending. The amended student law keeps unrestricted work rights for family.",
+    "summary": "Once a family-ties permit is granted, the spouse has an unrestricted right to work for as long as it is valid.",
     "sourceUrl": "https://infofinland.fi/en/work-and-enterprise/finnish-working-life/right-to-work-in-finland"
+   },
+   "upcomingRestriction": {
+    "status": "passed-not-in-force",
+    "effectiveDate": null,
+    "text": "A student must live in Finland for one year before a spouse can apply for family reunification. Parliament passed the bill on 25 Nov 2026; no commencement date was confirmed by 26 Nov.",
+    "sourceUrl": "https://avoindata.eduskunta.fi/api/v1/tables/VaskiData/rows?columnName=Eduskuntatunnus&columnValue=HaVM%2032/2026%20vp&perPage=10&page=0"
    },
    "restrictions": [
     {
-     "text": "New 1-year residence requirement covers family of students in secondary and higher education, including master's students. Exceptions: a child the student gives birth to in Finland, or an exceptionally weighty reason / a child's best interest.",
+     "text": "Passed-not-in-force bill (not current law as of 26 Nov 2026): would require one year of residence for family of students in secondary and higher education, including master's students. Exceptions include a child the student gives birth to in Finland or an exceptionally weighty reason / a child's best interest.",
      "sourceUrl": "https://avoindata.eduskunta.fi/api/v1/tables/VaskiData/rows?columnName=Eduskuntatunnus&columnValue=HaVM%2032/2026%20vp&perPage=10&page=0"
     },
     {
-     "text": "Transitional rule added by the committee: family applications filed before the law enters into force are decided under the old family provision.",
+     "text": "Passed-not-in-force bill transition: family applications filed before the law enters into force would be decided under the old family provision.",
      "sourceUrl": "https://avoindata.eduskunta.fi/api/v1/tables/VaskiData/rows?columnName=Eduskuntatunnus&columnValue=HaVM%2032/2026%20vp&perPage=10&page=0"
     },
     {
@@ -754,8 +753,8 @@
    "processing": [
     {
      "applies": "spouse",
-     "text": "General: under the new law family applications fall under the Aliens Act maximum processing time of 9 months (instead of 90 days now). With the 1-year wait, reunion could take close to 2 years after the student arrives.",
-     "sourceUrl": "https://avoindata.eduskunta.fi/api/v1/tables/VaskiData/rows?columnName=Eduskuntatunnus&columnValue=HE%20161/2026%20vp&perPage=10&page=0"
+     "text": "Current processing time not confirmed: the Finnish Immigration Service's processing page could not be read.",
+     "sourceUrl": "https://migri.fi/en/processing-times"
     },
     {
      "applies": "both",
@@ -814,12 +813,12 @@
    "recentChanges": [
     {
      "date": "2026-09-10",
-     "text": "Government bill HE 161/2026: 1-year wait before students' family reunification, language requirement for student permits, student funds level moved to a decree (EUR 800/month).",
+     "text": "Proposed bill HE 161/2026 (not then law): a one-year wait before students' family reunification, language requirement for student permits, and student funds level moved to a decree.",
      "sourceUrl": "https://avoindata.eduskunta.fi/api/v1/tables/VaskiData/rows?columnName=Eduskuntatunnus&columnValue=HE%20161/2026%20vp&perPage=10&page=0"
     },
     {
      "date": "2026-11-25",
-     "text": "Parliament completed second reading and approved the amended law. At review date it was not yet confirmed/in force; the commencement date was still blank. Some other parts apply only from 4 Oct 2027.",
+     "text": "Passed by Parliament, not yet in force as of 26 Nov 2026: the student-family waiting period would be one year, with a transition for applications filed before commencement. The commencement date was not published in the parliamentary record read; do not treat the bill as current law.",
      "sourceUrl": "https://avoindata.eduskunta.fi/api/v1/tables/VaskiData/rows?columnName=Eduskuntatunnus&columnValue=HE%20161/2026%20vp&perPage=10&page=0"
     }
    ],
@@ -1142,7 +1141,7 @@
    "recentChanges": [
     {
      "date": "2026-11-30",
-     "text": "Student living-fund figures rise to GBP 1,570 (London) and GBP 1,203 (outside London). HC 584 changes ST 12 only, not the dependant figures.",
+     "text": "Upcoming from 30 November 2026: student living-fund figures rise to GBP 1,570 (London) and GBP 1,203 (outside London). HC 584 changes ST 12 only, not the dependant figures.",
      "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026-accessible"
     },
     {
@@ -1234,23 +1233,27 @@
    "code": "IE",
    "reviewedOn": "2026-11-26",
    "spouseVisa": {
-    "status": "no",
-    "summary": "No dependant route for an ordinary master's student: the official student-permission page says family members generally cannot join someone on student permission and must apply for a visa in their own right.",
-    "sourceUrl": "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/student-permission/"
+    "status": "exception",
+    "summary": "An ordinary master's student is generally ineligible to sponsor a spouse. Exceptions include PhD students and students on an ISD-approved scholarship programme; whether a particular scholarship qualifies must be confirmed.",
+    "sourceUrl": "https://www.irishimmigration.ie/coming-to-join-family-in-ireland/joining-a-non-eea-non-swiss-national/join-non-eea-family-member/"
    },
    "together": {
-    "status": "no",
-    "summary": "A master's student's spouse cannot apply as a dependant, either together or later; the official student-permission page says family must apply for a visa in their own right.",
-    "sourceUrl": "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/student-permission/"
+    "status": "unknown",
+    "summary": "The current policy permits immediate family reunification for PhD and ISD-approved scholarship sponsors, but does not say whether a spouse can submit at the same time as the initial student application. Ordinary master's students are ineligible sponsors.",
+    "sourceUrl": "https://www.irishimmigration.ie/coming-to-join-family-in-ireland/joining-a-non-eea-non-swiss-national/join-non-eea-family-member/"
    },
    "workRights": {
-    "status": "none",
-    "summary": "No dependant permission is available for an ordinary master's student's spouse, so no work right flows from the student's status. The spouse would need their own permission or work permit.",
-    "sourceUrl": "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/student-permission/"
+    "status": "unknown",
+    "summary": "Ordinary student permission does not provide a spouse route. The work conditions for a spouse admitted under an exceptional PhD or scholarship route were not confirmed from the current policy pages.",
+    "sourceUrl": null
    },
    "restrictions": [
     {
-     "text": "Family members generally may not join a non-EEA national on student permission and must apply for a visa in their own right.",
+     "text": "Family members generally may not join a non-EEA student, but a spouse may apply immediately if the student is a PhD student or on an ISD-approved scholarship programme (Category B).",
+     "sourceUrl": "https://www.irishimmigration.ie/coming-to-join-family-in-ireland/joining-a-non-eea-non-swiss-national/join-non-eea-family-member/"
+    },
+    {
+     "text": "The student-permission page says family members of most non-EEA students must apply for a visa in their own right; the PhD and approved-scholarship exceptions are listed in the 2026 family-reunification policy.",
      "sourceUrl": "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/student-permission/"
     },
     {
@@ -1286,7 +1289,7 @@
    ],
    "processing": [],
    "insurance": {
-    "summary": "Students must have private medical insurance. No dependant insurance rule applies because there is no dependant route for master's students.",
+    "summary": "Students must have private medical insurance. The insurance conditions for a spouse admitted under an exceptional PhD or scholarship route were not confirmed.",
     "sourceUrl": "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/student-permission/"
    },
    "accommodation": null,
@@ -1302,13 +1305,14 @@
    "recentChanges": [
     {
      "date": "2026-06-12",
-     "text": "Revised Non-EEA Family Reunification Policy applies to applications from this date; students (other than the listed exceptions) remain ineligible sponsors.",
-     "sourceUrl": "https://www.irishimmigration.ie/wp-content/uploads/2026/06/Family-Reunification-Policy-12-June-2026.pdf"
+     "text": "In force for applications from 12 June 2026: ordinary student-permission holders remain ineligible sponsors, with immediate family reunification available to PhD students and students on ISD-approved scholarship programmes.",
+     "sourceUrl": "https://www.irishimmigration.ie/coming-to-join-family-in-ireland/joining-a-non-eea-non-swiss-national/join-non-eea-family-member/"
     }
    ],
    "unknowns": [
-    "Whether any PhD or ISD-recognised scholarship exceptions in the 12 June 2026 family-reunification policy cover a particular master's student: the cited policy PDF was returned as unreadable binary.",
-    "Whether any scholarship in the catalogue (including GOI-IES) counts as an 'ISD-approved scholarship programme'; no list was found.",
+    "Whether any scholarship in the catalogue is ISD-approved: the public policy lists the category but does not identify this catalogue's programmes.",
+    "Whether a spouse admitted under the PhD or approved-scholarship exception has permission to work: not confirmed from the pages read.",
+    "No public list of ISD-approved scholarship programmes was found; do not assume GOI-IES or another catalogue award qualifies.",
     "Whether a spouse could realistically get an independent permission or short visit visa alongside the student.",
     "Where Bangladeshi applicants lodge visas and current processing times (the New Delhi information leaflet returned HTTP 403)."
    ],
@@ -1941,7 +1945,7 @@
      "sourceUrl": "https://www.migrationsverket.se/en/newsarchive/newrulesforresidencepermitsforstudiesinhighereducation.5.7e7ff7f619e5ace55a714.html"
     },
     {
-     "text": "Student work is capped at 15 hours a week in term time (unlimited June-August, with some exceptions) for permits granted from 11 June 2026, so student earnings are limited.",
+     "text": "From 11 June 2026, first- and second-cycle students are generally limited to 15 work hours a week during semesters (unlimited in June-August, with exceptions). This is the student's work rule; the student-family pages do not state a spouse work limit.",
      "sourceUrl": "https://www.migrationsverket.se/en/newsarchive/newrulesforresidencepermitsforstudiesinhighereducation.5.7e7ff7f619e5ace55a714.html"
     }
    ],
@@ -2080,13 +2084,18 @@
    "recentChanges": [
     {
      "date": "2026-06-11",
-     "text": "New study-permit rules: 15 h/week work cap for bachelor's/master's students, stricter study progress (37.5 credits year one), address notification, harder switching to other permits from inside Sweden.",
+     "text": "In force for first- and second-cycle student permits from 11 June 2026: student work is generally capped at 15 hours/week in semesters, study progress and address rules tightened, and switching to some permits from within Sweden is harder. The work cap is for the student, not a stated spouse limit.",
      "sourceUrl": "https://www.migrationsverket.se/en/newsarchive/newrulesforresidencepermitsforstudiesinhighereducation.5.7e7ff7f619e5ace55a714.html"
     },
     {
      "date": "2026-10-01",
-     "text": "New family-immigration rules: comprehensive insurance required for student family members staying up to a year; child guardianship condition; maintenance requirement unchanged for student families.",
+     "text": "In force from 1 October 2026 for student families: comprehensive health insurance is required for family stays up to a year; a child guardianship condition applies; the student-family maintenance requirement is unchanged.",
      "sourceUrl": "https://www.migrationsverket.se/en/newsarchive/newrulesforfamilymembersaccompanyingstudents.5.15b2309e1a04e5ed2071cb4.html"
+    },
+    {
+     "date": "2026-10-01",
+     "text": "The general family-ties reform also took effect, but Migrationsverket directs student families to separate student-specific rules. Those pages still allow family to apply with the student, or later if more than three months remain on the permit; no two-year wait is stated for this route.",
+     "sourceUrl": "https://www.migrationsverket.se/en/you-want-to-apply/study/family-who-want-to-apply-afterwards.html"
     }
    ],
    "unknowns": [

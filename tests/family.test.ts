@@ -22,3 +22,13 @@ test("cites a source for every stated answer and every figure", () => {
   // An ordinary master's does not qualify in these two, so the "spouse can come" filter must leave them out.
   expect([spouseCanJoin("AU"), spouseCanJoin("GB")]).toEqual([false, false]);
 });
+
+test("keeps ordinary-master's exceptions distinct from current eligibility and future law", () => {
+  expect(familyFor("IE")?.spouseVisa.status).toBe("exception");
+  expect(spouseCanJoin("IE")).toBe(false);
+  expect(familyFor("FI")?.spouseVisa.status).toBe("conditional");
+  expect(familyFor("FI")?.upcomingRestriction).toMatchObject({
+    status: "passed-not-in-force",
+    effectiveDate: null,
+  });
+});

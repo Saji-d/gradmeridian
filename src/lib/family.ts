@@ -12,7 +12,7 @@ export const spouseLabels: Record<FamilyRecord["spouseVisa"]["status"], string> 
 };
 export const togetherLabels: Record<FamilyRecord["together"]["status"], string> = {
   yes: "Can apply and travel together", conditional: "Together only in some cases",
-  no: "Spouse joins later", unknown: "Timing not confirmed",
+  no: "Cannot apply together as a dependant", unknown: "Timing not confirmed",
 };
 export const workLabels: Record<FamilyRecord["workRights"]["status"], string> = {
   full: "Spouse can work", limited: "Spouse work is limited", "permit-required": "Spouse needs a work permit",

@@ -8,6 +8,12 @@ const claim = <T extends [string, ...string[]]>(values: T) =>
     .refine(({ status, sourceUrl }) => status === "unknown" || Boolean(sourceUrl), "A stated answer needs its source");
 const cited = z.object({ text: str, sourceUrl: url });
 const applies = z.enum(["student", "spouse", "both"]);
+const upcomingRestriction = z.object({
+  status: z.enum(["passed-not-in-force", "proposed"]),
+  effectiveDate: date.nullable(),
+  text: str,
+  sourceUrl: url,
+}).nullable().default(null);
 
 export const familyRecord = z.object({
   code: countryCode,
@@ -18,6 +24,7 @@ export const familyRecord = z.object({
   spouseVisa: claim(["yes", "conditional", "exception", "no", "unknown"]),
   together: claim(["yes", "conditional", "no", "unknown"]),
   workRights: claim(["full", "limited", "permit-required", "none", "unknown"]),
+  upcomingRestriction,
   restrictions: z.array(cited),
   funds: z.array(z.object({ applies, amount: z.number().positive(), currency: z.string().regex(/^[A-Z]{3}$/),
     period: z.enum(["month", "year", "once"]), note: str.nullable(), sourceUrl: url })),
