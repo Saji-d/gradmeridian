@@ -2,6 +2,8 @@
 
 **Phase 9 production release, followed by Improvement Phase A fixes and owner sign-in (deployed 2026-11-26).** The repository bundles 29 scholarship records, including nine Nordic records; eight were checked against directly readable official pages and one is marked `needs_review` because the official pages returned HTTP 406. A configured Supabase Data API serves its independently published catalogue, with reviewed JSON available as fallback. Both modes share validation, term normalization, filters and display. Search, lists and detail pages read one cached copy of the catalogue. Every catalogue page says when the bundled snapshot is shown. Hosted setup is an operator step.
 
+**Phase B, first slice (not yet merged).** New colour and type system; scholarship rows with status, Dhaka deadline and key facts; twelve-month deadline strip, quick filters and removable chips; Ctrl K jump list; breadcrumbs and a persistent application summary on details. Spouse, visa and two-person cost information is not researched and is labelled so. Personal eligibility is not shown on listing rows. BDT conversion does not exist. Applications, bookmarks and IELTS progress are still browser-only.
+
 | Area | Current boundary |
 | --- | --- |
 | Explorer | Accent-insensitive prefix matching across award content, shareable filters and sorting, eight results per page, and empty states |
