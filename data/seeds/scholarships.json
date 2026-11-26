@@ -1102,7 +1102,8 @@
         "notes": "Dates are tentative. Spring 2027 is PhD-only.",
         "academicYear": null,
         "intake": "Fall 2027",
-        "confirmedClosed": false
+        "confirmedClosed": false,
+        "tentative": true
       },
       "summary": "KAUST generally awards its fellowship with graduate admission, covering tuition, a stipend, base housing, insurance and relocation.",
       "officialUrl": "https://admissions.kaust.edu.sa/fees-funding",
