@@ -84,7 +84,12 @@ export async function generateMetadata({ params }: Props) {
   const segments = (await params).segments;
   const [section, slug] = segments;
   if (slug && segments.length === 2 && (section === "universities" || section === "programs")) {
-    return { title: (await getAcademics())[section].find((item) => item.slug === slug)?.name ?? "Page not found" };
+    const catalogue = await getAcademics();
+    const item = catalogue[section].find((entry) => entry.slug === slug);
+    // Several programmes share a name, so their titles include the university.
+    const university = item && "universitySlug" in item
+      ? catalogue.universities.find((entry) => entry.slug === item.universitySlug)?.name : undefined;
+    return { title: item ? [item.name, university].filter(Boolean).join(", ") : "Page not found" };
   }
   if (slug && segments.length === 2 && section === "countries") {
     const code = slug.toUpperCase();
