@@ -1633,6 +1633,90 @@
       "verifiedOn": "2026-11-26",
       "applicationProcedure": "Apply for an eligible master's programme through University Admissions, then submit a separate scholarship application during SI's February window.",
       "applicationFee": null
+    },
+    {
+      "slug": "si-pioneering-women-stem-2027",
+      "name": "Swedish Institute Scholarship for Pioneering Women in STEM",
+      "provider": "Swedish Institute",
+      "providerType": "public_agency",
+      "countryCode": "SE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible STEM master's programmes"
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Tuition",
+          "detail": "Full tuition fees, paid directly to the Swedish university."
+        },
+        {
+          "label": "Living allowance",
+          "detail": "SEK 12,000 per month."
+        },
+        {
+          "label": "Travel grant",
+          "detail": "SEK 15,000 one-time grant; not paid to scholars already living in Sweden."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Applicant",
+          "detail": "For women applicants from the eligible countries, including Bangladesh, applying to an eligible STEM master's programme.",
+          "mandatory": true
+        },
+        {
+          "label": "Work experience",
+          "detail": "At least 3,000 hours before February 2027, accumulated from no more than three employers.",
+          "mandatory": true
+        },
+        {
+          "label": "Programme and admission",
+          "detail": "Applicants must be admitted or conditionally admitted to an eligible STEM master's programme by 1 April 2027.",
+          "mandatory": true
+        }
+      ],
+      "english": "The scholarship has no single English threshold; meet the chosen master's programme's language requirements.",
+      "documents": [],
+      "cycle": {
+        "label": "Autumn 2027 / 2027-28",
+        "opens": "2027-02-08",
+        "closes": "2027-02-24",
+        "notes": "Upcoming as verified 2026-11-26. SI says the portal closes at 14:59 CET on 24 February 2027.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false,
+        "closesTime": "14:59",
+        "timeZone": "Europe/Stockholm"
+      },
+      "summary": "Full tuition and living support for eligible women applicants from Bangladesh and other listed countries pursuing selected STEM master's programmes in Sweden.",
+      "officialUrl": "https://si.se/en/apply/scholarships/pioneeringwomeninstem/",
+      "applicationUrl": null,
+      "sources": [
+        {
+          "url": "https://si.se/en/apply/scholarships/pioneeringwomeninstem/",
+          "covers": "Award benefits, 2027 dates, work experience, STEM programme and admission conditions."
+        },
+        {
+          "url": "https://www.kth.se/en/studies/master/admissions/scholarships",
+          "covers": "Bangladesh is included among the countries eligible for the SI Pioneering Women in STEM scholarship."
+        },
+        {
+          "url": "https://si.se/en/apply/faq-scholarships-on-masters-level/",
+          "covers": "Autumn 2027 programme admission requirements and scholarship timing."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "The complete 2027 document checklist, eligible programme list and application portal link were not verified."
+      ],
+      "verifiedOn": "2026-11-26",
+      "applicationProcedure": "Apply to an eligible STEM master's programme, then submit a separate SI scholarship application during the February window.",
+      "applicationFee": null
     }
   ]
 }
