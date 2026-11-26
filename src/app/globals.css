@@ -73,6 +73,7 @@ h2 { font-size: clamp(1.4rem, 2.2vw, 1.85rem); letter-spacing: -.025em; }
   :root:not([data-theme="light"]) .theme .sun { display: block; }
 }
 .shell { display: grid; grid-template-columns: 220px minmax(0, 1fr); min-height: calc(100vh - 80px); }
+@media (max-width: 900px) { .shell { align-content: start; } }
 .sidebar { background: var(--surface); border-right: 1px solid var(--line); padding: 1.45rem 1rem; }
 .sidebar nav { position: sticky; top: 1.45rem; }
 .nav-label { color: var(--subtle); padding: .35rem .65rem; font-size: .78rem; font-weight: 650; }
@@ -229,3 +230,5 @@ h2 { font-size: clamp(1.4rem, 2.2vw, 1.85rem); letter-spacing: -.025em; }
 .workspace-event-list li { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1rem; min-height: 44px; padding-block: .35rem; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
 .workspace-event-list a { color: var(--primary); text-decoration: underline; }
 .workspace-event-list :is(small, time) { color: var(--subtle); }
+.field-error { color: var(--ink); font-weight: 700; }
+:is(input, select, textarea)[aria-invalid="true"] { outline: 2px solid #b3261e; }
