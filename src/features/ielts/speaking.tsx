@@ -118,7 +118,6 @@ export function SpeakingPractice() {
     }
   }
 
-  if (!record) return <p role="status">Loading saved work…</p>;
   return <section className="detail-section workspace-narrow">
     <h2>Speaking practice</h2>
     <div className="workspace-panel workspace-form">
@@ -137,13 +136,13 @@ export function SpeakingPractice() {
       {microphone === "recording" ? <Button onClick={() => {
         setMicrophone("saving");
         recorderRef.current?.stop();
-      }}>Stop recording</Button> : <Button disabled={microphone !== "idle"} onClick={startRecording}>Record response</Button>}
+      }}>Stop recording</Button> : <Button disabled={!record || microphone !== "idle"} onClick={startRecording}>Record response</Button>}
       <p role="status">{message || ({ idle: "", requesting: "Waiting for microphone permission…", recording: "Microphone recording is active.", saving: "Saving recording…" })[microphone]}</p>
-      {record.recording && <>
+      {record?.recording && <>
         <audio controls src={record.recording} aria-label="Your saved response" />
         <Button disabled={microphone !== "idle"} variant="outline" onClick={removeRecording}>Remove recording</Button>
       </>}
-      {!record.recording && undo.notice}
+      {!record?.recording && undo.notice}
       <p>On playback, check whether you answered each cue, linked your ideas, and spoke clearly.</p>
     </div>
     <LocalBackup storage={storage} name="gradmeridian-ielts" />

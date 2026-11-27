@@ -125,10 +125,10 @@ export function LocalBackup<T>({ storage, name }: { storage: ReturnType<typeof u
       <div className="workspace-form">
         <p>{storage.account ? "Saved to your private account and loaded on any device you sign in on. Keep your backup private."
           : "Data stays in this browser. Anyone using this browser profile can access it. Keep your backup private."}</p>
-        <Button type="button" variant="outline" onClick={() => downloadFile(name + ".json",
+        <Button type="button" variant="outline" disabled={!storage.record} onClick={() => downloadFile(name + ".json",
           new Blob([storage.backup()], { type: "application/json" }))}>Export backup</Button>
-        <label>Import backup<input type="file" accept=".json,application/json" onChange={storage.restore} /></label>
-        <Button type="button" variant="outline" onClick={storage.clear}>Clear saved data</Button>
+        <label>Import backup<input type="file" accept=".json,application/json" disabled={!storage.record} onChange={storage.restore} /></label>
+        <Button type="button" variant="outline" disabled={!storage.record} onClick={storage.clear}>Clear saved data</Button>
       </div>
     </details>
   </>;

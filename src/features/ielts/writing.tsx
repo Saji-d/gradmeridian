@@ -16,32 +16,32 @@ export function WritingPractice() {
   const [task, setTask] = useState<keyof typeof prompts>("task1");
   const [saved, setSaved] = useState("");
   const { record, save } = storage;
-  if (!record) return <p role="status">Loading saved work…</p>;
 
   return <section className="detail-section workspace-narrow">
     <h2>Writing practice</h2>
     <form key={task} onChange={() => setSaved("")} className="workspace-panel workspace-form" onSubmit={(event) => {
       event.preventDefault();
+      if (!record) return;
       const draft = String(new FormData(event.currentTarget).get("draft"));
       const stored = save((previous) => ({ ...previous, drafts: { ...previous.drafts, [task]: draft } }));
       setSaved(stored ? "Draft saved." : "Could not save the draft.");
     }}>
-      <label>Practice task<select value={task} onChange={(event) => {
+      <label>Practice task<select disabled={!record} value={task} onChange={(event) => {
         const next = event.target.value as keyof typeof prompts;
         const field = event.target.form?.elements.namedItem("draft") as HTMLTextAreaElement | null;
-        if (field && field.value !== record.drafts[task] && !window.confirm("Switch tasks and discard unsaved edits?")) return;
+        if (field && field.value !== record?.drafts[task] && !window.confirm("Switch tasks and discard unsaved edits?")) return;
         setTask(next);
       }}><option value="task1">Academic Task 1</option><option value="task2">Academic Task 2</option></select></label>
       <p>{prompts[task]}</p>
-      <Draft initial={record.drafts[task]} target={task === "task1" ? 150 : 250} />
-      <Button>Save draft</Button>
+      <Draft initial={record?.drafts[task] ?? ""} target={task === "task1" ? 150 : 250} disabled={!record} />
+      <Button disabled={!record}>Save draft</Button>
       {saved && <p role="status">{saved}</p>}
     </form>
     <LocalBackup storage={storage} name="gradmeridian-ielts" />
   </section>;
 }
 
-function Draft({ initial, target }: { initial: string; target: number }) {
+function Draft({ initial, target, disabled }: { initial: string; target: number; disabled: boolean }) {
   const [text, setText] = useState(initial);
   const [loaded, setLoaded] = useState(initial);
   if (loaded !== initial) {
@@ -52,7 +52,7 @@ function Draft({ initial, target }: { initial: string; target: number }) {
   useUnsavedWarning(text !== initial);
   const count = text.trim() ? text.trim().split(/\s+/).length : 0;
   return <>
-    <label>Your draft<textarea rows={12} maxLength={16000} name="draft" value={text} onChange={(event) => setText(event.target.value)} aria-describedby="word-count" /></label>
+    <label>Your draft<textarea disabled={disabled} rows={12} maxLength={16000} name="draft" value={text} onChange={(event) => setText(event.target.value)} aria-describedby="word-count" /></label>
     <p id="word-count">{count} words · minimum practice target {target}</p>
   </>;
 }

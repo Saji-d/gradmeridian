@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { createContext, useContext, useState, type ReactNode } from "react";
 import type { Scholarship } from "@/lib/scholarship-schema";
 import { ProfileForm } from "./editor";
@@ -16,7 +17,8 @@ export function CatalogueCheck({ children }: { children: ReactNode }) {
   const saved = storage?.record.profile;
   const profile = hasProfile(saved) ? saved : temporary;
   return <CheckProfile.Provider value={profile}>
-    {storage && !storage.account && !hasProfile(saved) && <details className="workspace-panel workspace-narrow">
+    {!storage ? <p role="status" className="workspace-panel eligibility-stage">Loading eligibility options…</p>
+      : !storage.account && !hasProfile(saved) ? <details className="workspace-panel eligibility-stage">
       <summary>Temporary eligibility check</summary>
       <p>Results appear on scholarship rows. Your answers stay on this page until you clear them or leave.</p>
       <ProfileForm key={formVersion} profile={temporary ?? {}} defaults={{}} temporary onSave={async (input) => {
@@ -27,7 +29,10 @@ export function CatalogueCheck({ children }: { children: ReactNode }) {
         setTemporary(null);
         setFormVersion((version) => version + 1);
       }}>Clear temporary check</button>
-    </details>}
+    </details> : <p className="workspace-panel eligibility-stage">
+      {hasProfile(saved) ? "Using your saved profile." : "Add profile details to check eligibility."}
+      <Link href="/profile" prefetch={false}>Edit profile</Link>
+    </p>}
     {children}
   </CheckProfile.Provider>;
 }

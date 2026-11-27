@@ -22,7 +22,7 @@ test("shows key facts on each scholarship and filters from chips and the deadlin
   await expect(page.getByRole("heading", { name: "0 scholarships" })).toBeVisible();
   await page.goto("/scholarships");
   const timeline = page.locator(".runway");
-  await timeline.getByText("Deadlines in the next 12 months", { exact: true }).press("Enter");
+  await timeline.getByText("Deadlines in the next 12 months", { exact: true }).click();
   await expect(timeline).toHaveAttribute("open", "");
   const months = timeline.getByRole("link");
   if (!await months.count()) return;

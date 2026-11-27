@@ -9,7 +9,7 @@ export default function SettingsPage() {
   return <div className="settings-page">
     <Heading title="Settings" />
     <ProfilePrivacy />
-    <ProfileSettings />
     <p className="workspace-links"><Link href="/owner" prefetch={false}>Owner sign-in</Link></p>
+    <ProfileSettings />
   </div>;
 }

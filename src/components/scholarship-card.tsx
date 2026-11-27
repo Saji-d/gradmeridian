@@ -20,8 +20,11 @@ function Fact({ label, value, missing = "Not verified", sourceUrl, verifiedOn }:
   sourceUrl?: string | null;
   verifiedOn?: string | null;
 }) {
-  return <div><dt>{label}</dt><dd className={value ? undefined : "unknown"}>{value || missing}</dd>
-    {sourceUrl !== undefined && <FundingEvidence sourceUrl={sourceUrl} verifiedOn={verifiedOn ?? null} />}</div>;
+  return <div><dt>{label}</dt>
+    <dd className={value ? undefined : "unknown"}><span>{value || missing}</span>
+      {sourceUrl !== undefined && <FundingEvidence sourceUrl={sourceUrl} verifiedOn={verifiedOn ?? null} />}
+    </dd>
+  </div>;
 }
 
 export function ScholarshipCard({ item, now, universities }: {
