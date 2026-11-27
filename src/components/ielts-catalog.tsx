@@ -70,8 +70,12 @@ export const languageTitles = { vocabulary: "Vocabulary", grammar: "Grammar", pr
 export function IeltsLanguage({ section }: { section: keyof typeof languageTitles }) {
   return <>
     <Heading title={languageTitles[section]} description="Practice with material from the resource library." date={resources.verifiedOn} />
-    <section className="detail-section"><h2>Practice routine</h2><TextList items={lessons[section]} /></section>
-    <ResourceList items={resources.items.filter((item) => item.module === section)} />
+    <div className="learning-board">
+      <section className="learning-routine"><h2>Practice routine</h2><ol className="learning-steps">
+        {lessons[section].map(task => <li key={task}>{task}</li>)}
+      </ol></section>
+      <section><h2>Selected resources</h2><ResourceList nested items={resources.items.filter((item) => item.module === section)} /></section>
+    </div>
   </>;
 }
 

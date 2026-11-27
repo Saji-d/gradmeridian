@@ -434,3 +434,9 @@
   .learning-next { flex-direction: column; }
   .command-work .overview-active, .visa-answers, .visa-money, .academic-rows .record-notes { grid-template-columns: minmax(0,1fr); }
 }
+.writing-progress, .exercise-feedback { padding: .7rem; background: var(--paper); border: 1px solid var(--line); border-radius: 6px; }
+.writing-progress progress, .exercise-feedback progress { display: block; width: 100%; accent-color: var(--primary); margin-block: .35rem; }
+.exercise-feedback > p:first-child, .speaking-prompt h3 { font-weight: 720; }
+.exercise-feedback ol { padding-inline-start: 1.2rem; list-style: decimal; }
+.exercise-feedback li + li { margin-top: .3rem; }
+@media (max-width: 800px) { .award-results .results-note { display: none; } }

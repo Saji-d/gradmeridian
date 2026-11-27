@@ -32,7 +32,7 @@ export function WritingPractice() {
         if (field && field.value !== record?.drafts[task] && !window.confirm("Switch tasks and discard unsaved edits?")) return;
         setTask(next);
       }}><option value="task1">Academic Task 1</option><option value="task2">Academic Task 2</option></select></label>
-      <p>{prompts[task]}</p>
+      <div className="speaking-prompt"><h3>Writing prompt</h3><p>{prompts[task]}</p></div>
       <Draft initial={record?.drafts[task] ?? ""} target={task === "task1" ? 150 : 250} disabled={!record} />
       <Button disabled={!record}>Save draft</Button>
       {saved && <p role="status">{saved}</p>}
@@ -53,6 +53,9 @@ function Draft({ initial, target, disabled }: { initial: string; target: number;
   const count = text.trim() ? text.trim().split(/\s+/).length : 0;
   return <>
     <label>Your draft<textarea disabled={disabled} rows={12} maxLength={16000} name="draft" value={text} onChange={(event) => setText(event.target.value)} aria-describedby="word-count" /></label>
-    <p id="word-count">{count} words · minimum practice target {target}</p>
+    <div className="writing-progress">
+      <p id="word-count">{count} words · minimum practice target {target}</p>
+      <progress aria-label="Words toward the practice target" value={Math.min(count, target)} max={target} />
+    </div>
   </>;
 }

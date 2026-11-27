@@ -56,8 +56,8 @@ export function ObjectivePractice({ skill }: { skill: keyof typeof drills }) {
       {skill === "listening" ? <>
         <Button type="button" variant="outline" onClick={play}>Play practice script</Button>
         {audioError && <p role="status">{audioError}</p>}
-        <details><summary>Transcript</summary><p>{drill.text}</p></details>
-      </> : <p>{drill.text}</p>}
+        <details className="speaking-prompt"><summary>Transcript</summary><p>{drill.text}</p></details>
+      </> : <div className="speaking-prompt"><h3>Reading passage</h3><p>{drill.text}</p></div>}
       {drill.questions.map(({ prompt, options }, index) => <label key={prompt}>
         {prompt}<select name={`answer-${index}`} defaultValue="" required>
           <option value="" disabled>Choose an answer</option>
@@ -66,8 +66,11 @@ export function ObjectivePractice({ skill }: { skill: keyof typeof drills }) {
       </label>)}
       <Button>Check answers</Button>
       {answers && <>
-        <p role="status">{correct} out of {drill.questions.length} correct</p>
-        <ol>{drill.questions.map((question) => <li key={question.prompt}>{question.correct}. {question.explanation}</li>)}</ol>
+        <div className="exercise-feedback">
+          <p role="status">{correct} out of {drill.questions.length} correct</p>
+          <progress aria-label="Correct answers" value={correct} max={drill.questions.length} />
+          <ol>{drill.questions.map((question) => <li key={question.prompt}>{question.correct}. {question.explanation}</li>)}</ol>
+        </div>
         <Button type="button" variant="outline" disabled={!record || saved} onClick={() => {
           const minutes = Math.max(1, Math.min(600, Math.ceil((Date.now() - (start || Date.now())) / 60_000)));
           // Fixed before saving, so a replay after a conflict adds the same session.
