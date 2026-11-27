@@ -9,6 +9,7 @@ export type ReviewedRules = { mandatory: Rule[]; alignment?: Factor[] };
 
 const commonwealth = new Set("BD BZ BW DM SZ FJ GA GM GH GD GY IN JM KE KI LS MW MY MV MU MS MZ NA NR NG PK PG RW SH LC VC WS SL SB ZA LK TZ TG TO TV UG VU ZM".split(" "));
 const euEea = new Set("AT BE BG HR CY CZ DK EE FI FR DE GR HU IS IE IT LV LI LT LU MT NL NO PL PT RO SK SI ES SE".split(" "));
+const africa = new Set("DZ AO BJ BW BF BI CV CM CF TD KM CG CD CI DJ EG GQ ER SZ ET GA GM GH GN GW KE LS LR LY MG MW ML MR MU MA MZ NA NE NG RW ST SN SC SL SO ZA SS SD TZ TG TN UG ZM ZW".split(" "));
 const siCountries = new Set("AM AZ BD BY BO BR CO EC EG ET GE GT ID IQ JO KE LR MY MX MD MA NG PE PH RW SN ZA TZ TH UG UA UZ VN ZM".split(" "));
 const siWomenCountries = new Set("BD ID KE MY NG PH RW ZA TH VN".split(" "));
 function nationalityIn(countries: Set<string>, eligible: string, excluded: string): Rule["evaluate"] {
@@ -204,6 +205,24 @@ export const expandedRules = {
       state: gradingScale === 4 && cgpa != null ? cgpa >= 3 ? "satisfied" : "not satisfied" : "unknown",
       reason: "KAUST publishes a 3.0 minimum on a 4-point scale or equivalent. Confirm other grading scales with KAUST.",
     })]]),
+  "ubc-mastercard-foundation-scholars": makeRules("Winter 2027 intake", "2026-11-25",
+    "https://mastercardfdn.scholars.ubc.ca/graduate-admissions/graduate-admissions-2/",
+    [["Citizenship or refugee status", ({ nationality }) => !nationality
+      ? { state: "unknown", reason: "Add your citizenship to check the African-country condition." }
+      : africa.has(nationality)
+        ? { state: "satisfied", reason: "The citizenship entered is an African country. Confirm the listed programme and any refugee-status route with UBC." }
+        : { state: "unknown", reason: "The call is for citizens or refugees of an African country. Confirm any refugee status with UBC." }],
+    ["Age", ({ birthDate }) => !birthDate
+      ? { state: "unknown", reason: "Add your date of birth to check the age limit." }
+      : { state: birthDate >= "1990-01-01" ? "satisfied" : "not satisfied",
+        reason: "The Winter 2027 call requires applicants to be 35 or younger at application, stated as born in 1990 or after." }]]),
+  "mbzuai-msc-funding": makeRules("Fall 2027 — MSc Artificial Intelligence", "2026-11-25",
+    "https://mbzuai.ac.ae/admissions/graduate-masters-admissions/",
+    [["Minimum CGPA floor", ({ cgpa, gradingScale }) => gradingScale !== 4 || cgpa == null
+      ? { state: "unknown", reason: "Check the programme’s threshold and any official grade equivalence." }
+      : cgpa < 3
+        ? { state: "not satisfied", reason: "The published graduate thresholds start at 3.0 on the original 4.0 scale." }
+        : { state: "unknown", reason: "The published thresholds are 3.0 or 3.5 depending on the programme. Confirm the MSc threshold and degree recognition with MBZUAI." }]]),
 };
 
 // Periods are half-open and include only full months the applicant has confirmed.

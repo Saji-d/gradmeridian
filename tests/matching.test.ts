@@ -195,13 +195,23 @@ test("checks the newly readable award conditions conservatively", () => {
   expect(requirement("global-korea-scholarship-graduate", { nationality: "BD", birthDate: "1986-09-02" }, "Age")?.state).toBe("satisfied");
 });
 
-test("keeps award conditions unresolved when the cited source cannot be read", () => {
-  const profile: Profile = { nationality: "BD", birthDate: "1990-01-01", cgpa: 3.2, gradingScale: 4 };
-  for (const slug of ["ubc-mastercard-foundation-scholars", "mbzuai-msc-funding", "mext-research-bangladesh"]) {
-    const award = scholarships.items.find((item) => item.slug === slug)!;
-    const result = evaluate(award, profile, "2026-11-27");
-    expect(result.requirements.every(({ state }) => state === "unknown" || state === "not applicable"), slug).toBe(true);
-    expect(mandatoryStatus(result.requirements), slug).toBe("Needs verification");
-    expect(result.alignment.score, slug).toBeNull();
-  }
+test("checks the recovered official sources conservatively", () => {
+  const award = (slug: string) => scholarships.items.find((item) => item.slug === slug)!;
+  const requirement = (slug: string, profile: Profile, label: string) =>
+    evaluate(award(slug), profile, "2026-11-27").requirements.find((item) => item.label === label);
+
+  expect(requirement("ubc-mastercard-foundation-scholars", { nationality: "KE" }, "Citizenship or refugee status")?.state).toBe("satisfied");
+  expect(requirement("ubc-mastercard-foundation-scholars", { nationality: "BD" }, "Citizenship or refugee status")?.state).toBe("unknown");
+  expect(requirement("ubc-mastercard-foundation-scholars", { birthDate: "1989-12-31" }, "Age")?.state).toBe("not satisfied");
+  expect(requirement("ubc-mastercard-foundation-scholars", { birthDate: "1990-01-01" }, "Age")?.state).toBe("satisfied");
+
+  expect(requirement("mbzuai-msc-funding", { cgpa: 2.9, gradingScale: 4 }, "Minimum CGPA floor")?.state).toBe("not satisfied");
+  expect(requirement("mbzuai-msc-funding", { cgpa: 3.2, gradingScale: 4 }, "Minimum CGPA floor")?.state).toBe("unknown");
+  expect(requirement("mbzuai-msc-funding", { cgpa: 90, gradingScale: 100 }, "Minimum CGPA floor")?.state).toBe("unknown");
+
+  const mext = { nationality: "BD", birthDate: "1992-04-02" };
+  expect(requirement("mext-research-bangladesh", mext, "Citizenship")?.state).toBe("satisfied");
+  expect(requirement("mext-research-bangladesh", mext, "Age")?.state).toBe("satisfied");
+  expect(requirement("mext-research-bangladesh", { ...mext, birthDate: "1992-04-01" }, "Age")?.state).toBe("unknown");
+  expect(requirement("mext-research-bangladesh", mext, "Field of study")?.state).toBe("unknown");
 });

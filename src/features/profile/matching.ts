@@ -15,6 +15,13 @@ const australia: Evidence = {
   cycle: "2027 entry",
 };
 
+const mext: Evidence = {
+  url: "https://www.bd.emb-japan.go.jp/itpr_ja/00_000706.html",
+  reviewedOn: "2026-11-27",
+  catalogueReviewedOn: "2026-11-25",
+  cycle: "2027 Embassy recommendation",
+};
+
 // These catalogue snapshots include a Bangladesh-specific route or intake.
 const bangladeshRoutes = new Set([
   "australia-awards-bangladesh", "chevening-bangladesh", "global-korea-scholarship-graduate",
@@ -23,6 +30,36 @@ const bangladeshRoutes = new Set([
 
 const rulebook: Record<string, ReviewedRules> = {
   ...expandedRules,
+  "mext-research-bangladesh": {
+    mandatory: [
+      {
+        label: "Citizenship",
+        evidence: mext,
+        evaluate: ({ nationality }) => !nationality
+          ? { state: "unknown", reason: "Add your citizenship to check the Bangladesh embassy route condition." }
+          : nationality === "BD"
+            ? { state: "satisfied", reason: "The Bangladesh embassy route is open to Bangladeshi citizens." }
+            : { state: "not satisfied", reason: "The Bangladesh embassy route requires Bangladeshi citizenship." },
+      },
+      {
+        label: "Age",
+        evidence: mext,
+        evaluate: ({ birthDate }) => !birthDate
+          ? { state: "unknown", reason: "Add your date of birth to check the age criterion." }
+          : birthDate >= "1992-04-02"
+            ? { state: "satisfied", reason: "The 2027 research-student call sets a standard cutoff of 2 April 1992." }
+            : { state: "unknown", reason: "The standard 2027 cutoff is 2 April 1992; the linked guidelines allow only limited country-situation exceptions. Confirm with the embassy." },
+      },
+      {
+        label: "Field of study",
+        evidence: mext,
+        evaluate: () => ({
+          state: "unknown",
+          reason: "The proposed field must match or be related to prior university study. Confirm the field with the embassy.",
+        }),
+      },
+    ],
+  },
   "australia-awards-bangladesh": {
     mandatory: [
       {
