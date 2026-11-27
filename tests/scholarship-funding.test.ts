@@ -78,7 +78,14 @@ describe("scholarship funding evidence", () => {
     expect(hasNoApplicationFee(fundingFor("kaust-fellowship"))).toBe(true);
     expect(confirmedTuitionStatus(fundingFor("swedish-institute-global-professionals-2027"))).toBe("full");
     const results = searchScholarships(scholarships.items, new URLSearchParams("noappfee=none"), new Date("2026-11-27"));
-    expect(results.items.map(({ slug }) => slug)).toEqual(["kaust-fellowship", "turkiye-scholarships-graduate"]);
+    expect(results.items.map(({ slug }) => slug)).toEqual([
+      "cybersure-emjm-scholarship-2027",
+      "deai-erasmus-mundus-scholarship-2027",
+      "emai-tuition-fee-waiver-2027",
+      "emildai-scholarships-and-waivers-2027",
+      "kaust-fellowship",
+      "turkiye-scholarships-graduate",
+    ]);
   });
 
   it("filters only by tuition coverage explicitly recorded in the evidence file", () => {
