@@ -467,6 +467,84 @@
       "crawlPermission": "unknown",
       "refreshDays": 30,
       "extraction": "manual"
+    },
+    {
+      "id": "ediss-consortium",
+      "name": "EDISS joint master consortium",
+      "owner": "EDISS consortium coordinated by Åbo Akademi University",
+      "countryCode": "EU",
+      "type": "joint_master",
+      "baseUrl": "https://www.master-ediss.eu/",
+      "trust": "official_institution",
+      "accessRestrictions": "Checked 2026-11-28. Robots policy and automated-use terms not reviewed; cited public pages were accessible for manual evidence review only. Do not automate until permissions are reviewed.",
+      "crawlPermission": "unknown",
+      "refreshDays": 30,
+      "extraction": "manual"
+    },
+    {
+      "id": "emai-consortium",
+      "name": "EMAI joint master consortium",
+      "owner": "Universitat Pompeu Fabra and EMAI partner universities",
+      "countryCode": "EU",
+      "type": "joint_master",
+      "baseUrl": "https://www.upf.edu/web/emai/",
+      "trust": "official_institution",
+      "accessRestrictions": "Checked 2026-11-28. Robots policy and automated-use terms not reviewed; cited public pages were accessible for manual evidence review only. Do not automate until permissions are reviewed.",
+      "crawlPermission": "unknown",
+      "refreshDays": 30,
+      "extraction": "manual"
+    },
+    {
+      "id": "politecnico-di-milano",
+      "name": "Politecnico di Milano",
+      "owner": "Politecnico di Milano",
+      "countryCode": "IT",
+      "type": "university",
+      "baseUrl": "https://www.polimi.it/",
+      "trust": "official_institution",
+      "accessRestrictions": "Checked 2026-11-28. Robots policy and automated-use terms not reviewed; cited public pages and official call were accessible for manual evidence review only. Do not automate until permissions are reviewed.",
+      "crawlPermission": "unknown",
+      "refreshDays": 30,
+      "extraction": "manual"
+    },
+    {
+      "id": "university-of-pisa",
+      "name": "University of Pisa",
+      "owner": "University of Pisa",
+      "countryCode": "IT",
+      "type": "university",
+      "baseUrl": "https://www.unipi.it/",
+      "trust": "official_institution",
+      "accessRestrictions": "Checked 2026-11-28. Robots policy and automated-use terms not reviewed; cited public page was accessible for manual evidence review only. Do not automate until permissions are reviewed.",
+      "crawlPermission": "unknown",
+      "refreshDays": 30,
+      "extraction": "manual"
+    },
+    {
+      "id": "university-gothenburg",
+      "name": "University of Gothenburg",
+      "owner": "University of Gothenburg",
+      "countryCode": "SE",
+      "type": "university",
+      "baseUrl": "https://www.gu.se/",
+      "trust": "official_institution",
+      "accessRestrictions": "Checked 2026-11-28. Robots policy and automated-use terms not reviewed; cited public pages and official 2027 requirements PDF were accessible for manual evidence review only. Do not automate until permissions are reviewed.",
+      "crawlPermission": "unknown",
+      "refreshDays": 30,
+      "extraction": "manual"
+    },
+    {
+      "id": "university-uppsala",
+      "name": "Uppsala University",
+      "owner": "Uppsala University",
+      "countryCode": "SE",
+      "type": "university",
+      "baseUrl": "https://www.uu.se/",
+      "trust": "official_institution",
+      "accessRestrictions": "Checked 2026-11-28. Robots policy and automated-use terms not reviewed; cited public pages were accessible for manual evidence review only. Do not automate until permissions are reviewed.",
+      "crawlPermission": "unknown",
+      "refreshDays": 30,
+      "extraction": "manual"
     }
   ]
 }

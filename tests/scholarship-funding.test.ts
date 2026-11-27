@@ -111,6 +111,17 @@ describe("scholarship funding evidence", () => {
     ))).toBe("Varies by award");
   });
 
+  it("keeps unpublished fee and family support unknown instead of treating it as free or zero", () => {
+    const ediss = fundingFor("ediss-erasmus-mundus-scholarship-2027");
+    expect(ediss.universityApplicationFee.status).toBe("unknown");
+    expect(ediss.universityApplicationFee.amount).toBeNull();
+    expect(ediss.familyAllowance.status).toBe("unknown");
+    expect(hasNoApplicationFee(ediss)).toBe(false);
+    const emai = fundingFor("emai-tuition-fee-waiver-2027");
+    expect(emai.scholarshipApplicationFee.status).toBe("no-fee");
+    expect(emai.familyAllowance.status).toBe("unknown");
+  });
+
   it("keeps verified values in their source currency and unresearched values unknown", () => {
     expect(stipendText(fundingFor("daad-epos"))).toBe("EUR 992-1,400 per month (varies by award type)");
     expect(stipendText(fundingFor("kaust-fellowship"))).toBe("USD 20,000-30,000 per year (varies by award type)");

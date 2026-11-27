@@ -228,11 +228,15 @@ test("checks the recovered official sources conservatively", () => {
 
 test("counts only cycle-bound verified rules against the bundled catalogue", () => {
   const covered = eligibilityCoverage(scholarships.items, "2026-11-27");
-  expect(scholarships.items).toHaveLength(29);
+  expect(scholarships.items).toHaveLength(37);
   expect(covered).toHaveLength(25);
   expect(scholarships.items.filter((award) => !covered.includes(award)).map(({ slug }) => slug).sort()).toEqual([
+    "axel-adler-scholarship-2027", "dsu-toscana-university-of-pisa-2026", "ediss-consortium-scholarship-2027",
+    "ediss-erasmus-mundus-scholarship-2027", "ediss-tuition-waiver-2027",
+    "emai-tuition-fee-waiver-2027",
     "erasmus-mundus-joint-masters", "ireland-international-education-scholarship",
-    "lund-global-scholarship-2027", "oxford-clarendon",
+    "lund-global-scholarship-2027", "oxford-clarendon", "polimi-gold-scholarship-2027",
+    "polimi-platinum-scholarship-2027",
   ]);
   expect(eligibilityCoverage(scholarships.items, "2027-11-28")).toHaveLength(25);
   expect(eligibilityCoverage(scholarships.items, "2027-11-29")).toHaveLength(0);

@@ -91,10 +91,10 @@ test("shows and clears an empty scholarship search", async ({ page }) => {
 test("shares filter and pagination state and connects country profiles", async ({ page }) => {
   await page.goto("/scholarships?sort=country&page=2");
   await expect(page.getByLabel("Sort by")).toHaveValue("country");
-  await expect(page.getByText("Page 2 of 4")).toBeVisible();
+  await expect(page.getByText("Page 2 of 5")).toBeVisible();
   await page.getByRole("link", { name: "Next page" }).click();
   await expect(page).toHaveURL(/sort=country&page=3/);
-  await expect(page.getByText("Page 3 of 4")).toBeVisible();
+  await expect(page.getByText("Page 3 of 5")).toBeVisible();
   await page.getByText("Provider and verification").click();
   await page.getByLabel("Provider type").selectOption("university");
   await page.getByRole("button", { name: "Apply filters" }).click();

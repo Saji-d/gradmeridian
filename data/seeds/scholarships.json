@@ -1,5 +1,5 @@
 {
-  "verifiedOn": "2026-11-26",
+  "verifiedOn": "2026-11-28",
   "items": [
     {
       "slug": "daad-epos",
@@ -2245,6 +2245,678 @@
       "verifiedOn": "2026-11-26",
       "applicationProcedure": "Apply for the scholarship in the same Studyinfo application used for admission, during the application period.",
       "applicationFee": null
+    },
+    {
+      "slug": "ediss-erasmus-mundus-scholarship-2027",
+      "name": "EDISS Erasmus Mundus Scholarships",
+      "provider": "EDISS Consortium",
+      "providerType": "intergovernmental",
+      "countryCode": "EU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Software engineering",
+        "Data science",
+        "Intelligent software systems"
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Participation costs",
+          "detail": "Waiver of €9,000 per year for two years."
+        },
+        {
+          "label": "Stipend",
+          "detail": "€1,400 per month for 24 months."
+        },
+        {
+          "label": "Insurance",
+          "detail": "Health insurance coverage is included."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Degree",
+          "detail": "Bachelor’s or equivalent undergraduate degree of at least 180 ECTS from an accredited university in computer science, software engineering or an equivalent subject.",
+          "mandatory": true
+        },
+        {
+          "label": "English",
+          "detail": "IELTS Academic 6.5 overall with no individual score below 6, or TOEFL iBT 93 minimum.",
+          "mandatory": true
+        },
+        {
+          "label": "Academic background",
+          "detail": "Knowledge of basic computer science, software engineering and applied mathematics; relevant programming, algorithms/data structures, architecture, networks and mathematics coursework is expected.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027–29 intake",
+        "opens": "2026-11-16",
+        "closes": "2027-01-12",
+        "notes": "Scholarship application round; separate later rounds exist for tuition-waiver-only and self-funded applicants. Application deadline is 15:00 Helsinki time.",
+        "academicYear": "2027–29",
+        "intake": "August 2027",
+        "confirmedClosed": false,
+        "closesTime": "15:00",
+        "timeZone": "Europe/Helsinki"
+      },
+      "summary": "Erasmus Mundus scholarships for EDISS, a two-year joint master in data-intensive intelligent software systems.",
+      "officialUrl": "https://www.master-ediss.eu/",
+      "applicationUrl": "https://www.master-ediss.eu/admission/",
+      "sources": [
+        {
+          "url": "https://www.master-ediss.eu/admission/",
+          "covers": "2027-29 cycle dates, application rounds, all-nationality admission and direct portal route."
+        },
+        {
+          "url": "https://www.master-ediss.eu/scholarship/",
+          "covers": "award coverage, amounts, fee waiver and health insurance."
+        },
+        {
+          "url": "https://www.master-ediss.eu/admission-requirements/",
+          "covers": "degree, field and English language requirements."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "Travel to and from the country of residence, visa/residence permit costs, accommodation and personal living costs outside the monthly contribution are not itemized as separate benefits. Family/dependant support is not stated."
+      ],
+      "verifiedOn": "2026-11-28",
+      "applicationProcedure": null,
+      "applicationFee": "Unknown; no scholarship application fee information was published on the checked pages."
+    },
+    {
+      "slug": "ediss-consortium-scholarship-2027",
+      "name": "EDISS Scholarships",
+      "provider": "EDISS Consortium",
+      "providerType": "intergovernmental",
+      "countryCode": "EU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Software engineering",
+        "Data science",
+        "Intelligent software systems"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Participation costs",
+          "detail": "Waiver of €9,000 per year for two years."
+        },
+        {
+          "label": "Stipend",
+          "detail": "€800 per month for 12 months in year one, then €310 per month for up to 12 months in year two."
+        },
+        {
+          "label": "Insurance",
+          "detail": "Health insurance coverage is included."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Degree",
+          "detail": "Bachelor’s or equivalent undergraduate degree of at least 180 ECTS from an accredited university in computer science, software engineering or an equivalent subject.",
+          "mandatory": true
+        },
+        {
+          "label": "English",
+          "detail": "IELTS Academic 6.5 overall with no individual score below 6, or TOEFL iBT 93 minimum.",
+          "mandatory": true
+        },
+        {
+          "label": "Academic background",
+          "detail": "Knowledge of basic computer science, software engineering and applied mathematics; relevant programming, algorithms/data structures, architecture, networks and mathematics coursework is expected.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027–29 intake",
+        "opens": "2026-11-16",
+        "closes": "2027-01-12",
+        "notes": "Scholarship application round; separate later rounds exist for tuition-waiver-only and self-funded applicants. Application deadline is 15:00 Helsinki time.",
+        "academicYear": "2027–29",
+        "intake": "August 2027",
+        "confirmedClosed": false,
+        "closesTime": "15:00",
+        "timeZone": "Europe/Helsinki"
+      },
+      "summary": "Consortium-funded EDISS scholarships for the 2027–29 joint master intake.",
+      "officialUrl": "https://www.master-ediss.eu/",
+      "applicationUrl": "https://www.master-ediss.eu/admission/",
+      "sources": [
+        {
+          "url": "https://www.master-ediss.eu/admission/",
+          "covers": "2027-29 cycle dates, application rounds, all-nationality admission and direct portal route."
+        },
+        {
+          "url": "https://www.master-ediss.eu/scholarship/",
+          "covers": "award coverage, amounts, fee waiver and health insurance."
+        },
+        {
+          "url": "https://www.master-ediss.eu/admission-requirements/",
+          "covers": "degree, field and English language requirements."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "The programme notes possible Erasmus+ mobility support in year two using a 2024–25 reference range; that historical amount is not treated as a current 2027 benefit. Family/dependant support is not stated."
+      ],
+      "verifiedOn": "2026-11-28",
+      "applicationProcedure": null,
+      "applicationFee": "Unknown; no scholarship application fee information was published on the checked pages."
+    },
+    {
+      "slug": "ediss-tuition-waiver-2027",
+      "name": "EDISS Tuition Fee Waiver Scholarships",
+      "provider": "EDISS Consortium",
+      "providerType": "intergovernmental",
+      "countryCode": "EU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Software engineering",
+        "Data science",
+        "Intelligent software systems"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Participation costs",
+          "detail": "Waiver of €9,000 per year for two years; health insurance coverage is included."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Degree",
+          "detail": "Bachelor’s or equivalent undergraduate degree of at least 180 ECTS from an accredited university in computer science, software engineering or an equivalent subject.",
+          "mandatory": true
+        },
+        {
+          "label": "English",
+          "detail": "IELTS Academic 6.5 overall with no individual score below 6, or TOEFL iBT 93 minimum.",
+          "mandatory": true
+        },
+        {
+          "label": "Academic background",
+          "detail": "Knowledge of basic computer science, software engineering and applied mathematics; relevant programming, algorithms/data structures, architecture, networks and mathematics coursework is expected.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027–29 tuition fee waiver round",
+        "opens": "2027-02-25",
+        "closes": "2027-03-11",
+        "notes": "A separate application is required even after applying in the first scholarship round. Application deadline is 15:00 Helsinki time.",
+        "academicYear": "2027–29",
+        "intake": "August 2027",
+        "confirmedClosed": false,
+        "closesTime": "15:00",
+        "timeZone": "Europe/Helsinki"
+      },
+      "summary": "Tuition fee waivers for the EDISS joint master 2027–29 intake.",
+      "officialUrl": "https://www.master-ediss.eu/",
+      "applicationUrl": "https://www.master-ediss.eu/admission/",
+      "sources": [
+        {
+          "url": "https://www.master-ediss.eu/admission/",
+          "covers": "2027-29 cycle dates, application rounds, all-nationality admission and direct portal route."
+        },
+        {
+          "url": "https://www.master-ediss.eu/scholarship/",
+          "covers": "award coverage, amounts, fee waiver and health insurance."
+        },
+        {
+          "url": "https://www.master-ediss.eu/admission-requirements/",
+          "covers": "degree, field and English language requirements."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "No stipend amount or separate living-cost support is stated for this fee-waiver award. Family/dependant support is not stated."
+      ],
+      "verifiedOn": "2026-11-28",
+      "applicationProcedure": null,
+      "applicationFee": "Unknown; no scholarship application fee information was published on the checked pages."
+    },
+    {
+      "slug": "emai-tuition-fee-waiver-2027",
+      "name": "EMAI Full Tuition Fee Waivers",
+      "provider": "Erasmus Mundus Joint Master in Artificial Intelligence Consortium",
+      "providerType": "university",
+      "countryCode": "EU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Artificial intelligence",
+        "Machine learning",
+        "Computer science",
+        "Software engineering"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Tuition",
+          "detail": "Full tuition fee waiver for both years; includes programme activities and two-year health insurance."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Academic degree",
+          "detail": "At least a first-cycle degree (180 ECTS or equivalent). Relevant ICT, engineering, physics, mathematics or statistics background; applicants from other fields need the specified prerequisite study requirements.",
+          "mandatory": true
+        },
+        {
+          "label": "Subject preparation",
+          "detail": "The committee checks for at least 12 ECTS each in mathematics, programming and computer science/computer engineering subject areas.",
+          "mandatory": true
+        },
+        {
+          "label": "Selection",
+          "detail": "Candidates are ranked on academic excellence, relevant experience and other criteria; shortlisted applicants interview online.",
+          "mandatory": true
+        }
+      ],
+      "english": "English-taught programme; the admissions page specifies accepted English evidence and exemptions based on prior degree location.",
+      "documents": [],
+      "cycle": {
+        "label": "2027–29 fee waiver",
+        "opens": "2026-11-25",
+        "closes": "2027-02-02",
+        "notes": "Two fee-waiver places are allocated to non-EU students. Application portal gives a 23:59 CET deadline on 2 February 2027 for the scholarship round.",
+        "academicYear": "2027–29",
+        "intake": "September 2027",
+        "confirmedClosed": false,
+        "closesTime": "23:59",
+        "timeZone": "Europe/Madrid"
+      },
+      "summary": "Full tuition waivers for two non-EU students in the 2027–29 Erasmus Mundus Artificial Intelligence master cohort.",
+      "officialUrl": "https://www.upf.edu/web/emai/scholarships-fees",
+      "applicationUrl": "https://www.upf.edu/web/emai/access-admission",
+      "sources": [
+        {
+          "url": "https://www.upf.edu/en/web/emai/scholarships-fees",
+          "covers": "2027–29 cohort funding, four fee waivers including two non-EU places, tuition, insurance and award coverage."
+        },
+        {
+          "url": "https://www.upf.edu/en/web/emai/access-admission",
+          "covers": "2027–29 application period and academic entry requirements."
+        },
+        {
+          "url": "https://www.upf.edu/en/web/emai/faqs",
+          "covers": "No application fee for fee-waiver applicants; application process and limits of fee waivers."
+        },
+        {
+          "url": "https://www.upf.edu/en/web/emai/about-this-master",
+          "covers": "AI programme scope, length and recommended academic backgrounds."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "No stipend or living-cost support is attached to a fee waiver. Family/dependant support is not stated."
+      ],
+      "verifiedOn": "2026-11-28",
+      "applicationProcedure": null,
+      "applicationFee": "No registration or application fee for applicants applying for fee waivers."
+    },
+    {
+      "slug": "polimi-platinum-scholarship-2027",
+      "name": "Politecnico di Milano Platinum Scholarship 2027/28",
+      "provider": "Politecnico di Milano",
+      "providerType": "university",
+      "countryCode": "IT",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Computer science",
+        "Computer engineering",
+        "Artificial intelligence",
+        "Big data and data science",
+        "Software engineering"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Tuition",
+          "detail": "Full tuition fee waiver for the academic year awarded; renewable for 2028/29 subject to specified academic credits."
+        },
+        {
+          "label": "Platinum award",
+          "detail": "€10,000 gross for the year, paid in two instalments and subject to the call’s credit requirements."
+        },
+        {
+          "label": "Acceptance payment",
+          "detail": "Recipients must pay an approximately €190 administrative fee to accept."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Admission",
+          "detail": "Apply to the first year of an English-taught Master of Science at Milano Leonardo or Milano Bovisa, be admitted, and accept the admission result.",
+          "mandatory": true
+        },
+        {
+          "label": "Scholarship application",
+          "detail": "Submit the scholarship form through Politecnico di Milano Online Services; the underlying admission application fee must be paid by 1 December 2026.",
+          "mandatory": true
+        },
+        {
+          "label": "Selection",
+          "detail": "Merit-based commission considers academic record and programme match, documents, scholarship application, geographic origin, gender balance and age.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027/28",
+        "opens": "2026-10-01",
+        "closes": "2026-12-15",
+        "notes": "The scholarship form deadline is 12:00 noon Italian time on 15 December 2026. The admission application and payment of its fee must be completed by 1 December 2026; English certificate by 4 March 2027.",
+        "academicYear": "2027/28",
+        "intake": "First semester 2027",
+        "confirmedClosed": false,
+        "closesTime": "12:00",
+        "timeZone": "Europe/Rome"
+      },
+      "summary": "10 Platinum merit awards are offered to international first-year students in English-taught MSc programmes at the Milan Leonardo and Bovisa campuses.",
+      "officialUrl": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships",
+      "applicationUrl": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships",
+      "sources": [
+        {
+          "url": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships",
+          "covers": "Competition summary, application conditions, English-language evidence and award groups."
+        },
+        {
+          "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+          "covers": "Official 2027/28 call: award counts, amounts, eligible MSc campuses, deadlines, renewal and payment conditions."
+        },
+        {
+          "url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/computer-science-and-engineering",
+          "covers": "The MSc in Computer Science and Engineering is offered in English at Milano Leonardo; the programme includes AI, big data/data science and software engineering tracks."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "Family/dependant support is not stated. The scholarship is incompatible with other scholarships, except mobility-programme participation support.",
+        "The official award call does not enumerate its eligible MSc programmes; its campus and language criteria are combined with the university programme catalogue to confirm the Computer Science and Engineering programme."
+      ],
+      "verifiedOn": "2026-11-28",
+      "applicationProcedure": null,
+      "applicationFee": "Unknown; the linked admission application fee amount is not stated in the 2027/28 scholarship call."
+    },
+    {
+      "slug": "polimi-gold-scholarship-2027",
+      "name": "Politecnico di Milano Gold Scholarship 2027/28",
+      "provider": "Politecnico di Milano",
+      "providerType": "university",
+      "countryCode": "IT",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Computer science",
+        "Computer engineering",
+        "Artificial intelligence",
+        "Big data and data science",
+        "Software engineering"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Tuition",
+          "detail": "Full tuition fee waiver for the academic year awarded; renewable for 2028/29 subject to specified academic credits."
+        },
+        {
+          "label": "Gold award",
+          "detail": "€8,000 gross for the year, paid in two instalments and subject to the call’s credit requirements."
+        },
+        {
+          "label": "Acceptance payment",
+          "detail": "Recipients must pay an approximately €190 administrative fee to accept."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Admission",
+          "detail": "Apply to the first year of an English-taught Master of Science at Milano Leonardo or Milano Bovisa, be admitted, and accept the admission result.",
+          "mandatory": true
+        },
+        {
+          "label": "Scholarship application",
+          "detail": "Submit the scholarship form through Politecnico di Milano Online Services; the underlying admission application fee must be paid by 1 December 2026.",
+          "mandatory": true
+        },
+        {
+          "label": "Selection",
+          "detail": "Merit-based commission considers academic record and programme match, documents, scholarship application, geographic origin, gender balance and age.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027/28",
+        "opens": "2026-10-01",
+        "closes": "2026-12-15",
+        "notes": "The scholarship form deadline is 12:00 noon Italian time on 15 December 2026. The admission application and payment of its fee must be completed by 1 December 2026; English certificate by 4 March 2027.",
+        "academicYear": "2027/28",
+        "intake": "First semester 2027",
+        "confirmedClosed": false,
+        "closesTime": "12:00",
+        "timeZone": "Europe/Rome"
+      },
+      "summary": "18 Gold merit awards are offered to international first-year students in English-taught MSc programmes at the Milan Leonardo and Bovisa campuses.",
+      "officialUrl": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships",
+      "applicationUrl": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships",
+      "sources": [
+        {
+          "url": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships",
+          "covers": "Competition summary, application conditions, English-language evidence and award groups."
+        },
+        {
+          "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+          "covers": "Official 2027/28 call: award counts, amounts, eligible MSc campuses, deadlines, renewal and payment conditions."
+        },
+        {
+          "url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/computer-science-and-engineering",
+          "covers": "The MSc in Computer Science and Engineering is offered in English at Milano Leonardo; the programme includes AI, big data/data science and software engineering tracks."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "Family/dependant support is not stated. The scholarship is incompatible with other scholarships, except mobility-programme participation support.",
+        "The official award call does not enumerate its eligible MSc programmes; its campus and language criteria are combined with the university programme catalogue to confirm the Computer Science and Engineering programme."
+      ],
+      "verifiedOn": "2026-11-28",
+      "applicationProcedure": null,
+      "applicationFee": "Unknown; the linked admission application fee amount is not stated in the 2027/28 scholarship call."
+    },
+    {
+      "slug": "dsu-toscana-university-of-pisa-2026",
+      "name": "DSU Toscana Scholarship at the University of Pisa",
+      "provider": "DSU Toscana / University of Pisa",
+      "providerType": "university",
+      "countryCode": "IT",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "All fields, including computer science and engineering"
+      ],
+      "fundingType": "variable",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Tuition",
+          "detail": "Exemption from tuition fees for qualifying recipients."
+        },
+        {
+          "label": "Other support",
+          "detail": "Residence accommodation or rent subsidy (for eligible students living away), meals and a variable monetary allowance; amounts depend on economic conditions and student status."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Nationality",
+          "detail": "Open to students from any country who enrol in or are enrolled in a University of Pisa degree programme.",
+          "mandatory": true
+        },
+        {
+          "label": "Prior qualification",
+          "detail": "Applicants for a master’s degree who already hold a master’s degree are not eligible.",
+          "mandatory": true
+        },
+        {
+          "label": "Financial assessment",
+          "detail": "Non-EU applicants submit household composition, income and property documents translated into Italian and legalized as specified in the call.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2026/27",
+        "opens": null,
+        "closes": "2026-09-07",
+        "notes": "Closed. The University of Pisa page states the 7 September 2026, 13:00 deadline. The 2027/28 call was not published on the checked page.",
+        "academicYear": "2026/27",
+        "intake": "2026/27",
+        "confirmedClosed": true,
+        "closesTime": "13:00",
+        "timeZone": "Europe/Rome"
+      },
+      "summary": "Means-tested regional aid for students enrolled in degree programmes at the University of Pisa, including master’s programmes.",
+      "officialUrl": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/dsu-scholarship-university-of-pisa/",
+      "applicationUrl": "https://sportellostudente.dsu.toscana.it/",
+      "sources": [
+        {
+          "url": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/dsu-scholarship-university-of-pisa/",
+          "covers": "2026/27 deadline, supported degree levels, worldwide nationality eligibility, income/merit documentation and benefits."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "The amount range, 2027/28 cycle dates, scholarship-application fee and family/dependant support are not stated on the checked page."
+      ],
+      "verifiedOn": "2026-11-28",
+      "applicationProcedure": null,
+      "applicationFee": "Unknown; no scholarship application fee is stated on the checked University page."
+    },
+    {
+      "slug": "axel-adler-scholarship-2027",
+      "name": "Axel Adler Scholarship",
+      "provider": "University of Gothenburg",
+      "providerType": "university",
+      "countryCode": "SE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Software engineering",
+        "Computer science",
+        "Artificial intelligence"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Tuition",
+          "detail": "Tuition fee for the entire admitted programme, typically four semesters/120 credits for a master’s programme."
+        },
+        {
+          "label": "Insurance",
+          "detail": "FAS+ insurance is included."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Fee status",
+          "detail": "Must be required to pay tuition fees in Sweden.",
+          "mandatory": true
+        },
+        {
+          "label": "Programme choice",
+          "detail": "Apply to a full-time, campus-based University of Gothenburg programme as first choice; only the first-choice GU programme can be considered.",
+          "mandatory": true
+        },
+        {
+          "label": "Degree application",
+          "detail": "Submit degree application by 15 January 2027 and pay application fee plus submit eligibility documents by 1 February 2027.",
+          "mandatory": true
+        },
+        {
+          "label": "Scholarship application",
+          "detail": "Eligible applicants receive instructions by email and submit CV and motivation letter through the scholarship system.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027",
+        "opens": "2027-02-10",
+        "closes": "2027-03-08",
+        "notes": "Study application must be submitted by 15 January 2027, with application fee and supporting documents received by 1 February 2027. Eligible applicants are invited to the scholarship portal.",
+        "academicYear": "2027",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "Tuition fee scholarship for fee-paying applicants admitted to full-time master’s programmes at the University of Gothenburg, including CSE-related programmes. The award includes FAS+ insurance. ",
+      "officialUrl": "https://www.gu.se/en/study-in-gothenburg/apply/scholarships-for-fee-paying-students/axel-adler-scholarship",
+      "applicationUrl": "https://www.gu.se/en/study-in-gothenburg/apply/scholarships-for-fee-paying-students/axel-adler-scholarship",
+      "sources": [
+        {
+          "url": "https://www.gu.se/en/study-in-gothenburg/apply/scholarships-for-fee-paying-students/axel-adler-scholarship",
+          "covers": "2027 scholarship terms, first-choice condition, application periods, number of awards, tuition coverage and living-cost exclusion."
+        },
+        {
+          "url": "https://www.gu.se/sites/default/files/2026-11/Requirements%20Axel%20Adler%20Scholarship%202027.pdf",
+          "covers": "2027 requirements and exact application dates, tuition duration, FAS+ insurance and academic progress conditions."
+        },
+        {
+          "url": "https://studentportal.gu.se/en/programme/software-engineering-and-management-masters-programme",
+          "covers": "Software Engineering and Management is a 120-credit master’s programme in the Department of Computer Science and Engineering."
+        },
+        {
+          "url": "https://www.gu.se/en/study-gothenburg/software-and-ai-engineering-masters-programme-n2ase",
+          "covers": "Software and AI Engineering is a 2027 English-taught, campus-based master’s programme in the Department of Computer Science and Engineering."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "No living or accommodation allowance. The degree application fee amount and any separate scholarship application fee are not stated. Family/dependant support is not stated."
+      ],
+      "verifiedOn": "2026-11-28",
+      "applicationProcedure": null,
+      "applicationFee": "Unknown; the university admissions fee is required but its amount is not stated on the checked scholarship pages."
     }
   ]
 }
