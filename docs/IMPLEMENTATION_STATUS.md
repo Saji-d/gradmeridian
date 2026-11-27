@@ -37,7 +37,7 @@ Coverage is partial for every destination. The estimates include specific city, 
 | Bookmarks and compare | Save awards, universities and programmes in this browser. Compare two or three records of the same type |
 | PostgreSQL | Versioned schema, retained cycles and private evidence. An operator-only transactional RPC imports the scholarship seed. The app reads through the public role |
 | IELTS | Academic study routines, reviewed resources, original practice, local writing and recording, study plans and practice history |
-| Workers | Offline validation and bounded review sync with one cleared scholarship URL, so nearly all tracked links are checked by hand. Programme and IELTS links await exact permission. Worker reports include dated quota state and stay local or in private Actions artifacts |
+| Workers | Offline validation and bounded review sync with EACEA and EduCanada discovery, timing checkpoints and a private review artifact. Most award, programme and IELTS sources still await exact permission |
 | Applications | Browser-local application statuses, notes, status history, tasks, reusable document checklist, reminders, JSON backup and CSV and calendar exports |
 | Personalization | Public Profile, Settings and My Matches, with editable Bangladesh form defaults and default excluded destinations. Nothing is stored until the visitor saves, and matching stays empty without a profile. Browser storage with versioned JSON import and export and confirmed clearing. Cross-device sync is outside the design |
 
