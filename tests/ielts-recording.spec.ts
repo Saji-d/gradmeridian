@@ -2,7 +2,7 @@ import { expect, test } from "@playwright/test";
 
 test.use({
   permissions: ["microphone"],
-  channel: "chromium",
+  channel: process.env.CI ? undefined : "chrome",
   launchOptions: { args: ["--use-fake-device-for-media-stream", "--use-fake-ui-for-media-stream"] },
 });
 
