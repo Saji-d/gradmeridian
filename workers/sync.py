@@ -13,6 +13,7 @@ from pathlib import Path
 from uuid import uuid4
 
 from workers.approvals import APPROVALS
+from workers.discovery import ADAPTERS, changes
 from workers.extract import deduplicate
 from workers.fetch import digest
 from workers.probe import DEADLINE_SECONDS
@@ -105,7 +106,11 @@ def run(state, args, save):
     del history[:-HISTORY_LIMIT]
     save()
     probes = 0
-    for key, source, target, approved in discover(registry):
+    targets = sorted(discover(registry), key=lambda entry: (
+        state["sources"].get(entry[0], {}).get("last_attempt", "") if entry[3] else "",
+        not entry[3],
+    ))
+    for key, source, target, approved in targets:
         if args.source and key != args.source:
             continue
         attempted = False
@@ -144,7 +149,21 @@ def run(state, args, save):
                 delay = timedelta(days=source.refresh_days)
                 if outcome == "fetched":
                     result["change"] = "content_changed" if changed else "baseline"
-                    result["candidates"] = deduplicate(result["candidates"], reviewed)
+                    if APPROVALS[source.id].adapter in ADAPTERS:
+                        observations = result.pop("candidates")
+                        seen = state.setdefault("discovery", {}).copy()
+                        try:
+                            result["candidates"] = changes(observations, reviewed, seen)
+                        except ValueError as exc:
+                            # Retry extraction on a later tick if the checkpoint cannot accept it.
+                            checkpoint.pop("response", None)
+                            checkpoint["health"] = "manual_review"
+                            result.update(outcome="manual_review", reason=str(exc), candidates=[])
+                        else:
+                            state["discovery"] = seen
+                            result["observations"] = len(observations)
+                    else:
+                        result["candidates"] = deduplicate(result["candidates"], reviewed)
             else:
                 failures = min(checkpoint.get("failures", 0) + 1, 8)
                 checkpoint.update(health=outcome, failures=failures)
@@ -156,7 +175,9 @@ def run(state, args, save):
         outcome = result["outcome"]
         if outcome == "manual_review":
             checkpoint["health"] = "manual_review"
-        if outcome in {"manual_review", "source_unavailable", "fetched"}:
+        is_listing = approved and APPROVALS[source.id].adapter in ADAPTERS
+        needs_review = outcome == "fetched" and (not is_listing or result["candidates"])
+        if outcome in {"manual_review", "source_unavailable"} or needs_review:
             issue = {"source": key, "url": target, "reason": result.get("reason", result.get("change")),
                      "verification": "source_unavailable" if outcome == "source_unavailable" else "needs_verification"}
             if "hash" in result:
@@ -164,6 +185,8 @@ def run(state, args, save):
                 issue["candidates"] = result["candidates"]
             if not add_review(state, issue):
                 result["queue_full"] = True
+        if source:
+            result["permission"] = source.permission
         run_info["results"].append({"source": key, "url": target, **result})
         if attempted:
             save()

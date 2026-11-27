@@ -68,15 +68,21 @@ def dates(text):
     cycles = set(re.findall(r"\b(?:application cycle|academic year|intake)\s*:?\s*"
                            r"(20[0-9]{2}(?:\s*[-–/]\s*20[0-9]{2})?)\b", text, re.I))
     cycles = {re.sub(r"\s*[-–/]\s*", "/", cycle) for cycle in cycles}
-    deadlines = set(re.findall(r"\b(?:application deadline|applications close)\s*:?\s*"
-                              r"(20[0-9]{2}-[0-9]{2}-[0-9]{2})\b", text, re.I))
     cycle = next(iter(cycles)) if len(cycles) == 1 else None
-    deadline = next(iter(deadlines)) if len(deadlines) == 1 else None
+    opens = labeled_date(text, "applications open|application opening date")
+    deadline = labeled_date(text, "application deadline|applications close")
+    return cycle, opens, deadline
+
+
+def labeled_date(text, labels):
+    candidates = set(re.findall(rf"\b(?:{labels})\s*:?\s*(20[0-9]{{2}}-[0-9]{{2}}-[0-9]{{2}})\b",
+                               text, re.I))
+    if len(candidates) != 1:
+        return None
     try:
-        deadline = date.fromisoformat(deadline).isoformat() if deadline else None
+        return date.fromisoformat(candidates.pop()).isoformat()
     except ValueError:
-        deadline = None
-    return cycle, deadline
+        return None
 
 
 def extract_listing(approval, body):
@@ -116,12 +122,12 @@ def extract_listing(approval, body):
             scope = "Award listing. Confirm degree level and country eligibility."
         if not 4 <= len(name) <= 250 or len(url) > 300:
             continue
-        cycle, deadline = dates(text)
+        cycle, opens, deadline = dates(text)
         missing = ["funding coverage", "Bangladesh eligibility", "application status"]
-        missing += [field for field, value in (("application cycle", cycle), ("deadline", deadline)) if value is None]
+        missing += [field for field, value in (("application cycle", cycle), ("opening date", opens), ("deadline", deadline)) if value is None]
         candidates.append({"url": url, "partner_url": partner, "name": name, "alias": alias,
                            "provider": provider, "scope": scope, "cycle": cycle,
-                           "deadline": deadline, "missing": missing, "verification": "needs_verification",
+                           "opens": opens, "deadline": deadline, "missing": missing, "verification": "needs_verification",
                            "evidence_url": approval.target})
     if not recognized or recognized > 100:
         raise ValueError("unrecognized listing")
@@ -152,28 +158,40 @@ def changes(candidates, reviewed, seen):
         key = key_url(item["url"])
         if not key:
             continue
-        previous = seen.get(key)
+        record = seen.get(key, {})
+        previous = record.get("latest")
+        history = record.get("cycles", {}).copy()
         catalogue = list(matches(item, reviewed))
-        current = {field: item[field] for field in ("cycle", "deadline")}
-        if previous is None and len(seen) >= MAX_IDENTITIES:
+        current = {field: item[field] for field in ("cycle", "opens", "deadline")}
+        if key not in seen and len(seen) >= MAX_IDENTITIES:
             raise ValueError("discovery checkpoint capacity reached")
-        seen[key] = current
+        if item["cycle"]:
+            recorded = history.get(item["cycle"], {})
+            history[item["cycle"]] = {field: value if value is not None else recorded.get(field)
+                                      for field, value in current.items()}
+        seen[key] = {"latest": current, "cycles": dict(sorted(history.items())[-12:])}
         if previous is None:
             event = "new_lead"
             if catalogue:
                 previous = None
                 for award in catalogue:
                     published = award.get("cycle") or {}
-                    known, _ = dates("intake " + (published.get("academicYear") or published.get("label") or ""))
-                    if item["cycle"] and known == item["cycle"] and published.get("closes"):
-                        previous = {"cycle": known, "deadline": published["closes"]}
+                    known, _, _ = dates("intake " + (published.get("academicYear") or published.get("label") or ""))
+                    if item["cycle"] and known:
+                        previous = {"cycle": known, "opens": published.get("opens"),
+                                    "deadline": published.get("closes")}
                         break
                 if previous is None:
                     continue
         if previous is not None:
             if previous == current:
                 continue
-            event = "cycle_changed" if previous["cycle"] != current["cycle"] else "deadline_changed"
+            if previous["cycle"] != current["cycle"]:
+                event = "cycle_changed"
+            elif previous["deadline"] != current["deadline"]:
+                event = "deadline_changed"
+            else:
+                event = "opening_changed"
         events.append(dict(item, event=event, previous=previous,
                            catalogue_matches=[award["slug"] for award in catalogue]))
     return events

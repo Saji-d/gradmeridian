@@ -46,6 +46,11 @@ class DiscoveryTests(unittest.TestCase):
         new_cycle, = changes([dict(first, cycle="2028/2029", deadline=None)], reviewed, seen)
         self.assertEqual(new_cycle["event"], "cycle_changed")
         self.assertIsNone(new_cycle["deadline"])
+        cycles = next(record["cycles"] for record in seen.values() if record["cycles"])
+        self.assertEqual(cycles["2027/2028"]["deadline"], "2027-03-11")
+        self.assertIsNone(cycles["2028/2029"]["deadline"])
+        self.assertEqual(changes([], reviewed, seen), [])
+        self.assertEqual(cycles["2027/2028"]["deadline"], "2027-03-11")
 
     def test_robots_refusal_stops_before_terms_and_listing(self):
         approval = APPROVALS["eacea-catalogue"]
