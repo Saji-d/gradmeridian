@@ -78,7 +78,14 @@ describe("scholarship funding evidence", () => {
     expect(hasNoApplicationFee(fundingFor("kaust-fellowship"))).toBe(true);
     expect(confirmedTuitionStatus(fundingFor("swedish-institute-global-professionals-2027"))).toBe("full");
     const results = searchScholarships(scholarships.items, new URLSearchParams("noappfee=none"), new Date("2026-11-27"));
-    expect(results.items.map(({ slug }) => slug)).toEqual(["kaust-fellowship", "turkiye-scholarships-graduate"]);
+    expect(results.items.map(({ slug }) => slug)).toEqual([
+      "cybersure-emjm-scholarship-2027",
+      "deai-erasmus-mundus-scholarship-2027",
+      "emai-tuition-fee-waiver-2027",
+      "emildai-scholarships-and-waivers-2027",
+      "kaust-fellowship",
+      "turkiye-scholarships-graduate",
+    ]);
   });
 
   it("filters only by tuition coverage explicitly recorded in the evidence file", () => {
@@ -109,6 +116,17 @@ describe("scholarship funding evidence", () => {
       100,
       "2026-11-25",
     ))).toBe("Varies by award");
+  });
+
+  it("keeps unpublished fee and family support unknown instead of treating it as free or zero", () => {
+    const ediss = fundingFor("ediss-erasmus-mundus-scholarship-2027");
+    expect(ediss.universityApplicationFee.status).toBe("unknown");
+    expect(ediss.universityApplicationFee.amount).toBeNull();
+    expect(ediss.familyAllowance.status).toBe("unknown");
+    expect(hasNoApplicationFee(ediss)).toBe(false);
+    const emai = fundingFor("emai-tuition-fee-waiver-2027");
+    expect(emai.scholarshipApplicationFee.status).toBe("no-fee");
+    expect(emai.familyAllowance.status).toBe("unknown");
   });
 
   it("keeps verified values in their source currency and unresearched values unknown", () => {

@@ -1,5 +1,5 @@
 {
-  "verifiedOn": "2026-11-27",
+  "verifiedOn": "2026-11-28",
   "items": {
     "daad-epos": {
       "sourceUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50076777",
@@ -1165,6 +1165,2060 @@
         "sourceUrl": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
         "verifiedOn": "2026-11-27"
       }
+    },
+    "ediss-erasmus-mundus-scholarship-2027": {
+      "sourceUrl": "https://www.master-ediss.eu/scholarship/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "Programme-specific fee confirmation was not found for this application route.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "Programme-specific fee confirmation was not found for this application route.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Participation costs of €9,000/year are waived for the full two-year programme.",
+        "sourceUrl": "https://www.master-ediss.eu/scholarship/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": 1400,
+        "currency": "EUR",
+        "period": "month",
+        "duration": "24 months",
+        "detail": "€1,400 per month for 24 months. The participation costs are separately waived.",
+        "sourceUrl": "https://www.master-ediss.eu/scholarship/",
+        "verifiedOn": "2026-11-28",
+        "variants": []
+      },
+      "travel": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": null,
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "insurance": {
+        "status": "provided",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "Health insurance coverage is included with this scholarship.",
+        "sourceUrl": "https://www.master-ediss.eu/scholarship/",
+        "verifiedOn": "2026-11-28",
+        "variants": []
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": null,
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "linkedUniversities": {}
+    },
+    "ediss-consortium-scholarship-2027": {
+      "sourceUrl": "https://www.master-ediss.eu/scholarship/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "Programme-specific fee confirmation was not found for this application route.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "Programme-specific fee confirmation was not found for this application route.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Participation costs of €9,000/year are waived for the full two-year programme.",
+        "sourceUrl": "https://www.master-ediss.eu/scholarship/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "€800/month for 12 months in year one and €310/month for up to 12 months in year two.",
+        "sourceUrl": "https://www.master-ediss.eu/scholarship/",
+        "verifiedOn": "2026-11-28",
+        "variants": [
+          {
+            "amount": 800,
+            "maximumAmount": null,
+            "currency": "EUR",
+            "period": "month",
+            "duration": "12 months",
+            "scope": "First year",
+            "sourceUrl": "https://www.master-ediss.eu/scholarship/",
+            "verifiedOn": "2026-11-28"
+          },
+          {
+            "amount": 310,
+            "maximumAmount": null,
+            "currency": "EUR",
+            "period": "month",
+            "duration": "Up to 12 months",
+            "scope": "Second year",
+            "sourceUrl": "https://www.master-ediss.eu/scholarship/",
+            "verifiedOn": "2026-11-28"
+          }
+        ]
+      },
+      "travel": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": null,
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "insurance": {
+        "status": "provided",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "Health insurance coverage is included with this scholarship.",
+        "sourceUrl": "https://www.master-ediss.eu/scholarship/",
+        "verifiedOn": "2026-11-28",
+        "variants": []
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": null,
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "linkedUniversities": {}
+    },
+    "ediss-tuition-waiver-2027": {
+      "sourceUrl": "https://www.master-ediss.eu/scholarship/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "Programme-specific fee confirmation was not found for this application route.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "Programme-specific fee confirmation was not found for this application route.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Participation costs of €9,000/year are waived for the full two-year programme.",
+        "sourceUrl": "https://www.master-ediss.eu/scholarship/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": null,
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "travel": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": null,
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "insurance": {
+        "status": "provided",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "Health insurance coverage is included with this scholarship.",
+        "sourceUrl": "https://www.master-ediss.eu/scholarship/",
+        "verifiedOn": "2026-11-28",
+        "variants": []
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": null,
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "linkedUniversities": {}
+    },
+    "emai-tuition-fee-waiver-2027": {
+      "sourceUrl": "https://www.upf.edu/en/web/emai/scholarships-fees",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "no-fee",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "EMAI does not charge an admissions application fee for tuition fee waiver candidates.",
+        "sourceUrl": "https://www.upf.edu/web/emai/faqs",
+        "verifiedOn": "2026-11-28"
+      },
+      "scholarshipApplicationFee": {
+        "status": "no-fee",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "not-applicable",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No registration or application fee for applicants applying for tuition fee waivers.",
+        "sourceUrl": "https://www.upf.edu/web/emai/faqs",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Full tuition waiver for both years; includes programme activities and two-year health insurance.",
+        "sourceUrl": "https://www.upf.edu/en/web/emai/scholarships-fees",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "not-included",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "The fee waiver covers tuition, programme activities and insurance; it does not include a stipend.",
+        "sourceUrl": "https://www.upf.edu/web/emai/faqs",
+        "verifiedOn": "2026-11-28",
+        "variants": []
+      },
+      "travel": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": null,
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "insurance": {
+        "status": "provided",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "Two-year health insurance is covered.",
+        "sourceUrl": "https://www.upf.edu/en/web/emai/scholarships-fees",
+        "verifiedOn": "2026-11-28",
+        "variants": []
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": null,
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "linkedUniversities": {}
+    },
+    "polimi-platinum-scholarship-2027": {
+      "sourceUrl": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "fee",
+        "amount": 50,
+        "currency": "EUR",
+        "variants": [],
+        "refundability": "non-refundable",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "The qualifying early application period costs €50. Pay by 1 December 2026 to qualify for this scholarship.",
+        "sourceUrl": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/deadlines",
+        "verifiedOn": "2026-11-28"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "Scholarship applicants must pay the admission application fee; the amount is not stated in the scholarship call.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Full tuition fee waiver for the academic year awarded; second-year renewal is conditional on academic credit thresholds in the call.",
+        "sourceUrl": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": 10000,
+        "currency": "EUR",
+        "period": "year",
+        "duration": null,
+        "detail": "€10,000 gross for the awarded academic year, paid in two instalments subject to the call conditions.",
+        "sourceUrl": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+        "verifiedOn": "2026-11-28",
+        "variants": []
+      },
+      "travel": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": null,
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "insurance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": null,
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": null,
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "linkedUniversities": {}
+    },
+    "polimi-gold-scholarship-2027": {
+      "sourceUrl": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "fee",
+        "amount": 50,
+        "currency": "EUR",
+        "variants": [],
+        "refundability": "non-refundable",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "The qualifying early application period costs €50. Pay by 1 December 2026 to qualify for this scholarship.",
+        "sourceUrl": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/deadlines",
+        "verifiedOn": "2026-11-28"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "Scholarship applicants must pay the admission application fee; the amount is not stated in the scholarship call.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Full tuition fee waiver for the academic year awarded; second-year renewal is conditional on academic credit thresholds in the call.",
+        "sourceUrl": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": 8000,
+        "currency": "EUR",
+        "period": "year",
+        "duration": null,
+        "detail": "€8,000 gross for the awarded academic year, paid in two instalments subject to the call conditions.",
+        "sourceUrl": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+        "verifiedOn": "2026-11-28",
+        "variants": []
+      },
+      "travel": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": null,
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "insurance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": null,
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": null,
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "linkedUniversities": {}
+    },
+    "dsu-toscana-university-of-pisa-2026": {
+      "sourceUrl": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/dsu-scholarship-university-of-pisa/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "Scholarship applicants must pay the admission application fee; the amount is not stated in the scholarship call.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "Scholarship applicants must pay the admission application fee; the amount is not stated in the scholarship call.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Tuition-fee exemption for qualifying scholarship recipients.",
+        "sourceUrl": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/dsu-scholarship-university-of-pisa/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "A monetary allowance is provided. Its amount varies by economic conditions and student status; no current figure is stated.",
+        "sourceUrl": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/dsu-scholarship-university-of-pisa/",
+        "verifiedOn": "2026-11-28",
+        "variants": []
+      },
+      "travel": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": null,
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "insurance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": null,
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": null,
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "linkedUniversities": {}
+    },
+    "axel-adler-scholarship-2027": {
+      "sourceUrl": "https://www.gu.se/en/study-in-gothenburg/apply/scholarships-for-fee-paying-students/axel-adler-scholarship",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "fee",
+        "amount": 900,
+        "currency": "SEK",
+        "variants": [],
+        "refundability": "non-refundable",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "University Admissions charges fee-liable applicants SEK 900 once per semester.",
+        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+        "verifiedOn": "2026-11-28"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": null,
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Full tuition fees for qualifying recipients.",
+        "sourceUrl": "https://www.gu.se/en/study-in-gothenburg/apply/scholarships-for-fee-paying-students/axel-adler-scholarship",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "not-included",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "The scholarship covers tuition. Living costs are the student’s responsibility.",
+        "sourceUrl": "https://www.gu.se/en/study-in-gothenburg/apply/scholarships-for-fee-paying-students/axel-adler-scholarship",
+        "verifiedOn": "2026-11-28"
+      },
+      "travel": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": null,
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "insurance": {
+        "status": "provided",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "FAS+ insurance included for scholarship holders.",
+        "sourceUrl": "https://www.gu.se/sites/default/files/2026-11/Requirements%20Axel%20Adler%20Scholarship%202027.pdf",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": null,
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "linkedUniversities": {}
+    },
+    "daad-study-scholarships-stem-2027": {
+      "sourceUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database.pdf?daad=&detail=57742130&intention=&origin=&page=1&q=stem&status=&subjectGrps=",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No scholarship-specific fee or waiver is stated on the checked official pages.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No scholarship-specific fee or waiver is stated on the checked official pages.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "tuitionCoverage": {
+        "status": "none",
+        "percentage": null,
+        "detail": "DAAD requires a tuition-free programme. DAAD does not pay tuition fees.",
+        "sourceUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database.pdf?daad=&detail=57742130&intention=&origin=&page=1&q=stem&status=&subjectGrps=",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "€992 per month for 10–24 months, with a separate €460 annual study allowance.",
+        "variants": [
+          {
+            "amount": 992,
+            "maximumAmount": null,
+            "currency": "EUR",
+            "period": "month",
+            "duration": "10–24 months",
+            "scope": "Graduate scholarship holder",
+            "sourceUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database.pdf?daad=&detail=57742130&intention=&origin=&page=1&q=stem&status=&subjectGrps=",
+            "verifiedOn": "2026-11-28"
+          },
+          {
+            "amount": 460,
+            "maximumAmount": null,
+            "currency": "EUR",
+            "period": "year",
+            "duration": "During funding period",
+            "scope": "Annual study allowance",
+            "sourceUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database.pdf?daad=&detail=57742130&intention=&origin=&page=1&q=stem&status=&subjectGrps=",
+            "verifiedOn": "2026-11-28"
+          }
+        ],
+        "sourceUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database.pdf?daad=&detail=57742130&intention=&origin=&page=1&q=stem&status=&subjectGrps=",
+        "verifiedOn": "2026-11-28"
+      },
+      "travel": {
+        "status": "conditional",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "Travel allowance is available upon application.",
+        "sourceUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database.pdf?daad=&detail=57742130&intention=&origin=&page=1&q=stem&status=&subjectGrps=",
+        "verifiedOn": "2026-11-28"
+      },
+      "insurance": {
+        "status": "provided",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "Payments towards health, accident and personal liability insurance.",
+        "sourceUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database.pdf?daad=&detail=57742130&intention=&origin=&page=1&q=stem&status=&subjectGrps=",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "conditional",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "Under certain circumstances DAAD may provide a monthly allowance for accompanying family; amount and conditions depend on supplementary rules.",
+        "sourceUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database.pdf?daad=&detail=57742130&intention=&origin=&page=1&q=stem&status=&subjectGrps=",
+        "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {}
+    },
+    "bonn-deutschlandstipendium-2026": {
+      "sourceUrl": "https://www.uni-bonn.de/en/studying/consultation-and-service/financing-and-support/the-deutschlandstipendium",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No scholarship-specific fee or waiver is stated on the checked official pages.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No scholarship-specific fee or waiver is stated on the checked official pages.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "No tuition coverage is part of the cash stipend; tuition charge depends on the selected degree and university.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": 300,
+        "currency": "EUR",
+        "period": "month",
+        "duration": "At least 2 semesters; at most standard study period",
+        "detail": "€300 per month for at least two semesters and up to standard study duration.",
+        "sourceUrl": "https://www.uni-bonn.de/en/studying/consultation-and-service/financing-and-support/the-deutschlandstipendium",
+        "verifiedOn": "2026-11-28"
+      },
+      "travel": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No travel support statement found on checked pages.",
+        "sourceUrl": "https://www.uni-bonn.de/en/studying/consultation-and-service/financing-and-support/the-deutschlandstipendium",
+        "verifiedOn": "2026-11-28"
+      },
+      "insurance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No insurance support statement found on checked pages.",
+        "sourceUrl": "https://www.uni-bonn.de/en/studying/consultation-and-service/financing-and-support/the-deutschlandstipendium",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No family allowance statement found on checked pages.",
+        "sourceUrl": "https://www.uni-bonn.de/en/studying/consultation-and-service/financing-and-support/the-deutschlandstipendium",
+        "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {}
+    },
+    "lut-masters-second-year-scholarship-2027": {
+      "sourceUrl": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "fee",
+        "amount": 100,
+        "currency": "EUR",
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": "National application fee charged to non-EU/EEA applicants; exceptions may apply based on status.",
+        "waiverSourceUrl": "https://www.lut.fi/en/study-blog/faqs-applying-masters-programmes",
+        "waiverVerifiedOn": "2026-11-28",
+        "detail": "The Finnish national admissions application fee is €100 for fee-liable applicants. It applies at degree admission.",
+        "sourceUrl": "https://www.oph.fi/en/news/2025/joint-application-higher-education-degree-programmes-english-begins-8th-january",
+        "verifiedOn": "2026-11-28"
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "not-applicable",
+        "waiverDetails": "No separate scholarship application for the second-year award is described; progress eligibility is assessed automatically.",
+        "waiverSourceUrl": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+        "waiverVerifiedOn": "2026-11-28",
+        "detail": "No separate scholarship application for the second-year award is described; progress eligibility is assessed automatically.",
+        "sourceUrl": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "partial",
+        "percentage": 33,
+        "detail": "€5,000 off €15,000 second-year master’s tuition for 2027 intake students who earn 60 ECTS; the first-year early bird is a separate discount, not included in this scholarship status.",
+        "sourceUrl": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "not-included",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No stipend is stated on the checked official source.",
+        "sourceUrl": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+        "verifiedOn": "2026-11-28"
+      },
+      "travel": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No travel support statement on checked pages.",
+        "sourceUrl": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+        "verifiedOn": "2026-11-28"
+      },
+      "insurance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No insurance benefit statement on checked pages.",
+        "sourceUrl": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No spouse/dependant support statement on checked pages.",
+        "sourceUrl": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+        "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {}
+    },
+    "jyu-continuing-student-scholarship-2027": {
+      "sourceUrl": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "fee",
+        "amount": 100,
+        "currency": "EUR",
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "The Finnish national admissions application fee is €100 for fee-liable applicants. It applies at degree admission.",
+        "sourceUrl": "https://www.oph.fi/en/news/2025/joint-application-higher-education-degree-programmes-english-begins-8th-january",
+        "verifiedOn": "2026-11-28"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No scholarship-specific fee or waiver is stated on the checked official pages.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "tuitionCoverage": {
+        "status": "partial",
+        "percentage": null,
+        "detail": "Second-year tuition discounts are €3,000 on €10,000 tuition, €4,000 on €12,000, €5,000 on €14,000 and €6,000 on €16,000.",
+        "sourceUrl": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "not-included",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "The €3,000–€6,000 scholarship reduces tuition for the next year. It provides no living stipend.",
+        "variants": [],
+        "sourceUrl": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
+        "verifiedOn": "2026-11-28"
+      },
+      "travel": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No travel support stated.",
+        "sourceUrl": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
+        "verifiedOn": "2026-11-28"
+      },
+      "insurance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No insurance support stated.",
+        "sourceUrl": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No family/dependant allowance stated.",
+        "sourceUrl": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
+        "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {}
+    },
+    "oulu-masters-continuing-tuition-waiver-2027": {
+      "sourceUrl": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "fee",
+        "amount": 100,
+        "currency": "EUR",
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "The Finnish national admissions application fee is €100 for fee-liable applicants. It applies at degree admission.",
+        "sourceUrl": "https://www.oph.fi/en/news/2025/joint-application-higher-education-degree-programmes-english-begins-8th-january",
+        "verifiedOn": "2026-11-28"
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "not-applicable",
+        "waiverDetails": "No separate scholarship application or fee is stated; waiver is based on academic progress.",
+        "waiverSourceUrl": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+        "waiverVerifiedOn": "2026-11-28",
+        "detail": "No separate scholarship application or fee is stated; waiver is based on academic progress.",
+        "sourceUrl": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "partial",
+        "percentage": 30,
+        "detail": "30% waiver for the second-year tuition fee in CSE and Software Engineering and Information Systems, conditional on required credits.",
+        "sourceUrl": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "not-included",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No stipend is stated on the checked official source.",
+        "sourceUrl": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+        "verifiedOn": "2026-11-28"
+      },
+      "travel": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No travel benefit stated.",
+        "sourceUrl": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+        "verifiedOn": "2026-11-28"
+      },
+      "insurance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No insurance benefit stated.",
+        "sourceUrl": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No family/dependant support stated.",
+        "sourceUrl": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+        "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {}
+    },
+    "padua-international-excellence-2026": {
+      "sourceUrl": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No scholarship-specific fee or waiver is stated on the checked official pages.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "not-applicable",
+        "waiverDetails": "No separate scholarship application is required; eligible degree applicants are automatically considered.",
+        "waiverSourceUrl": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+        "waiverVerifiedOn": "2026-11-28",
+        "detail": "No separate scholarship application is required; eligible degree applicants are automatically considered.",
+        "sourceUrl": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Exemption from student tuition fees for up to two years; regional fee and revenue stamp remain payable.",
+        "sourceUrl": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": 8000,
+        "currency": "EUR",
+        "period": "year",
+        "duration": "Up to 2 years for a master’s",
+        "detail": "€8,000 gross per academic year, paid in two €4,000 instalments.",
+        "sourceUrl": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+        "verifiedOn": "2026-11-28"
+      },
+      "travel": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No travel support stated.",
+        "sourceUrl": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+        "verifiedOn": "2026-11-28"
+      },
+      "insurance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No insurance support stated.",
+        "sourceUrl": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No family/dependant allowance stated.",
+        "sourceUrl": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+        "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {}
+    },
+    "padua-regional-scholarship-2026": {
+      "sourceUrl": "https://www.unipd.it/en/borse-studio-regionali",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No scholarship-specific fee or waiver is stated on the checked official pages.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "not-applicable",
+        "waiverDetails": "No separate scholarship fee is stated; application is through university benefits process.",
+        "waiverSourceUrl": "https://www.unipd.it/en/borse-studio-regionali",
+        "waiverVerifiedOn": "2026-11-28",
+        "detail": "No separate scholarship fee is stated; application is through university benefits process.",
+        "sourceUrl": "https://www.unipd.it/en/borse-studio-regionali",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "variable",
+        "percentage": null,
+        "detail": "Full tuition exemption and refund of regional tax for eligible scholarship recipients; cash and service benefits vary by economic condition and student status.",
+        "sourceUrl": "https://www.unipd.it/en/borse-studio-regionali",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "The award combines cash and services. The cash amount depends on household finances and attendance classification.",
+        "sourceUrl": "https://www.unipd.it/en/borse-studio-regionali",
+        "verifiedOn": "2026-11-28"
+      },
+      "travel": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No travel support stated.",
+        "sourceUrl": "https://www.unipd.it/en/borse-studio-regionali",
+        "verifiedOn": "2026-11-28"
+      },
+      "insurance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No insurance support stated.",
+        "sourceUrl": "https://www.unipd.it/en/borse-studio-regionali",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No family/dependant allowance stated.",
+        "sourceUrl": "https://www.unipd.it/en/borse-studio-regionali",
+        "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {}
+    },
+    "stockholm-university-scholarship-scheme-2027": {
+      "sourceUrl": "https://www.su.se/scholarships",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "fee",
+        "amount": 900,
+        "currency": "SEK",
+        "variants": [],
+        "refundability": "non-refundable",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "University Admissions charges fee-liable applicants SEK 900 once per semester.",
+        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+        "verifiedOn": "2026-11-28"
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "not-applicable",
+        "waiverDetails": "Eligible students receive the scholarship form invitation after admission results; no separate scholarship fee is stated.",
+        "waiverSourceUrl": "https://www.su.se/scholarships",
+        "waiverVerifiedOn": "2026-11-28",
+        "detail": "Eligible students receive the scholarship form invitation after admission results; no separate scholarship fee is stated.",
+        "sourceUrl": "https://www.su.se/scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Covers full tuition fee for an eligible Stockholm University master’s programme.",
+        "sourceUrl": "https://www.su.se/scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "not-included",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No stipend is stated on the checked official source.",
+        "sourceUrl": "https://www.su.se/scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "travel": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No travel support stated.",
+        "sourceUrl": "https://www.su.se/scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "insurance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No insurance support stated.",
+        "sourceUrl": "https://www.su.se/scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No family/dependant support stated.",
+        "sourceUrl": "https://www.su.se/scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {}
+    },
+    "edisu-pavia-ordinary-scholarship-2026": {
+      "sourceUrl": "https://www.edisu.pv.it/en/services/call-for-ordinary-scholarship/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No university application fee statement was found on checked call sources.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No scholarship application fee statement was found on checked call sources.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "tuitionCoverage": {
+        "status": "variable",
+        "percentage": null,
+        "detail": "Fee exemption is conditional for eligible awardees under the call merit and other rules.",
+        "sourceUrl": "https://www.edisu.pv.it/en/download/4769/?tmstv=1795809854",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "Variable cash share; exact amount depends on student status and household economic assessment. See call tables.",
+        "sourceUrl": "https://www.edisu.pv.it/en/download/4769/?tmstv=1795809854",
+        "verifiedOn": "2026-11-28"
+      },
+      "travel": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No travel support statement found.",
+        "sourceUrl": "https://www.edisu.pv.it/en/services/call-for-ordinary-scholarship/",
+        "verifiedOn": "2026-11-28"
+      },
+      "insurance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No insurance support statement found.",
+        "sourceUrl": "https://www.edisu.pv.it/en/services/call-for-ordinary-scholarship/",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No family/dependant allowance stated. Call household assessment rules conditionally include spouse for independent student status.",
+        "sourceUrl": "https://www.edisu.pv.it/en/download/4769/?tmstv=1795809854",
+        "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {}
+    },
+    "turku-masters-continuing-student-scholarship-2027": {
+      "sourceUrl": "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "fee",
+        "amount": 100,
+        "currency": "EUR",
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "The Finnish national admissions application fee is €100 for fee-liable applicants. It applies at degree admission.",
+        "sourceUrl": "https://www.oph.fi/en/news/2025/joint-application-higher-education-degree-programmes-english-begins-8th-january",
+        "verifiedOn": "2026-11-28"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No separate application fee statement for this continuing scholarship was found.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "tuitionCoverage": {
+        "status": "partial",
+        "percentage": 50,
+        "detail": "50% of tuition fee for the next study year for students meeting the progress criteria.",
+        "sourceUrl": "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "not-included",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No living stipend described; this is a tuition fee scholarship.",
+        "sourceUrl": "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees",
+        "verifiedOn": "2026-11-28"
+      },
+      "travel": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No travel support stated.",
+        "sourceUrl": "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees",
+        "verifiedOn": "2026-11-28"
+      },
+      "insurance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No insurance support stated.",
+        "sourceUrl": "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No family/dependant support stated.",
+        "sourceUrl": "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees",
+        "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {}
+    },
+    "cybersure-emjm-scholarship-2027": {
+      "sourceUrl": "https://www.cybersure-master.eu/admission",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "no-fee",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "CYBERSURE charges no fee for the application.",
+        "sourceUrl": "https://cybersure-master.eu/faq",
+        "verifiedOn": "2026-11-28"
+      },
+      "scholarshipApplicationFee": {
+        "status": "no-fee",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "CYBERSURE charges no fee for the application.",
+        "sourceUrl": "https://cybersure-master.eu/faq",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "variable",
+        "percentage": null,
+        "detail": "Full or partial scholarships are offered; the 2027 page does not state the precise fee percentage for partial awards.",
+        "sourceUrl": "https://www.cybersure-master.eu/admission/scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "conditional",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "A monthly living allowance is included for scholarship holders, but the 2027 page gives no amount.",
+        "sourceUrl": "https://www.cybersure-master.eu/admission/scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "travel": {
+        "status": "conditional",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "The consortium includes travel support in the Erasmus Mundus award. The standalone amount is unpublished.",
+        "sourceUrl": "https://cybersure-master.eu/admission/how-to-apply.md",
+        "verifiedOn": "2026-11-28"
+      },
+      "insurance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "The checked 2027 pages do not specify insurance coverage.",
+        "sourceUrl": "https://www.cybersure-master.eu/admission/scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No spouse/family allowance is stated.",
+        "sourceUrl": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus",
+        "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {}
+    },
+    "cyberus-consortium-scholarship-2027": {
+      "sourceUrl": "https://master-cyberus.eu/admission/intake-conditions",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No university application fee statement found on the checked programme pages.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No scholarship application fee statement found on the checked programme pages.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "tuitionCoverage": {
+        "status": "variable",
+        "percentage": null,
+        "detail": "The 2027 intake plans five consortium scholarships equivalent to a fee waiver; precise award duration and percentage are not stated. Programme fee is €4,500 per year.",
+        "sourceUrl": "https://master-cyberus.eu/admission/fees-and-scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "not-included",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "The consortium award is a fee waiver. Recipients budget separately for living costs.",
+        "sourceUrl": "https://master-cyberus.eu/admission/fees-and-scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "travel": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No travel grant is described on the checked 2027 pages.",
+        "sourceUrl": "https://master-cyberus.eu/admission/fees-and-scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "insurance": {
+        "status": "provided",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "Annual programme fee includes international health and accident insurance.",
+        "sourceUrl": "https://master-cyberus.eu/admission/fees-and-scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No spouse/family allowance is stated.",
+        "sourceUrl": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus",
+        "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {}
+    },
+    "ipcvai-erasmus-mundus-scholarship-2027": {
+      "sourceUrl": "https://ipcv.eu/application-and-selection/application/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No university application fee statement found on the checked programme pages.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No scholarship application fee statement found on the checked programme pages.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Scholarship covers programme participation costs including tuition and administrative fees for the full programme.",
+        "sourceUrl": "https://ipcv.eu/about-ipcv-program-2/costs-and-funding-2/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": 1400,
+        "currency": "EUR",
+        "period": "month",
+        "duration": "Up to 24 months",
+        "detail": "The full award provides €1,400 a month for the duration of the two-year programme.",
+        "sourceUrl": "https://ipcv.eu/about-ipcv-program-2/costs-and-funding-2/",
+        "verifiedOn": "2026-11-28"
+      },
+      "travel": {
+        "status": "conditional",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "Scholarship amount is intended to contribute to living costs including travel; no separate travel amount stated.",
+        "sourceUrl": "https://ipcv.eu/about-ipcv-program-2/costs-and-funding-2/",
+        "verifiedOn": "2026-11-28"
+      },
+      "insurance": {
+        "status": "provided",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "Insurance coverage is included among programme participation costs covered by the scholarship.",
+        "sourceUrl": "https://ipcv.eu/about-ipcv-program-2/costs-and-funding-2/",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No spouse/family allowance is stated.",
+        "sourceUrl": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus",
+        "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {}
+    },
+    "deai-erasmus-mundus-scholarship-2027": {
+      "sourceUrl": "https://deai.ulb.be/home/students/admission/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "no-fee",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "The DEAI consortium charges no application fee for full or partial scholarship applicants.",
+        "sourceUrl": "https://deai.ulb.be/files/application_manual_deai.pdf",
+        "verifiedOn": "2026-11-28"
+      },
+      "scholarshipApplicationFee": {
+        "status": "no-fee",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "The DEAI consortium charges no application fee for full or partial scholarship applicants.",
+        "sourceUrl": "https://deai.ulb.be/files/application_manual_deai.pdf",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Full and partial DEAI scholarships both cover 100% of participation costs.",
+        "sourceUrl": "https://deai.ulb.be/home/students/tuition-fees-scholarships/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "conditional",
+        "amount": 1400,
+        "currency": "EUR",
+        "period": "month",
+        "duration": "Up to 24 months",
+        "detail": "Full awards provide €1,400 per month for up to 24 months; partial awards do not include a stipend.",
+        "sourceUrl": "https://deai.ulb.be/home/students/tuition-fees-scholarships/",
+        "verifiedOn": "2026-11-28"
+      },
+      "travel": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "Separate travel support remains unknown.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "insurance": {
+        "status": "provided",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "Full participation costs include insurance coverage.",
+        "sourceUrl": "https://deai.ulb.be/home/students/tuition-fees-scholarships/",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No spouse/family allowance is stated.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "linkedUniversities": {}
+    },
+    "emildai-scholarships-and-waivers-2027": {
+      "sourceUrl": "https://emildai.eu/admissions/scholarships-and-fee-waivers/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "no-fee",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "EMILDAI charges no application fee.",
+        "sourceUrl": "https://emildai.eu/admissions/how-to-apply/",
+        "verifiedOn": "2026-11-28"
+      },
+      "scholarshipApplicationFee": {
+        "status": "no-fee",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "EMILDAI charges no application fee.",
+        "sourceUrl": "https://emildai.eu/admissions/how-to-apply/",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "variable",
+        "percentage": null,
+        "detail": "Up to 12 full Erasmus Mundus scholarships cover tuition for both years; six full fee waivers cover both years, and four partial fee waivers waive year two only.",
+        "sourceUrl": "https://emildai.eu/admissions/scholarships-and-fee-waivers/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "conditional",
+        "amount": 1400,
+        "currency": "EUR",
+        "period": "month",
+        "duration": "Up to 24 months",
+        "detail": "Full Erasmus Mundus scholarship provides €1,400/month for 24 months; fee waivers do not include this stipend.",
+        "sourceUrl": "https://emildai.eu/admissions/scholarships-and-fee-waivers/",
+        "verifiedOn": "2026-11-28"
+      },
+      "travel": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "Travel support is not separately stated.",
+        "sourceUrl": "https://emildai.eu/admissions/scholarships-and-fee-waivers/",
+        "verifiedOn": "2026-11-28"
+      },
+      "insurance": {
+        "status": "provided",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "All students receive health and accident insurance; extending coverage to family members incurs extra student costs.",
+        "sourceUrl": "https://emildai.eu/admissions/scholarships-and-fee-waivers/",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No spouse/dependant cash allowance is stated. EMILDAI health insurance may extend to family members at extra cost.",
+        "sourceUrl": "https://emildai.eu/admissions/scholarships-and-fee-waivers/",
+        "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {}
+    },
+    "codas-scholarships-2027": {
+      "sourceUrl": "https://codas.dice.aalto.fi/scholarship.html",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No application fee statement found on the checked scholarship sources.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No scholarship-specific fee statement found on the checked sources.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Erasmus Mundus and CoDaS fee scholarships cover the €8,000/year programme fee for the normative two-year programme; the fee includes tuition and insurance.",
+        "sourceUrl": "https://codas.dice.aalto.fi/scholarship.html",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "conditional",
+        "amount": 1400,
+        "currency": "EUR",
+        "period": "month",
+        "duration": "Up to 24 months",
+        "detail": "Erasmus Mundus award provides €1,400/month for up to 24 months; CoDaS Premium monthly support amount is set by intake and its 2027 value is not published.",
+        "sourceUrl": "https://codas.dice.aalto.fi/scholarship.html",
+        "verifiedOn": "2026-11-28"
+      },
+      "travel": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "EMJM support is for subsistence costs; no separate travel allowance specified on current page.",
+        "sourceUrl": "https://codas.dice.aalto.fi/scholarship.html",
+        "verifiedOn": "2026-11-28"
+      },
+      "insurance": {
+        "status": "provided",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "Insurance is included in programme fee covered by scholarship.",
+        "sourceUrl": "https://codas.dice.aalto.fi/scholarship.html",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No spouse/family allowance stated on the checked official pages.",
+        "sourceUrl": "https://codas.dice.aalto.fi/scholarship.html",
+        "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {}
+    },
+    "edisu-piemonte-scholarship-2026": {
+      "sourceUrl": "https://www.edisu.piemonte.it/en/scholarships-and-grants/financial-benefits/scholarship-and-grants",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No application fee statement found on the checked scholarship sources.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No scholarship-specific fee statement found on the checked sources.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "The checked summary sources describe financial support, services and accommodation but do not establish a tuition waiver.",
+        "sourceUrl": "https://www.edisu.piemonte.it/en/scholarships-and-grants/financial-benefits/scholarship-and-grants",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "Annual competition provides a financial contribution with variable amount and benefits determined in the annual call.",
+        "sourceUrl": "https://www.edisu.piemonte.it/en/scholarships-and-grants/financial-benefits/scholarship-and-grants",
+        "verifiedOn": "2026-11-28"
+      },
+      "travel": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No travel support statement found.",
+        "sourceUrl": "https://www.edisu.piemonte.it/en/scholarships-and-grants/financial-benefits/scholarship-and-grants",
+        "verifiedOn": "2026-11-28"
+      },
+      "insurance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No insurance support statement found.",
+        "sourceUrl": "https://www.edisu.piemonte.it/en/scholarships-and-grants/financial-benefits/scholarship-and-grants",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No spouse/family allowance stated on the checked official pages.",
+        "sourceUrl": "https://www.edisu.piemonte.it/en/scholarships-and-grants/financial-benefits/scholarship-and-grants",
+        "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {}
     }
   }
 }
