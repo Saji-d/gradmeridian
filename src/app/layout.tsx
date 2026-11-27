@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
-import { DM_Sans, Source_Serif_4 } from "next/font/google";
+import localFont from "next/font/local";
 import { cookies, headers } from "next/headers";
 import { Shell } from "@/components/shell";
 import { accessCookie, refreshCookie } from "@/features/owner/auth";
 import { AccountData, AccountNotice } from "@/features/sync/account";
 import "./globals.css";
 
-const body = DM_Sans({ subsets: ["latin"], variable: "--font-body" });
-const display = Source_Serif_4({ subsets: ["latin"], variable: "--font-display" });
+const body = localFont({ src: "./fonts/dm-sans.woff2", weight: "100 1000", variable: "--font-body" });
+const display = localFont({ src: "./fonts/source-serif-4.woff2", weight: "400 700", variable: "--font-display", adjustFontFallback: "Times New Roman" });
 
 export const metadata: Metadata = {
   title: { default: "GradMeridian", template: "%s | GradMeridian" },
