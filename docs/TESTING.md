@@ -35,6 +35,8 @@ pnpm build && pnpm test:e2e
 
 Import the seed into the local database first, or catalogue pagination checks fail. The test refuses non-loopback addresses. The service key is used by the test process only.
 
+Run owner tests against a disposable local stack. The fixtures clear owner tables, so use a fresh local project instead of a restored developer database. Run the pre-planner case separately from the latest-schema suite to cover both schema versions.
+
 The planner suite checks two signed-in browser contexts, approved import with a verified download, stale revisions, encrypted offline recovery, sign-out and raw HTML privacy. To check the code against a local stack with only migrations through `20261128000000` applied, run this focused case against the production build before applying the planner migration locally.
 
 ```bash

@@ -1,7 +1,7 @@
 import { describe, expect, test } from "vitest";
 import { scholarships } from "../src/lib/catalog";
 import { uniqueWorkMonths } from "../src/features/profile/eligibility-rules";
-import { evaluate, mandatoryStatus, matchSorts, sortMatches, type State } from "../src/features/profile/matching";
+import { eligibilityCoverage, evaluate, mandatoryStatus, matchSorts, sortMatches, type State } from "../src/features/profile/matching";
 import { defaultExcludedCountries, isCountryCode, preferencesSchema, profileImportSchema, type Profile } from "../src/features/profile/profile";
 
 const today = new Date("2026-11-27T06:00:00Z");
@@ -52,6 +52,8 @@ describe("mandatory eligibility", () => {
     expect(mandatoryStatus(match(qualified, new Date("2028-01-01T06:00:00Z")).requirements)).toBe("Needs verification");
     const changed = { ...australia, cycle: { ...australia.cycle!, label: "2028 entry" } };
     expect(sortMatches([changed], qualified, preferences, "alignment", today)[0].completeness).toBe(0);
+    expect(evaluate(changed, { nationality: "NZ" }, "2026-11-27").routeAvailable).toBe(true);
+    expect(mandatoryStatus(evaluate(australia, { nationality: "NZ" }, "2027-11-29").requirements)).toBe("Needs verification");
   });
 
   test("reports only evaluated requirements as satisfied and does not treat empty rules as eligible", () => {
@@ -107,7 +109,8 @@ test("lists dated open deadlines first, before undated and closed awards", () =>
   const orders = items.filter(({ tier }) => tier === 0).map(({ order }) => order);
   expect(orders).toEqual([...orders].sort((a, b) => a - b));
   const ubc = items.find(({ award }) => award.slug === "ubc-mastercard-foundation-scholars")!;
-  expect(ubc.tier).toBe(0);
+  expect(ubc.tier).toBe(2);
+  expect(ubc.closed).toBe(true);
   expect(mandatoryStatus(ubc.requirements)).toBe("Needs verification");
 });
 
@@ -154,4 +157,100 @@ test("recognizes CSE as a computer science field preference without changing man
     .find(({ award }) => award.slug === "kaust-fellowship")!;
   expect(item.fields).toEqual(["Computer science"]);
   expect(mandatoryStatus(item.requirements)).toBe("Needs verification");
+});
+
+test("keeps the Türkiye general threshold separate from the health-sciences threshold", () => {
+  const award = scholarships.items.find(({ slug }) => slug === "turkiye-scholarships-graduate")!;
+  const check = (cgpa: number) => evaluate(award, { cgpa, gradingScale: 100 }, "2026-11-27")
+    .requirements.find(({ label }) => label === "Master’s academic threshold");
+  expect(check(74)?.state).toBe("not satisfied");
+  expect(check(75)?.state).toBe("unknown");
+  expect(check(89)?.state).toBe("unknown");
+  expect(check(90)?.state).toBe("satisfied");
+});
+
+test("keeps a below-minimum LiU GPA unresolved instead of failing the alternative route", () => {
+  const award = scholarships.items.find(({ slug }) => slug === "liu-international-scholarship-2027")!;
+  const check = (cgpa: number, gradingScale = 4) => evaluate(award, { cgpa, gradingScale }, "2026-11-27")
+    .requirements.find(({ label }) => label === "Academic minimum");
+  expect(check(3.5)?.state).toBe("satisfied");
+  expect(check(3.4)?.state).toBe("unknown");
+  expect(check(90, 100)?.state).toBe("unknown");
+});
+
+test("checks the newly readable award conditions conservatively", () => {
+  const award = (slug: string) => scholarships.items.find((item) => item.slug === slug)!;
+  const requirement = (slug: string, profile: Profile, label: string) =>
+    evaluate(award(slug), profile, "2026-11-27").requirements.find((item) => item.label === label);
+
+  expect(requirement("france-excellence-eiffel", { nationality: "FR" }, "Nationality")?.state).toBe("not satisfied");
+  expect(requirement("france-excellence-eiffel", { nationality: "BD" }, "Nationality")?.state).toBe("unknown");
+  expect(requirement("france-excellence-eiffel", { birthDate: "1997-03-31" }, "Master’s age limit")?.state).toBe("not satisfied");
+  expect(requirement("france-excellence-eiffel", { birthDate: "1997-04-01" }, "Master’s age limit")?.state).toBe("satisfied");
+  expect(requirement("france-excellence-eiffel", {}, "Master’s age limit")?.state).toBe("unknown");
+
+  expect(requirement("gates-cambridge-international", { nationality: "GB" }, "Nationality")?.state).toBe("not satisfied");
+  expect(requirement("gates-cambridge-international", { nationality: "US", residenceCountry: "US" }, "Nationality")?.state).toBe("not applicable");
+  expect(requirement("gates-cambridge-international", { nationality: "US", residenceCountry: "BD" }, "Nationality")?.state).toBe("satisfied");
+  expect(requirement("gates-cambridge-international", { nationality: "US" }, "Nationality")?.state).toBe("unknown");
+  expect(requirement("gates-cambridge-international", { nationality: "BD" }, "Nationality")?.state).toBe("satisfied");
+
+  expect(requirement("maeci-italian-government-grants", { birthDate: "1995-03-26" }, "Age")?.state).toBe("unknown");
+  expect(requirement("maeci-italian-government-grants", { birthDate: "1996-01-01" }, "Age")?.state).toBe("unknown");
+  expect(requirement("maeci-italian-government-grants", { birthDate: "1997-03-27" }, "Age")?.state).toBe("satisfied");
+
+  expect(requirement("global-korea-scholarship-graduate", { nationality: "BD", birthDate: "1986-09-01" }, "Age")?.state).toBe("unknown");
+  expect(requirement("global-korea-scholarship-graduate", { nationality: "BD", birthDate: "1981-09-02" }, "Age")?.state).toBe("unknown");
+  expect(requirement("global-korea-scholarship-graduate", { nationality: "BD", birthDate: "1981-09-01" }, "Age")?.state).toBe("not satisfied");
+  expect(requirement("global-korea-scholarship-graduate", { nationality: "BD", birthDate: "1986-09-02" }, "Age")?.state).toBe("satisfied");
+});
+
+test("checks the recovered official sources conservatively", () => {
+  const award = (slug: string) => scholarships.items.find((item) => item.slug === slug)!;
+  const requirement = (slug: string, profile: Profile, label: string) =>
+    evaluate(award(slug), profile, "2026-11-27").requirements.find((item) => item.label === label);
+
+  expect(requirement("ubc-mastercard-foundation-scholars", { nationality: "KE" }, "Citizenship or refugee status")?.state).toBe("satisfied");
+  expect(requirement("ubc-mastercard-foundation-scholars", { nationality: "BD" }, "Citizenship or refugee status")?.state).toBe("unknown");
+  expect(requirement("ubc-mastercard-foundation-scholars", { birthDate: "1989-12-31" }, "Age")?.state).toBe("unknown");
+  expect(requirement("ubc-mastercard-foundation-scholars", { birthDate: "1990-01-01" }, "Age")?.state).toBe("unknown");
+
+  expect(requirement("mbzuai-msc-funding", { cgpa: 2.9, gradingScale: 4 }, "Minimum CGPA floor")?.state).toBe("not satisfied");
+  expect(requirement("mbzuai-msc-funding", { cgpa: 3, gradingScale: 4 }, "Minimum CGPA floor")?.state).toBe("satisfied");
+  expect(requirement("mbzuai-msc-funding", { cgpa: 90, gradingScale: 100 }, "Minimum CGPA floor")?.state).toBe("unknown");
+
+  const mext = { nationality: "BD", birthDate: "1992-04-02" };
+  expect(requirement("mext-research-bangladesh", mext, "Citizenship")?.state).toBe("satisfied");
+  expect(requirement("mext-research-bangladesh", mext, "Age")?.state).toBe("satisfied");
+  expect(requirement("mext-research-bangladesh", { ...mext, birthDate: "1992-04-01" }, "Age")?.state).toBe("unknown");
+  expect(requirement("mext-research-bangladesh", mext, "Field of study")?.state).toBe("unknown");
+});
+
+test("counts only cycle-bound verified rules against the bundled catalogue", () => {
+  const covered = eligibilityCoverage(scholarships.items, "2026-11-27");
+  expect(scholarships.items).toHaveLength(29);
+  expect(covered).toHaveLength(25);
+  expect(scholarships.items.filter((award) => !covered.includes(award)).map(({ slug }) => slug).sort()).toEqual([
+    "erasmus-mundus-joint-masters", "ireland-international-education-scholarship",
+    "lund-global-scholarship-2027", "oxford-clarendon",
+  ]);
+  expect(eligibilityCoverage(scholarships.items, "2027-11-28")).toHaveLength(25);
+  expect(eligibilityCoverage(scholarships.items, "2027-11-29")).toHaveLength(0);
+});
+
+test.each<[string, Profile, string, State]>([
+  ["lund-global-scholarship-2027", { nationality: "BD" }, "Nationality", "unknown"],
+  ["lund-global-scholarship-2027", { feeExemptAwards: ["lund-global-scholarship-2027"] }, "Tuition status", "unknown"],
+  ["swedish-institute-global-professionals-2027", { nationality: "BY" }, "Citizenship and public-sector exclusion", "unknown"],
+  ["swedish-institute-global-professionals-2027", { nationality: "GE" }, "Citizenship and public-sector exclusion", "unknown"],
+  ["swedish-institute-global-professionals-2027", { nationality: "KE" }, "Citizenship and public-sector exclusion", "satisfied"],
+  ["cambridge-trust-international-masters", { feePayingAwards: ["cambridge-trust-international-masters"] }, "Fee status", "unknown"],
+  ["cambridge-trust-international-masters", { cambridgeInternationalFeeStatus: "no" }, "Fee status", "not satisfied"],
+  ["cambridge-trust-international-masters", { cambridgeInternationalFeeStatus: "yes" }, "Fee status", "satisfied"],
+  ["eth-zurich-esop", { ethMastersEnrolledOrCompleted: "yes" }, "Prior master’s", "unknown"],
+  ["eth-zurich-esop", { ethMastersEnrolledOrCompleted: "no" }, "Prior master’s", "satisfied"],
+  ["stipendium-hungaricum", { nationality: "BD" }, "Sending partner citizenship", "satisfied"],
+])("evaluates source-specific inputs for %s", (slug, profile, label, state) => {
+  const award = scholarships.items.find((item) => item.slug === slug)!;
+  expect(evaluate(award, profile, "2026-11-27").requirements).toContainEqual(expect.objectContaining({ label, state }));
 });

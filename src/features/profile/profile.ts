@@ -38,6 +38,7 @@ export const profileSchema = z.strictObject({
   cheveningReturnCommitment: z.enum(["yes", "no", "pending"]).nullish(),
   birthDate: z.iso.date().nullish(),
   onsiteMastersStudy: z.enum(["yes", "no", "pending"]).nullish(),
+  cambridgeInternationalFeeStatus: z.enum(["yes", "no", "pending"]).nullish(),
   feePayingAwards: entries,
   feeExemptAwards: entries,
   relevantWorkPeriods: z.array(z.strictObject({

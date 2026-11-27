@@ -15,18 +15,18 @@ const australia: Evidence = {
   cycle: "2027 entry",
 };
 
-// These catalogue snapshots include a Bangladesh-specific route or intake.
-const bangladeshRoutes = new Set([
-  "australia-awards-bangladesh", "chevening-bangladesh", "global-korea-scholarship-graduate",
-  "mext-research-bangladesh", "stipendium-hungaricum",
-]);
-
 const mext: Evidence = {
   url: "https://www.bd.emb-japan.go.jp/itpr_ja/00_000706.html",
   reviewedOn: "2026-11-27",
   catalogueReviewedOn: "2026-11-25",
   cycle: "2027 Embassy recommendation",
 };
+
+// These catalogue snapshots include a Bangladesh-specific route or intake.
+const bangladeshRoutes = new Set([
+  "australia-awards-bangladesh", "chevening-bangladesh", "global-korea-scholarship-graduate",
+  "mext-research-bangladesh", "stipendium-hungaricum",
+]);
 
 const rulebook: Record<string, ReviewedRules> = {
   ...expandedRules,
@@ -35,15 +35,28 @@ const rulebook: Record<string, ReviewedRules> = {
       {
         label: "Citizenship",
         evidence: mext,
-        evaluate: () => ({ state: "satisfied", reason: "Your citizenship meets the Bangladesh embassy route condition." }),
+        evaluate: ({ nationality }) => !nationality
+          ? { state: "unknown", reason: "Add your citizenship to check the Bangladesh embassy route condition." }
+          : nationality === "BD"
+            ? { state: "satisfied", reason: "The Bangladesh embassy route is open to Bangladeshi citizens." }
+            : { state: "not satisfied", reason: "The Bangladesh embassy route requires Bangladeshi citizenship." },
       },
       {
         label: "Age",
         evidence: mext,
         evaluate: ({ birthDate }) => !birthDate
           ? { state: "unknown", reason: "Add your date of birth to check the age criterion." }
-          : { state: birthDate >= "1992-04-02" ? "satisfied" : "unknown",
-            reason: "The published standard cutoff is 2 April 1992. Check the full guidelines for exceptions." },
+          : birthDate >= "1992-04-02"
+            ? { state: "satisfied", reason: "The 2027 research-student call sets a standard cutoff of 2 April 1992." }
+            : { state: "unknown", reason: "The standard 2027 cutoff is 2 April 1992; the linked guidelines allow only limited country-situation exceptions. Confirm with the embassy." },
+      },
+      {
+        label: "Field of study",
+        evidence: mext,
+        evaluate: () => ({
+          state: "unknown",
+          reason: "The proposed field must match or be related to prior university study. Confirm the field with the embassy.",
+        }),
       },
     ],
   },
@@ -130,8 +143,15 @@ function matchesEvidence(award: Scholarship, evidence: Evidence, today: string) 
     age >= 0 && age <= 366 * 86400000;
 }
 
+export function eligibilityCoverage(awards: Scholarship[], today: string) {
+  return awards.filter((award) => Object.hasOwn(rulebook, award.slug) &&
+    rulebook[award.slug].mandatory.some(({ evidence, unverifiable }) => !unverifiable && matchesEvidence(award, evidence, today)));
+}
+
 export function evaluate(award: Scholarship, profile: Profile, today: string) {
-  if (bangladeshRoutes.has(award.slug) && profile.nationality !== "BD") {
+  const reviewed = Object.hasOwn(rulebook, award.slug) ? rulebook[award.slug] : undefined;
+  const rules = (reviewed?.mandatory ?? []).filter(({ evidence }) => matchesEvidence(award, evidence, today));
+  if (rules.length && bangladeshRoutes.has(award.slug) && profile.nationality !== "BD") {
     const requirement: Requirement = {
       label: "Route citizenship",
       state: profile.nationality ? "not applicable" : "unknown",
@@ -144,10 +164,10 @@ export function evaluate(award: Scholarship, profile: Profile, today: string) {
       completeness: 0, applicable: profile.nationality ? 0 : 1, alignment: evaluateAlignment([], profile),
     };
   }
-  const reviewed = Object.hasOwn(rulebook, award.slug) ? rulebook[award.slug] : undefined;
-  const rules = (reviewed?.mandatory ?? []).filter(({ evidence }) => matchesEvidence(award, evidence, today));
-  const requirements: Requirement[] = rules.map(({ label, evidence, evaluate }) =>
-    ({ label, evidence, ...evaluate(profile, today) }));
+  const requirements: Requirement[] = rules.map(({ label, evidence, evaluate, unverifiable }) => {
+    const result = evaluate(profile, today);
+    return { label, evidence, ...result, state: unverifiable ? "unknown" : result.state };
+  });
   for (const { label, detail, mandatory } of award.eligibility) {
     if (mandatory === false || requirements.some((entry) => entry.label === label)) continue;
     requirements.push({ label, state: "unknown", reason: detail });
