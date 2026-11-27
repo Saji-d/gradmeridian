@@ -30,9 +30,11 @@ export default async function FamilyShortlistPage() {
         universityApplicationFee(funding).status === "unknown" ? "university application fee" : "",
         funding.scholarshipApplicationFee.status === "unknown" ? "scholarship application fee" : "",
       ].filter(Boolean);
-      return <article key={award.slug} className="workspace-panel detail-section">
+      return <article key={award.slug} className="workspace-panel detail-section shortlist-entry">
         <h2><Link href={`/scholarships/${award.slug}`}>{award.name}</Link></h2>
         <p>{destination(award.countryCode)}</p>
+        <div className="shortlist-columns"><section>
+        <h3>Award and spouse route</h3>
         <p><strong>Student funding.</strong>{" "}
           {funding.tuitionCoverage.sourceUrl && <a href={funding.tuitionCoverage.sourceUrl}>Full tuition</a>}
           {" and "}{funding.stipend.sourceUrl && <a href={funding.stipend.sourceUrl}>{stipendText(funding)}</a>}.
@@ -56,6 +58,7 @@ export default async function FamilyShortlistPage() {
           {funding.familyAllowance.verifiedOn && funding.familyAllowance.sourceUrl
             && <> <a href={funding.familyAllowance.sourceUrl}>Award evidence</a>.</>}</p>
         {unknownFees.length > 0 && <p><strong>Fees still unknown.</strong> {unknownFees.join(", ")}.</p>}
+        </section><section className="shortlist-costs">
         <h3>Monthly costs for two{university ? ` · ${university.name} and destination benchmarks` : ""}</h3>
         <ul>{benchmarks.map(({ label, cost }) => {
           if (!cost) return null;
@@ -65,6 +68,7 @@ export default async function FamilyShortlistPage() {
             {" "}<a href={cost.sourceUrl}>Source checked {formatDate(cost.accessedOn)}</a>. {cost.note}</li>;
         })}</ul>
         {missing.length > 0 && <p><strong>Monthly costs still unknown.</strong> {missing.join(", ")}.</p>}
+        </section></div>
       </article>;
     })}
     <p className="workspace-notice">Awards follow destination priority, then name. Use the planner to compare your own quotes.</p>

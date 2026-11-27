@@ -121,6 +121,13 @@ test("shows sourced variable tuition coverage without overflow on a phone", asyn
 test("shortlists master’s awards using sourced spouse, funding and couple-cost evidence", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/scholarships");
+  const filter = page.getByRole("button", { name: "Filter", exact: true });
+  await expect(page.getByRole("article").first().getByRole("heading")).toBeInViewport();
+  await filter.press("Enter");
+  await expect(page.getByRole("button", { name: "Close filters" })).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(page.getByRole("button", { name: "Close filters" })).toBeHidden();
+  await filter.click();
   await page.getByRole("link", { name: "Spouse-friendly and fully funded shortlist" }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Spouse-friendly and fully funded shortlist");
   const sweden = page.getByRole("article").filter({ hasText: "Swedish Institute Scholarship for Global Professionals" });
