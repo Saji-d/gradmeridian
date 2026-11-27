@@ -41,7 +41,7 @@ export function ApplicationsWorkspace({ page, id: legacyId }: { page: Page; id?:
   const item = record.applications.find((entry) => entry.id === id);
   const visible = record.applications.filter(({ status }) => !filter || status === filter);
 
-  return <div className="workspace-narrow">
+  return <div className="workspace-narrow application-workspace">
     <nav className="chips tabs" aria-label="Application workspace">
       {([["Applications", "applications"], ["Documents", "documents"], ["Calendar", "calendar"],
         ["Reminders", "notifications"], ["Shortlists", "bookmarks"]] as const).map(([label, route]) =>
@@ -50,7 +50,7 @@ export function ApplicationsWorkspace({ page, id: legacyId }: { page: Page; id?:
     </nav>
     {page === "applications" && (id ? (item
       ? <ApplicationDetail key={item.id} item={item} documents={record.documents} save={save} />
-      : <p className="empty">This application is unavailable. <a href="/applications">View applications</a></p>) : <>
+      : <p className="empty">This application is unavailable. <a href="/applications">View applications</a></p>) : <div className="application-board">
       <form className="workspace-panel workspace-form" onSubmit={(event) => {
         event.preventDefault();
         const name = String(new FormData(event.currentTarget).get("name")).trim();
@@ -81,8 +81,8 @@ export function ApplicationsWorkspace({ page, id: legacyId }: { page: Page; id?:
             new Blob([applicationCsv(record.applications)], { type: "text/csv;charset=utf-8" }))}>Export CSV</Button>
         </>}
       </section>
-    </>)}
-    {page === "documents" && <section className="workspace-panel">
+    </div>)}
+    {page === "documents" && <section className="workspace-panel document-checklist">
       <h2>Reusable checklist</h2>
       <p>Mark items you have prepared. Set each application’s requirements in its details.</p>
       <ul className="workspace-event-list">{documentTypes.map((document) => <li key={document}>

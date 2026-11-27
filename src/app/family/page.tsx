@@ -32,7 +32,7 @@ export default async function FamilyPage({ searchParams }: { searchParams: Promi
       <Link key={name} className="chip" prefetch={false} href={toggled(name)} aria-current={chosen.includes(name) ? "true" : undefined}>{label}</Link>)}</nav>
     <div className="section-heading results"><h2>{items.length} {items.length === 1 ? "destination" : "destinations"}</h2></div>
     {chosen.length > 0 && <p className="muted">Destinations where an answer is not confirmed are left out, not assumed to qualify.</p>}
-    {items.length ? <div className="awards">{items.map((item) => {
+    {items.length ? <div className="awards family-ledger">{items.map((item) => {
       const count = awards.filter(({ countryCode }) => countryCode === item.code).length;
       return <article className="award" key={item.code} id={item.code}>
         <h3 className="award-title">{destination(item.code)}</h3>

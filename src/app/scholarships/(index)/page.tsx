@@ -93,18 +93,6 @@ export default async function ScholarshipList({ searchParams }: {
 
   const listing = <>
     <p><Link className="chip" href="/scholarships/family-shortlist">Spouse-friendly and fully funded shortlist</Link></p>
-    <section className="runway" aria-labelledby="runway">
-      <h2 id="runway">Deadlines in the next 12 months</h2>
-      <ol>{months.map(({ month, count }) => {
-        const selected = params.get("month") === month;
-        const content = <><span>{monthName(month, "short")}</span><strong>{count}</strong></>;
-        return <li key={month}>{count || selected
-          ? <Link className="month" prefetch={false} aria-current={selected ? "true" : undefined}
-              aria-label={`${monthName(month)}: ${count} ${count === 1 ? "deadline" : "deadlines"}`}
-              href={withFilter("month", selected ? null : month)}>{content}</Link>
-          : <span className="month">{content}</span>}</li>;
-      })}</ol>
-    </section>
     <nav className="chips" aria-label="Quick filters">{quick.map(([name, value, label]) => {
       const selected = params.get(name) === value;
       return <Link key={name} className="chip" prefetch={false} aria-current={selected ? "true" : undefined}
@@ -123,6 +111,18 @@ export default async function ScholarshipList({ searchParams }: {
       </details>
       <Button type="submit"><Search size={16} aria-hidden="true" /> Search</Button>
     </form>
+    <section className="runway" aria-labelledby="runway">
+      <h2 id="runway">Deadlines in the next 12 months</h2>
+      <ol>{months.map(({ month, count }) => {
+        const selected = params.get("month") === month;
+        const content = <><span>{monthName(month, "short")}</span><strong>{count}</strong></>;
+        return <li key={month}>{count || selected
+          ? <Link className="month" prefetch={false} aria-current={selected ? "true" : undefined}
+              aria-label={`${monthName(month)}: ${count} ${count === 1 ? "deadline" : "deadlines"}`}
+              href={withFilter("month", selected ? null : month)}>{content}</Link>
+          : <span className="month">{content}</span>}</li>;
+      })}</ol>
+    </section>
     <div className="section-heading results"><h2>{total} {total === 1 ? "scholarship" : "scholarships"}</h2>
       <p className="muted">Closed cycles are listed last.</p>
       {filtered && <Link href="/scholarships">Clear filters</Link>}

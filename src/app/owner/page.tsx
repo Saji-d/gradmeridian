@@ -17,7 +17,7 @@ function configured() {
 
 export default async function OwnerPage() {
   const owner = configured() ? await loadOwner() : null;
-  return <div className="workspace-narrow">
+  return <div className="account-layout">
     <Heading title="Owner sign-in" description="For the site owner only. Browsing scholarships, universities, programmes and IELTS needs no account." />
     {!owner ? <p className="workspace-notice" role="status">Owner sign-in is unavailable.</p>
       : owner.state === "guest" ? <SignInForm />

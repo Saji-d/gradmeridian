@@ -21,24 +21,13 @@ export default async function Dashboard() {
   };
   return <>
     <SnapshotNotice />
-    <section className="hero">
-      <div className="hero-copy">
-        <h1>Your world of<br className="hero-break" /> academic opportunities.</h1>
-        <p>Scholarship funding, study destinations and postgraduate programmes from verified sources.</p>
-        <Link href="/scholarships" className={buttonVariants()}>Explore scholarships <ArrowRight size={16} aria-hidden="true" /></Link>
-      </div>
-      <svg className="hero-globe" viewBox="0 0 320 280" fill="none" aria-hidden="true">
-        <circle cx="172" cy="146" r="116" />
-        <ellipse cx="172" cy="146" rx="75" ry="116" />
-        <ellipse cx="172" cy="146" rx="30" ry="116" />
-        <path d="M56 146h232M74 83q98 31 196 0M74 209q98-31 196 0M39 146h266M172 12v267" />
-        <path d="M172 12v18m0 232v17" className="globe-axis" />
-      </svg>
-    </section>
     <div className="dashboard-grid">
-      <section aria-labelledby="yours">
-        <div className="section-heading"><h2 id="yours">Your saved work</h2></div>
-        <div className="overview"><BrowserOverview names={names} /></div>
+      <section className="hero">
+        <div className="hero-copy">
+          <h1>Plan your graduate study</h1>
+          <p>Find verified funding and postgraduate programmes, then keep track of the applications you want to pursue.</p>
+          <Link href="/scholarships" className={buttonVariants()}>Explore scholarships <ArrowRight size={16} aria-hidden="true" /></Link>
+        </div>
       </section>
       <section aria-labelledby="deadlines">
         <div className="section-heading"><h2 id="deadlines">Next scholarship deadlines</h2></div>
@@ -53,6 +42,10 @@ export default async function Dashboard() {
         <p><Link href="/scholarships?sort=deadline" prefetch={false} className="standalone">All scholarships by deadline</Link></p>
       </section>
     </div>
+    <section className="next-step" aria-labelledby="yours">
+      <div className="section-heading"><h2 id="yours">Your saved work</h2></div>
+      <div className="overview"><BrowserOverview names={names} /></div>
+    </section>
     <section className="next-step" aria-labelledby="explore">
       <h2 id="explore">Explore the catalogue</h2>
       <div className="directory catalogue">

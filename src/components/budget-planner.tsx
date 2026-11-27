@@ -551,6 +551,10 @@ export function BudgetPlanner() {
       {rateData.mode === "unavailable" && <p>Original currency amounts are shown without a BDT estimate.</p>}
     </section>
     {(visitor || ready) && <>
+      <nav className="chips tabs planner-jumps" aria-label="Budget plans">
+        <a className="chip" href="#scenario-1-title">Plan 1</a>
+        <a className="chip" href="#scenario-2-title">Plan 2</a>
+      </nav>
       <div className="planner-scenarios">
         {scenarios.map((scenario, index) => <Scenario key={index} index={index + 1} draft={scenario} rateData={rateData}
           setDraft={(edit) => saveScenario(index, edit)} />)}
