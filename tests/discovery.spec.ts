@@ -21,7 +21,10 @@ test("shows key facts on each scholarship and filters from chips and the deadlin
   await page.goto("/scholarships?month=2000-01");
   await expect(page.getByRole("heading", { name: "0 scholarships" })).toBeVisible();
   await page.goto("/scholarships");
-  const months = page.getByRole("region", { name: "Deadlines in the next 12 months" }).getByRole("link");
+  const timeline = page.locator(".runway");
+  await timeline.getByText("Deadlines in the next 12 months", { exact: true }).press("Enter");
+  await expect(timeline).toHaveAttribute("open", "");
+  const months = timeline.getByRole("link");
   if (!await months.count()) return;
   const month = months.first();
   const count = Number((await month.getAttribute("aria-label"))!.match(/: (\d+)/)![1]);

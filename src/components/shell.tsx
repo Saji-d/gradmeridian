@@ -40,7 +40,7 @@ export function Shell({ children }: { children: ReactNode }) {
   const otherLinks = isIelts ? ieltsPractice : studyWorkspace;
   const matches = { href: "/my-matches", label: "My Matches", icon: Target };
   const groups = isIelts
-    ? [["Skills and overview", mainLinks], ["Study and resources", otherLinks]] as const
+    ? [["Overview and practice", mainLinks], ["Study and resources", otherLinks]] as const
     : [
       ["Explore", [...mainLinks.filter(({ href }) => href !== "/family" && href !== "/planner"), matches]],
       ["Plan your move", mainLinks.filter(({ href }) => href === "/family" || href === "/planner")],

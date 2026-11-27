@@ -61,7 +61,7 @@ test("searches and filters resources and mock tests with counts and an empty sta
   await page.setViewportSize(phone);
   await page.goto("/ielts/resources");
   await expect(page.getByRole("heading", { name: "44 resources" })).toBeVisible();
-  await page.getByLabel("Skill").selectOption("writing");
+  await page.getByRole("combobox", { name: "Skill", exact: true }).selectOption("writing");
   await page.getByRole("button", { name: "Apply filters" }).click();
   await expect(page.getByRole("heading", { name: "7 resources" })).toBeVisible();
   await page.getByRole("link", { name: /Remove filter Skill/ }).click();

@@ -104,15 +104,15 @@ export default async function ScholarshipList({ searchParams }: {
       <label>Sort by <select name="sort" defaultValue={sort}>
         {Object.entries(sorts).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
       </select></label>
+      <Button type="submit"><Search size={16} aria-hidden="true" /> Search</Button>
       <details className="more-filters" open={facets.some(({ name }) => name !== "country" && name !== "funding" && params.has(name)) || undefined}>
         <summary>More filters</summary>
         <div className="filters">{facets.filter(({ name, options }) => name !== "country" && name !== "funding" && options.length).map(facet)}</div>
         <p className="muted">Check the official sources for programme-specific requirements and dates.</p>
       </details>
-      <Button type="submit"><Search size={16} aria-hidden="true" /> Search</Button>
     </form>
-    <section className="runway" aria-labelledby="runway">
-      <h2 id="runway">Deadlines in the next 12 months</h2>
+    <details className="runway" open={params.has("month") || undefined}>
+      <summary>Deadlines in the next 12 months</summary>
       <ol>{months.map(({ month, count }) => {
         const selected = params.get("month") === month;
         const content = <><span>{monthName(month, "short")}</span><strong>{count}</strong></>;
@@ -122,7 +122,7 @@ export default async function ScholarshipList({ searchParams }: {
               href={withFilter("month", selected ? null : month)}>{content}</Link>
           : <span className="month">{content}</span>}</li>;
       })}</ol>
-    </section>
+    </details>
     <div className="section-heading results"><h2>{total} {total === 1 ? "scholarship" : "scholarships"}</h2>
       <p className="muted">Closed cycles are listed last.</p>
       {filtered && <Link href="/scholarships">Clear filters</Link>}

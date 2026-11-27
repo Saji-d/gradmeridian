@@ -8,7 +8,7 @@ Use the semantic tokens in `src/app/globals.css`. Light mode uses chalk, forest 
 
 - A row answers "can I apply, by when, what does it pay" before it is opened: status, deadline in Asia/Dhaka, funding, tuition coverage, living support, Bangladeshi eligibility, application fee and verification date. Longer text goes in the row's disclosure.
 - Unknown is shown as "Not verified" or "Not researched yet". It is never zero, free or confirmed.
-- Keep the twelve-month deadline strip close to the scholarship filters and results. Use ruled rows and tabular numerals for dates and financial values.
+- Keep the twelve-month deadline strip in a disclosure near the scholarship filters and results. Open it when a deadline month is selected. Use ruled rows and tabular numerals for dates and financial values.
 
 ## Overview and long pages
 
