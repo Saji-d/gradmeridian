@@ -2917,6 +2917,814 @@
       "verifiedOn": "2026-11-28",
       "applicationProcedure": null,
       "applicationFee": "Unknown; the university admissions fee is required but its amount is not stated on the checked scholarship pages."
+    },
+    {
+      "slug": "daad-study-scholarships-stem-2027",
+      "name": "DAAD Study Scholarships for STEM Disciplines 2027/28",
+      "provider": "DAAD",
+      "providerType": "government",
+      "countryCode": "DE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Computer science",
+        "Computer engineering",
+        "Artificial intelligence",
+        "Engineering",
+        "Mathematics"
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Stipend",
+          "detail": "€992 per month for graduates; funding 10–24 months."
+        },
+        {
+          "label": "Study allowance",
+          "detail": "€460 per year."
+        },
+        {
+          "label": "Insurance",
+          "detail": "Payments towards health, accident and personal liability insurance."
+        },
+        {
+          "label": "Travel",
+          "detail": "Travel allowance on application."
+        },
+        {
+          "label": "Family",
+          "detail": "Monthly allowance for accompanying family may be available under conditions."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Country and level",
+          "detail": "High-achieving applicants from developing/emerging countries; DAAD country-filtered listing includes Bangladesh; must have a first degree by the deadline and not already hold a master’s.",
+          "mandatory": true
+        },
+        {
+          "label": "Field and host",
+          "detail": "Complete full-time on-campus STEM master’s at state/state-recognised German university; programme must be tuition-free.",
+          "mandatory": true
+        },
+        {
+          "label": "Timing",
+          "detail": "Master’s starts winter term 2027/28; no more than 15 months resident in Germany at deadline; most recent degree generally within six years.",
+          "mandatory": true
+        },
+        {
+          "label": "Language",
+          "detail": "At least B1 in the language of instruction; programme-specific admission language rules also apply.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027/28",
+        "opens": "2026-06-01",
+        "closes": "2026-10-21",
+        "notes": "Bangladesh-filtered DAAD record gives deadline 21 October 2026; closed. Decision approx. February 2027; funding starts October 2027.",
+        "academicYear": "2027/28",
+        "intake": "Winter term 2027/28",
+        "confirmedClosed": true
+      },
+      "summary": "DAAD scholarship supporting a complete tuition-free STEM master’s in Germany, including computer science and engineering.",
+      "officialUrl": "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/",
+      "applicationUrl": "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/",
+      "sources": [
+        {
+          "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database.pdf?daad=&detail=57742130&intention=&origin=&page=1&q=stem&status=&subjectGrps=",
+          "covers": "STEM subject/degree scope, tuition-free requirement, award, duration and benefits."
+        },
+        {
+          "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database.pdf?daad=1&detail=57742130&intention=1&origin=54&page=1&q=&status=3&subjectGrps=",
+          "covers": "Bangladesh country-filtered application deadline and selection timing."
+        },
+        {
+          "url": "https://www.daad.de/en/study-and-research-in-germany/scholarships/important-information-for-scholarship-applicants/",
+          "covers": "DAAD application and supplementary benefit conditions."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "Family-member allowance is conditional and its amount/criteria depend on DAAD supplementary rules. Tuition waiver is not paid by DAAD; eligible master programme must itself be tuition-free. University application fee/semester contribution depends on chosen institution."
+      ],
+      "verifiedOn": "2026-11-28",
+      "applicationProcedure": "Apply through DAAD portal and separately apply for admission to a tuition-free German STEM master’s; provide admission by funding start if unavailable at scholarship application.",
+      "applicationFee": "Unknown; no scholarship application fee stated by DAAD."
+    },
+    {
+      "slug": "bonn-deutschlandstipendium-2026",
+      "name": "Deutschlandstipendium at the University of Bonn 2026/27",
+      "provider": "University of Bonn",
+      "providerType": "university",
+      "countryCode": "DE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "All fields",
+        "Computer science",
+        "Information systems",
+        "Data science"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Stipend",
+          "detail": "€300 monthly for at least two semesters; duration no longer than standard study period."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Nationality and degree",
+          "detail": "All nationalities and degree programmes including master’s; doctoral candidates excluded.",
+          "mandatory": true
+        },
+        {
+          "label": "Admission/enrolment",
+          "detail": "Must be enrolled at or intend to begin a qualifying degree at University of Bonn during the funding period.",
+          "mandatory": true
+        },
+        {
+          "label": "Merit",
+          "detail": "Outstanding academic performance; extracurricular and non-academic engagement also considered.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2026/27",
+        "opens": null,
+        "closes": "2026-05-18",
+        "notes": "Closed. Bonn new applications for 2026/27 closed 18 May 2026; next call dates not published on checked page.",
+        "academicYear": "2026/27",
+        "intake": "2026/27",
+        "confirmedClosed": true
+      },
+      "summary": "Merit-based monthly stipend for students enrolled or about to start a degree at the University of Bonn.",
+      "officialUrl": "https://www.uni-bonn.de/en/studying/consultation-and-service/financing-and-support/the-deutschlandstipendium",
+      "applicationUrl": "https://www.uni-bonn.de/en/studying/consultation-and-service/financing-and-support/the-deutschlandstipendium",
+      "sources": [
+        {
+          "url": "https://www.uni-bonn.de/en/studying/consultation-and-service/financing-and-support/the-deutschlandstipendium",
+          "covers": "University-level degree and nationality eligibility."
+        },
+        {
+          "url": "https://www.uni-bonn.de/en/studying/consultation-and-service/financing-and-support/the-deutschlandstipendium/application",
+          "covers": "2026/27 deadline and application documentation."
+        },
+        {
+          "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database.pdf?daad=&detail=10000207&intention=&origin=&page=1&q=br&status=&subjectGrps=",
+          "covers": "Federal Deutschlandstipendium value, duration, application criteria and institution-specific selection."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "No tuition or application-fee waiver is stated. Call states no family allowance. The next funding call is unpublished."
+      ],
+      "verifiedOn": "2026-11-28",
+      "applicationProcedure": "Apply via Bonn’s scholarship server; applicants need complete application documents by the call deadline.",
+      "applicationFee": "Unknown; Bonn’s scholarship call does not publish a separate application fee."
+    },
+    {
+      "slug": "lut-masters-second-year-scholarship-2027",
+      "name": "LUT University Master’s Second-Year Scholarship 2027",
+      "provider": "LUT University",
+      "providerType": "university",
+      "countryCode": "FI",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Computer science",
+        "Software engineering",
+        "Information systems",
+        "Data science",
+        "Engineering"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 33,
+      "benefits": [
+        {
+          "label": "Second-year scholarship",
+          "detail": "€5,000 tuition discount for year two, reducing the €15,000 annual fee to €10,000; requires 60 ECTS in approved study plan by 31 July and timely tuition payment."
+        },
+        {
+          "label": "Early bird discount",
+          "detail": "Separate first-year €5,000 tuition discount if remaining €10,000 is paid within 21 days of admission; not a stipend."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Fee status",
+          "detail": "Non-EU/EEA/Swiss fee-paying master’s students; Bangladesh qualifies under the published fee-liable status.",
+          "mandatory": true
+        },
+        {
+          "label": "Academic progress",
+          "detail": "At least 60 ECTS completed in first academic year in accordance with personal study plan.",
+          "mandatory": true
+        },
+        {
+          "label": "Payment",
+          "detail": "Pay the second-year tuition fee by the deadline; progress is checked automatically.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": "2026-10-01",
+        "closes": "2027-03-31",
+        "notes": "Applications for regular master’s admissions for autumn 2027. Scholarship for the second year is assessed after first academic year; no initial scholarship application is described.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "Progress-based partial tuition reduction in the second academic year for regular master’s students at LUT University.",
+      "officialUrl": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+      "applicationUrl": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+      "sources": [
+        {
+          "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+          "covers": "2027 intake scholarship amount and academic progress conditions."
+        },
+        {
+          "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/regular-admission-masters-studies",
+          "covers": "2027 admissions dates and tuition amount/application fee references."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "No living stipend, travel support, insurance benefit or family allowance is stated. Finland national application fee is charged separately by the national application service."
+      ],
+      "verifiedOn": "2026-11-28",
+      "applicationProcedure": "Apply for an eligible regular master’s programme in the 2027 admission round; second-year scholarship is automatically awarded after required progress.",
+      "applicationFee": "Unknown; a national €100 application fee applies to non-EU/EEA applicants and amount is sourced in the university admissions FAQ."
+    },
+    {
+      "slug": "jyu-continuing-student-scholarship-2027",
+      "name": "University of Jyväskylä Scholarship for Continuing Master’s Students 2027",
+      "provider": "University of Jyväskylä",
+      "providerType": "university",
+      "countryCode": "FI",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Computer science",
+        "Artificial intelligence",
+        "Data science",
+        "Information systems",
+        "Software engineering"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Tuition discount",
+          "detail": "€3,000–€6,000 for the second year depending on programme tuition fee (€10,000–€16,000); at least 55 ECTS during first year required."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Study status",
+          "detail": "For tuition-fee-liable continuing master’s students; no university-level first-year scholarship for 2027 intake.",
+          "mandatory": true
+        },
+        {
+          "label": "Academic progress",
+          "detail": "At least 55 ECTS of degree studies during the first year to qualify for second-year award.",
+          "mandatory": true
+        },
+        {
+          "label": "Programme scope",
+          "detail": "Not available to joint-degree students completing part of their studies outside Finland.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": null,
+        "closes": null,
+        "notes": "First-year admission round is January 2027. Continuing scholarship application takes place in spring after the first year; exact dates unpublished. This is a second-year scholarship, not available at admission.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "Continuing-student tuition scholarship for eligible master’s students at the University of Jyväskylä; amount varies by programme fee.",
+      "officialUrl": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
+      "applicationUrl": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
+      "sources": [
+        {
+          "url": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
+          "covers": "2027 intake scope, lack of first-year scholarships, continuing scholarship amounts and academic-progress conditions."
+        },
+        {
+          "url": "https://www.jyu.fi/en/study-with-us/faq/faq-tuition-fees-scholarships",
+          "covers": "Tuition fees and 2027 scholarship FAQ."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "No stipend, travel, insurance or family support is stated. Exact spring scholarship application dates are unpublished."
+      ],
+      "verifiedOn": "2026-11-28",
+      "applicationProcedure": "Apply to a JYU master’s programme for autumn 2027; after year one apply in the spring scholarship round and meet 55-ECTS progress requirement.",
+      "applicationFee": "Unknown; university page does not state a separate application fee for the continuing scholarship."
+    },
+    {
+      "slug": "oulu-masters-continuing-tuition-waiver-2027",
+      "name": "University of Oulu Master’s Continuing-Student Tuition Fee Waiver 2027",
+      "provider": "University of Oulu",
+      "providerType": "university",
+      "countryCode": "FI",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Computer science",
+        "Software engineering",
+        "Information systems",
+        "Artificial intelligence",
+        "Data science"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 30,
+      "benefits": [
+        {
+          "label": "Second-year tuition waiver",
+          "detail": "30% of annual tuition for Computer Science and Engineering and Software Engineering and Information Systems after 60 ECTS in approved study plan; programme fees are €10,000 per year."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Fee status",
+          "detail": "For applicants liable for tuition fees; non-EU/EEA citizens pay tuition unless an exemption applies.",
+          "mandatory": true
+        },
+        {
+          "label": "Academic progress",
+          "detail": "At least 60 ECTS in the preceding academic year, including programme-required Finnish language studies.",
+          "mandatory": true
+        },
+        {
+          "label": "Programme selection",
+          "detail": "Published waiver applies to Computer Science and Engineering, Software Engineering and Information Systems and other named programmes.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": "2027-01-07",
+        "closes": "2027-01-21",
+        "notes": "Joint application for autumn 2027. The waiver applies from year two after academic progress; no separate scholarship application deadline is stated.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "Thirty-percent second-year tuition waiver for selected University of Oulu master’s programmes relevant to CSE, software engineering and information systems.",
+      "officialUrl": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+      "applicationUrl": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+      "sources": [
+        {
+          "url": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+          "covers": "Master’s tuition waiver percentages and academic progress requirements for 2027 starts."
+        },
+        {
+          "url": "https://www.oulu.fi/en/apply/masters-software-engineering-and-information-systems",
+          "covers": "Software Engineering and Information Systems programme name, degree, language and 2027 application period."
+        },
+        {
+          "url": "https://www.oulu.fi/en/apply/how-apply/applying-masters-programmes/deadlines",
+          "covers": "2027 joint application and document timeline."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "No stipend, travel, insurance or family support is stated. This is a continuing-student tuition waiver, not an admission-time scholarship."
+      ],
+      "verifiedOn": "2026-11-28",
+      "applicationProcedure": "Apply through the 2027 Finnish joint application; progress is assessed after the first academic year.",
+      "applicationFee": "Unknown; national application fee is payable for non-EU applicants but the amount is not stated on these Oulu pages."
+    },
+    {
+      "slug": "padua-international-excellence-2026",
+      "name": "Padua International Excellence Scholarship 2026/27",
+      "provider": "University of Padua",
+      "providerType": "university",
+      "countryCode": "IT",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Computer science",
+        "Computer engineering",
+        "Cybersecurity",
+        "Data science",
+        "Artificial intelligence"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Stipend",
+          "detail": "€8,000 gross per academic year in two instalments."
+        },
+        {
+          "label": "Tuition",
+          "detail": "Exemption from student tuition fees; regional fee and revenue stamp remain payable. Master’s award duration up to two years."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Nationality and residence",
+          "detail": "Applicant must not hold Italian citizenship (unless dual citizen) and must not be resident in Italy when applying.",
+          "mandatory": true
+        },
+        {
+          "label": "Prior degree",
+          "detail": "For master’s applicants, hold a foreign degree diploma.",
+          "mandatory": true
+        },
+        {
+          "label": "Programme",
+          "detail": "Apply to an English-taught degree programme at University of Padua by its deadline; application automatically enters eligible candidates in scholarship selection.",
+          "mandatory": true
+        },
+        {
+          "label": "Selection",
+          "detail": "Teaching committee selects admitted candidates based on academic excellence and prior academic career.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2026/27",
+        "opens": null,
+        "closes": null,
+        "notes": "The official page links the 2026/27 call but no scholarship application deadline is stated in the reviewed award summary; programme-specific admission deadlines govern. 2027/28 call not yet available on checked page.",
+        "academicYear": "2026/27",
+        "intake": "2026/27",
+        "confirmedClosed": true
+      },
+      "summary": "Merit award for talented international students admitted to English-taught University of Padua degrees; includes a tuition exemption and yearly gross allowance.",
+      "officialUrl": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+      "applicationUrl": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+      "sources": [
+        {
+          "url": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+          "covers": "Award amount, fee exemption, nationality/residence/degree requirements, duration and selection conditions."
+        },
+        {
+          "url": "https://www.protocollo.unipd.it/albo/viewer?view=files%2F016443011-UNPD0Z9-867fef6f-acdf-40fc-99f6-a49c973d9263-001.pdf",
+          "covers": "Official 2026/27 selection call and programme-level award allocation."
+        },
+        {
+          "url": "https://www.unipd.it/en/borse-studio-agevolazioni-studenti-internazionali",
+          "covers": "International scholarship options and English-taught programme eligibility."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "The 2027/28 call and its dates are unpublished. Only the regional fee and revenue stamp remain payable. No family/dependant benefit is stated."
+      ],
+      "verifiedOn": "2026-11-28",
+      "applicationProcedure": "Apply to an eligible English-taught degree programme; candidates meeting requirements are automatically considered.",
+      "applicationFee": "Unknown; the scholarship does not require a separate application, but degree programme admission may have a fee."
+    },
+    {
+      "slug": "padua-regional-scholarship-2026",
+      "name": "University of Padua Regional Scholarship 2026/27",
+      "provider": "ESU Veneto / University of Padua",
+      "providerType": "university",
+      "countryCode": "IT",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "All fields",
+        "Computer science",
+        "Engineering",
+        "Information systems"
+      ],
+      "fundingType": "variable",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Tuition",
+          "detail": "Tuition fee exemption and refund of regional tax for eligible awardees."
+        },
+        {
+          "label": "Cash and services",
+          "detail": "Scholarship paid partly in cash and partly in services such as accommodation and meals; amount depends on family economic status and resident/commuter/non-resident classification."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Nationality",
+          "detail": "International students from EU and non-EU countries may apply.",
+          "mandatory": true
+        },
+        {
+          "label": "Degree",
+          "detail": "Enrolling in a bachelor’s, master’s or single-cycle master’s; already holding a same-level or higher qualification excludes eligibility.",
+          "mandatory": true
+        },
+        {
+          "label": "Financial and merit criteria",
+          "detail": "Meet income/property thresholds and academic credit requirements; foreign household income documents are required for ISEE Parificato.",
+          "mandatory": true
+        },
+        {
+          "label": "Application steps",
+          "detail": "Submit fee-reduction request, request ISEE/ISEE Parificato and complete enrolment within the specified call deadlines.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2026/27",
+        "opens": null,
+        "closes": "2026-09-30",
+        "notes": "Closed. Application steps for 2026/27 had to be completed by 30 September 2026; the checked University page links the call. Amounts depend on economic status and student classification.",
+        "academicYear": "2026/27",
+        "intake": "2026/27",
+        "confirmedClosed": true
+      },
+      "summary": "Need-based regional right-to-study support for enrolled University of Padua degree students, combining tuition exemption with cash and services.",
+      "officialUrl": "https://www.unipd.it/en/borse-studio-regionali",
+      "applicationUrl": "https://www.unipd.it/en/borse-studio-regionali",
+      "sources": [
+        {
+          "url": "https://www.unipd.it/en/borse-studio-regionali",
+          "covers": "International student eligibility, 2026/27 deadline, ISEE documentation, income/merit criteria, tuition exemption and service benefits."
+        },
+        {
+          "url": "https://www.unipd.it/en/borse-studio-agevolazioni-studenti-internazionali",
+          "covers": "Financial support opportunities for international students."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "2027/28 call not published on checked page. Benefit amounts vary by household income and student status. No family/dependant allowance statement is published."
+      ],
+      "verifiedOn": "2026-11-28",
+      "applicationProcedure": "Submit online request for fee reduction/ISEE Parificato and enrol by the annual call deadline.",
+      "applicationFee": "Unknown; no separate application fee for the regional award is stated."
+    },
+    {
+      "slug": "stockholm-university-scholarship-scheme-2027",
+      "name": "Stockholm University Scholarship Scheme 2027",
+      "provider": "Stockholm University",
+      "providerType": "university",
+      "countryCode": "SE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Computer science",
+        "Data science",
+        "Information systems",
+        "Artificial intelligence"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Tuition",
+          "detail": "Covers the whole tuition fee for a master’s programme; living costs are not covered."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Citizenship and fee status",
+          "detail": "Citizen of a country outside EU/EEA/Switzerland and liable to pay tuition fees.",
+          "mandatory": true
+        },
+        {
+          "label": "Admission",
+          "detail": "Admitted to a Stockholm University master’s programme in the first international admission round.",
+          "mandatory": true
+        },
+        {
+          "label": "Selection",
+          "detail": "Based on academic merits; priority to applicants who list Stockholm University as first choice.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "Autumn 2027",
+        "opens": null,
+        "closes": null,
+        "notes": "Scholarship form invitation is sent to eligible students after admission results. The 2027 scholarship application dates and separate award call were not stated on the checked page.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "Full-tuition award for fee-paying international master’s students admitted to Stockholm University in the first admission round.",
+      "officialUrl": "https://www.su.se/scholarships",
+      "applicationUrl": "https://www.su.se/scholarships",
+      "sources": [
+        {
+          "url": "https://www.su.se/scholarships",
+          "covers": "Scholarship coverage, fee-paying eligibility, first-round admission and selection criteria."
+        },
+        {
+          "url": "https://www.su.se/english/education/how-to-apply",
+          "covers": "General international master’s application process and deadlines."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "Exact 2027 scholarship dates and programme-specific eligibility need confirmation from the invitation. No living allowance or family/dependant support is stated."
+      ],
+      "verifiedOn": "2026-11-28",
+      "applicationProcedure": "Apply to an eligible Stockholm University master’s programme in the first international admission round; eligible candidates are sent scholarship instructions after admission results.",
+      "applicationFee": "Unknown; national university-admission application fee applies to fee-paying applicants, but amount is not stated on the scholarship page."
+    },
+    {
+      "slug": "edisu-pavia-ordinary-scholarship-2026",
+      "name": "EDiSU Pavia Ordinary Scholarship 2026/27",
+      "provider": "EDiSU Pavia",
+      "providerType": "public_agency",
+      "countryCode": "IT",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "All fields",
+        "Computer science",
+        "Engineering",
+        "Information systems",
+        "Data science",
+        "Artificial intelligence"
+      ],
+      "fundingType": "variable",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Cash and services",
+          "detail": "Award combines a variable cash share with services; amount depends on student status and household economic situation."
+        },
+        {
+          "label": "Tuition",
+          "detail": "Eligible scholarship holders receive university fee exemption subject to the call rules and merit requirements."
+        },
+        {
+          "label": "Accommodation and meals",
+          "detail": "Accommodation and canteen services are among the benefits applied for through the same EDiSU process; availability and award depend on call conditions."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Nationality",
+          "detail": "Foreign students may apply, including non-EU students. Bangladesh is not excluded by the published international eligibility rules.",
+          "mandatory": true
+        },
+        {
+          "label": "Enrolment",
+          "detail": "Must enrol in an eligible University of Pavia degree programme for 2026/27 by the call deadline.",
+          "mandatory": true
+        },
+        {
+          "label": "Economic status",
+          "detail": "Overseas students submit household income and asset documents for the required equivalent means assessment. Household composition rules apply; the call specifies when a spouse is included for an independent student.",
+          "mandatory": true
+        },
+        {
+          "label": "Merit",
+          "detail": "Meet first-year or subsequent-year credit requirements in the call and attachments.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [
+        "Household income and asset documents for overseas students",
+        "Academic records as required by the call"
+      ],
+      "cycle": {
+        "label": "2026/27",
+        "opens": null,
+        "closes": "2026-09-15",
+        "notes": "Closed. Application deadline was 15:00 on 15 September 2026.",
+        "academicYear": "2026/27",
+        "intake": "2026/27",
+        "confirmedClosed": true
+      },
+      "summary": "Need-based regional support for eligible students enrolled at the University of Pavia, combining a variable cash share and services with conditional tuition relief.",
+      "officialUrl": "https://www.edisu.pv.it/en/services/call-for-ordinary-scholarship/",
+      "applicationUrl": "https://www.edisu.pv.it/en/services/call-for-ordinary-scholarship/",
+      "sources": [
+        {
+          "url": "https://www.edisu.pv.it/en/services/call-for-ordinary-scholarship/",
+          "covers": "2026/27 call, University of Pavia enrolment, online application and 15 September 2026 deadline."
+        },
+        {
+          "url": "https://www.edisu.pv.it/en/download/4769/?tmstv=1795809854",
+          "covers": "2026/27 call rules for foreign students, income documentation, spouse/household composition, merit, cash/services and tuition fee exemption."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "Award cash amount varies with household economic status and student classification; no fixed amount is published on summary page. 2027/28 call not yet verified. No application fee or dependent allowance statement found."
+      ],
+      "verifiedOn": "2026-11-28",
+      "applicationProcedure": "Apply online through EDiSU student services by the call deadline; a single application can request eligible benefits.",
+      "applicationFee": "Unknown; no fee statement found in checked official call pages."
+    },
+    {
+      "slug": "turku-masters-continuing-student-scholarship-2027",
+      "name": "University of Turku Continuing Student Scholarship 2027",
+      "provider": "University of Turku",
+      "providerType": "university",
+      "countryCode": "FI",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "All fields",
+        "Computer science",
+        "Engineering",
+        "Information systems",
+        "Data science"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 50,
+      "benefits": [
+        {
+          "label": "Tuition discount",
+          "detail": "50% of tuition fee for the next study year for students meeting the university’s predetermined academic progress criteria."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Tuition-fee liability",
+          "detail": "For students subject to tuition fees, including non-EU/EEA students such as Bangladeshis.",
+          "mandatory": true
+        },
+        {
+          "label": "Academic progress",
+          "detail": "Scholarship is based on studies completed at the University of Turku and the student must meet the predetermined progress criteria.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027/28 continuing students",
+        "opens": null,
+        "closes": null,
+        "notes": "2027/28 dates not published. This continuing-student award is based on academic progress; it is not an entry scholarship.",
+        "academicYear": "2027/28",
+        "intake": "2027/28",
+        "confirmedClosed": false
+      },
+      "summary": "A partial tuition-fee scholarship for eligible tuition-fee-liable master’s students continuing at the University of Turku.",
+      "officialUrl": "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees",
+      "applicationUrl": "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees",
+      "sources": [
+        {
+          "url": "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees",
+          "covers": "Tuition-fee liability, no entry-year tuition scholarship, 50% next-year scholarship based on University of Turku study progress."
+        },
+        {
+          "url": "https://www.utu.fi/en/news/press-release/university-of-turkus-international-degree-programmes-open-for-applications-on-7",
+          "covers": "Confirms since 2026 entry awards are not provided and continuing students may receive 50% tuition coverage if progress criteria are met."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "2027/28 specific progress thresholds, dates, application fee, and family/dependant conditions were not stated on the checked pages."
+      ],
+      "verifiedOn": "2026-11-28",
+      "applicationProcedure": "Follow University of Turku continuing-student scholarship procedures and meet the predetermined study progress criteria.",
+      "applicationFee": "Unknown; no separate fee statement for this continuing scholarship."
     }
   ]
 }
