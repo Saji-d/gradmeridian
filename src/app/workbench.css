@@ -451,3 +451,11 @@
   .award-results .bookmark-action button { min-width: 44px; padding-inline: .55rem; }
   .funding-search .page-heading > p:not(.verified) { font-size: .87rem; }
 }
+@media (min-width: 1001px) {
+  .content:has(> .funding-search) { padding-top: 1.15rem; }
+  .funding-search .page-heading > p:not(.verified) { max-width: none; font-size: .88rem; }
+  .award-results .award { padding-block: .46rem .4rem; }
+  .award-results .application-window { max-width: 19rem; }
+  .award-results .key-facts { margin-block: .27rem; }
+  .award-footer .award-evidence summary { min-height: 32px; }
+}
