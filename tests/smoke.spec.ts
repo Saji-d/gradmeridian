@@ -28,7 +28,7 @@ test("browses verified data, filters, theme and IELTS from the production build"
   await page.getByRole("link", { name: "Explore scholarships" }).click();
   await page.getByRole("textbox", { name: "Search" }).fill("daad");
   await page.getByRole("combobox", { name: "Destination", exact: true }).selectOption("DE");
-  await page.getByRole("button", { name: "Search" }).click();
+  await page.getByRole("button", { name: "Apply filters" }).click();
   await expect(page).toHaveURL(/country=DE/);
   await page.getByRole("link", { name: /Development-Related Postgraduate Courses/ }).click();
   await expect(page.getByRole("heading", { name: "Verification gaps" })).toBeVisible();
