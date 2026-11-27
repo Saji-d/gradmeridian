@@ -342,6 +342,18 @@ function Scenario({
       </select>
       <small>Changing the award clears this plan’s inputs.</small>
     </label>
+    <section className={`planner-result${estimate.complete ? " is-complete" : ""}`} aria-live="polite">
+      <h3>Estimated funding gap</h3>
+      {estimate.complete
+        ? <p className="planner-total">BDT {displayNumber(estimate.gapBdt!)}</p>
+        : <><p className="planner-total">Incomplete estimate</p>
+          <p>Missing or unconfirmed:</p>
+          <ul>{estimate.missing.map((item) => <li key={item}>{item}</li>)}</ul></>}
+      {estimate.complete && <>
+        <p>Costs: BDT {displayNumber(estimate.expensesBdt!)} · confirmed stipend and family allowance: BDT {displayNumber(estimate.fundingBdt!)}</p>
+        <p>A negative gap is an estimated surplus, not a guarantee of affordability.</p>
+      </>}
+    </section>
     {award && <>
       <p className="planner-country">{destination(award.countryCode)} · {award.name}</p>
       <label className="planner-award">University (optional)
@@ -445,18 +457,6 @@ function Scenario({
         })}</ul> : <p>Not confirmed for this destination.</p>}
       </section>
     </>}
-    <section className={`planner-result${estimate.complete ? " is-complete" : ""}`} aria-live="polite">
-      <h3>Estimated funding gap</h3>
-      {estimate.complete
-        ? <p className="planner-total">BDT {displayNumber(estimate.gapBdt!)}</p>
-        : <><p className="planner-total">Incomplete estimate</p>
-          <p>Missing or unconfirmed:</p>
-          <ul>{estimate.missing.map((item) => <li key={item}>{item}</li>)}</ul></>}
-      {estimate.complete && <>
-        <p>Costs: BDT {displayNumber(estimate.expensesBdt!)} · confirmed stipend and family allowance: BDT {displayNumber(estimate.fundingBdt!)}</p>
-        <p>A negative gap is an estimated surplus, not a guarantee of affordability.</p>
-      </>}
-    </section>
   </section>;
 }
 

@@ -1,22 +1,24 @@
 # GradMeridian v2 design
 
-## Live review
+The live production dashboard puts its introductory block above the deadlines and repeats routes from the sidebar in a catalogue tile strip. The first revision changed the palette and type but still used the same two persistent navigation regions and put discovery ahead of personal work. At a 900-pixel desktop height the vertical route list required its own scroll. On scholarship search, the long stack of shortcuts and filters competed with the first result.
 
-Installed Chrome captures at 390, 768 and 1440 pixels showed a large decorative hero before the first deadline, a three-row mobile header, and closely matched visual weight for saved work and urgent dates. Scholarships stacked the timeline, quick filters and form before the first result. IELTS practice and secondary reference links needed a clearer priority. The planner's nested borders made it difficult to distinguish inputs from totals.
+## Visual directions
 
-## Directions
+The three local browser studies use the same bundled DM Sans and Source Serif 4 files as the app. Each shows a light and dark treatment with a route index, action and ledger.
 
-| Direction | Light / dark | Type | Preview components |
-| --- | --- | --- | --- |
-| Field Notes | Chalk and forest / graphite and celadon | Source Serif 4 for headings, DM Sans for controls and reading | Deadline ledger, route tabs, solid actions, tinted work areas |
-| Reading Room | Pink-white and mulberry / aubergine and rose | Geometric sans for headlines and controls | Split welcome, tinted reading panel, rose action |
+| Direction | Light and dark surfaces | Composition |
+| --- | --- | --- |
+| Index and Agenda | Lilac paper and violet ink, then aubergine and lilac | Horizontal route index, saved-work register and a dated agenda |
+| Admissions Desk | Porcelain and oxide, then walnut and apricot | Persistent search workspace with subjects on the narrow side and records opposite |
+| Study Journal | Glacial blue and petrol, then deep blue and cyan | Full-width working heading followed by an ordered practice queue |
 
-The local verification folder contains both direction studies in light and dark, with system stand-ins for typography. Field Notes won because the same restrained system can carry a dense scholarship ledger and a structured IELTS sequence. Serif headings establish the academic identity while sans-serif controls keep requirements, dates and scores easy to scan. Forest and celadon provide a consistent action color across both themes. The accent tint, border and text together indicate selection.
+Index and Agenda gives the overview and the route system a common hierarchy. Its tabular dates and ruled records fit an evidence-heavy catalogue. Stronger violet marks actions and selection while green, amber and grey indicate labelled status. A dark masthead unifies the two modules in both modes. IELTS carries the shared identity into a linear curriculum and a separate practice plan.
 
 ## Layout and interaction
 
-- The desktop sidebar groups routes by purpose. Compact screens use a section disclosure with the current location beside the control.
-- The study overview places discovery and deadlines alongside each other, followed by personal work and the catalogue index.
-- Catalogue rows, source facts and comparison tables use consistent ruling and tabular numerals. Forms use section breaks and visible field boundaries.
-- IELTS leads with skill selection and puts the study sequence and reference library below it. Practice forms and recorded progress use the same layouts and controls as the application workspace.
-- Native controls, CSS transitions and a short dialog entrance carry the motion. The stylesheet enables motion only when reduced motion is off. No animation dependency is shipped.
+- Desktop uses a two-level horizontal index. The masthead holds the module links, search and theme. A flat route band holds frequent destinations, with grouped disclosures for secondary routes. Phones and tablets use a bottom dock with home, funding, IELTS and a section menu.
+- The dashboard has a quick-entry strip and two working regions for saved work and the upcoming deadline timeline. Browser data stays out of the server output. Capture the guest view after the empty state has appeared.
+- Scholarship discovery puts search and filters beside the results. Quick filters read like a vertical checklist on wide screens and a scrollable strip on phones. The eligibility disclosure and deadline calendar stay in the filter area. University and programme search also use a filter pane.
+- Award details start with a dossier heading and application summary. A full-width section index leads into a fact sheet and the evidence sections. Visa research provides a destination index and a horizontally scrollable statistics table with row and column headers.
+- Budget plans put the funding-gap estimate before the long input ledger. Applications, documents, calendar and reminders have a local route index. Calendar and reminders align dates with tasks. IELTS starts with a skill list and a guided sequence and shows native progress in the study plan.
+- CSS motion indicates a newly active route, an opened panel, an updated result set and a completed study task. The system reduced-motion preference is respected. The Account menu or mobile dock menu can disable motion on the current device. CSP stays in force.

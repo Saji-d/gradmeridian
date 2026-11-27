@@ -91,7 +91,7 @@ export default async function ScholarshipList({ searchParams }: {
       </select>
     </label>;
 
-  const listing = <>
+  const filterControls = <>
     <p><Link className="chip" href="/scholarships/family-shortlist">Spouse-friendly and fully funded shortlist</Link></p>
     <nav className="chips" aria-label="Quick filters">{quick.map(([name, value, label]) => {
       const selected = params.get(name) === value;
@@ -123,6 +123,8 @@ export default async function ScholarshipList({ searchParams }: {
           : <span className="month">{content}</span>}</li>;
       })}</ol>
     </details>
+  </>;
+  const listing = <section className="award-results" key={pageLink(page)} aria-label="Scholarship search results">
     <div className="section-heading results"><h2>{total} {total === 1 ? "scholarship" : "scholarships"}</h2>
       <p className="muted">Closed cycles are listed last.</p>
       {filtered && <Link href="/scholarships">Clear filters</Link>}
@@ -140,15 +142,15 @@ export default async function ScholarshipList({ searchParams }: {
       <span>Page {page} of {pages}</span>
       {page < pages && <Link href={pageLink(page + 1)} rel="next">Next page</Link>}
     </nav>}
-  </>;
-  return <>
+  </section>;
+  return <div className="funding-search">
     <Heading title="Scholarships" description="Browse funding opportunities and check award terms, eligibility and official application sources." date={catalog.verifiedOn ?? undefined} />
     <SnapshotNotice />
     {owner.state === "error" ? <>
       <p role="status">Your account profile is unavailable. Try again later, or <Link href="/owner" prefetch={false}>manage sign-in</Link>.</p>
-      {listing}
+      <div className="search-workbench"><aside className="filter-pane" aria-label="Scholarship filters">{filterControls}</aside>{listing}</div>
     </> : <ProfileStorage account={owner.state === "owner" ? { record: owner.record } : undefined}>
-      <CatalogueCheck>{listing}</CatalogueCheck>
+      <CatalogueCheck filters={filterControls}>{listing}</CatalogueCheck>
     </ProfileStorage>}
-  </>;
+  </div>;
 }

@@ -74,6 +74,9 @@ export function IeltsLanguage({ section }: { section: keyof typeof languageTitle
 export function IeltsOverview() {
   return <>
     <Heading title="IELTS Academy" description="Understand the Academic test format and prepare with practice material from IELTS providers and other publishers." date={format.verifiedOn} />
+    <div className="learning-board">
+      <section aria-labelledby="practice-skills">
+        <h2 id="practice-skills">Choose a skill</h2>
     <div className="directory skills">
       {skillNav.map(({ href, label, icon: Icon, id }) => {
         const skillFormat = format.modules.find((item) => item.module === id);
@@ -84,13 +87,15 @@ export function IeltsOverview() {
         </Link>;
       })}
     </div>
-    <section className="detail-section"><h2>Start studying</h2>
+      </section>
+    <section className="learning-routine"><h2>Start studying</h2>
       <ol className="learning-steps">
         <li>Read the Academic test format, then try one Listening or Reading exercise.</li>
         <li>Use a provider practice test to identify which skill needs more time.</li>
         <li>Set a study plan and log the results you want to compare as you practise.</li>
       </ol>
     </section>
+    </div>
     <section className="detail-section"><h2>Study and practice</h2>
       <div className="library-links">
         <Link href="/ielts/study-plan">Study plan</Link>

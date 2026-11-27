@@ -5,6 +5,7 @@ import { Shell } from "@/components/shell";
 import { accessCookie, refreshCookie } from "@/features/owner/auth";
 import { AccountData, AccountNotice } from "@/features/sync/account";
 import "./globals.css";
+import "./workbench.css";
 
 const body = localFont({ src: "./fonts/dm-sans.woff2", weight: "100 1000", variable: "--font-body" });
 const display = localFont({ src: "./fonts/source-serif-4.woff2", weight: "400 700", variable: "--font-display", adjustFontFallback: "Times New Roman" });
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
   description: "Graduate funding, application planning and IELTS practice.",
 };
 
-const themeScript = "try { const theme = localStorage.getItem('gradmeridian-theme'); if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme; } catch {}";
+const themeScript = "try { const theme = localStorage.getItem('gradmeridian-theme'); if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme; if (localStorage.getItem('gradmeridian-motion') === 'reduced') document.documentElement.dataset.motion = 'reduced'; } catch {}";
 
 export default async function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   const policy = (await headers()).get("content-security-policy");

@@ -10,13 +10,16 @@ import { useProfileStorage } from "./storage";
 
 const CheckProfile = createContext<Profile | null>(null);
 
-export function CatalogueCheck({ children }: { children: ReactNode }) {
+export function CatalogueCheck({ children, filters }: { children: ReactNode; filters: ReactNode }) {
   const storage = useProfileStorage();
   const [temporary, setTemporary] = useState<Profile | null>(null);
   const [formVersion, setFormVersion] = useState(0);
   const saved = storage?.record.profile;
   const profile = hasProfile(saved) ? saved : temporary;
   return <CheckProfile.Provider value={profile}>
+    <div className="search-workbench">
+      <aside className="filter-pane" aria-label="Scholarship filters">
+        {filters}
     {!storage ? <p role="status" className="workspace-panel eligibility-stage">Loading eligibility options…</p>
       : !storage.account && !hasProfile(saved) ? <details className="workspace-panel eligibility-stage">
       <summary>Temporary eligibility check</summary>
@@ -33,7 +36,9 @@ export function CatalogueCheck({ children }: { children: ReactNode }) {
       {hasProfile(saved) ? "Using your saved profile." : "Add profile details to check eligibility."}
       <Link href="/profile" prefetch={false}>Edit profile</Link>
     </p>}
-    {children}
+      </aside>
+      {children}
+    </div>
   </CheckProfile.Provider>;
 }
 

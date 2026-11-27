@@ -97,8 +97,9 @@ export function StudyWorkspace({ page }: { page: "plan" | "progress" }) {
       {priority && <p className="workspace-notice">Based on logged accuracy, spend your next review on {priority}.</p>}
       {plan && schedule(plan).map((days, index) => days.length > 0 && <details key={index} className="workspace-panel" open={index === 0}>
         <summary>Week {index + 1} · {days.filter(({ date }) => completed.includes(date)).length} of {days.length} complete</summary>
+        <progress className="study-progress" aria-label={`Week ${index + 1} progress`} max={days.length} value={days.filter(({ date }) => completed.includes(date)).length} />
         <ul className="workspace-event-list">{days.map(({ date, skill, task }) => <li key={date}>
-          <label><input type="checkbox" checked={completed.includes(date)} onChange={(event) => {
+          <label className="workspace-check"><input type="checkbox" checked={completed.includes(date)} onChange={(event) => {
             const checked = event.target.checked;
             save((previous) => ({ ...previous, completed: checked
               ? [...new Set([...previous.completed, date])] : previous.completed.filter((value) => value !== date) }));
