@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { ChevronDown, Moon, Settings, Target, Sun, UserRound } from "lucide-react";
+import { ChevronDown, Moon, Settings, Target, Sun, UserRound, LogIn } from "lucide-react";
 import type { ReactNode } from "react";
 import { JumpPalette } from "./jump-palette";
 import { ieltsNav, ieltsPractice, modules, studyNav, studyWorkspace } from "@/lib/navigation";
@@ -38,11 +38,19 @@ export function Shell({ children }: { children: ReactNode }) {
   const isIelts = path === "/ielts" || path.startsWith("/ielts/");
   const mainLinks = isIelts ? ieltsNav : studyNav;
   const otherLinks = isIelts ? ieltsPractice : studyWorkspace;
+  const groups = [
+    [isIelts ? "Skills and overview" : "Explore", mainLinks],
+    [isIelts ? "Study and resources" : "Application workspace", otherLinks],
+  ] as const;
   const settings = [
     { href: "/my-matches", label: "My Matches", icon: Target },
     { href: "/profile", label: "Profile", icon: UserRound },
     { href: "/settings", label: "Settings", icon: Settings },
+    { href: "/owner", label: "Owner account", icon: LogIn },
   ];
+
+  const location = [...mainLinks, ...otherLinks, ...settings].find(({ href }) =>
+    path === href || (href !== "/" && href !== "/ielts" && path.startsWith(href + "/")));
 
   return <>
     <a href="#main" className="skip">Skip to content</a>
@@ -70,26 +78,26 @@ export function Shell({ children }: { children: ReactNode }) {
     <div className="shell">
       <aside className="sidebar">
         <nav aria-label={isIelts ? "IELTS navigation" : "Study Abroad navigation"}>
-          <p className="nav-label">{isIelts ? "IELTS Academy" : "Study Abroad"}</p>
-          <SidebarLinks items={mainLinks} path={path} />
-          <p className="nav-label secondary-label">{isIelts ? "Study and resources" : "My workspace"}</p>
-          <SidebarLinks items={otherLinks} path={path} />
-          <div className="sidebar-settings"><SidebarLinks items={settings} path={path} /></div>
+          {[...groups, ["Account", settings] as const].map(([label, items]) => <div className="nav-group" key={label}>
+            <p className="nav-label">{label}</p>
+            <SidebarLinks items={items} path={path} />
+          </div>)}
         </nav>
       </aside>
       <details className="mobile-nav" key={path}>
-        <summary>{modules[isIelts ? 1 : 0].label} menu <ChevronDown size={17} aria-hidden="true" /></summary>
+        <summary><span>{modules[isIelts ? 1 : 0].label} menu</span>
+          {location && <span className="mobile-location" aria-hidden="true">{location.label}</span>}
+          <ChevronDown size={17} aria-hidden="true" /></summary>
         <nav aria-label="Mobile section navigation" onClick={(event) => {
           if ((event.target as Element).closest("a")) event.currentTarget.closest("details")?.removeAttribute("open");
         }}>
-          {([[modules[isIelts ? 1 : 0].label, mainLinks], [isIelts ? "Study and resources" : "My workspace", otherLinks],
-            ["Profile and settings", settings]] as const).map(([label, items]) => <div key={label} role="group" aria-label={label}>
+          {([...groups, ["Account", settings] as const]).map(([label, items]) => <div key={label} role="group" aria-label={label}>
             <p className="nav-label" aria-hidden="true">{label}</p>
             <SidebarLinks items={items} path={path} />
           </div>)}
         </nav>
       </details>
-      <main id="main" tabIndex={-1} className="content">{children}</main>
+      <main id="main" tabIndex={-1} className={isIelts ? "content academy" : "content"}>{children}</main>
     </div>
   </>;
 }
