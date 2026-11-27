@@ -1,37 +1,64 @@
 [
   {
     "slug": "daad-epos",
-    "cycles": []
+    "cycles": [
+      {
+        "id": "2027-28-course-list",
+        "intake": "2027/28",
+        "opens": null,
+        "closes": null,
+        "source": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50076777",
+        "reviewedOn": "2026-11-28",
+        "notes": "DAAD directs applicants to the selected course for dates and submission."
+      }
+    ]
   },
   {
     "slug": "erasmus-mundus-joint-masters",
-    "cycles": []
+    "cycles": [],
+    "estimate": {
+      "window": "October 2027 to January 2028",
+      "basis": "The European Commission describes this as the usual season for the following academic year. Each consortium sets its own dates.",
+      "source": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
+    }
   },
   {
     "slug": "chevening-bangladesh",
     "cycles": [
       {
         "id": "2027-28",
-        "intake": "2027/28",
+        "intake": "September or October 2027",
         "opens": null,
         "closes": null,
-        "source": "https://www.chevening.org/scholarship/bangladesh/",
-        "reviewedOn": "2026-11-25"
+        "source": "https://www.chevening.org/scholarships/application-timeline/",
+        "reviewedOn": "2026-11-28",
+        "notes": "The programme timeline records August to October 2026. Exact dates for Bangladesh are unverified."
       }
-    ]
+    ],
+    "estimate": {
+      "window": "August to October 2027",
+      "basis": "Based on the official programme schedule for the 2027/28 intake.",
+      "source": "https://www.chevening.org/scholarships/application-timeline/"
+    }
   },
   {
     "slug": "commonwealth-masters",
     "cycles": [
       {
         "id": "2027-28",
-        "intake": "2027/28",
-        "opens": null,
+        "intake": "September or October 2027",
+        "opens": "2026-09-08",
         "closes": "2026-10-20",
-        "source": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
-        "reviewedOn": "2026-11-25"
+        "source": "https://cscuk.fcdo.gov.uk/commonwealth-scholars-from-small-island-developing-states-selected-for-2026-27-masters-scholarships/",
+        "reviewedOn": "2026-11-28",
+        "notes": "The CSC deadline was 16:00 BST. Bangladesh nomination has a separate deadline."
       }
-    ]
+    ],
+    "estimate": {
+      "window": "September to October 2027",
+      "basis": "The CSC opened in September and closed in October for the 2027/28 intake. Check the Bangladesh nominator separately.",
+      "source": "https://cscuk.fcdo.gov.uk/commonwealth-scholars-from-small-island-developing-states-selected-for-2026-27-masters-scholarships/"
+    }
   },
   {
     "slug": "maeci-italian-government-grants",
@@ -64,13 +91,19 @@
     "cycles": [
       {
         "id": "2027-embassy-recommendation",
-        "intake": "2027 Embassy recommendation",
+        "intake": "April or October 2027",
         "opens": null,
         "closes": null,
         "source": "https://www.bd.emb-japan.go.jp/itpr_ja/00_000706.html",
-        "reviewedOn": "2026-11-25"
+        "reviewedOn": "2026-11-28",
+        "notes": "The Bangladesh Ministry of Education published the call on 28 April 2026. Exact submission dates are unverified."
       }
-    ]
+    ],
+    "estimate": {
+      "window": "April to May 2027",
+      "basis": "The Japanese embassy’s indicative schedule uses April for the Bangladesh notice and May for ministry submissions. Watch the ministry for the exact local window.",
+      "source": "https://www.bd.emb-japan.go.jp/itpr_en/scholarshipnotice.html"
+    }
   },
   {
     "slug": "global-korea-scholarship-graduate",
@@ -83,7 +116,12 @@
         "source": "https://overseas.mofa.go.kr/bd-en/brd/m_2124/view.do?seq=760090",
         "reviewedOn": "2026-11-25"
       }
-    ]
+    ],
+    "estimate": {
+      "window": "February to March 2028",
+      "basis": "Study in Korea gives February to March as the general graduate application period. Bangladesh Embassy and University Track dates vary.",
+      "source": "https://www.studyinkorea.go.kr/graduate/plan/scholarship.do?tab=etc-tab1"
+    }
   },
   {
     "slug": "turkiye-scholarships-graduate",
@@ -122,7 +160,12 @@
         "source": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html/",
         "reviewedOn": "2026-11-26"
       }
-    ]
+    ],
+    "estimate": {
+      "window": "November 2027",
+      "basis": "ETH Zurich lists November as its first application window. The Autumn 2027 cohort applied in November 2026.",
+      "source": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html/"
+    }
   },
   {
     "slug": "australia-awards-bangladesh",
@@ -231,9 +274,15 @@
         "opens": "2026-12-01",
         "closes": "2027-01-15",
         "source": "https://www.kth.se/en/studies/master/kth-scholarship-1.72827",
-        "reviewedOn": "2026-11-26"
+        "reviewedOn": "2026-11-28",
+        "notes": "This window is for the scholarship form. Apply for admission through University Admissions first."
       }
-    ]
+    ],
+    "estimate": {
+      "window": "December 2027 to January 2028",
+      "basis": "The Autumn 2027 cohort applied from December 2026 to January 2027.",
+      "source": "https://www.kth.se/en/studies/master/kth-scholarship-1.72827"
+    }
   },
   {
     "slug": "uppsala-global-scholarship-2027",
@@ -244,9 +293,15 @@
         "opens": "2027-01-16",
         "closes": "2027-02-01",
         "source": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships",
-        "reviewedOn": "2026-11-26"
+        "reviewedOn": "2026-11-28",
+        "notes": "This window is for the scholarship. Apply for admission by the University Admissions deadline."
       }
-    ]
+    ],
+    "estimate": {
+      "window": "January to February 2028",
+      "basis": "The university describes annual scholarship rounds and published a January to February window for Autumn 2027.",
+      "source": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships"
+    }
   },
   {
     "slug": "lund-global-scholarship-2027",

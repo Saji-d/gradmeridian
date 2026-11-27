@@ -10,11 +10,12 @@ const cycle = z.strictObject({
   source: url,
   reviewedOn: date,
   notes: str.optional(),
+  intakeYear: z.number().int().min(2026).optional(),
   announcement: z.literal(true).optional(),
 }).refine(({ opens, closes }) => !opens || !closes || opens <= closes, "Opening follows closing")
-  .refine(({ announcement, opens, closes }) => !announcement || Boolean(opens || closes), "Announcements require an official application date");
+  .refine(({ announcement, opens, closes, intakeYear }) => !announcement || Boolean(intakeYear && (opens || closes)), "Announcements require an explicit intake year and an official application date");
 
-const preparation = z.array(z.strictObject({
+export const preparationSchema = z.array(z.strictObject({
   slug,
   estimate: z.strictObject({ window: str, basis: str, source: url }).optional(),
   cycles: z.array(cycle),
@@ -29,9 +30,9 @@ const preparation = z.array(z.strictObject({
   }
 });
 
-export const preparationEntries = preparation.parse(seed);
+export const preparationEntries = preparationSchema.parse(seed);
 export const preparationBySlug = new Map(preparationEntries.map((entry) => [entry.slug, entry]));
-export type Preparation = z.infer<typeof preparation>[number];
+export type Preparation = z.infer<typeof preparationSchema>[number];
 
 export function intakeAnnouncements(entries: Preparation[]) {
   return entries.flatMap((entry) => entry.cycles.filter((cycle) => cycle.announcement).map((cycle) => ({
@@ -41,8 +42,9 @@ export function intakeAnnouncements(entries: Preparation[]) {
 
 export type IntakeAnnouncement = ReturnType<typeof intakeAnnouncements>[number];
 
-export function unreadIntakeAnnouncements(announcements: IntakeAnnouncement[], saved: string[], read: string[]) {
-  const bookmarks = new Set(saved);
-  const seen = new Set(read);
-  return announcements.filter(({ slug, id }) => bookmarks.has(slug) && !seen.has(id));
+export function preparationWindow({ cycles, estimate }: Preparation) {
+  const confirmed = cycles.filter(({ intakeYear, announcement }) => intakeYear === 2028 && announcement);
+  if (confirmed.length) return { status: "confirmed", cycles: confirmed } as const;
+  if (estimate) return { status: "tentative", estimate } as const;
+  return { status: "unknown" } as const;
 }

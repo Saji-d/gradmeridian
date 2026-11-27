@@ -25,10 +25,12 @@ export function mergeRecords(name: RecordName, account: unknown, browser: unknow
     return merged;
   }
   if (name === "bookmarks") {
-    const a = saved as { scholarships: string[]; universities: string[]; programs: string[] };
-    const b = local as typeof a;
+    const a = recordSchemas.bookmarks.parse(saved);
+    const b = recordSchemas.bookmarks.parse(local);
+    const readIntakes = union(a.readIntakes ?? [], b.readIntakes ?? []);
     return recordSchemas.bookmarks.parse({ version: 1, scholarships: union(a.scholarships, b.scholarships),
-      universities: union(a.universities, b.universities), programs: union(a.programs, b.programs) });
+      universities: union(a.universities, b.universities), programs: union(a.programs, b.programs),
+      ...(readIntakes.length ? { readIntakes } : {}) });
   }
   if (name === "applications") {
     const a = saved as ApplicationsRecord;

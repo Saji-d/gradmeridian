@@ -5,7 +5,9 @@ import { emptyStudy, studySchema } from "../ielts/study-record";
 
 const slug = z.string().max(180).regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
 const list = z.array(slug).max(1000);
-export const bookmarkSchema = z.object({ version: z.literal(1), scholarships: list, universities: list, programs: list });
+export const bookmarkSchema = z.object({ version: z.literal(1), scholarships: list, universities: list, programs: list,
+  readIntakes: z.array(z.string().max(361).regex(/^[a-z0-9-]+:[a-z0-9-]+$/)).max(10000).optional(),
+});
 
 export const recordSchemas = { applications: applicationsSchema, bookmarks: bookmarkSchema, ielts: studySchema, planner: plannerSchema };
 export type RecordName = keyof typeof recordSchemas;

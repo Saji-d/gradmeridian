@@ -1,3 +1,4 @@
+import { IntakeTimeline } from "@/components/intake-preparation";
 import { loadOwner } from "@/features/owner/session";
 import { ProfileStorage } from "@/features/profile/storage";
 import { ExplorerFilters } from "@/components/explorer-filters";
@@ -93,7 +94,7 @@ export default async function ScholarshipList({ searchParams }: {
     ["Funding", ["funding", "coverage", "tuition", "noappfee"]],
     ["Eligibility", ["bangladesh", "degree", "field", "work"]],
     ["Spouse", ["spouse", "spousework"]],
-    ["Deadlines", ["window", "month", "year", "intake"]],
+    ["Deadlines", ["prepare", "window", "month", "year", "intake"]],
     ["Provider and verification", ["provider", "type", "status", "verified"]],
   ] as const;
 
@@ -164,6 +165,9 @@ export default async function ScholarshipList({ searchParams }: {
   return <div className="funding-search">
     <Heading title="Scholarships" description="Browse funding opportunities and check award terms, eligibility and official application sources." date={catalog.verifiedOn ?? undefined} />
     <SnapshotNotice />
+    {params.get("prepare") === "2028" ? <IntakeTimeline /> : <p className="linked-action">
+      <Link href="/scholarships?prepare=2028">2028 Intake Preparation</Link>
+    </p>}
     {owner.state === "error" ? <>
       <p role="status">Your account profile is unavailable. Try again later, or <Link href="/owner" prefetch={false}>manage sign-in</Link>.</p>
       <div className="search-workbench"><ExplorerFilters path="/scholarships" query={Object.fromEntries(params)} sortable>{filterControls}</ExplorerFilters>{listing}</div>

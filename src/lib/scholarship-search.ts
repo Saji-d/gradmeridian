@@ -1,6 +1,7 @@
 import { countries, destination, humanize } from "./catalog";
 import { spouseCanJoin, spouseCanWork } from "./family";
 import { applicationWindow, deadlineMonth, deadlineOrder, deadlinePassed, monthName, windowLabels } from "./deadline";
+import { preparationBySlug } from "./intake-preparation";
 import type { Scholarship } from "./scholarship-schema";
 
 import { eligibilityLabel, scholarshipRegion, scholarshipSearchText, searchWords } from "./scholarship-text";
@@ -11,6 +12,7 @@ export const fundingCategory = (item: Scholarship) => item.fundingType ?? "unkno
 export const fundingLabel = (value: string) => value === "unknown" ? "Funding not recorded" : humanize(value);
 
 export const filters: Filter[] = [
+  { name: "prepare", label: "Preparation", values: (item) => [preparationBySlug.has(item.slug) ? "2028" : null], display: () => "2028 intake" },
   { name: "country", label: "Destination", values: (item) => [item.countryCode], display: destination },
   { name: "region", label: "Region", values: (item) => [scholarshipRegion(item.countryCode, countries.items)] },
   { name: "provider", label: "Provider", values: (item) => [item.provider] },
