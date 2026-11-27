@@ -68,6 +68,14 @@ export function Shell({ children }: { children: ReactNode }) {
   const closeMenu = (event: React.MouseEvent<HTMLElement>) => {
     if ((event.target as Element).closest("a")) event.currentTarget.closest("details")?.removeAttribute("open");
   };
+  const closeOnEscape = (event: React.KeyboardEvent<HTMLElement>) => {
+    if (event.key !== "Escape") return;
+    const menu = (event.target as Element).closest("details[open]");
+    if (!menu) return;
+    event.preventDefault();
+    menu.removeAttribute("open");
+    menu.querySelector("summary")?.focus();
+  };
   const moduleLabel = modules[isIelts ? 1 : 0].label;
 
   return <>
@@ -93,7 +101,7 @@ export function Shell({ children }: { children: ReactNode }) {
           </button>
         </div>
       </div>
-      <nav className="app-index" key={path} aria-label={isIelts ? "IELTS navigation" : "Study Abroad navigation"}>
+      <nav className="app-index" key={path} onKeyDown={closeOnEscape} aria-label={isIelts ? "IELTS navigation" : "Study Abroad navigation"}>
         <RouteLinks items={primary} path={path} />
         {[...groups, ["Account", settings] as const].map(([label, items]) => <details key={label}>
           <summary>{label}<ChevronDown size={14} aria-hidden="true" /></summary>
@@ -104,11 +112,11 @@ export function Shell({ children }: { children: ReactNode }) {
         </details>)}
       </nav>
     </header>
-    <div className="app-dock">
+    <nav className="app-dock" aria-label="Quick navigation" onKeyDown={closeOnEscape}>
       <Link href="/" prefetch={false} aria-current={path === "/" ? "page" : undefined}><LayoutDashboard size={18} aria-hidden="true" />Home</Link>
       <Link href="/scholarships" prefetch={false} aria-current={path.startsWith("/scholarships") ? "location" : undefined}><Trophy size={18} aria-hidden="true" />Funding</Link>
       <Link href="/ielts" prefetch={false} aria-current={isIelts ? "location" : undefined}><BookOpen size={18} aria-hidden="true" />IELTS</Link>
-      <details className="mobile-nav" key={path}>
+      <details className="mobile-nav" key={path} data-active={path !== "/" && !isIelts && !path.startsWith("/scholarships") || undefined}>
         <summary aria-label={`${moduleLabel} menu`}><Menu size={19} aria-hidden="true" />{moduleLabel} menu</summary>
         <nav aria-label="Mobile section navigation" onClick={closeMenu}>
           <p className="dock-location">{location?.label ?? moduleLabel}</p>
@@ -119,7 +127,7 @@ export function Shell({ children }: { children: ReactNode }) {
           <button className="motion-control" type="button" onClick={toggleMotion}><MotionLabel /></button>
         </nav>
       </details>
-    </div>
+    </nav>
     <main id="main" tabIndex={-1} className={`content${isIelts ? " academy" : ""}`}>{children}</main>
   </>;
 }

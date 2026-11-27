@@ -92,12 +92,6 @@ export default async function ScholarshipList({ searchParams }: {
     </label>;
 
   const filterControls = <>
-    <p><Link className="chip" href="/scholarships/family-shortlist">Spouse-friendly and fully funded shortlist</Link></p>
-    <nav className="chips" aria-label="Quick filters">{quick.map(([name, value, label]) => {
-      const selected = params.get(name) === value;
-      return <Link key={name} className="chip" prefetch={false} aria-current={selected ? "true" : undefined}
-        href={withFilter(name, selected ? null : value)}>{label}</Link>;
-    })}</nav>
     <form key={pageLink(1)} action="/scholarships" method="get" className="filters scholarship-filters" aria-label="Filter scholarships">
       <label>Search <input name="q" placeholder="Name, provider or field" defaultValue={query} maxLength={120} /></label>
       {facets.filter(({ name }) => name === "country" || name === "funding").map(facet)}
@@ -111,6 +105,12 @@ export default async function ScholarshipList({ searchParams }: {
         <p className="muted">Check the official sources for programme-specific requirements and dates.</p>
       </details>
     </form>
+    <p className="funding-shortlist"><Link className="chip" href="/scholarships/family-shortlist">Spouse-friendly and fully funded shortlist</Link></p>
+    <nav className="chips" aria-label="Quick filters">{quick.map(([name, value, label]) => {
+      const selected = params.get(name) === value;
+      return <Link key={name} className="chip" prefetch={false} aria-current={selected ? "true" : undefined}
+        href={withFilter(name, selected ? null : value)}>{label}</Link>;
+    })}</nav>
     <details className="runway" open={params.has("month") || undefined}>
       <summary>Deadlines in the next 12 months</summary>
       <ol>{months.map(({ month, count }) => {
