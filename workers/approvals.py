@@ -12,10 +12,22 @@ class Approval:
 
 
 APPROVALS = {
+    "eacea-catalogue": Approval(
+        "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+        "https://commission.europa.eu/legal-notice_en",
+        "9c5ae21d7e00004d4f7ac0963194d795db1276642c0db64273ede8b48d5edbbc",
+        "eacea-catalogue",
+    ),
+    "educanada-listing": Approval(
+        "https://www.educanada.ca/scholarships-bourses/non_can/index.aspx?lang=eng",
+        "https://www.educanada.ca/notices-avis.aspx?lang=eng",
+        "25a1205b0b1ec9d259395a84e31cffad511cb0c5f9c8cb2d1cd92eccdd992cc4",
+        "educanada-listing",
+    ),
     "erasmus-plus": Approval(
         "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
         "https://commission.europa.eu/legal-notice_en",
-        "2effb58ab6c162827771cade618a885f1031ed7a548c88c92749602f8d4e1119",
+        "9c5ae21d7e00004d4f7ac0963194d795db1276642c0db64273ede8b48d5edbbc",
         "erasmus-mundus",
     ),
 }

@@ -7,6 +7,7 @@ import sys
 import time
 
 from workers.approvals import APPROVALS
+from workers.discovery import ADAPTERS, extract_listing
 from workers.extract import extract
 from workers.fetch import _can_fetch, _request, _scope, digest
 from workers.registry import https_url, load_registry
@@ -92,7 +93,8 @@ class Probe:
             return {"outcome": "hash_unchanged", "status": 200, "hash": page_hash,
                     "etag": page.etag, "modified": page.modified}
         try:
-            candidates = extract(approval, page.body)
+            adapter = extract_listing if approval.adapter in ADAPTERS else extract
+            candidates = adapter(approval, page.body)
         except ValueError:
             return {"outcome": "manual_review", "reason": "unrecognized_content", "status": 200}
         return {

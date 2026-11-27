@@ -22,6 +22,7 @@ __pycache__/
 # Worker checkpoints and review reports
 /.worker-state/
 /worker-review.json
+/scholarship-discovery.txt
 
 # Impeccable per-developer state
 .impeccable/config.local.json

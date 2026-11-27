@@ -1,6 +1,32 @@
 {
   "items": [
     {
+      "id": "eacea-catalogue",
+      "name": "Erasmus Mundus Catalogue",
+      "owner": "European Education and Culture Executive Agency",
+      "countryCode": "EU",
+      "type": "scholarship_database",
+      "baseUrl": "https://www.eacea.ec.europa.eu/",
+      "trust": "official_government",
+      "accessRestrictions": "Reviewed 2026-11-28. Robots allows the public catalogue listing. Commission legal notice permits attributed reuse of EU-owned content under CC BY 4.0. Public first page only, links are evidence. No fetching consortium websites.",
+      "crawlPermission": "allowed",
+      "refreshDays": 6,
+      "extraction": "html"
+    },
+    {
+      "id": "educanada-listing",
+      "name": "EduCanada scholarships for international applicants",
+      "owner": "Global Affairs Canada",
+      "countryCode": "CA",
+      "type": "scholarship_database",
+      "baseUrl": "https://www.educanada.ca/",
+      "trust": "official_government",
+      "accessRestrictions": "Reviewed 2026-11-28. Robots allows the exact English listing and terms. Non-commercial terms permit attributed reuse of government material. Store only listing title, attribution, link and explicit date facts.",
+      "crawlPermission": "allowed",
+      "refreshDays": 6,
+      "extraction": "html"
+    },
+    {
       "id": "daad-database",
       "name": "DAAD Scholarship Database",
       "owner": "German Academic Exchange Service",
