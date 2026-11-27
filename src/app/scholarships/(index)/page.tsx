@@ -3,8 +3,7 @@ import { ProfileStorage } from "@/features/profile/storage";
 import { ExplorerFilters } from "@/components/explorer-filters";
 import { CatalogueCheck } from "@/features/profile/catalogue-check";
 import Link from "next/link";
-import { ArrowRight, Check, Search, X } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { ArrowRight, Check, X } from "lucide-react";
 import { Heading } from "@/components/editorial";
 import { ScholarshipCard } from "@/components/scholarship-card";
 import { SnapshotNotice } from "@/components/snapshot-notice";
@@ -70,8 +69,6 @@ export default async function ScholarshipList({ searchParams }: {
     ["tuition", "100", "All tuition covered"],
     ["coverage", "full", "Verified full tuition"],
     ["noappfee", "none", "No application fee"],
-    ["spouse", "join", "Spouse can come"],
-    ["spousework", "work", "Spouse can work"],
   ].filter(([name, value]) => facets.find((entry) => entry.name === name)?.options.includes(value));
   const active = facets.flatMap(({ name, label, display }) => {
     const value = params.get(name);
@@ -101,7 +98,7 @@ export default async function ScholarshipList({ searchParams }: {
   ] as const;
 
   const filterControls = <>
-    <form key={pageLink(1)} action="/scholarships" method="get" className="filters scholarship-filters" aria-label="Filter scholarships">
+    <form key={pageLink(1)} id="explorer-filters" action="/scholarships" method="get" className="filters scholarship-filters" aria-label="Filter scholarships">
       <label>Search <input name="q" placeholder="Name, provider or field" defaultValue={query} maxLength={120} /></label>
       {facets.filter(({ name }) => name === "country").map(facet)}
       <label>Sort by <select name="sort" defaultValue={sort}>
@@ -141,7 +138,6 @@ export default async function ScholarshipList({ searchParams }: {
         })}
       </div>
       {params.has("region") && <input type="hidden" name="region" value={params.get("region")!} />}
-      <Button type="submit"><Search size={16} aria-hidden="true" /> Apply filters</Button>
     </form>
   </>;
   const listing = <section className="award-results" key={pageLink(page)} aria-label="Scholarship search results">

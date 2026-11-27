@@ -15,7 +15,7 @@ With dependencies installed, use each development command from the repository ro
 | `python3 -m unittest discover -s workers/tests -v` | Offline fixtures for registry, seed validation and fetch restrictions |
 | `./scripts/check-migrations.sh` | Applies migrations in throwaway PostgreSQL 17 and checks RLS, privileges, repeat import and retained cycles |
 
-The migration script uses Docker with no published ports or container network. It stubs Supabase roles and the JWT owner lookup, uses synthetic fixtures, and removes its container and anonymous volume on exit. RLS assertions compare two authenticated users and an anonymous role. For actual Data API testing, start the local stack as described in [deployment](DEPLOYMENT.md). On a fresh stack, run both SQL test files with `docker exec -i supabase_db_GradMeridian psql -X -v ON_ERROR_STOP=1 -U postgres` and redirect each file to standard input. Import twice and verify the published record count, anonymous read access and rejected anonymous import requests. Run `pnpm build` and `pnpm test:e2e` both with the app's database variables unset and with the local API URL and publishable key exported. Stop the stack when finished.
+The migration script creates a throwaway PostgreSQL 17 container with no published ports or network, marks its database for fixtures, and removes the container and anonymous volume on exit. It tests that fixtures reject an unmarked database, a missing opt-in and a TCP connection before checking RLS, repeat imports and retained cycles.
 
 Inspect wide and narrow application views after UI changes. Verify links, keyboard navigation, empty states and visible evidence labels on both modules. See [implementation status](IMPLEMENTATION_STATUS.md).
 
@@ -25,17 +25,33 @@ Run the production build and Playwright suite in an isolated copy containing no 
 
 ## Owner sign-in
 
-`./scripts/check-migrations.sh` checks the owner policies for the owner, another account and anonymous callers. The browser suite `tests/owner.spec.ts` needs the local stack from [deployment](DEPLOYMENT.md). It creates two fictional users, designates one, removes both afterwards and also clears the local owner tables. Without a database it checks the unavailable state and skips the rest. It also checks that a blocked localStorage sign-out notification does not leave private profile data visible in another tab. In a copy with no dotenv files, export the local values from `supabase status`, then build and test.
+The owner browser suite creates fictional accounts, clears fixture owner tables, and removes the synthetic users afterwards. Run it from a checkout without dotenv files. For the guest suite, leave the Supabase and owner-test variables unset.
+
+For configured runs, create a fresh temporary Supabase project from the repository root. Use its dedicated project name, ports and volume. Keep the default `GradMeridian` project, restored backups and hosted databases outside this procedure.
 
 ```bash
-export SUPABASE_URL=http://127.0.0.1:54321 SUPABASE_PUBLISHABLE_KEY=<local publishable key>
-export OWNER_TEST_SERVICE_KEY=<local service role key>
-pnpm build && pnpm test:e2e
+fixture_dir=$(mktemp -d)
+mkdir "$fixture_dir/supabase"
+cp -r supabase/migrations "$fixture_dir/supabase/"
+sed -e 's/"GradMeridian"/"gradmeridian-fixture"/' -e 's/54321/55321/' -e 's/54322/55322/' \
+  supabase/config.jsonc > "$fixture_dir/supabase/config.jsonc"
+(cd "$fixture_dir" && npx --yes supabase@3.4.0 start -x studio,mailpit,realtime,storage-api,imgproxy,edge-runtime,logflare,vector,postgres-meta,supavisor)
+docker exec supabase_db_gradmeridian-fixture psql -X -v ON_ERROR_STOP=1 -U postgres \
+  -c "comment on database postgres is 'GradMeridian disposable fixture database';"
 ```
 
-Import the seed into the local database first, or catalogue pagination checks fail. The test refuses non-loopback addresses. The service key is used by the test process only.
+Use the fixture stack's publishable and service-role keys from `supabase status` in that temporary directory. Import the checked-in catalogue into the fixture API so pagination checks exercise the configured Data API. Keep secrets in the local shell.
 
-Run owner tests against a disposable local stack. The fixtures clear owner tables, so use a fresh local project instead of a restored developer database. Run the pre-planner case separately from the latest-schema suite to cover both schema versions.
+```bash
+export SUPABASE_URL=http://127.0.0.1:55321 OWNER_TEST_DISPOSABLE=1
+read -rs -p 'Fixture publishable key: ' SUPABASE_PUBLISHABLE_KEY; export SUPABASE_PUBLISHABLE_KEY
+read -rs -p 'Fixture service-role key: ' OWNER_TEST_SERVICE_KEY; export OWNER_TEST_SERVICE_KEY
+SUPABASE_SERVICE_ROLE_KEY="$OWNER_TEST_SERVICE_KEY" pnpm import:scholarships
+pnpm build && pnpm test:e2e
+(cd "$fixture_dir" && npx --yes supabase@3.4.0 stop --no-backup)
+```
+
+Before creating accounts or running fixture SQL, the browser suite requires the explicit environment opt-in, a loopback API mapped to the dedicated local Docker gateway, the dedicated database volume and the database marker. The SQL fixtures also require the marker, a Unix socket connection and `psql -v disposable_fixture=1`. Apply SQL fixtures through the migration script. Use a fresh stack for each schema version.
 
 The planner suite checks two signed-in browser contexts, approved import with a verified download, stale revisions, encrypted offline recovery, sign-out and raw HTML privacy. To check the code against a local stack with only migrations through `20261128000000` applied, run this focused case against the production build before applying the planner migration locally.
 

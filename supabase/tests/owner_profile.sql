@@ -1,3 +1,5 @@
+\ir require-disposable.sql
+
 begin;
 
 -- Fictional users: 11 is the designated owner, 12 is another signed-in account.

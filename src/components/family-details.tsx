@@ -23,12 +23,18 @@ export function FamilySummary({ record, compact = false }: { record: FamilyRecor
       <span className={`pill${tone(record.together.status)}`}>{togetherLabels[record.together.status]}</span>
       <span className={`pill${tone(record.workRights.status)}`}>{workLabels[record.workRights.status]}</span>
     </p>
-    {compact && !restriction && record.spouseVisa.status === "conditional" &&
+    {compact && ["conditional", "exception", "no"].includes(record.spouseVisa.status) &&
       <p className="award-restriction">{record.spouseVisa.summary}<Source href={record.spouseVisa.sourceUrl} /></p>}
     {restriction && (compact
       ? <p className="award-restriction"><strong>{status}</strong>{" "}{notice}</p>
       : <p className="workspace-notice"><strong>{status}</strong>{" "}{notice}</p>)}
   </>;
+}
+
+export function FamilyRestrictions({ record }: { record: FamilyRecord }) {
+  return record.restrictions.length > 0 && <div className="visa-restrictions"><h4>Conditions and restrictions</h4>
+    <ul>{record.restrictions.map((item) => <li key={item.text}>{item.text}<Source href={item.sourceUrl} /></li>)}</ul>
+  </div>;
 }
 
 export function FamilyDetails({ record }: { record: FamilyRecord }) {
@@ -43,9 +49,6 @@ export function FamilyDetails({ record }: { record: FamilyRecord }) {
         ? "The visa, timing and work answers were checked against official pages a second time, and set to not confirmed where a page could not be read. Amounts, fees and processing times were mostly read only once. Statistics include source-specific access dates and limitations."
         : "Not yet checked a second time. Confirm each detail using the cited sources."}</p>
     </details>
-
-    {record.restrictions.length > 0 && <><h4>Conditions and restrictions</h4>
-      <ul>{record.restrictions.map((item) => <li key={item.text}>{item.text}<Source href={item.sourceUrl} /></li>)}</ul></>}
 
     <div className="visa-money"><section>
     <h4>Proof of funds (money to show, not money spent)</h4>

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Heading } from "@/components/editorial";
-import { FamilyDetails, FamilySummary } from "@/components/family-details";
+import { FamilyDetails, FamilyRestrictions, FamilySummary } from "@/components/family-details";
 import { destination } from "@/lib/catalog";
 import { family, rank, spouseCanJoin, spouseCanWork } from "@/lib/family";
 import { getScholarships } from "@/lib/scholarship-data";
@@ -51,6 +51,7 @@ export default async function FamilyPage({ searchParams }: { searchParams: Promi
         {count > 0 && <p><Link href={`/scholarships?country=${item.code}`} prefetch={false}>
           {count} {count === 1 ? "scholarship" : "scholarships"} in {destination(item.code)}</Link></p>}
         </div>
+        <FamilyRestrictions record={item} />
         <details><summary>Rules, money, statistics and sources<span className="sr-only"> for {destination(item.code)}</span></summary>
           <FamilyDetails record={item} /></details>
       </article>;

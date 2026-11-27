@@ -6,7 +6,7 @@ assert(base.protocol === "https:" || loopback, "Use an HTTPS origin or a local H
 assert(!base.username && !base.password && base.pathname === "/" && !base.search && !base.hash, "Supply a bare origin.");
 
 const pages = [
-  ["/", "Your world of academic opportunities."],
+  ["/", "Study Abroad workspace"],
   ["/scholarships?q=daad", "Development-Related Postgraduate Courses"],
   ["/scholarships/family-shortlist", "Spouse-friendly and fully funded shortlist"],
   ["/universities", "Universities"],

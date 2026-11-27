@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useId, useRef, type ReactNode } from "react";
 import { ArrowDownUp, Search, SlidersHorizontal, X } from "lucide-react";
 import { Button } from "./ui/button";
@@ -31,7 +32,14 @@ export function ExplorerFilters({ path, query, children, sortable = false }: {
       <header className="sheet-heading"><h2 id={title}>Filters</h2>
         <Button type="button" variant="outline" popoverTarget={id} popoverTargetAction="hide" aria-label="Close filters"><X size={18} aria-hidden="true" /></Button>
       </header>
-      {children}
+      <div className="sheet-content">{children}</div>
+      <div className="sheet-actions">
+        <Button type="submit" form="explorer-filters">Apply filters</Button>
+        <Link href={path} onClick={() => {
+          sheet.current?.querySelector("form")?.reset();
+          if (sheet.current?.matches(":popover-open")) sheet.current.hidePopover();
+        }}>Clear filters</Link>
+      </div>
     </aside>
   </>;
 }

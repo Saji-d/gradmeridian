@@ -127,7 +127,7 @@
 .search-workbench { display: grid; grid-template-columns: 17.5rem minmax(0, 1fr); gap: 1.6rem; align-items: start; }
 .filter-pane { min-width: 0; padding: .8rem; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
 .filter-pane .scholarship-filters { margin-bottom: .6rem; grid-template-columns: minmax(0, 1fr); gap: .55rem; padding: 0 0 .5rem; border: 0; background: transparent; }
-.filter-pane .scholarship-filters > button { grid-column: 1; grid-row: auto; justify-self: stretch; }
+.sheet-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem .75rem; padding-top: .65rem; }
 .filter-pane .filters > label :is(input, select) { width: 100%; }
 .scholarship-groups { border-bottom: 1px solid var(--line); }
 .scholarship-groups .filter-group summary { padding-inline: .25rem; }
@@ -354,7 +354,7 @@
   .search-workbench { display: block; }
   .filter-pane .scholarship-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .filter-pane .scholarship-filters > label:has(select[name="sort"]) { grid-column: auto; grid-row: auto; }
-  .filter-pane .scholarship-filters > :is(label:first-of-type, .scholarship-groups, button) { grid-column: 1 / -1; }
+  .filter-pane .scholarship-filters > :is(label:first-of-type, .scholarship-groups) { grid-column: 1 / -1; }
   .explorer-toolbar { display: flex; flex-wrap: wrap; gap: .35rem; margin-bottom: .7rem; }
   .explorer-toolbar form { display: flex; flex: 1 1 10rem; min-width: 0; }
   .explorer-toolbar input { width: 100%; min-width: 0; min-height: 44px; padding-inline: .6rem; border: 1px solid var(--control); border-radius: 6px 0 0 6px; background: var(--surface); }
@@ -366,12 +366,15 @@
     inset: auto 0 0;
     width: 100%;
     max-height: min(82dvh, 45rem);
-    overflow-y: auto;
-    overscroll-behavior: contain;
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    overflow: hidden;
     padding: .8rem 1rem max(1rem, env(safe-area-inset-bottom));
     border-radius: 14px 14px 0 0;
     box-shadow: var(--shade);
   }
+  .sheet-content { overflow-y: auto; overscroll-behavior: contain; }
+  .sheet-actions { border-top: 1px solid var(--line); }
   .explorer-sheet::backdrop { background: rgb(10 13 20 / .45); }
   .sheet-heading { display: flex; align-items: center; justify-content: space-between; gap: .75rem; margin-bottom: .65rem; }
   .award-results .award-head { grid-template-columns: minmax(0, 1fr) auto; }

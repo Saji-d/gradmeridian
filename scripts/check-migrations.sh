@@ -19,17 +19,29 @@ if [[ "$ready" != true ]]; then
   docker logs "$container" >&2
   exit 1
 fi
-apply() {
-  docker exec -i "$container" psql -X -q -v ON_ERROR_STOP=1 -U postgres < "$1"
+fixture_psql() {
+  docker exec -i "$container" psql -X -q -h /var/run/postgresql -v ON_ERROR_STOP=1 -U postgres "$@"
 }
-apply supabase/tests/auth_stub.sql
+guard=supabase/tests/require-disposable.sql
+if fixture_psql -v disposable_fixture=1 < "$guard"; then
+  echo "Fixture guard accepted an unmarked database" >&2
+  exit 1
+fi
+fixture_psql -c "comment on database postgres is 'GradMeridian disposable fixture database';"
+if fixture_psql < "$guard"; then
+  echo "Fixture guard accepted a missing opt-in" >&2
+  exit 1
+fi
+if fixture_psql -h 127.0.0.1 -v disposable_fixture=1 < "$guard"; then
+  echo "Fixture guard accepted a TCP connection" >&2
+  exit 1
+fi
+docker cp supabase/tests "$container:/tmp/gradmeridian-tests"
+fixture_psql -f /tmp/gradmeridian-tests/auth_stub.sql
 for migration in supabase/migrations/*.sql; do
-  apply "$migration"
+  fixture_psql < "$migration"
 done
-apply supabase/tests/rls.sql
-apply supabase/tests/scholarship_catalog.sql
-apply supabase/tests/academic_catalog.sql
-apply supabase/tests/worker_review.sql
-apply supabase/tests/owner_profile.sql
-apply supabase/tests/owner_records.sql
+for test in rls scholarship_catalog academic_catalog worker_review owner_profile owner_records; do
+  fixture_psql -v disposable_fixture=1 -f "/tmp/gradmeridian-tests/$test.sql"
+done
 echo "PostgreSQL migration and RLS checks passed"

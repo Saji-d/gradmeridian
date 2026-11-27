@@ -167,3 +167,25 @@ test("keeps filter controls, mobile menu and unsaved drafts honest", async ({ pa
   await page.goto("/scholarships?q=&country=SE&funding=&sort=deadline");
   await expect(page).toHaveURL(/\/scholarships\?country=SE&sort=deadline$/);
 });
+
+test("keeps filter actions reachable while the mobile sheet scrolls", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 540 });
+  await page.goto("/scholarships");
+  await page.getByRole("button", { name: "Filter", exact: true }).click();
+  const sheet = page.getByRole("complementary", { name: "Filters" });
+  for (const group of ["Funding", "Eligibility", "Spouse", "Deadlines", "Provider and verification"]) {
+    await sheet.getByText(group, { exact: true }).click();
+  }
+  await expect(sheet.getByRole("link", { name: "Spouse can come", exact: true })).toHaveCount(0);
+  await sheet.getByRole("combobox", { name: "Spouse visa", exact: true }).selectOption("join");
+  await sheet.locator(".sheet-content").evaluate((content) => { content.scrollTop = content.scrollHeight; });
+  expect(await sheet.locator(".sheet-content").evaluate((content) => content.scrollTop)).toBeGreaterThan(0);
+  const apply = sheet.getByRole("button", { name: "Apply filters" });
+  await expect(apply).toBeInViewport({ ratio: 1 });
+  await expect(sheet.getByRole("link", { name: "Clear filters", exact: true })).toBeInViewport({ ratio: 1 });
+  await apply.click();
+  await expect(page).toHaveURL(/spouse=join/);
+  await page.getByRole("button", { name: "Filter", exact: true }).click();
+  await sheet.getByRole("link", { name: "Clear filters", exact: true }).click();
+  await expect(page).toHaveURL(/\/scholarships$/);
+});
