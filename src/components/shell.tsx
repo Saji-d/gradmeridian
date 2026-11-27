@@ -38,18 +38,21 @@ export function Shell({ children }: { children: ReactNode }) {
   const isIelts = path === "/ielts" || path.startsWith("/ielts/");
   const mainLinks = isIelts ? ieltsNav : studyNav;
   const otherLinks = isIelts ? ieltsPractice : studyWorkspace;
-  const groups = [
-    [isIelts ? "Skills and overview" : "Explore", mainLinks],
-    [isIelts ? "Study and resources" : "Application workspace", otherLinks],
-  ] as const;
+  const matches = { href: "/my-matches", label: "My Matches", icon: Target };
+  const groups = isIelts
+    ? [["Skills and overview", mainLinks], ["Study and resources", otherLinks]] as const
+    : [
+      ["Explore", [...mainLinks.filter(({ href }) => href !== "/family" && href !== "/planner"), matches]],
+      ["Plan your move", mainLinks.filter(({ href }) => href === "/family" || href === "/planner")],
+      ["Application workspace", otherLinks],
+    ] as const;
   const settings = [
-    { href: "/my-matches", label: "My Matches", icon: Target },
     { href: "/profile", label: "Profile", icon: UserRound },
     { href: "/settings", label: "Settings", icon: Settings },
     { href: "/owner", label: "Owner account", icon: LogIn },
   ];
 
-  const location = [...mainLinks, ...otherLinks, ...settings].find(({ href }) =>
+  const location = [...groups.flatMap(([, links]) => links), ...settings].find(({ href }) =>
     path === href || (href !== "/" && href !== "/ielts" && path.startsWith(href + "/")));
 
   return <>
@@ -85,9 +88,9 @@ export function Shell({ children }: { children: ReactNode }) {
         </nav>
       </aside>
       <details className="mobile-nav" key={path}>
-        <summary><span>{modules[isIelts ? 1 : 0].label} menu</span>
-          {location && <span className="mobile-location" aria-hidden="true">{location.label}</span>}
-          <ChevronDown size={17} aria-hidden="true" /></summary>
+        <summary data-location={location?.label} aria-label={`${modules[isIelts ? 1 : 0].label} menu`}>
+          {modules[isIelts ? 1 : 0].label} menu <ChevronDown size={17} aria-hidden="true" />
+        </summary>
         <nav aria-label="Mobile section navigation" onClick={(event) => {
           if ((event.target as Element).closest("a")) event.currentTarget.closest("details")?.removeAttribute("open");
         }}>

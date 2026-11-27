@@ -195,7 +195,8 @@ h2 { font-size: clamp(1.4rem, 2.2vw, 1.9rem); letter-spacing: -.015em; }
   .mobile-nav { display: block; background: var(--surface); border-bottom: 1px solid var(--line); }
   .mobile-nav summary { display: flex; align-items: center; gap: .65rem; justify-content: space-between; min-height: 44px; padding: .45rem 1rem; font-weight: 650; }
   .mobile-nav summary::-webkit-details-marker { display: none; }
-  .mobile-location { margin-left: auto; color: var(--subtle); font-size: .79rem; text-align: right; }
+  .mobile-nav summary[data-location]::before { content: attr(data-location); order: 1; margin-left: auto; color: var(--subtle); font-size: .79rem; text-align: right; }
+  .mobile-nav summary svg { order: 2; flex-shrink: 0; }
   .mobile-nav[open] summary svg { transform: rotate(180deg); }
   .mobile-nav nav { padding: .25rem .65rem .55rem; max-height: 70vh; overflow-y: auto; }
   .mobile-nav [role="group"] { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
