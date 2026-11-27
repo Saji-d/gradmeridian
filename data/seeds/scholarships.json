@@ -3725,6 +3725,352 @@
       "verifiedOn": "2026-11-28",
       "applicationProcedure": "Follow University of Turku continuing-student scholarship procedures and meet the predetermined study progress criteria.",
       "applicationFee": "Unknown; no separate fee statement for this continuing scholarship."
+    },
+    {
+      "slug": "cybersure-emjm-scholarship-2027",
+      "name": "CYBERSURE Erasmus Mundus Scholarships 2027",
+      "provider": "CYBERSURE Consortium",
+      "providerType": "intergovernmental",
+      "countryCode": "EU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Cybersecurity",
+        "Computer science",
+        "Information technology",
+        "Software engineering"
+      ],
+      "fundingType": "variable",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Tuition / participation costs",
+          "detail": "Full or partial scholarships are offered; the 2027 page does not state the precise fee percentage for partial awards."
+        },
+        {
+          "label": "Stipend",
+          "detail": "A monthly living allowance is included for scholarship holders, but the 2027 page gives no amount."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Degree",
+          "detail": "Recognized bachelor degree equivalent to at least 180 ECTS; for applicants outside EU/EEA, final degree documents are due with application.",
+          "mandatory": true
+        },
+        {
+          "label": "Field",
+          "detail": "Bachelor’s degree in computer science, information technology, or a related field.",
+          "mandatory": true
+        },
+        {
+          "label": "English",
+          "detail": "Meet the listed accepted language-test score or exemption requirements.",
+          "mandatory": true
+        },
+        {
+          "label": "Nationality",
+          "detail": "The programme explicitly welcomes all nationalities.",
+          "mandatory": true
+        }
+      ],
+      "english": "IELTS Academic 6.5 overall with 6.0 writing, TOEFL and other alternatives are listed by the consortium; official admissions page covers accepted tests.",
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": "2026-11-16",
+        "closes": "2027-01-04",
+        "notes": "2027 intake dates published by the consortium; scholarship amounts/conditions vary by award type as noted.",
+        "academicYear": "2027-29",
+        "intake": "2027",
+        "confirmedClosed": false
+      },
+      "summary": "Full and partial Erasmus Mundus scholarships for a two-year cybersecurity and assurance joint master taught by seven European universities.",
+      "officialUrl": "https://www.cybersure-master.eu/admission",
+      "applicationUrl": "https://www.cybersure-master.eu/admission",
+      "sources": [
+        {
+          "url": "https://www.cybersure-master.eu/admission",
+          "covers": "2027 application dates, all-nationality eligibility, degree/field requirements, language evidence, full and partial scholarships."
+        },
+        {
+          "url": "https://www.cybersure-master.eu/admission/scholarships",
+          "covers": "Scholarship coverage includes participation fees, travel and monthly living allowance; detailed 2027 amounts not specified."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "No application fee details found on checked programme pages. Family/dependant allowance is not stated."
+      ],
+      "verifiedOn": "2026-11-28",
+      "applicationProcedure": "Apply through the consortium’s online admissions process by the published 2027 deadline.",
+      "applicationFee": "Unknown; no application fee statement found on the checked official pages."
+    },
+    {
+      "slug": "cyberus-consortium-scholarship-2027",
+      "name": "CYBERUS Consortium Scholarships 2027",
+      "provider": "CYBERUS Consortium",
+      "providerType": "intergovernmental",
+      "countryCode": "EU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Cybersecurity",
+        "Computer science",
+        "Computer engineering",
+        "Information technology"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Tuition / participation costs",
+          "detail": "The 2027 intake plans five consortium scholarships equivalent to a fee waiver; precise award duration and percentage are not stated. Programme fee is €4,500 per year."
+        },
+        {
+          "label": "Insurance",
+          "detail": "Annual programme fee includes international health and accident insurance."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Nationality",
+          "detail": "The programme invites excellent students from anywhere in the world; up to two scholarships are awarded per country.",
+          "mandatory": true
+        },
+        {
+          "label": "Degree",
+          "detail": "A nationally recognized bachelor degree (at least 180 ECTS) or master degree (at least 240 ECTS) with a major in computer science or computer engineering.",
+          "mandatory": true
+        },
+        {
+          "label": "Merit",
+          "detail": "Selection is based on academic/professional merit and interview motivation; top-10% class evidence is recommended.",
+          "mandatory": true
+        },
+        {
+          "label": "Prior Erasmus Mundus",
+          "detail": "Applicants who have already received an Erasmus Mundus Joint Master scholarship are ineligible for a CYBERUS scholarship.",
+          "mandatory": true
+        }
+      ],
+      "english": "IELTS Academic 5.5 minimum or other accepted tests listed by the consortium.",
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": "2026-12-01",
+        "closes": "2027-03-31",
+        "notes": "2027 intake dates published by the consortium; scholarship amounts/conditions vary by award type as noted.",
+        "academicYear": "2027-29",
+        "intake": "2027",
+        "confirmedClosed": false
+      },
+      "summary": "Five merit-based fee-waiver scholarships are planned for the 2027 CYBERUS cybersecurity joint master intake.",
+      "officialUrl": "https://master-cyberus.eu/admission/intake-conditions",
+      "applicationUrl": "https://master-cyberus.eu/admission/intake-conditions",
+      "sources": [
+        {
+          "url": "https://master-cyberus.eu/admission/intake-conditions",
+          "covers": "2027 intake, worldwide pool, scholarship count/diversity cap, previous EMJM exclusion, degree and academic requirements."
+        },
+        {
+          "url": "https://master-cyberus.eu/admission/fees-and-scholarships",
+          "covers": "Annual €4,500 registration/tuition fee, insurance inclusion, and award as fee waiver."
+        },
+        {
+          "url": "https://master-cyberus.eu/admission/schedule-and-selection-process",
+          "covers": "2027 opening and deadline, selection process and five scholarship fee-waiver places."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "No application fee details found on checked programme pages. Family/dependant allowance is not stated."
+      ],
+      "verifiedOn": "2026-11-28",
+      "applicationProcedure": "Apply through the consortium’s online admissions process by the published 2027 deadline.",
+      "applicationFee": "Unknown; no application fee statement found on the checked official pages."
+    },
+    {
+      "slug": "ipcvai-erasmus-mundus-scholarship-2027",
+      "name": "IPCVAI Erasmus Mundus Scholarships 2027",
+      "provider": "IPCVAI Consortium",
+      "providerType": "intergovernmental",
+      "countryCode": "EU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Computer vision",
+        "Artificial intelligence",
+        "Image processing",
+        "Computer science",
+        "Engineering"
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Tuition / participation costs",
+          "detail": "Scholarship covers programme participation costs including tuition and administrative fees for the full programme."
+        },
+        {
+          "label": "Stipend",
+          "detail": "€1,400 per month for up to 24 months, for full scholarship holders only."
+        },
+        {
+          "label": "Insurance",
+          "detail": "Insurance coverage is included among programme participation costs covered by the scholarship."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Nationality",
+          "detail": "Candidates from all countries can apply.",
+          "mandatory": true
+        },
+        {
+          "label": "Degree",
+          "detail": "Bachelor or equivalent in computer science, engineering, mathematics, or physics; degree must be completed before programme start.",
+          "mandatory": true
+        },
+        {
+          "label": "Academic record",
+          "detail": "Average grade must be at least “Good” under local grading rules.",
+          "mandatory": true
+        },
+        {
+          "label": "English",
+          "detail": "B2 CEFR, for example IELTS Academic 6.5 or TOEFL iBT 90, with listed exemptions.",
+          "mandatory": true
+        }
+      ],
+      "english": "B2 CEFR; official page gives IELTS Academic 6.5 and TOEFL iBT 90 examples and language exemptions.",
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": "2026-11-01",
+        "closes": "2027-02-02",
+        "notes": "2027 intake dates published by the consortium; scholarship amounts/conditions vary by award type as noted.",
+        "academicYear": "2027-29",
+        "intake": "2027",
+        "confirmedClosed": false
+      },
+      "summary": "Full Erasmus Mundus scholarships support the two-year AI for Image Processing and Computer Vision joint master.",
+      "officialUrl": "https://ipcv.eu/application-and-selection/application/",
+      "applicationUrl": "https://ipcv.eu/application-and-selection/application/",
+      "sources": [
+        {
+          "url": "https://ipcv.eu/application-and-selection/application/",
+          "covers": "2027-29 application dates, worldwide nationality eligibility, degree fields, academic and English criteria."
+        },
+        {
+          "url": "https://ipcv.eu/about-ipcv-program-2/costs-and-funding-2/",
+          "covers": "Four funded intakes through 2027; scholarship fee coverage, €1,400 monthly award for two years, scholarship restrictions, and participation costs including insurance."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "No application fee details found on checked programme pages. Family/dependant allowance is not stated."
+      ],
+      "verifiedOn": "2026-11-28",
+      "applicationProcedure": "Apply through the consortium’s online admissions process by the published 2027 deadline.",
+      "applicationFee": "Unknown; no application fee statement found on the checked official pages."
+    },
+    {
+      "slug": "deai-erasmus-mundus-scholarship-2027",
+      "name": "DEAI Erasmus Mundus Scholarships 2027",
+      "provider": "DEAI Consortium",
+      "providerType": "intergovernmental",
+      "countryCode": "EU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Data engineering",
+        "Artificial intelligence",
+        "Data science",
+        "Computer science",
+        "Software engineering"
+      ],
+      "fundingType": "variable",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Tuition / participation costs",
+          "detail": "Full and partial DEAI scholarships both cover 100% of participation costs."
+        },
+        {
+          "label": "Stipend",
+          "detail": "€1,400 per month for up to 24 months, for full scholarship holders only."
+        },
+        {
+          "label": "Insurance",
+          "detail": "Full participation costs include insurance coverage."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Degree",
+          "detail": "Bachelor degree equivalent to 180 ECTS from an accredited university; final-year bachelor students may apply before their diploma is issued.",
+          "mandatory": true
+        },
+        {
+          "label": "Academic institution",
+          "detail": "Institution must be listed in WHED or an accepted university ranking.",
+          "mandatory": true
+        },
+        {
+          "label": "English",
+          "detail": "English proficiency equivalent to B2 CEFR; official page gives accepted score examples.",
+          "mandatory": true
+        },
+        {
+          "label": "Selection",
+          "detail": "Applicants are ranked on computer science credits, academic results, relevant studies and experience, cover letter and references; no more than 10% of selected applicants may hold the same nationality.",
+          "mandatory": true
+        }
+      ],
+      "english": "B2 CEFR; examples include IELTS Academic 5.5 and TOEFL iBT 72.",
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": "2026-10-20",
+        "closes": "2027-01-11",
+        "notes": "2027 intake dates published by the consortium; scholarship amounts/conditions vary by award type as noted.",
+        "academicYear": "2027-29",
+        "intake": "2027",
+        "confirmedClosed": false
+      },
+      "summary": "Full and partial Erasmus Mundus scholarships for DEAI, a two-year data engineering and artificial intelligence joint master.",
+      "officialUrl": "https://deai.ulb.be/home/students/admission/",
+      "applicationUrl": "https://deai.ulb.be/home/students/admission/",
+      "sources": [
+        {
+          "url": "https://deai.ulb.be/home/students/admission/",
+          "covers": "2027-29 cohort, grant application dates, degree and English criteria, selection and same-nationality cap."
+        },
+        {
+          "url": "https://deai.ulb.be/home/students/tuition-fees-scholarships/",
+          "covers": "Full and partial scholarships both cover full participation costs; full award adds €1,400/month for up to 24 months and insurance; prior EMJM scholarship exclusion."
+        },
+        {
+          "url": "https://deai.ulb.be/",
+          "covers": "Programme field and five partner universities."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "No application fee details found on checked programme pages. Family/dependant allowance is not stated."
+      ],
+      "verifiedOn": "2026-11-28",
+      "applicationProcedure": "Apply through the consortium’s online admissions process by the published 2027 deadline.",
+      "applicationFee": "Unknown; no application fee statement found on the checked official pages."
     }
   ]
 }

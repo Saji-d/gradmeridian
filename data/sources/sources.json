@@ -662,6 +662,58 @@
       "extraction": "manual",
       "crawlPermission": "unknown",
       "refreshDays": 30
+    },
+    {
+      "id": "cybersure-source",
+      "name": "CYBERSURE Consortium",
+      "owner": "CYBERSURE Consortium",
+      "countryCode": "EU",
+      "type": "erasmus_mundus_programme",
+      "baseUrl": "https://www.cybersure-master.eu/",
+      "trust": "official_provider",
+      "accessRestrictions": "Manually reviewed public official programme pages on 2026-11-28. Automated-use terms and robots policies not reviewed; manual-only.",
+      "extraction": "manual",
+      "crawlPermission": "unknown",
+      "refreshDays": 30
+    },
+    {
+      "id": "cyberus-source",
+      "name": "CYBERUS Consortium",
+      "owner": "CYBERUS Consortium",
+      "countryCode": "EU",
+      "type": "erasmus_mundus_programme",
+      "baseUrl": "https://master-cyberus.eu/",
+      "trust": "official_provider",
+      "accessRestrictions": "Manually reviewed public official programme pages on 2026-11-28. Automated-use terms and robots policies not reviewed; manual-only.",
+      "extraction": "manual",
+      "crawlPermission": "unknown",
+      "refreshDays": 30
+    },
+    {
+      "id": "ipcvai-source",
+      "name": "IPCVAI Consortium",
+      "owner": "IPCVAI Consortium",
+      "countryCode": "EU",
+      "type": "erasmus_mundus_programme",
+      "baseUrl": "https://ipcv.eu/",
+      "trust": "official_provider",
+      "accessRestrictions": "Manually reviewed public official programme pages on 2026-11-28. Automated-use terms and robots policies not reviewed; manual-only.",
+      "extraction": "manual",
+      "crawlPermission": "unknown",
+      "refreshDays": 30
+    },
+    {
+      "id": "deai-source",
+      "name": "DEAI Consortium",
+      "owner": "DEAI Consortium",
+      "countryCode": "EU",
+      "type": "erasmus_mundus_programme",
+      "baseUrl": "https://deai.ulb.be/",
+      "trust": "official_provider",
+      "accessRestrictions": "Manually reviewed public official programme pages on 2026-11-28. Automated-use terms and robots policies not reviewed; manual-only.",
+      "extraction": "manual",
+      "crawlPermission": "unknown",
+      "refreshDays": 30
     }
   ]
 }

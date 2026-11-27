@@ -2700,6 +2700,326 @@
         "verifiedOn": "2026-11-28"
       },
       "linkedUniversities": {}
+    },
+    "cybersure-emjm-scholarship-2027": {
+      "sourceUrl": "https://www.cybersure-master.eu/admission",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No university application fee statement found on the checked programme pages.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No scholarship application fee statement found on the checked programme pages.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "tuitionCoverage": {
+        "status": "variable",
+        "percentage": null,
+        "detail": "Full or partial scholarships are offered; the 2027 page does not state the precise fee percentage for partial awards.",
+        "sourceUrl": "https://www.cybersure-master.eu/admission/scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "conditional",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "A monthly living allowance is included for scholarship holders, but the 2027 page gives no amount.",
+        "sourceUrl": "https://www.cybersure-master.eu/admission/scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "travel": {
+        "status": "conditional",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "Travel costs are covered under scholarship terms; 2027 page gives no amount or limits.",
+        "sourceUrl": "https://www.cybersure-master.eu/admission/scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "insurance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "The checked 2027 pages do not specify insurance coverage.",
+        "sourceUrl": "https://www.cybersure-master.eu/admission/scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No spouse/family allowance is stated.",
+        "sourceUrl": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus",
+        "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {}
+    },
+    "cyberus-consortium-scholarship-2027": {
+      "sourceUrl": "https://master-cyberus.eu/admission/intake-conditions",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No university application fee statement found on the checked programme pages.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No scholarship application fee statement found on the checked programme pages.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "tuitionCoverage": {
+        "status": "variable",
+        "percentage": null,
+        "detail": "The 2027 intake plans five consortium scholarships equivalent to a fee waiver; precise award duration and percentage are not stated. Programme fee is €4,500 per year.",
+        "sourceUrl": "https://master-cyberus.eu/admission/fees-and-scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No living stipend is described on the 2027 intake or fees pages.",
+        "sourceUrl": "https://master-cyberus.eu/admission/fees-and-scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "travel": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No travel grant is described on the checked 2027 pages.",
+        "sourceUrl": "https://master-cyberus.eu/admission/fees-and-scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "insurance": {
+        "status": "provided",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "Annual programme fee includes international health and accident insurance.",
+        "sourceUrl": "https://master-cyberus.eu/admission/fees-and-scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No spouse/family allowance is stated.",
+        "sourceUrl": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus",
+        "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {}
+    },
+    "ipcvai-erasmus-mundus-scholarship-2027": {
+      "sourceUrl": "https://ipcv.eu/application-and-selection/application/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No university application fee statement found on the checked programme pages.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No scholarship application fee statement found on the checked programme pages.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Scholarship covers programme participation costs including tuition and administrative fees for the full programme.",
+        "sourceUrl": "https://ipcv.eu/about-ipcv-program-2/costs-and-funding-2/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": 1400,
+        "currency": "EUR",
+        "period": "month",
+        "duration": "Up to 24 months",
+        "detail": "€1,400 per month for the two-year programme.",
+        "sourceUrl": "https://ipcv.eu/about-ipcv-program-2/costs-and-funding-2/",
+        "verifiedOn": "2026-11-28"
+      },
+      "travel": {
+        "status": "conditional",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "Scholarship amount is intended to contribute to living costs including travel; no separate travel amount stated.",
+        "sourceUrl": "https://ipcv.eu/about-ipcv-program-2/costs-and-funding-2/",
+        "verifiedOn": "2026-11-28"
+      },
+      "insurance": {
+        "status": "provided",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "Insurance coverage is included among programme participation costs covered by the scholarship.",
+        "sourceUrl": "https://ipcv.eu/about-ipcv-program-2/costs-and-funding-2/",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No spouse/family allowance is stated.",
+        "sourceUrl": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus",
+        "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {}
+    },
+    "deai-erasmus-mundus-scholarship-2027": {
+      "sourceUrl": "https://deai.ulb.be/home/students/admission/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No university application fee statement found on the checked programme pages.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No scholarship application fee statement found on the checked programme pages.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Full and partial DEAI scholarships both cover 100% of participation costs.",
+        "sourceUrl": "https://deai.ulb.be/home/students/tuition-fees-scholarships/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "conditional",
+        "amount": 1400,
+        "currency": "EUR",
+        "period": "month",
+        "duration": "Up to 24 months",
+        "detail": "Full awards provide €1,400 per month for up to 24 months; partial awards do not include a stipend.",
+        "sourceUrl": "https://deai.ulb.be/home/students/tuition-fees-scholarships/",
+        "verifiedOn": "2026-11-28"
+      },
+      "travel": {
+        "status": "conditional",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "Full award provides monthly support intended for living costs; partial-award recipients are responsible for travel and living costs.",
+        "sourceUrl": "https://deai.ulb.be/home/students/tuition-fees-scholarships/",
+        "verifiedOn": "2026-11-28"
+      },
+      "insurance": {
+        "status": "provided",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "Full participation costs include insurance coverage.",
+        "sourceUrl": "https://deai.ulb.be/home/students/tuition-fees-scholarships/",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No spouse/family allowance is stated.",
+        "sourceUrl": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus",
+        "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {}
     }
   }
 }
