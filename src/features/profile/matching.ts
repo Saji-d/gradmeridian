@@ -149,7 +149,9 @@ export function eligibilityCoverage(awards: Scholarship[], today: string) {
 }
 
 export function evaluate(award: Scholarship, profile: Profile, today: string) {
-  if (bangladeshRoutes.has(award.slug) && profile.nationality !== "BD") {
+  const reviewed = Object.hasOwn(rulebook, award.slug) ? rulebook[award.slug] : undefined;
+  const rules = (reviewed?.mandatory ?? []).filter(({ evidence }) => matchesEvidence(award, evidence, today));
+  if (rules.length && bangladeshRoutes.has(award.slug) && profile.nationality !== "BD") {
     const requirement: Requirement = {
       label: "Route citizenship",
       state: profile.nationality ? "not applicable" : "unknown",
@@ -162,8 +164,6 @@ export function evaluate(award: Scholarship, profile: Profile, today: string) {
       completeness: 0, applicable: profile.nationality ? 0 : 1, alignment: evaluateAlignment([], profile),
     };
   }
-  const reviewed = Object.hasOwn(rulebook, award.slug) ? rulebook[award.slug] : undefined;
-  const rules = (reviewed?.mandatory ?? []).filter(({ evidence }) => matchesEvidence(award, evidence, today));
   const requirements: Requirement[] = rules.map(({ label, evidence, evaluate, unverifiable }) => {
     const result = evaluate(profile, today);
     return { label, evidence, ...result, state: unverifiable ? "unknown" : result.state };

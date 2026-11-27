@@ -52,6 +52,8 @@ describe("mandatory eligibility", () => {
     expect(mandatoryStatus(match(qualified, new Date("2028-01-01T06:00:00Z")).requirements)).toBe("Needs verification");
     const changed = { ...australia, cycle: { ...australia.cycle!, label: "2028 entry" } };
     expect(sortMatches([changed], qualified, preferences, "alignment", today)[0].completeness).toBe(0);
+    expect(evaluate(changed, { nationality: "NZ" }, "2026-11-27").routeAvailable).toBe(true);
+    expect(mandatoryStatus(evaluate(australia, { nationality: "NZ" }, "2027-11-29").requirements)).toBe("Needs verification");
   });
 
   test("reports only evaluated requirements as satisfied and does not treat empty rules as eligible", () => {
