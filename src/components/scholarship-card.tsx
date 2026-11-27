@@ -17,9 +17,10 @@ function Fact({ label, value }: { label: string; value: string | null | undefine
   return <div><dt>{label}</dt><dd className={value ? undefined : "unknown"}>{value || "Not verified"}</dd></div>;
 }
 
-export function ScholarshipCard({ item, now, universities }: {
+export function ScholarshipCard({ item, now, universities, showCycle = false }: {
   item: Scholarship;
   now: Date;
+  showCycle?: boolean;
   universities: { slug: string; name: string }[];
 }) {
   const window = applicationWindow(item, now);
@@ -41,6 +42,7 @@ export function ScholarshipCard({ item, now, universities }: {
       </div>
       <BookmarkButton slug={item.slug} name={item.name} />
       <p className="award-status application-window">
+        {showCycle && <span>{item.cycle ? `Catalogue cycle: ${item.cycle.label}` : "No dated catalogue cycle"}</span>}
         <span className={`pill${soon ? " pill-soon" : open ? " pill-open" : ""}`}>{window === "Scheduled" && item.cycle?.opens ? `Opens ${formatDate(item.cycle.opens)}` : windowLabels[window] ?? window}</span>
         {shortDeadline(item.cycle) && <span>Deadline {shortDeadline(item.cycle)}</span>}
         {left && <strong>{left}</strong>}

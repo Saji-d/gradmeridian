@@ -31,13 +31,13 @@ export function FamilySummary({ record, compact = false }: { record: FamilyRecor
   </>;
 }
 
-export function FamilyRestrictions({ record }: { record: FamilyRecord }) {
-  return record.restrictions.length > 0 && <div className="visa-restrictions"><h4>Conditions and restrictions</h4>
+export function FamilyRestrictions({ record, heading: Heading = "h4" }: { record: FamilyRecord; heading?: "h3" | "h4" }) {
+  return record.restrictions.length > 0 && <div className="visa-restrictions"><Heading>Conditions and restrictions</Heading>
     <ul>{record.restrictions.map((item) => <li key={item.text}>{item.text}<Source href={item.sourceUrl} /></li>)}</ul>
   </div>;
 }
 
-export function FamilyDetails({ record }: { record: FamilyRecord }) {
+export function FamilyDetails({ record, heading: Heading = "h4" }: { record: FamilyRecord; heading?: "h3" | "h4" }) {
   return <div className="family">
     <dl className="visa-answers">
       {([[ "Spouse visa", record.spouseVisa], ["Applying together", record.together], ["Spouse work rights", record.workRights]] as const)
@@ -51,30 +51,30 @@ export function FamilyDetails({ record }: { record: FamilyRecord }) {
     </details>
 
     <div className="visa-money"><section>
-    <h4>Proof of funds (money to show, not money spent)</h4>
+    <Heading>Proof of funds (money to show, not money spent)</Heading>
     {record.funds.length ? <ul>{record.funds.map((item) => <li key={`${item.applies}-${item.amount}-${item.period}`}>
       {who[item.applies]}: {money(item.amount, item.currency)} {period[item.period]}. {item.note}<Source href={item.sourceUrl} /></li>)}</ul>
       : <p>Not confirmed.</p>}
 
     </section><section>
-    <h4>Visa fees</h4>
+    <Heading>Visa fees</Heading>
     {record.fees.length ? <ul>{record.fees.map((item) => <li key={`${item.applies}-${item.label}`}>
       {who[item.applies]}: {item.label}, {money(item.amount, item.currency)}<Source href={item.sourceUrl} /></li>)}</ul>
       : <p>Not confirmed. This does not mean there is no fee.</p>}
 
     </section></div>
-    <h4>Processing time</h4>
+    <Heading>Processing time</Heading>
     {record.processing.length ? <ul>{record.processing.map((item) => <li key={item.text}>
       {who[item.applies]}: {item.text}<Source href={item.sourceUrl} /></li>)}</ul> : <p>Not published or not confirmed.</p>}
 
     {record.insurance && <p><strong>Health insurance.</strong> {record.insurance.summary}<Source href={record.insurance.sourceUrl} /></p>}
     {record.accommodation && <p><strong>Accommodation.</strong> {record.accommodation.summary}<Source href={record.accommodation.sourceUrl} /></p>}
 
-    <h4>Family money from scholarships</h4>
+    <Heading>Family money from scholarships</Heading>
     {record.allowances.length ? <ul>{record.allowances.map((item) => <li key={item.summary}>{item.summary}<Source href={item.sourceUrl} /></li>)}</ul>
       : <p>No family allowance confirmed. A fully funded award does not by itself pay for a spouse.</p>}
 
-    <h4>Student and dependant visa statistics</h4>
+    <Heading>Student and dependant visa statistics</Heading>
     <p>{record.statisticsNote}</p>
     {record.statistics.length > 0 && <p>Historical outcomes describe past applicants. Any rate shown is not a personal probability.</p>}
     {record.statistics.length > 0 && <div className="compare-scroll" tabIndex={0} role="region" aria-label="Visa statistics">
@@ -103,10 +103,10 @@ export function FamilyDetails({ record }: { record: FamilyRecord }) {
       </table>
     </div>}
 
-    {record.recentChanges.length > 0 && <><h4>Recent and coming changes</h4>
+    {record.recentChanges.length > 0 && <><Heading>Recent and coming changes</Heading>
       <ul>{record.recentChanges.map((item) => <li key={item.text}>{item.date}: {item.text}<Source href={item.sourceUrl} /></li>)}</ul></>}
 
-    {record.unknowns.length > 0 && <><h4>Not confirmed</h4>
+    {record.unknowns.length > 0 && <><Heading>Not confirmed</Heading>
       <ul>{record.unknowns.map((item) => <li key={item}>{item}</li>)}</ul></>}
     <p className="muted">Checked {formatDate(record.reviewedOn)}. Rules change: confirm with the official source before deciding.</p>
   </div>;

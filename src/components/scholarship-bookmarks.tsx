@@ -9,6 +9,8 @@ import { LocalBackup, useLocalRecord } from "@/features/workspace/local-record";
 import { z } from "zod";
 import { useAccountMode } from "@/features/sync/account";
 import { bookmarkSchema } from "@/features/sync/records";
+import { unreadIntakeAnnouncements } from "@/lib/intake-notifications";
+import type { IntakeAnnouncement } from "@/lib/intake-preparation";
 import * as store from "@/features/sync/store";
 
 const storageKey = "gradmeridian-bookmarks-v1";
@@ -67,6 +69,41 @@ export function useBookmarks(kind?: AcademicKind) {
     return value?.[kind ?? "scholarships"] ?? [];
   }
   return [...new Set(JSON.parse(saved) as string[])];
+}
+
+export function IntakeNotifications({ announcements, names }: { announcements: IntakeAnnouncement[]; names: Record<string, string> }) {
+  const mode = useAccountMode();
+  const localRead = useSyncExternalStore(subscribe, () => {
+    try { return JSON.stringify(currentBookmarks().readIntakes ?? []); }
+    catch { return "[]"; }
+  }, () => "[]");
+  const saved = useBookmarks();
+  const [error, setError] = useState(false);
+  const account = mode === "account" ? store.entry("bookmarks").value as Bookmarks | undefined : undefined;
+  const read: string[] = mode === "browser" ? JSON.parse(localRead) : account?.readIntakes ?? [];
+  const unread = unreadIntakeAnnouncements(announcements, saved, read);
+
+  const status = mode === "loading" ? "Loading saved awards…" :
+    unread.length ? `${unread.length} unread` : "No unread updates for your bookmarks.";
+
+  return <section className="detail-section" aria-labelledby="intake-updates">
+    <h2 id="intake-updates">Application cycle updates</h2>
+    <p role="status">{status}</p>
+    <ul>{unread.map(({ id, slug, intake, source }) => <li key={id}>
+      <p><Link href={`/scholarships/${slug}#intake-preparation`}>{names[slug] ?? slug}</Link> · {intake} · <a href={source}>Official call</a></p>
+      <Button variant="outline" onClick={() => {
+        const markRead = (current: Bookmarks) => ({ ...current, readIntakes: [...new Set([...(current.readIntakes ?? []), id])] });
+        try {
+          if (mode === "account") setError(!store.change("bookmarks", empty, markRead));
+          if (mode === "browser") {
+            writeBookmarks(markRead(currentBookmarks()));
+            setError(false);
+          }
+        } catch { setError(true); }
+      }} aria-label={`Mark ${names[slug] ?? slug} ${intake} update as read`}>Mark as read</Button>
+    </li>)}</ul>
+    {error && <p role="status">This update could not be marked as read.</p>}
+  </section>;
 }
 
 export function BookmarksBackup() {

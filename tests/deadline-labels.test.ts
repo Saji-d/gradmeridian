@@ -1,6 +1,9 @@
 import { expect, test } from "vitest";
 import { deadlineMonth, deadlinePassed, shortDeadline } from "../src/lib/deadline";
 
+import { searchScholarships } from "../src/lib/scholarship-search";
+import { scholarships } from "../src/lib/catalog";
+
 const cycle = { label: "Fictional", opens: null, notes: "", academicYear: null, intake: null, confirmedClosed: false };
 
 test("gives a date-only deadline no time and a timed one in Dhaka", () => {
@@ -15,10 +18,8 @@ test("files a deadline under its Dhaka month until it passes", () => {
   expect(deadlineMonth({ ...cycle, closes: null }, new Date("2027-01-01T00:00:00Z"))).toBeNull();
 });
 
-test("lists closed cycles after open ones whatever the sort", async () => {
-  const { searchScholarships } = await import("../src/lib/scholarship-search");
-  const seed = (await import("../data/seeds/scholarships.json")).default;
-  const items = seed.items as unknown as Parameters<typeof searchScholarships>[0];
+test("lists closed cycles after open ones whatever the sort", () => {
+  const { items } = scholarships;
   const now = new Date("2026-11-26T00:00:00Z");
   for (const sort of ["name", "deadline", "recent"]) {
     const params = new URLSearchParams({ sort });

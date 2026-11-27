@@ -1,3 +1,4 @@
+import { IntakeTimeline } from "@/components/intake-preparation";
 import { loadOwner } from "@/features/owner/session";
 import { ProfileStorage } from "@/features/profile/storage";
 import { ExplorerFilters } from "@/components/explorer-filters";
@@ -93,7 +94,7 @@ export default async function ScholarshipList({ searchParams }: {
     ["Funding", ["funding", "coverage", "tuition", "noappfee"]],
     ["Eligibility", ["bangladesh", "degree", "field", "work"]],
     ["Spouse", ["spouse", "spousework"]],
-    ["Deadlines", ["window", "month", "year", "intake"]],
+    ["Deadlines", ["prepare", "window", "month", "year", "intake"]],
     ["Provider and verification", ["provider", "type", "status", "verified"]],
   ] as const;
 
@@ -140,6 +141,7 @@ export default async function ScholarshipList({ searchParams }: {
       {params.has("region") && <input type="hidden" name="region" value={params.get("region")!} />}
     </form>
   </>;
+  const preparing = params.get("prepare") === "2028";
   const listing = <section className="award-results" key={pageLink(page)} aria-label="Scholarship search results">
     <div className="section-heading results"><h2>{total} {total === 1 ? "scholarship" : "scholarships"}</h2>
       <p className="muted results-note">Closed cycles are listed last.</p>
@@ -150,7 +152,7 @@ export default async function ScholarshipList({ searchParams }: {
         <span className="sr-only">Remove filter </span>{text} <X size={14} aria-hidden="true" /></Link></li>)}
       <li><Link className="chip" href="/scholarships">Clear all filters</Link></li>
     </ul>}
-    {items.length ? <div className="awards">{items.map((item) => <ScholarshipCard key={item.slug} item={item} now={now}
+    {items.length ? <div className="awards">{items.map((item) => <ScholarshipCard key={item.slug} item={item} now={now} showCycle={preparing}
       universities={universities.filter((entry) => entry.scholarshipSlugs.includes(item.slug)).map(({ slug, name }) => ({ slug, name }))} />)}</div>
       : <p className="empty">{catalog.items.length
         ? "No scholarships match these filters. Try a different search or clear the filters."
@@ -162,8 +164,13 @@ export default async function ScholarshipList({ searchParams }: {
     </nav>}
   </section>;
   return <div className="funding-search">
-    <Heading title="Scholarships" description="Browse funding opportunities and check award terms, eligibility and official application sources." date={catalog.verifiedOn ?? undefined} />
+    <Heading title={preparing ? "2028 Intake Preparation" : "Scholarships"} description={preparing
+      ? "Explore master’s funding, including closed calls. Check each award for reviewed dates and tentative windows."
+      : "Browse funding opportunities and check award terms, eligibility and official application sources."} date={catalog.verifiedOn ?? undefined} />
     <SnapshotNotice />
+    {preparing ? <IntakeTimeline /> : <p className="linked-action">
+      <Link href="/scholarships?prepare=2028">2028 Intake Preparation</Link>
+    </p>}
     {owner.state === "error" ? <>
       <p role="status">Your account profile is unavailable. Try again later, or <Link href="/owner" prefetch={false}>manage sign-in</Link>.</p>
       <div className="search-workbench"><ExplorerFilters path="/scholarships" query={Object.fromEntries(params)} sortable>{filterControls}</ExplorerFilters>{listing}</div>
