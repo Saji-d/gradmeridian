@@ -83,7 +83,7 @@ test("resolves the application route map and returns 404 for unknown entries", a
 test("shows and clears an empty scholarship search", async ({ page }) => {
   await page.goto("/scholarships?q=unmatched-search-term");
   await expect(page.getByText(/No scholarships match these filters/)).toBeVisible();
-  await page.getByRole("link", { name: "Clear filters" }).click();
+  await page.getByRole("link", { name: "Clear all filters" }).click();
   await expect(page.getByRole("textbox", { name: "Search" })).toHaveValue("");
   await expect(page.getByRole("link", { name: /Development-Related Postgraduate Courses/ })).toBeVisible();
 });
@@ -95,10 +95,9 @@ test("shares filter and pagination state and connects country profiles", async (
   await page.getByRole("link", { name: "Next page" }).click();
   await expect(page).toHaveURL(/sort=country&page=3/);
   await expect(page.getByText("Page 3 of 4")).toBeVisible();
-  await page.getByText("More filters").click();
-  await page.getByText("Dates and provider").click();
+  await page.getByText("Provider and verification").click();
   await page.getByLabel("Provider type").selectOption("university");
-  await page.getByRole("button", { name: "Search" }).click();
+  await page.getByRole("button", { name: "Apply filters" }).click();
   await expect(page).toHaveURL(/type=university/);
   expect(new URL(page.url()).searchParams.has("page")).toBe(false);
   await expect(page.getByLabel("Provider type")).toHaveValue("university");

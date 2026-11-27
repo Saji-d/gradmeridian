@@ -12,7 +12,14 @@ test("shows key facts on each scholarship and filters from chips and the deadlin
   // Unknown costs are never shown as free.
   await expect(first.getByText(/\bfree\b/i)).toHaveCount(0);
 
-  const quick = page.getByRole("navigation", { name: "Quick filters" });
+  const sidebar = page.getByRole("complementary", { name: "Filters" });
+  const quick = sidebar.locator("details.filter-group").filter({ hasText: "Fully funded" });
+  const funding = quick.locator("summary");
+  await expect(quick).not.toHaveAttribute("open");
+  expect((await sidebar.boundingBox())!.y + (await sidebar.boundingBox())!.height).toBeLessThan(900);
+  await funding.focus();
+  await page.keyboard.press("Enter");
+  await expect(quick).toHaveAttribute("open", "");
   await quick.getByRole("link", { name: "Fully funded" }).click();
   await expect(page).toHaveURL(/funding=full/);
   await expect(quick.getByRole("link", { name: "Fully funded" })).toHaveAttribute("aria-current", "true");
@@ -23,6 +30,7 @@ test("shows key facts on each scholarship and filters from chips and the deadlin
   await page.goto("/scholarships?month=2000-01");
   await expect(page.getByRole("heading", { name: "0 scholarships" })).toBeVisible();
   await page.goto("/scholarships");
+  await sidebar.getByText("Deadlines", { exact: true }).click();
   const timeline = page.locator(".runway");
   await timeline.getByText("Deadlines in the next 12 months", { exact: true }).click();
   await expect(timeline).toHaveAttribute("open", "");

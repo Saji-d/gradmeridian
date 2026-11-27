@@ -3,7 +3,7 @@ import { ProfileStorage } from "@/features/profile/storage";
 import { ExplorerFilters } from "@/components/explorer-filters";
 import { CatalogueCheck } from "@/features/profile/catalogue-check";
 import Link from "next/link";
-import { Search, X } from "lucide-react";
+import { ArrowRight, Check, Search, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Heading } from "@/components/editorial";
 import { ScholarshipCard } from "@/components/scholarship-card";
@@ -45,7 +45,6 @@ export default async function ScholarshipList({ searchParams }: {
     }
     return { name, label, display, options };
   });
-  const filtered = params.size > 0;
   if (typeof raw.page === "string") params.set("page", raw.page);
   const { total, page, pages, items } = searchScholarships(catalog.items, params, now);
   function pageLink(number: number) {
@@ -78,6 +77,8 @@ export default async function ScholarshipList({ searchParams }: {
     const value = params.get(name);
     return value ? [{ name, text: `${label}: ${display(value)}` }] : [];
   });
+  if (query) active.unshift({ name: "q", text: `Search: ${query}` });
+  if (sort !== "name") active.push({ name: "sort", text: `Sort: ${sorts[sort as keyof typeof sorts]}` });
   const [year, firstMonth] = dhakaDate(now).split("-").map(Number);
   const months = Array.from({ length: 12 }, (_, offset) => {
     const month = new Date(Date.UTC(year, firstMonth - 1 + offset)).toISOString().slice(0, 7);
@@ -92,60 +93,67 @@ export default async function ScholarshipList({ searchParams }: {
       </select>
     </label>;
   const groups = [
-    ["Funding and study", ["coverage", "tuition", "degree", "field"]],
-    ["Dates and provider", ["provider", "type", "window", "month", "year", "intake"]],
-    ["Eligibility and family", ["work", "noappfee", "bangladesh", "spouse", "spousework"]],
-    ["Record quality", ["status", "verified"]],
+    ["Funding", ["funding", "coverage", "tuition", "noappfee"]],
+    ["Eligibility", ["bangladesh", "degree", "field", "work"]],
+    ["Spouse", ["spouse", "spousework"]],
+    ["Deadlines", ["window", "month", "year", "intake"]],
+    ["Provider and verification", ["provider", "type", "status", "verified"]],
   ] as const;
 
   const filterControls = <>
     <form key={pageLink(1)} action="/scholarships" method="get" className="filters scholarship-filters" aria-label="Filter scholarships">
       <label>Search <input name="q" placeholder="Name, provider or field" defaultValue={query} maxLength={120} /></label>
-      {facets.filter(({ name }) => name === "country" || name === "funding").map(facet)}
+      {facets.filter(({ name }) => name === "country").map(facet)}
       <label>Sort by <select name="sort" defaultValue={sort}>
         {Object.entries(sorts).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
       </select></label>
-      <Button type="submit"><Search size={16} aria-hidden="true" /> Search</Button>
-      <details className="more-filters" open={facets.some(({ name }) => name !== "country" && name !== "funding" && params.has(name)) || undefined}>
-        <summary>More filters</summary>
-        <div className="filter-groups">{groups.map(([title, names]) => {
+      <div className="scholarship-groups">
+        {groups.map(([title, names]) => {
           const groupNames: readonly string[] = names;
           const entries = facets.filter(({ name, options }) => groupNames.includes(name) && options.length);
-          return entries.length ? <details key={title} className="filter-group" open={entries.some(({ name }) => params.has(name)) || undefined}>
-            <summary>{title}</summary><div className="filters">{entries.map(facet)}</div>
-          </details> : null;
-        })}</div>
-        <p className="muted">Check the official sources for programme-specific requirements and dates.</p>
-      </details>
+          const shortcuts = quick.filter(([name]) => groupNames.includes(name));
+          const selectedCount = entries.filter(({ name }) => params.has(name)).length;
+          return <details key={title} className="filter-group" open={selectedCount > 0 || undefined}>
+            <summary>{title}{selectedCount > 0 && <span className="filter-count">{selectedCount} active</span>}</summary>
+            {shortcuts.length > 0 && <div className="chips group-chips">{shortcuts.map(([name, value, label]) => {
+              const selected = params.get(name) === value;
+              return <Link key={name} className="chip" prefetch={false} aria-current={selected ? "true" : undefined}
+                href={withFilter(name, selected ? null : value)}>{selected && <Check size={14} aria-hidden="true" />}{label}</Link>;
+            })}</div>}
+            {entries.length > 0 && <div className="filters">{entries.map(facet)}</div>}
+            {title === "Deadlines" && <details className="runway">
+              <summary>Deadlines in the next 12 months</summary>
+              <ol>{months.map(({ month, count }) => {
+                const selected = params.get("month") === month;
+                const content = <><span>{monthName(month, "short")}</span><strong>{count}</strong></>;
+                return <li key={month}>{count || selected
+                  ? <Link className="month" prefetch={false} aria-current={selected ? "true" : undefined}
+                      aria-label={`${monthName(month)}: ${count} ${count === 1 ? "deadline" : "deadlines"}`}
+                      href={withFilter("month", selected ? null : month)}>{content}</Link>
+                  : <span className="month">{content}</span>}</li>;
+              })}</ol>
+            </details>}
+            {title === "Spouse" && <Link className="standalone family-filter-link" href="/scholarships/family-shortlist">
+              Spouse-friendly and fully funded shortlist <ArrowRight size={14} aria-hidden="true" />
+            </Link>}
+            {entries.length === 0 && <p className="muted">No options are recorded yet.</p>}
+          </details>;
+        })}
+      </div>
+      {params.has("region") && <input type="hidden" name="region" value={params.get("region")!} />}
+      <Button type="submit"><Search size={16} aria-hidden="true" /> Apply filters</Button>
     </form>
-    <p className="funding-shortlist"><Link className="chip" href="/scholarships/family-shortlist">Spouse-friendly and fully funded shortlist</Link></p>
-    <nav className="chips" aria-label="Quick filters">{quick.map(([name, value, label]) => {
-      const selected = params.get(name) === value;
-      return <Link key={name} className="chip" prefetch={false} aria-current={selected ? "true" : undefined}
-        href={withFilter(name, selected ? null : value)}>{label}</Link>;
-    })}</nav>
-    <details className="runway" open={params.has("month") || undefined}>
-      <summary>Deadlines in the next 12 months</summary>
-      <ol>{months.map(({ month, count }) => {
-        const selected = params.get("month") === month;
-        const content = <><span>{monthName(month, "short")}</span><strong>{count}</strong></>;
-        return <li key={month}>{count || selected
-          ? <Link className="month" prefetch={false} aria-current={selected ? "true" : undefined}
-              aria-label={`${monthName(month)}: ${count} ${count === 1 ? "deadline" : "deadlines"}`}
-              href={withFilter("month", selected ? null : month)}>{content}</Link>
-          : <span className="month">{content}</span>}</li>;
-      })}</ol>
-    </details>
   </>;
   const listing = <section className="award-results" key={pageLink(page)} aria-label="Scholarship search results">
     <div className="section-heading results"><h2>{total} {total === 1 ? "scholarship" : "scholarships"}</h2>
       <p className="muted results-note">Closed cycles are listed last.</p>
       <Link href="/compare">Compare saved awards</Link>
-      {filtered && <Link href="/scholarships">Clear filters</Link>}
     </div>
     {active.length > 0 && <ul className="chips" aria-label="Active filters">{active.map(({ name, text }) =>
       <li key={name}><Link className="chip" prefetch={false} href={withFilter(name, null)}>
-        <span className="sr-only">Remove filter </span>{text} <X size={14} aria-hidden="true" /></Link></li>)}</ul>}
+        <span className="sr-only">Remove filter </span>{text} <X size={14} aria-hidden="true" /></Link></li>)}
+      <li><Link className="chip" href="/scholarships">Clear all filters</Link></li>
+    </ul>}
     {items.length ? <div className="awards">{items.map((item) => <ScholarshipCard key={item.slug} item={item} now={now}
       universities={universities.filter((entry) => entry.scholarshipSlugs.includes(item.slug)).map(({ slug, name }) => ({ slug, name }))} />)}</div>
       : <p className="empty">{catalog.items.length
