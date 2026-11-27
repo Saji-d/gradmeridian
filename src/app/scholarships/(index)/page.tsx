@@ -1,5 +1,6 @@
 import { loadOwner } from "@/features/owner/session";
 import { ProfileStorage } from "@/features/profile/storage";
+import { ExplorerFilters } from "@/components/explorer-filters";
 import { CatalogueCheck } from "@/features/profile/catalogue-check";
 import Link from "next/link";
 import { Search, X } from "lucide-react";
@@ -148,9 +149,9 @@ export default async function ScholarshipList({ searchParams }: {
     <SnapshotNotice />
     {owner.state === "error" ? <>
       <p role="status">Your account profile is unavailable. Try again later, or <Link href="/owner" prefetch={false}>manage sign-in</Link>.</p>
-      <div className="search-workbench"><aside className="filter-pane" aria-label="Scholarship filters">{filterControls}</aside>{listing}</div>
+      <div className="search-workbench"><ExplorerFilters path="/scholarships" query={Object.fromEntries(params)} sortable>{filterControls}</ExplorerFilters>{listing}</div>
     </> : <ProfileStorage account={owner.state === "owner" ? { record: owner.record } : undefined}>
-      <CatalogueCheck filters={filterControls}>{listing}</CatalogueCheck>
+      <CatalogueCheck filters={filterControls} query={Object.fromEntries(params)}>{listing}</CatalogueCheck>
     </ProfileStorage>}
   </div>;
 }

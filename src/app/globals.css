@@ -9,19 +9,20 @@
   --color-muted: var(--soft);
 }
 
-/* Violet ink, lilac paper and distinct semantic status colours. */
+/* Neutral surfaces, indigo actions and distinct semantic status colours. */
 :root {
   color-scheme: light;
-  --paper: #f6f5fb;
+  --font-display: var(--font-body);
+  --paper: #f8f9fc;
   --surface: #ffffff;
-  --ink: #211934;
-  --subtle: #554b64;
-  --primary: #5628a8;
+  --ink: #202638;
+  --subtle: #515a6d;
+  --primary: #5546bd;
   --primary-foreground: #ffffff;
-  --soft: #eae2fc;
-  --line: #d9d1e6;
-  --control: #80728f;
-  --focus: #5628a8;
+  --soft: #eef0f5;
+  --line: #e0e4ec;
+  --control: #798398;
+  --focus: #5546bd;
   --open: #0b6b49;
   --open-soft: #ddf3e9;
   --soon: #8a4b00;
@@ -40,16 +41,16 @@
 
 @utility theme-dark {
   color-scheme: dark;
-  --paper: #181423;
-  --surface: #221a30;
-  --ink: #f1e9fc;
-  --subtle: #c6bad5;
-  --primary: #ccb0ff;
-  --primary-foreground: #291743;
-  --soft: #302147;
-  --line: #453752;
-  --control: #9380a6;
-  --focus: #ccb0ff;
+  --paper: #101218;
+  --surface: #191d27;
+  --ink: #f1f3f9;
+  --subtle: #b8c1d2;
+  --primary: #b2a7ff;
+  --primary-foreground: #18142d;
+  --soft: #232936;
+  --line: #353d4d;
+  --control: #8994aa;
+  --focus: #b2a7ff;
   --open: #74dcb0;
   --open-soft: #12352c;
   --soon: #ffc566;
@@ -65,9 +66,9 @@ button, summary { cursor: pointer; }
 :focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
 .skip { position: absolute; z-index: 4; inset: .75rem auto auto .75rem; padding: .75rem; background: var(--surface); transform: translateY(-150%); }
 .skip:focus { transform: none; }
-h1, h2 { font-family: var(--font-display), Georgia, serif; font-weight: 600; line-height: 1.12; text-wrap: balance; }
-h1 { font-size: clamp(2.35rem, 5vw, 4.1rem); letter-spacing: -.025em; overflow-wrap: anywhere; }
-h2 { font-size: clamp(1.4rem, 2.2vw, 1.9rem); letter-spacing: -.015em; }
+h1, h2 { font-family: var(--font-display), system-ui, sans-serif; font-weight: 730; line-height: 1.12; text-wrap: balance; }
+h1 { font-size: clamp(1.85rem, 3vw, 2.5rem); letter-spacing: -.025em; overflow-wrap: anywhere; }
+h2 { font-size: clamp(1.2rem, 1.7vw, 1.5rem); letter-spacing: -.015em; }
 .wordmark { display: inline-flex; align-items: center; gap: .65rem; width: max-content; min-height: 44px; font: 750 1.15rem var(--font-body), system-ui; letter-spacing: -.03em; }
 .switch { display: flex; gap: .35rem; justify-self: center; }
 .switch a, .theme { display: flex; align-items: center; justify-content: center; gap: .4rem; min-height: 44px; border-radius: 6px; }

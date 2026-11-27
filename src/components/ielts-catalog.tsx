@@ -10,6 +10,7 @@ import { SpeakingPractice } from "@/features/ielts/speaking";
 import { skillNav } from "@/lib/navigation";
 import { filterLibrary, libraryLabel, type LibraryEntry } from "@/lib/library-filters";
 import { FilterChips } from "./filter-chips";
+import { ExplorerFilters } from "./explorer-filters";
 import { LibraryFilterForm } from "./library-filter-form";
 import { ShowMore } from "./show-more";
 
@@ -50,15 +51,17 @@ function Library<T>({ path, noun, items, describe, row, query }: {
 }) {
   const result = filterLibrary(items, describe, query);
   const total = result.items.length;
-  return <>
-    <LibraryFilterForm path={path} query={query} options={result.options} />
+  return <div className="search-workbench library-workbench">
+    <ExplorerFilters path={path} query={query}><LibraryFilterForm path={path} query={query} options={result.options} /></ExplorerFilters>
+    <section aria-label="Library results">
     <FilterChips path={path} query={query} labels={{
       q: ["Search"], skill: ["Skill", libraryLabel], type: ["Type", libraryLabel], access: ["Access cost", libraryLabel],
     }} />
     <div className="section-heading results"><h2>{total} {total === 1 ? noun[0] : noun[1]}</h2></div>
     {total ? <ShowMore key={JSON.stringify(query)} noun={noun[1]} className="listing">{result.items.map(row)}</ShowMore>
       : <div className="empty"><p>Nothing matches this search and these filters.</p><Link href={path}>Show all {noun[1]}</Link></div>}
-  </>;
+    </section>
+  </div>;
 }
 
 export const languageTitles = { vocabulary: "Vocabulary", grammar: "Grammar", pronunciation: "Pronunciation" };

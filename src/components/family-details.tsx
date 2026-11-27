@@ -18,16 +18,13 @@ export function FamilySummary({ record, compact = false }: { record: FamilyRecor
     <Source href={restriction.sourceUrl} />
   </>;
   return <>
-    <p className="award-status">
+    <p className="award-status family-status">
       <span className={`pill${tone(record.spouseVisa.status)}`}>{spouseLabels[record.spouseVisa.status]}</span>
       <span className={`pill${tone(record.together.status)}`}>{togetherLabels[record.together.status]}</span>
       <span className={`pill${tone(record.workRights.status)}`}>{workLabels[record.workRights.status]}</span>
     </p>
     {restriction && (compact
-      ? <details className="award-restriction">
-        <summary>{status} <span>Spouse rule changes</span></summary>
-        <p>{notice}</p>
-      </details>
+      ? <p className="award-restriction"><strong>{status}</strong>{" "}{notice}</p>
       : <p className="workspace-notice"><strong>{status}</strong>{" "}{notice}</p>)}
   </>;
 }

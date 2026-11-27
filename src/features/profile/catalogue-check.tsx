@@ -1,5 +1,6 @@
 "use client";
 
+import { ExplorerFilters } from "@/components/explorer-filters";
 import Link from "next/link";
 import { createContext, useContext, useState, type ReactNode } from "react";
 import type { Scholarship } from "@/lib/scholarship-schema";
@@ -10,7 +11,7 @@ import { useProfileStorage } from "./storage";
 
 const CheckProfile = createContext<Profile | null>(null);
 
-export function CatalogueCheck({ children, filters }: { children: ReactNode; filters: ReactNode }) {
+export function CatalogueCheck({ children, filters, query }: { children: ReactNode; filters: ReactNode; query: Record<string, string> }) {
   const storage = useProfileStorage();
   const [temporary, setTemporary] = useState<Profile | null>(null);
   const [formVersion, setFormVersion] = useState(0);
@@ -18,7 +19,7 @@ export function CatalogueCheck({ children, filters }: { children: ReactNode; fil
   const profile = hasProfile(saved) ? saved : temporary;
   return <CheckProfile.Provider value={profile}>
     <div className="search-workbench">
-      <aside className="filter-pane" aria-label="Scholarship filters">
+      <ExplorerFilters path="/scholarships" query={query} sortable>
         {filters}
     {!storage ? <p role="status" className="workspace-panel eligibility-stage">Loading eligibility options…</p>
       : !storage.account && !hasProfile(saved) ? <details className="workspace-panel eligibility-stage">
@@ -36,7 +37,7 @@ export function CatalogueCheck({ children, filters }: { children: ReactNode; fil
       {hasProfile(saved) ? "Using your saved profile." : "Add profile details to check eligibility."}
       <Link href="/profile" prefetch={false}>Edit profile</Link>
     </p>}
-      </aside>
+      </ExplorerFilters>
       {children}
     </div>
   </CheckProfile.Provider>;
@@ -46,7 +47,7 @@ export function AwardPersonalStatus({ award, today }: { award: Scholarship; toda
   const profile = useContext(CheckProfile);
   if (!profile) return null;
   const result = evaluate(award, profile, today);
-  return <details>
+  return <details className="award-personal">
     <summary>Personal eligibility · {personalStatus(result)}</summary>
     <ul>{result.requirements.map(({ label, state, reason, evidence }) => <li key={label}>
       <strong>{label} · {state}.</strong> {reason} {evidence && <a href={evidence.url}>
