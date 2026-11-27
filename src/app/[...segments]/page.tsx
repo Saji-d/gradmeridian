@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ScholarshipIntakeUpdates } from "@/components/saved-scholarships";
 import { Heading } from "@/components/editorial";
 import { IeltsLanguage, IeltsLibrary, IeltsOverview, IeltsSkill, languageTitles, libraryTitles } from "@/components/ielts-catalog";
 import { StudyCatalog, studyTitles } from "@/components/study-catalog";
@@ -49,7 +50,7 @@ function route(segments: string[], query: DiscoveryQuery = {}) {
 
   if (segments.length === 1 && hasKey(applicationTitles, section)) {
     const title = applicationTitles[section];
-    return { title, page: <><Heading title={title} /><ApplicationsWorkspace page={section} /></> };
+    return { title, page: <><Heading title={title} />{section === "notifications" && <ScholarshipIntakeUpdates />}<ApplicationsWorkspace page={section} /></> };
   }
   if (section === "applications" && segments.length === 2) {
     return { title: "Application details", page: <><Heading title="Application details" /><ApplicationsWorkspace page={section} id={child} /></> };

@@ -388,7 +388,12 @@
         "source": "https://liu.se/en/article/scholarships",
         "reviewedOn": "2026-11-26"
       }
-    ]
+    ],
+    "estimate": {
+      "window": "Early April 2028",
+      "basis": "LiU opens its application after admission decisions each year. The Autumn 2027 round lasted 1–5 April.",
+      "source": "https://liu.se/en/article/scholarships"
+    }
   },
   {
     "slug": "aalto-excellence-scholarship-2027",
@@ -492,7 +497,12 @@
         "source": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships",
         "reviewedOn": "2026-11-28"
       }
-    ]
+    ],
+    "estimate": {
+      "window": "Autumn 2027",
+      "basis": "The 2027/28 call linked scholarship eligibility to autumn Early Bird admission. Check the 2028/29 scholarship form and admission dates separately.",
+      "source": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships"
+    }
   },
   {
     "slug": "polimi-gold-scholarship-2027",
@@ -505,7 +515,12 @@
         "source": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships",
         "reviewedOn": "2026-11-28"
       }
-    ]
+    ],
+    "estimate": {
+      "window": "Autumn 2027",
+      "basis": "The 2027/28 call linked scholarship eligibility to autumn Early Bird admission. Check the 2028/29 scholarship form and admission dates separately.",
+      "source": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships"
+    }
   },
   {
     "slug": "dsu-toscana-university-of-pisa-2026",

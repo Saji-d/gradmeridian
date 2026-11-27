@@ -6,13 +6,12 @@ import type { Scholarship } from "@/lib/scholarship-schema";
 
 export function IntakeTimeline() {
   return <section className="detail-section" aria-labelledby="intake-timeline">
-    <h2 id="intake-timeline">2028 Intake Preparation</h2>
-    <p>Browse awards worth tracking for a 2028 master’s start, including closed calls. The timeline is a study plan. Each award shows its reviewed application dates and any tentative window.</p>
+    <h2 id="intake-timeline">Preparation timeline</h2>
     <ol>
-      <li><strong>Now through March 2027.</strong> Shortlist programmes, request transcripts and degree certificates, and assess your English level.</li>
-      <li><strong>April through June 2027.</strong> Check early calls, organize references and employment evidence, and draft research plans where required.</li>
-      <li><strong>July through September 2027.</strong> Check test scores against each programme, revise statements, and review visa and household costs.</li>
-      <li><strong>October through December 2027.</strong> Recheck official calls and submission routes, apply where open, and calendar later deadlines.</li>
+      <li><strong>Now through March 2027.</strong> Shortlist programmes, request academic records, and assess your English level.</li>
+      <li><strong>April through June 2027.</strong> Check early calls, gather references and work evidence, and draft research plans.</li>
+      <li><strong>July through September 2027.</strong> Check English scores, revise statements, and review spouse visas and costs.</li>
+      <li><strong>October through December 2027.</strong> Check official calls, apply where open, and calendar later deadlines.</li>
     </ol>
     <p><Link href="/bookmarks">Check updates for bookmarked awards</Link></p>
   </section>;

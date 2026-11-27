@@ -104,7 +104,7 @@ export default async function ScholarshipDetail({ params }: Props) {
     <section className="detail-section" id="family"><h2>Spouse, visa and costs</h2>
       <p>This is about immigration in {destination(item.countryCode)}, not what this award pays. Funding for you does not mean
         funding or a visa for a spouse.</p>
-      {spouse ? <><FamilySummary record={spouse} /><FamilyRestrictions record={spouse} /><FamilyDetails record={spouse} /></>
+      {spouse ? <><FamilySummary record={spouse} /><FamilyRestrictions record={spouse} heading="h3" /><FamilyDetails record={spouse} heading="h3" /></>
         : <p>Spouse and visa rules for this destination have not been researched yet.</p>}
       <p>Living costs for two and a budget in taka are not calculated yet.</p>
       {country?.immigrationUrl && <p><a href={country.immigrationUrl}>Official student immigration guidance</a></p>}

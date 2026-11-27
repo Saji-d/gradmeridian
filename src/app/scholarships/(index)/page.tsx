@@ -162,10 +162,13 @@ export default async function ScholarshipList({ searchParams }: {
       {page < pages && <Link href={pageLink(page + 1)} rel="next">Next page</Link>}
     </nav>}
   </section>;
+  const preparing = params.get("prepare") === "2028";
   return <div className="funding-search">
-    <Heading title="Scholarships" description="Browse funding opportunities and check award terms, eligibility and official application sources." date={catalog.verifiedOn ?? undefined} />
+    <Heading title={preparing ? "2028 Intake Preparation" : "Scholarships"} description={preparing
+      ? "Explore master’s funding, including closed calls. Check each award for reviewed dates and tentative windows."
+      : "Browse funding opportunities and check award terms, eligibility and official application sources."} date={catalog.verifiedOn ?? undefined} />
     <SnapshotNotice />
-    {params.get("prepare") === "2028" ? <IntakeTimeline /> : <p className="linked-action">
+    {preparing ? <IntakeTimeline /> : <p className="linked-action">
       <Link href="/scholarships?prepare=2028">2028 Intake Preparation</Link>
     </p>}
     {owner.state === "error" ? <>

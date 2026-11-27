@@ -6,6 +6,13 @@ import { intakeAnnouncements, preparationEntries } from "@/lib/intake-preparatio
 import { SnapshotNotice } from "./snapshot-notice";
 import { getScholarships } from "@/lib/scholarship-data";
 
+export async function ScholarshipIntakeUpdates() {
+  const announcements = intakeAnnouncements(preparationEntries);
+  const names = announcements.length
+    ? Object.fromEntries((await getScholarships()).items.map(({ slug, name }) => [slug, name])) : {};
+  return <IntakeNotifications announcements={announcements} names={names} />;
+}
+
 export async function SavedScholarships({ compare = false }: { compare?: boolean }) {
   const { items } = await getScholarships();
   return <>
@@ -13,7 +20,7 @@ export async function SavedScholarships({ compare = false }: { compare?: boolean
     <Heading title={compare ? "Compare scholarships" : "Bookmarks"} description={compare
       ? "Choose two or three saved scholarships to compare their funding, deadlines and eligibility."
       : "Revisit the scholarships you saved."} />
-    {!compare && <IntakeNotifications announcements={intakeAnnouncements(preparationEntries)} names={Object.fromEntries(items.map(({ slug, name }) => [slug, name]))} />}
+    {!compare && <ScholarshipIntakeUpdates />}
     <BookmarkLibrary compare={compare} items={items.map((item) => ({
       slug: item.slug, name: item.name, destination: destination(item.countryCode),
       funding: item.fundingType ? humanize(item.fundingType) : "Not verified",

@@ -111,12 +111,12 @@ test.describe("with the local stack", () => {
     try {
       const otherDevice = await second.newPage();
       await otherDevice.goto("/bookmarks");
-      await expect(otherDevice.getByRole("link", { name: /Chevening.*Bangladesh/ })).toHaveCount(0);
+      await expect(otherDevice.getByRole("link", { name: /Chevening Scholarships/ })).toHaveCount(0);
       expect(await (await request.get("/bookmarks")).text()).not.toContain('"readIntakes"');
       await signIn(otherDevice, owner.email);
       await otherDevice.getByRole("button", { name: /sign out/i }).waitFor();
       await otherDevice.goto("/bookmarks");
-      await expect(otherDevice.getByRole("link", { name: /Chevening.*Bangladesh/ })).toBeVisible();
+      await expect(otherDevice.getByRole("link", { name: /Chevening Scholarships/ })).toBeVisible();
       await expect(otherDevice.getByText("No unread updates for your bookmarks.")).toBeVisible();
     } finally {
       await second.close();
