@@ -1,8 +1,10 @@
 import { expect, test } from "@playwright/test";
 
 test("shows key facts on each scholarship and filters from chips and the deadline strip", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
   await page.goto("/scholarships");
   const first = page.getByRole("article").first();
+  await expect(first.getByRole("heading")).toBeInViewport();
   for (const label of ["Funding", "Tuition covered", "Bangladeshi applicants", "University application fee",
     "Scholarship application fee", "Sources checked"]) {
     await expect(first.getByText(label, { exact: true })).toBeVisible();
@@ -10,7 +12,14 @@ test("shows key facts on each scholarship and filters from chips and the deadlin
   // Unknown costs are never shown as free.
   await expect(first.getByText(/\bfree\b/i)).toHaveCount(0);
 
-  const quick = page.getByRole("navigation", { name: "Quick filters" });
+  const sidebar = page.getByRole("complementary", { name: "Filters" });
+  const quick = sidebar.locator("details.filter-group").filter({ has: page.locator("summary").filter({ hasText: /^Funding/ }) });
+  const funding = quick.locator("summary");
+  await expect(quick).not.toHaveAttribute("open");
+  expect((await sidebar.boundingBox())!.y + (await sidebar.boundingBox())!.height).toBeLessThan(900);
+  await funding.focus();
+  await page.keyboard.press("Enter");
+  await expect(quick).toHaveAttribute("open", "");
   await quick.getByRole("link", { name: "Fully funded" }).click();
   await expect(page).toHaveURL(/funding=full/);
   await expect(quick.getByRole("link", { name: "Fully funded" })).toHaveAttribute("aria-current", "true");
@@ -21,7 +30,11 @@ test("shows key facts on each scholarship and filters from chips and the deadlin
   await page.goto("/scholarships?month=2000-01");
   await expect(page.getByRole("heading", { name: "0 scholarships" })).toBeVisible();
   await page.goto("/scholarships");
-  const months = page.getByRole("region", { name: "Deadlines in the next 12 months" }).getByRole("link");
+  await sidebar.getByText("Deadlines", { exact: true }).click();
+  const timeline = page.locator(".runway");
+  await timeline.getByText("Deadlines in the next 12 months", { exact: true }).click();
+  await expect(timeline).toHaveAttribute("open", "");
+  const months = timeline.getByRole("link");
   if (!await months.count()) return;
   const month = months.first();
   const count = Number((await month.getAttribute("aria-label"))!.match(/: (\d+)/)![1]);
@@ -116,6 +129,14 @@ test("shows sourced variable tuition coverage without overflow on a phone", asyn
 test("shortlists master’s awards using sourced spouse, funding and couple-cost evidence", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/scholarships");
+  const filter = page.getByRole("button", { name: "Filter", exact: true });
+  await expect(page.getByRole("article").first().getByRole("heading")).toBeInViewport();
+  await filter.press("Enter");
+  await expect(page.getByRole("button", { name: "Close filters" })).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(page.getByRole("button", { name: "Close filters" })).toBeHidden();
+  await filter.click();
+  await page.getByText("Spouse", { exact: true }).click();
   await page.getByRole("link", { name: "Spouse-friendly and fully funded shortlist" }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Spouse-friendly and fully funded shortlist");
   const sweden = page.getByRole("article").filter({ hasText: "Swedish Institute Scholarship for Global Professionals" });
@@ -129,4 +150,19 @@ test("shortlists master’s awards using sourced spouse, funding and couple-cost
   await expect(page.getByRole("article").filter({ hasText: "Aalto" })).toHaveCount(0);
   await expect(page.getByRole("article").filter({ hasText: "Chevening" })).toHaveCount(0);
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
+});
+
+test("homepage chart counts match their filtered scholarship lists", async ({ page }) => {
+  await page.goto("/");
+  const catalogue = page.getByRole("region", { name: "Scholarship catalogue" });
+  for (const facet of ["month", "funding", "country"]) {
+    const links = catalogue.locator(`a[href^="/scholarships?${facet}="]`);
+    // The reviewed catalogue's dates eventually pass.
+    if (facet === "month" && await links.count() === 0) continue;
+    const link = facet === "funding" ? catalogue.getByRole("link", { name: /Funding not recorded/ }) : links.first();
+    const count = Number.parseInt(await link.locator("strong").innerText(), 10);
+    await link.click();
+    await expect(page.getByRole("heading", { name: `${count} ${count === 1 ? "scholarship" : "scholarships"}` })).toBeVisible();
+    await page.goBack();
+  }
 });

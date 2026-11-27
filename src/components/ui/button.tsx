@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils";
 
 // Adapted from the shadcn/ui Button component.
 export const buttonVariants = cva(
-  "inline-flex min-h-11 items-center justify-center gap-2 rounded-md border px-4 text-sm font-semibold transition-colors",
+  "inline-flex min-h-11 items-center justify-center gap-2 rounded-md border px-4 text-sm font-semibold motion-safe:transition-colors",
   {
     variants: {
       variant: {

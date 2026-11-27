@@ -41,16 +41,17 @@ export function ApplicationsWorkspace({ page, id: legacyId }: { page: Page; id?:
   const item = record.applications.find((entry) => entry.id === id);
   const visible = record.applications.filter(({ status }) => !filter || status === filter);
 
-  return <div className="workspace-narrow">
+  return <div className="workspace-narrow application-workspace">
     <nav className="chips tabs" aria-label="Application workspace">
       {([["Applications", "applications"], ["Documents", "documents"], ["Calendar", "calendar"],
         ["Reminders", "notifications"], ["Shortlists", "bookmarks"]] as const).map(([label, route]) =>
         route === "applications" ? <a key={route} className="chip" href="/applications" aria-current={page === route && !id ? "page" : undefined}>{label}</a>
           : <Link key={route} className="chip" href={`/${route}`} aria-current={page === route ? "page" : undefined}>{label}</Link>)}
     </nav>
+    <div className="workspace-body">
     {page === "applications" && (id ? (item
       ? <ApplicationDetail key={item.id} item={item} documents={record.documents} save={save} />
-      : <p className="empty">This application is unavailable. <a href="/applications">View applications</a></p>) : <>
+      : <p className="empty">This application is unavailable. <a href="/applications">View applications</a></p>) : <div className="application-board">
       <form className="workspace-panel workspace-form" onSubmit={(event) => {
         event.preventDefault();
         const name = String(new FormData(event.currentTarget).get("name")).trim();
@@ -81,8 +82,8 @@ export function ApplicationsWorkspace({ page, id: legacyId }: { page: Page; id?:
             new Blob([applicationCsv(record.applications)], { type: "text/csv;charset=utf-8" }))}>Export CSV</Button>
         </>}
       </section>
-    </>)}
-    {page === "documents" && <section className="workspace-panel">
+    </div>)}
+    {page === "documents" && <section className="workspace-panel document-checklist">
       <h2>Reusable checklist</h2>
       <p>Mark items you have prepared. Set each application’s requirements in its details.</p>
       <ul className="workspace-event-list">{documentTypes.map((document) => <li key={document}>
@@ -101,7 +102,7 @@ export function ApplicationsWorkspace({ page, id: legacyId }: { page: Page; id?:
           new Blob([applicationIcs(record.applications)], { type: "text/calendar;charset=utf-8" }))}>Export calendar</Button>
       </>}
     </section>}
-    {page === "notifications" && <>
+    {page === "notifications" && <div className="reminder-board">
       <form key={record.reminderDays} className="workspace-panel workspace-form" onSubmit={(event) => {
         event.preventDefault();
         const reminderDays = Number(new FormData(event.currentTarget).get("days"));
@@ -118,8 +119,9 @@ export function ApplicationsWorkspace({ page, id: legacyId }: { page: Page; id?:
         {reminders.length > 0 ? <EventList events={reminders} today={today} /> : <p>No active applications or tasks are due in this window.</p>}
       </section>
       <StudyReminders from={today} through={through} />
-    </>}
+    </div>}
     <LocalBackup storage={storage} name="gradmeridian-applications" />
+    </div>
   </div>;
 }
 
@@ -131,7 +133,7 @@ function dueLabel(today: string, date: string) {
 }
 
 function EventList({ events, today }: { events: ReturnType<typeof applicationEvents>; today: string }) {
-  return <ul className="workspace-event-list">{events.map(({ key, date, name, id }) => <li key={key}>
+  return <ul className="workspace-event-list agenda-events">{events.map(({ key, date, name, id }) => <li key={key}>
     <a href={`/applications#${id}`}>{name}</a>
     <time dateTime={date}>{formatDate(date)}</time>
     <small>{dueLabel(today, date)}</small>

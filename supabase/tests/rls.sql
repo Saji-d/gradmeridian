@@ -1,3 +1,5 @@
+\ir require-disposable.sql
+
 begin;
 
 insert into auth.users (id) values

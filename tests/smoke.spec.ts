@@ -15,7 +15,7 @@ test("browses verified data, filters, theme and IELTS from the production build"
   expect(nonce).toBeTruthy();
   expect(await page.locator("head script").first().evaluate((script: HTMLScriptElement) => script.nonce)).toBe(nonce);
   expect(response?.headers()["permissions-policy"]).toContain("microphone=(self)");
-  await expect(page.getByRole("heading", { name: "Your world of academic opportunities." })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Study Abroad workspace" })).toBeVisible();
 
   await page.getByRole("button", { name: "Switch color theme" }).click();
   await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
@@ -28,7 +28,7 @@ test("browses verified data, filters, theme and IELTS from the production build"
   await page.getByRole("link", { name: "Explore scholarships" }).click();
   await page.getByRole("textbox", { name: "Search" }).fill("daad");
   await page.getByRole("combobox", { name: "Destination", exact: true }).selectOption("DE");
-  await page.getByRole("button", { name: "Search" }).click();
+  await page.getByRole("button", { name: "Apply filters" }).click();
   await expect(page).toHaveURL(/country=DE/);
   await page.getByRole("link", { name: /Development-Related Postgraduate Courses/ }).click();
   await expect(page.getByRole("heading", { name: "Verification gaps" })).toBeVisible();
@@ -83,7 +83,7 @@ test("resolves the application route map and returns 404 for unknown entries", a
 test("shows and clears an empty scholarship search", async ({ page }) => {
   await page.goto("/scholarships?q=unmatched-search-term");
   await expect(page.getByText(/No scholarships match these filters/)).toBeVisible();
-  await page.getByRole("link", { name: "Clear filters" }).click();
+  await page.getByRole("link", { name: "Clear all filters" }).click();
   await expect(page.getByRole("textbox", { name: "Search" })).toHaveValue("");
   await expect(page.getByRole("link", { name: /Development-Related Postgraduate Courses/ })).toBeVisible();
 });
@@ -95,9 +95,9 @@ test("shares filter and pagination state and connects country profiles", async (
   await page.getByRole("link", { name: "Next page" }).click();
   await expect(page).toHaveURL(/sort=country&page=3/);
   await expect(page.getByText("Page 3 of 4")).toBeVisible();
-  await page.getByText("More filters").click();
+  await page.getByText("Provider and verification").click();
   await page.getByLabel("Provider type").selectOption("university");
-  await page.getByRole("button", { name: "Search" }).click();
+  await page.getByRole("button", { name: "Apply filters" }).click();
   await expect(page).toHaveURL(/type=university/);
   expect(new URL(page.url()).searchParams.has("page")).toBe(false);
   await expect(page.getByLabel("Provider type")).toHaveValue("university");
@@ -142,7 +142,11 @@ test("keeps filter controls, mobile menu and unsaved drafts honest", async ({ pa
   const menu = page.getByRole("navigation", { name: "Mobile section navigation" });
   await menu.getByRole("link", { name: "Programs" }).click();
   await expect(page).toHaveURL(/\/programs$/);
+  await page.getByRole("button", { name: "Filter", exact: true }).press("Enter");
+  await expect(page.getByLabel("Country")).toBeVisible();
   await expect(page.getByLabel("Country")).toHaveValue("");
+  await page.keyboard.press("Escape");
+  await expect(page.getByLabel("Country")).toBeHidden();
   await expect(menu).toBeHidden();
   await page.getByText("Study Abroad menu", { exact: true }).click();
   await menu.getByRole("link", { name: "Programs" }).click();
@@ -162,4 +166,26 @@ test("keeps filter controls, mobile menu and unsaved drafts honest", async ({ pa
 
   await page.goto("/scholarships?q=&country=SE&funding=&sort=deadline");
   await expect(page).toHaveURL(/\/scholarships\?country=SE&sort=deadline$/);
+});
+
+test("keeps filter actions reachable while the mobile sheet scrolls", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 540 });
+  await page.goto("/scholarships");
+  await page.getByRole("button", { name: "Filter", exact: true }).click();
+  const sheet = page.getByRole("complementary", { name: "Filters" });
+  for (const group of ["Funding", "Eligibility", "Spouse", "Deadlines", "Provider and verification"]) {
+    await sheet.getByText(group, { exact: true }).click();
+  }
+  await expect(sheet.getByRole("link", { name: "Spouse can come", exact: true })).toHaveCount(0);
+  await sheet.getByRole("combobox", { name: "Spouse visa", exact: true }).selectOption("join");
+  await sheet.locator(".sheet-content").evaluate((content) => { content.scrollTop = content.scrollHeight; });
+  expect(await sheet.locator(".sheet-content").evaluate((content) => content.scrollTop)).toBeGreaterThan(0);
+  const apply = sheet.getByRole("button", { name: "Apply filters" });
+  await expect(apply).toBeInViewport({ ratio: 1 });
+  await expect(sheet.getByRole("link", { name: "Clear filters", exact: true })).toBeInViewport({ ratio: 1 });
+  await apply.click();
+  await expect(page).toHaveURL(/spouse=join/);
+  await page.getByRole("button", { name: "Filter", exact: true }).click();
+  await sheet.getByRole("link", { name: "Clear filters", exact: true }).click();
+  await expect(page).toHaveURL(/\/scholarships$/);
 });

@@ -16,6 +16,7 @@ export function SpeakingPractice() {
   const storage = useStudyRecord();
   const [topic, setTopic] = useState(0);
   const [seconds, setSeconds] = useState(0);
+  const [duration, setDuration] = useState(0);
   const [deadline, setDeadline] = useState(0);
   const [microphone, setMicrophone] = useState<"idle" | "requesting" | "recording" | "saving">("idle");
   const [message, setMessage] = useState("");
@@ -52,11 +53,13 @@ export function SpeakingPractice() {
   }, [deadline]);
 
   function startTimer(duration: number) {
+    setDuration(duration);
     setDeadline(Date.now() + duration * 1000);
     setSeconds(duration);
   }
 
   function resetTimer() {
+    setDuration(0);
     setDeadline(0);
     setSeconds(0);
   }
@@ -118,11 +121,10 @@ export function SpeakingPractice() {
     }
   }
 
-  if (!record) return <p role="status">Loading saved work…</p>;
   return <section className="detail-section workspace-narrow">
     <h2>Speaking practice</h2>
     <div className="workspace-panel workspace-form">
-      <p>{topics[topic]}</p>
+      <div className="speaking-prompt"><h3>Practice prompt</h3><p>{topics[topic]}</p></div>
       <Button variant="outline" disabled={microphone !== "idle"} onClick={() => {
         setTopic((topic + 1) % topics.length);
         resetTimer();
@@ -132,18 +134,22 @@ export function SpeakingPractice() {
         <Button variant="outline" onClick={() => startTimer(120)}>Speak for 2 minutes</Button>
         <Button variant="outline" disabled={!seconds || microphone === "recording"} onClick={resetTimer}>Reset timer</Button>
       </div>
-      <p role="timer" aria-label="Seconds remaining">{seconds} seconds remaining</p>
-      <p>Record with your microphone and play back the most recent response in this browser.</p>
+      <div className="speaking-timer">
+        <strong>{!duration ? "Ready" : !seconds ? "Time finished" : duration === 60 ? "Preparation" : "Speaking"}</strong>
+        <p role="timer" aria-label="Seconds remaining">{seconds} seconds remaining</p>
+        <progress aria-label="Time remaining" value={seconds} max={duration || 1} />
+      </div>
+      <p>Record with your microphone and play back your most recent saved response.</p>
       {microphone === "recording" ? <Button onClick={() => {
         setMicrophone("saving");
         recorderRef.current?.stop();
-      }}>Stop recording</Button> : <Button disabled={microphone !== "idle"} onClick={startRecording}>Record response</Button>}
+      }}>Stop recording</Button> : <Button disabled={!record || microphone !== "idle"} onClick={startRecording}>Record response</Button>}
       <p role="status">{message || ({ idle: "", requesting: "Waiting for microphone permission…", recording: "Microphone recording is active.", saving: "Saving recording…" })[microphone]}</p>
-      {record.recording && <>
+      {record?.recording && <>
         <audio controls src={record.recording} aria-label="Your saved response" />
         <Button disabled={microphone !== "idle"} variant="outline" onClick={removeRecording}>Remove recording</Button>
       </>}
-      {!record.recording && undo.notice}
+      {!record?.recording && undo.notice}
       <p>On playback, check whether you answered each cue, linked your ideas, and spoke clearly.</p>
     </div>
     <LocalBackup storage={storage} name="gradmeridian-ielts" />

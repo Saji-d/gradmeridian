@@ -21,6 +21,7 @@ test("compares spouse rules, filters strictly and links them from scholarships",
   await page.goto("/family");
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
   const germany = page.getByRole("article").filter({ has: page.getByRole("heading", { name: "Germany" }) });
+  await expect(germany.getByText("Conditions and restrictions")).toBeVisible();
   await germany.getByText("Rules, money, statistics and sources").click();
   await expect(germany.getByText("Proof of funds (money to show, not money spent)")).toBeVisible();
   await expect(germany.getByText("not a personal probability", { exact: false })).toBeVisible();

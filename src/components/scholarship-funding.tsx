@@ -20,8 +20,9 @@ function Fact({ label, value, sourceUrl, verifiedOn }: {
 }) {
   return <div>
     <dt>{label}</dt>
-    <dd className={value === "Not verified" ? "unknown" : undefined}>{value}</dd>
-    <FundingEvidence sourceUrl={sourceUrl} verifiedOn={verifiedOn} />
+    <dd className={value === "Not verified" ? "unknown" : undefined}><span>{value}</span>
+      <FundingEvidence sourceUrl={sourceUrl} verifiedOn={verifiedOn} />
+    </dd>
   </div>;
 }
 
@@ -62,9 +63,10 @@ function SectionFact({ label, value, detail, sourceUrl, verifiedOn }: {
 }) {
   return <div>
     <dt>{label}</dt>
-    <dd className={value === "Not verified" ? "unknown" : undefined}>{value}</dd>
-    {detail && <p>{detail}</p>}
-    <FundingEvidence sourceUrl={sourceUrl} verifiedOn={verifiedOn} />
+    <dd className={value === "Not verified" ? "unknown" : undefined}><span>{value}</span>
+      {detail && <p>{detail}</p>}
+      <FundingEvidence sourceUrl={sourceUrl} verifiedOn={verifiedOn} />
+    </dd>
   </div>;
 }
 
@@ -91,20 +93,21 @@ function FeeFact({ label, fee }: { label: string; fee: FeeEvidence }) {
   const details = feeDetails(fee);
   return <div>
     <dt>{label}</dt>
-    <dd className={fee.status === "unknown" ? "unknown" : undefined}>{feeLabel(fee)}</dd>
-    {details && <p>{details}</p>}
-    {fee.variants.length > 0 && <ul className="funding-fee-variants">
-      {fee.variants.map((variant) => <li key={`${variant.scope}-${variant.amount}`}>
-        <strong>{variant.scope}:</strong> {variant.currency} {new Intl.NumberFormat("en").format(variant.amount)}.
-        {" "}{variant.refundability === "unknown" ? "Refundability not verified" : `${variant.refundability} refundability`}.
-        {" "}{variant.waiverDetails ?? "Fee-waiver availability not verified"}
-        <FundingEvidence sourceUrl={variant.sourceUrl} verifiedOn={variant.verifiedOn} />
-      </li>)}
-    </ul>}
-    <FundingEvidence sourceUrl={fee.sourceUrl} verifiedOn={fee.verifiedOn} />
-    {fee.waiverSourceUrl && <p>Waiver eligibility
-      <FundingEvidence sourceUrl={fee.waiverSourceUrl} verifiedOn={fee.waiverVerifiedOn} />
-    </p>}
+    <dd className={fee.status === "unknown" ? "unknown" : undefined}><span>{feeLabel(fee)}</span>
+      {details && <p>{details}</p>}
+      {fee.variants.length > 0 && <ul className="funding-fee-variants">
+        {fee.variants.map((variant) => <li key={`${variant.scope}-${variant.amount}`}>
+          <strong>{variant.scope}:</strong> {variant.currency} {new Intl.NumberFormat("en").format(variant.amount)}.
+          {" "}{variant.refundability === "unknown" ? "Refundability not verified" : `${variant.refundability} refundability`}.
+          {" "}{variant.waiverDetails ?? "Fee-waiver availability not verified"}
+          <FundingEvidence sourceUrl={variant.sourceUrl} verifiedOn={variant.verifiedOn} />
+        </li>)}
+      </ul>}
+      <FundingEvidence sourceUrl={fee.sourceUrl} verifiedOn={fee.verifiedOn} />
+      {fee.waiverSourceUrl && <p>Waiver eligibility
+        <FundingEvidence sourceUrl={fee.waiverSourceUrl} verifiedOn={fee.waiverVerifiedOn} />
+      </p>}
+    </dd>
   </div>;
 }
 
@@ -122,21 +125,22 @@ function StipendFact({ record }: { record: FundingRecord }) {
   const stipend = record.stipend;
   return <div>
     <dt>Stipend or living support</dt>
-    <dd className={stipendText(record) === "Not verified" ? "unknown" : undefined}>{stipendText(record)}</dd>
-    {stipend.detail && <p>{stipend.detail}</p>}
-    {stipend.variants.length > 0 && <ul className="funding-money-variants">
-      {stipend.variants.map((variant) => {
-        const amount = variant.maximumAmount === null
-          ? new Intl.NumberFormat("en").format(variant.amount)
-          : `${new Intl.NumberFormat("en").format(variant.amount)}-${new Intl.NumberFormat("en").format(variant.maximumAmount)}`;
-        return <li key={`${variant.scope}-${variant.amount}`}>
-          <strong>{variant.scope}:</strong> {variant.currency} {amount} {periodText(variant.period)}
-          {variant.duration ? ` (${variant.duration})` : ""}
-          <FundingEvidence sourceUrl={variant.sourceUrl} verifiedOn={variant.verifiedOn} />
-        </li>;
-      })}
-    </ul>}
-    <FundingEvidence sourceUrl={stipend.sourceUrl} verifiedOn={stipend.verifiedOn} />
+    <dd className={stipendText(record) === "Not verified" ? "unknown" : undefined}><span>{stipendText(record)}</span>
+      {stipend.detail && <p>{stipend.detail}</p>}
+      {stipend.variants.length > 0 && <ul className="funding-money-variants">
+        {stipend.variants.map((variant) => {
+          const amount = variant.maximumAmount === null
+            ? new Intl.NumberFormat("en").format(variant.amount)
+            : `${new Intl.NumberFormat("en").format(variant.amount)}-${new Intl.NumberFormat("en").format(variant.maximumAmount)}`;
+          return <li key={`${variant.scope}-${variant.amount}`}>
+            <strong>{variant.scope}:</strong> {variant.currency} {amount} {periodText(variant.period)}
+            {variant.duration ? ` (${variant.duration})` : ""}
+            <FundingEvidence sourceUrl={variant.sourceUrl} verifiedOn={variant.verifiedOn} />
+          </li>;
+        })}
+      </ul>}
+      <FundingEvidence sourceUrl={stipend.sourceUrl} verifiedOn={stipend.verifiedOn} />
+    </dd>
   </div>;
 }
 

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Heading } from "@/components/editorial";
-import { FamilyDetails, FamilySummary } from "@/components/family-details";
+import { FamilyDetails, FamilyRestrictions, FamilySummary } from "@/components/family-details";
 import { destination } from "@/lib/catalog";
 import { family, rank, spouseCanJoin, spouseCanWork } from "@/lib/family";
 import { getScholarships } from "@/lib/scholarship-data";
@@ -27,19 +27,31 @@ export default async function FamilyPage({ searchParams }: { searchParams: Promi
     <Heading title="Moving with a spouse"
       description="What official sources say about taking your husband or wife to a master’s from Bangladesh. This is immigration information, separate from whether you qualify for an award or what it pays."
       date={family.verifiedOn} />
+    <div className="visa-index">
+      <div>
     <p className="workspace-links"><Link href="/planner">Compare two-person study budgets</Link></p>
     <nav className="chips" aria-label="Spouse filters">{choices.map(([name, label]) =>
       <Link key={name} className="chip" prefetch={false} href={toggled(name)} aria-current={chosen.includes(name) ? "true" : undefined}>{label}</Link>)}</nav>
+      </div>
+      {items.length > 0 && <details className="visa-destinations">
+        <summary>Jump to a destination</summary>
+        <nav aria-label="Destination index">
+          {items.map(({ code }) => <a key={code} href={`#${code}`}>{destination(code)}</a>)}
+        </nav>
+      </details>}
+    </div>
     <div className="section-heading results"><h2>{items.length} {items.length === 1 ? "destination" : "destinations"}</h2></div>
     {chosen.length > 0 && <p className="muted">Destinations where an answer is not confirmed are left out, not assumed to qualify.</p>}
-    {items.length ? <div className="awards">{items.map((item) => {
+    {items.length ? <div className="awards family-ledger">{items.map((item) => {
       const count = awards.filter(({ countryCode }) => countryCode === item.code).length;
       return <article className="award" key={item.code} id={item.code}>
-        <h3 className="award-title">{destination(item.code)}</h3>
+        <div className="visa-place"><h3 className="award-title">{destination(item.code)}</h3>
         <FamilySummary record={item} />
         <p className="award-where">{item.spouseVisa.summary}</p>
         {count > 0 && <p><Link href={`/scholarships?country=${item.code}`} prefetch={false}>
           {count} {count === 1 ? "scholarship" : "scholarships"} in {destination(item.code)}</Link></p>}
+        </div>
+        <FamilyRestrictions record={item} />
         <details><summary>Rules, money, statistics and sources<span className="sr-only"> for {destination(item.code)}</span></summary>
           <FamilyDetails record={item} /></details>
       </article>;

@@ -1,3 +1,5 @@
+\ir require-disposable.sql
+
 begin;
 
 set local role service_role;

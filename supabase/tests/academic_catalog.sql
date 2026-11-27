@@ -1,3 +1,5 @@
+\ir require-disposable.sql
+
 begin;
 set local role service_role;
 select public.import_academic_catalog('{"universities":[{"slug":"test-university"}],"programs":[{"slug":"test-programme"}]}');

@@ -9,45 +9,60 @@ function Source({ href }: { href: string | null }) {
   return href && <> <a href={href}>Official source<span className="sr-only"> on {new URL(href).hostname}</span></a></>;
 }
 
-export function FamilySummary({ record }: { record: FamilyRecord }) {
+export function FamilySummary({ record, compact = false }: { record: FamilyRecord; compact?: boolean }) {
+  const restriction = record.upcomingRestriction;
+  const status = restriction?.status === "passed-not-in-force" ? "Passed, not in force." : "Proposed restriction.";
+  const notice = restriction && <>
+    {restriction.text}{" "}
+    {restriction.effectiveDate ? `Effective ${formatDate(restriction.effectiveDate)}.` : "Effective date not confirmed."}
+    <Source href={restriction.sourceUrl} />
+  </>;
   return <>
-    <p className="award-status">
+    <p className="award-status family-status">
       <span className={`pill${tone(record.spouseVisa.status)}`}>{spouseLabels[record.spouseVisa.status]}</span>
       <span className={`pill${tone(record.together.status)}`}>{togetherLabels[record.together.status]}</span>
       <span className={`pill${tone(record.workRights.status)}`}>{workLabels[record.workRights.status]}</span>
     </p>
-    {record.upcomingRestriction && <p className="workspace-notice">
-      <strong>{record.upcomingRestriction.status === "passed-not-in-force" ? "Passed, not in force." : "Proposed restriction."}</strong>{" "}
-      {record.upcomingRestriction.text}{" "}
-      {record.upcomingRestriction.effectiveDate
-        ? `Effective ${formatDate(record.upcomingRestriction.effectiveDate)}.`
-        : "Effective date not confirmed."}
-      <Source href={record.upcomingRestriction.sourceUrl} />
-    </p>}
+    {compact && ["conditional", "exception", "no"].includes(record.spouseVisa.status) &&
+      <p className="award-restriction">{record.spouseVisa.summary}<Source href={record.spouseVisa.sourceUrl} /></p>}
+    {restriction && (compact
+      ? <p className="award-restriction"><strong>{status}</strong>{" "}{notice}</p>
+      : <p className="workspace-notice"><strong>{status}</strong>{" "}{notice}</p>)}
   </>;
+}
+
+export function FamilyRestrictions({ record }: { record: FamilyRecord }) {
+  return record.restrictions.length > 0 && <div className="visa-restrictions"><h4>Conditions and restrictions</h4>
+    <ul>{record.restrictions.map((item) => <li key={item.text}>{item.text}<Source href={item.sourceUrl} /></li>)}</ul>
+  </div>;
 }
 
 export function FamilyDetails({ record }: { record: FamilyRecord }) {
   return <div className="family">
-    <p className="workspace-notice">{record.secondCheck
-      ? "The visa, timing and work answers were checked against official pages a second time, and set to not confirmed where a page could not be read. Amounts, fees and processing times were mostly read only once; statistics include source-specific access dates and limitations."
-      : "Not yet checked a second time. Treat every detail here as a lead to confirm."}</p>
-    {([["Spouse visa", record.spouseVisa], ["Applying together", record.together], ["Spouse work rights", record.workRights]] as const)
-      .map(([label, claim]) => <p key={label}><strong>{label}.</strong> {claim.summary}<Source href={claim.sourceUrl} /></p>)}
+    <dl className="visa-answers">
+      {([[ "Spouse visa", record.spouseVisa], ["Applying together", record.together], ["Spouse work rights", record.workRights]] as const)
+        .map(([label, claim]) => <div key={label}><dt>{label}</dt><dd>{claim.summary}<Source href={claim.sourceUrl} /></dd></div>)}
+    </dl>
+    <details className="visa-method">
+      <summary>How these answers were checked</summary>
+      <p>{record.secondCheck
+        ? "The visa, timing and work answers were checked against official pages a second time, and set to not confirmed where a page could not be read. Amounts, fees and processing times were mostly read only once. Statistics include source-specific access dates and limitations."
+        : "Not yet checked a second time. Confirm each detail using the cited sources."}</p>
+    </details>
 
-    {record.restrictions.length > 0 && <><h4>Conditions and restrictions</h4>
-      <ul>{record.restrictions.map((item) => <li key={item.text}>{item.text}<Source href={item.sourceUrl} /></li>)}</ul></>}
-
+    <div className="visa-money"><section>
     <h4>Proof of funds (money to show, not money spent)</h4>
     {record.funds.length ? <ul>{record.funds.map((item) => <li key={`${item.applies}-${item.amount}-${item.period}`}>
       {who[item.applies]}: {money(item.amount, item.currency)} {period[item.period]}. {item.note}<Source href={item.sourceUrl} /></li>)}</ul>
       : <p>Not confirmed.</p>}
 
+    </section><section>
     <h4>Visa fees</h4>
     {record.fees.length ? <ul>{record.fees.map((item) => <li key={`${item.applies}-${item.label}`}>
       {who[item.applies]}: {item.label}, {money(item.amount, item.currency)}<Source href={item.sourceUrl} /></li>)}</ul>
       : <p>Not confirmed. This does not mean there is no fee.</p>}
 
+    </section></div>
     <h4>Processing time</h4>
     {record.processing.length ? <ul>{record.processing.map((item) => <li key={item.text}>
       {who[item.applies]}: {item.text}<Source href={item.sourceUrl} /></li>)}</ul> : <p>Not published or not confirmed.</p>}

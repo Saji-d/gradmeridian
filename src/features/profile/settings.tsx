@@ -17,7 +17,7 @@ export function ProfileSettings() {
   const [message, setMessage] = useState("");
   if (!storage) return <p>Loading settings…</p>;
 
-  return <>
+  return <div className="settings-layout">
     <section className="workspace-panel">
       <h2>Destinations</h2>
       <form key={storage.revision} action={() => {}} onSubmit={async (event) => {
@@ -62,5 +62,5 @@ export function ProfileSettings() {
         }}>Clear profile data</Button>
       </div>
     </section>
-  </>;
+  </div>;
 }

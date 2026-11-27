@@ -3,9 +3,9 @@ import { destination } from "@/lib/catalog";
 import { academicSelection, type DiscoveryQuery } from "@/lib/academic-discovery";
 import { disciplines, type AcademicCatalog } from "@/lib/academic-schema";
 import { academicRows } from "@/lib/academic-rows";
+import { ExplorerFilters } from "./explorer-filters";
 import { AcademicList } from "./academic-list";
 import { FilterChips } from "./filter-chips";
-import { Button } from "./ui/button";
 import type { AcademicKind } from "./scholarship-bookmarks";
 
 export function AcademicDiscovery({ catalogue, kind, query = {}, savedOnly = false }: {
@@ -25,9 +25,10 @@ export function AcademicDiscovery({ catalogue, kind, query = {}, savedOnly = fal
     ? rows.length === 1 ? "university" : "universities"
     : rows.length === 1 ? "programme" : "programmes";
 
-  return <>
-    {!savedOnly && <>
-      <form key={JSON.stringify(query)} className="filters scholarship-filters academic-filters" action={`/${kind}`} aria-label={`Filter ${kind}`}>
+  if (savedOnly) return <AcademicList kind={kind} savedOnly items={rows} />;
+  return <div className="search-workbench academic-workbench">
+    <ExplorerFilters path={`/${kind}`} query={query}>
+      <form id="explorer-filters" key={JSON.stringify(query)} className="filters scholarship-filters academic-filters" action={`/${kind}`} aria-label={`Filter ${kind}`}>
         <label>Search<input name="q" type="search" maxLength={120} defaultValue={field("q")} /></label>
         {select("country", "Country", [...new Set(catalogue.universities.map(({ countryCode }) => countryCode))]
           .sort((a, b) => destination(a).localeCompare(destination(b))), destination)}
@@ -35,8 +36,9 @@ export function AcademicDiscovery({ catalogue, kind, query = {}, savedOnly = fal
         {select("language", "Teaching language", languages)}
         {kind === "universities" && select("provider", "Ranking provider", providers)}
         {select("funding", "Scholarships", ["listed"], () => "Has linked catalogue awards")}
-        <Button type="submit">Apply filters</Button>
       </form>
+    </ExplorerFilters>
+    <section aria-label="Academic results">
       <FilterChips path={`/${kind}`} query={query} labels={{
         q: ["Search"], country: ["Country", destination], discipline: ["Discipline"], language: ["Teaching language"],
         ...(kind === "universities" && { provider: ["Ranking provider"] as [string] }),
@@ -45,7 +47,7 @@ export function AcademicDiscovery({ catalogue, kind, query = {}, savedOnly = fal
       <div className="section-heading results"><h2>{rows.length} {noun}</h2>
         {kind === "programs" && <Link className="standalone" href="/disciplines">Explore academic disciplines</Link>}
       </div>
-    </>}
-    <AcademicList kind={kind} savedOnly={savedOnly} items={rows} />
-  </>;
+      <AcademicList kind={kind} items={rows} />
+    </section>
+  </div>;
 }

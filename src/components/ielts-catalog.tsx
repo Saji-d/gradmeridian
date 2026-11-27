@@ -4,12 +4,14 @@ import { ArrowRight } from "lucide-react";
 import { Facts, Heading, Row, Sources, TextList } from "@/components/editorial";
 import { format, humanize, mocks, resources } from "@/lib/catalog";
 import { ObjectivePractice } from "@/features/ielts/objective";
+import { NextPractice } from "@/features/ielts/next-practice";
 import { lessons } from "@/features/ielts/lessons";
 import { WritingPractice } from "@/features/ielts/writing";
 import { SpeakingPractice } from "@/features/ielts/speaking";
 import { skillNav } from "@/lib/navigation";
 import { filterLibrary, libraryLabel, type LibraryEntry } from "@/lib/library-filters";
 import { FilterChips } from "./filter-chips";
+import { ExplorerFilters } from "./explorer-filters";
 import { LibraryFilterForm } from "./library-filter-form";
 import { ShowMore } from "./show-more";
 
@@ -50,15 +52,17 @@ function Library<T>({ path, noun, items, describe, row, query }: {
 }) {
   const result = filterLibrary(items, describe, query);
   const total = result.items.length;
-  return <>
-    <LibraryFilterForm path={path} query={query} options={result.options} />
+  return <div className="search-workbench library-workbench">
+    <ExplorerFilters path={path} query={query}><LibraryFilterForm path={path} query={query} options={result.options} /></ExplorerFilters>
+    <section aria-label="Library results">
     <FilterChips path={path} query={query} labels={{
       q: ["Search"], skill: ["Skill", libraryLabel], type: ["Type", libraryLabel], access: ["Access cost", libraryLabel],
     }} />
     <div className="section-heading results"><h2>{total} {total === 1 ? noun[0] : noun[1]}</h2></div>
     {total ? <ShowMore key={JSON.stringify(query)} noun={noun[1]} className="listing">{result.items.map(row)}</ShowMore>
       : <div className="empty"><p>Nothing matches this search and these filters.</p><Link href={path}>Show all {noun[1]}</Link></div>}
-  </>;
+    </section>
+  </div>;
 }
 
 export const languageTitles = { vocabulary: "Vocabulary", grammar: "Grammar", pronunciation: "Pronunciation" };
@@ -66,19 +70,22 @@ export const languageTitles = { vocabulary: "Vocabulary", grammar: "Grammar", pr
 export function IeltsLanguage({ section }: { section: keyof typeof languageTitles }) {
   return <>
     <Heading title={languageTitles[section]} description="Practice with material from the resource library." date={resources.verifiedOn} />
-    <section className="detail-section"><h2>Practice routine</h2><TextList items={lessons[section]} /></section>
-    <ResourceList items={resources.items.filter((item) => item.module === section)} />
+    <div className="learning-board">
+      <section className="learning-routine"><h2>Practice routine</h2><ol className="learning-steps">
+        {lessons[section].map(task => <li key={task}>{task}</li>)}
+      </ol></section>
+      <section><h2>Selected resources</h2><ResourceList nested items={resources.items.filter((item) => item.module === section)} /></section>
+    </div>
   </>;
 }
 
 export function IeltsOverview() {
   return <>
     <Heading title="IELTS Academy" description="Understand the Academic test format and prepare with practice material from IELTS providers and other publishers." date={format.verifiedOn} />
-    <section className="detail-section"><h2>Start studying</h2><TextList items={[
-      "Read the Academic test format, then try one Listening or Reading exercise.",
-      "Use a provider practice test to identify which skill needs more time.",
-      "Set a study plan and log the results you want to compare as you practise.",
-    ]} /></section>
+    <NextPractice />
+    <div className="learning-board">
+      <section aria-labelledby="practice-skills">
+        <h2 id="practice-skills">Choose a skill</h2>
     <div className="directory skills">
       {skillNav.map(({ href, label, icon: Icon, id }) => {
         const skillFormat = format.modules.find((item) => item.module === id);
@@ -88,6 +95,19 @@ export function IeltsOverview() {
           <ArrowRight size={16} aria-hidden="true" />
         </Link>;
       })}
+    </div>
+      </section>
+    <section className="learning-routine"><h2>Start studying</h2>
+      <ol className="learning-steps">
+        <li>Read the Academic test format, then try one Listening or Reading exercise.</li>
+        <li>Use a provider practice test to identify which skill needs more time.</li>
+        <li>Set a study plan and log the results you want to compare as you practise.</li>
+      </ol>
+      <div className="library-links">
+        <Link className="standalone" href="/ielts/mock-tests?access=free">Free mock exams</Link>
+        <Link className="standalone" href="/ielts/reading">Try a scored reading exercise</Link>
+      </div>
+    </section>
     </div>
     <section className="detail-section"><h2>Study and practice</h2>
       <div className="library-links">
@@ -117,13 +137,17 @@ export function IeltsSkill({ skill }: { skill: "listening" | "reading" | "writin
 
   return <>
     <Heading title={humanize(skill)} description="IELTS Academic test format and practice resources." date={format.verifiedOn} />
-    {(skill === "listening" || skill === "reading") && <ObjectivePractice key={skill} skill={skill} />}
-    {skill === "writing" && <WritingPractice />}
-    {skill === "speaking" && <SpeakingPractice />}
-    <section className="detail-section"><h2>Test structure</h2><TextList items={skillFormat.structure} /></section>
-    <section className="detail-section"><h2>Question types</h2><TextList items={skillFormat.questionTypes} /></section>
-    <section className="detail-section"><h2>Scoring</h2><p>{skillFormat.scoringNotes}</p></section>
-    <section className="detail-section"><h2>Practice routine</h2><TextList items={lessons[skill]} /></section>
+    <div className="practical-layout">
+      {(skill === "listening" || skill === "reading") && <ObjectivePractice key={skill} skill={skill} />}
+      {skill === "writing" && <WritingPractice />}
+      {skill === "speaking" && <SpeakingPractice />}
+      <aside aria-label="Test guidance">
+        <section className="detail-section"><h2>Test structure</h2><TextList items={skillFormat.structure} /></section>
+        <section className="detail-section"><h2>Question types</h2><TextList items={skillFormat.questionTypes} /></section>
+        <section className="detail-section"><h2>Scoring</h2><p>{skillFormat.scoringNotes}</p></section>
+        <section className="detail-section"><h2>Practice routine</h2><TextList items={lessons[skill]} /></section>
+      </aside>
+    </div>
     <section className="detail-section"><h2>Practice resources</h2><ResourceList nested items={resources.items.filter((item) => item.module === skill)} /></section>
     <Sources items={format.sources} />
   </>;

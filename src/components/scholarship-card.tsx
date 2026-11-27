@@ -9,19 +9,12 @@ import { daysBetween, dhakaDate } from "@/lib/format-date";
 import { eligibilityLabel } from "@/lib/scholarship-text";
 import type { Scholarship } from "@/lib/scholarship-schema";
 import { fundingForDisplay, feeText, stipendText, tuitionText, universityApplicationFee } from "@/lib/scholarship-funding";
-import { FundingEvidence, ScholarshipFundingDetails } from "./scholarship-funding";
+import { ScholarshipFundingDetails } from "./scholarship-funding";
 
 const support = /stipend|living|allowance/i;
 
-function Fact({ label, value, missing = "Not verified", sourceUrl, verifiedOn }: {
-  label: string;
-  value: string | null | undefined;
-  missing?: string;
-  sourceUrl?: string | null;
-  verifiedOn?: string | null;
-}) {
-  return <div><dt>{label}</dt><dd className={value ? undefined : "unknown"}>{value || missing}</dd>
-    {sourceUrl !== undefined && <FundingEvidence sourceUrl={sourceUrl} verifiedOn={verifiedOn ?? null} />}</div>;
+function Fact({ label, value }: { label: string; value: string | null | undefined }) {
+  return <div><dt>{label}</dt><dd className={value ? undefined : "unknown"}>{value || "Not verified"}</dd></div>;
 }
 
 export function ScholarshipCard({ item, now, universities }: {
@@ -47,37 +40,34 @@ export function ScholarshipCard({ item, now, universities }: {
         <p className="award-where">{destination(item.countryCode)}, {universities.length ? universities.map(({ name }) => name).join(", ") : item.provider}</p>
       </div>
       <BookmarkButton slug={item.slug} name={item.name} />
+      <p className="award-status application-window">
+        <span className={`pill${soon ? " pill-soon" : open ? " pill-open" : ""}`}>{window === "Scheduled" && item.cycle?.opens ? `Opens ${formatDate(item.cycle.opens)}` : windowLabels[window] ?? window}</span>
+        {shortDeadline(item.cycle) && <span>Deadline {shortDeadline(item.cycle)}</span>}
+        {left && <strong>{left}</strong>}
+      </p>
     </div>
-    <p className="award-status">
-      <span className={`pill${soon ? " pill-soon" : open ? " pill-open" : ""}`}>{window === "Scheduled" && item.cycle?.opens ? `Opens ${formatDate(item.cycle.opens)}` : windowLabels[window] ?? window}</span>
-      {shortDeadline(item.cycle) && <span>Deadline {shortDeadline(item.cycle)}</span>}
-      {left && <strong>{left}</strong>}
-    </p>
     <AwardPersonalStatus award={item} today={dhakaDate(now)} />
     <dl className="key-facts">
       <Fact label="Funding" value={item.fundingType && humanize(item.fundingType)} />
-      <Fact label="Tuition covered" value={tuitionText(funding)} sourceUrl={funding.tuitionCoverage.sourceUrl}
-        verifiedOn={funding.tuitionCoverage.verifiedOn} />
-      <Fact label="Stipend" value={stipendText(funding)} sourceUrl={funding.stipend.sourceUrl}
-        verifiedOn={funding.stipend.verifiedOn} />
+      <Fact label="Tuition covered" value={tuitionText(funding)} />
+      <Fact label="Stipend" value={stipendText(funding)} />
       <Fact label="Bangladeshi applicants" value={item.bangladeshEligibility && eligibilityLabel(item.bangladeshEligibility)} />
-      <Fact label="University application fee" value={feeText(universityFee)} sourceUrl={universityFee.sourceUrl}
-        verifiedOn={universityFee.verifiedOn} />
-      <Fact label="Scholarship application fee" value={feeText(funding.scholarshipApplicationFee)}
-        sourceUrl={funding.scholarshipApplicationFee.sourceUrl} verifiedOn={funding.scholarshipApplicationFee.verifiedOn} />
-      <Fact label="Sources checked" value={`${formatDate(item.verifiedOn)}${item.status === "needs_review" ? ", needs review" : ""}`} />
+      <Fact label="University application fee" value={feeText(universityFee)} />
+      <Fact label="Scholarship application fee" value={feeText(funding.scholarshipApplicationFee)} />
     </dl>
-    {spouse ? <FamilySummary record={spouse} /> : <p className="award-status"><span className="pill">Spouse visa not researched</span></p>}
-    <details>
-      <summary>Details<span className="sr-only"> for {item.name}</span></summary>
-      <p>{item.summary}</p>
-      {money.map(({ label, detail }) => <p key={label + detail}><strong>{label}.</strong> {detail}</p>)}
-      <ScholarshipFundingDetails record={funding}
-        universityNames={Object.fromEntries(universities.map(({ slug, name }) => [slug, name]))} />
-      {item.cycle?.notes && <p><strong>Dates.</strong> {item.cycle.notes}</p>}
-      {spouse && <p><strong>Spouse.</strong> {spouse.spouseVisa.summary} <Link href={`/family#${item.countryCode}`} prefetch={false}>All spouse and visa details</Link></p>}
-      <p><strong>Costs for two.</strong> Not calculated yet.</p>
-      <p><Link href={`/scholarships/${item.slug}`} prefetch={false}>Full requirements and sources</Link></p>
-    </details>
+    <div className="award-footer">
+      {spouse ? <FamilySummary record={spouse} compact /> : <p className="award-status"><span className="pill">Spouse visa not researched</span></p>}
+      <details className="award-evidence">
+        <summary>Details <span className="evidence-date">· <span>Sources checked</span> {formatDate(item.verifiedOn)}{item.status === "needs_review" ? ", needs review" : ""}</span><span className="sr-only"> for {item.name}</span></summary>
+        <p>{item.summary}</p>
+        {money.map(({ label, detail }) => <p key={label + detail}><strong>{label}.</strong> {detail}</p>)}
+        <ScholarshipFundingDetails record={funding}
+          universityNames={Object.fromEntries(universities.map(({ slug, name }) => [slug, name]))} />
+        {item.cycle?.notes && <p><strong>Dates.</strong> {item.cycle.notes}</p>}
+        {spouse && <p><strong>Spouse.</strong> {spouse.spouseVisa.summary} <Link href={`/family#${item.countryCode}`} prefetch={false}>All spouse and visa details</Link></p>}
+        <p><strong>Costs for two.</strong> Not calculated yet.</p>
+        <p><Link href={`/scholarships/${item.slug}`} prefetch={false}>Full requirements and sources</Link></p>
+      </details>
+    </div>
   </article>;
 }

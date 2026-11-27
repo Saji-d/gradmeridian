@@ -9,9 +9,9 @@ test("starts an empty browser with useful actions and no zeros, then shows saved
   // Nothing personal is rendered on the server.
   expect(await response!.text()).not.toMatch(/Your application deadlines|Nothing is saved/);
   const yours = page.getByRole("region", { name: "Your saved work" });
-  await expect(yours.getByText("Nothing is saved yet.", { exact: false })).toBeVisible();
-  await expect(yours.getByRole("link", { name: /Track an application/ })).toBeVisible();
-  await expect(yours.getByText(/\b0\b/)).toHaveCount(0);
+  await expect(page.getByRole("region", { name: "Recently verified opportunities" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Track an application" })).toBeVisible();
+  await expect(yours).toHaveCount(0);
   await expect(page.getByRole("region", { name: "Next scholarship deadlines" })).toBeVisible();
 
   await page.evaluate(([deadline, start]) => {
@@ -61,13 +61,14 @@ test("searches and filters resources and mock tests with counts and an empty sta
   await page.setViewportSize(phone);
   await page.goto("/ielts/resources");
   await expect(page.getByRole("heading", { name: "44 resources" })).toBeVisible();
-  await page.getByLabel("Skill").selectOption("writing");
+  await page.getByRole("button", { name: "Filter", exact: true }).click();
+  await page.getByRole("combobox", { name: "Skill", exact: true }).selectOption("writing");
   await page.getByRole("button", { name: "Apply filters" }).click();
   await expect(page.getByRole("heading", { name: "7 resources" })).toBeVisible();
   await page.getByRole("link", { name: /Remove filter Skill/ }).click();
   await expect(page.getByRole("heading", { name: "44 resources" })).toBeVisible();
   await page.getByRole("searchbox", { name: "Search" }).fill("no-such-resource");
-  await page.getByRole("button", { name: "Apply filters" }).click();
+  await page.getByRole("button", { name: "Submit search" }).click();
   await expect(page.getByText("Nothing matches this search and these filters.")).toBeVisible();
   await page.getByRole("link", { name: "Show all resources" }).click();
   await expect(page.getByRole("heading", { name: "44 resources" })).toBeVisible();

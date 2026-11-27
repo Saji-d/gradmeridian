@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { ChevronDown, Moon, Settings, Target, Sun, UserRound } from "lucide-react";
+import { ChevronDown, Moon, Settings, Target, Sun, UserRound, LogIn, Menu, LayoutDashboard, Trophy, BookOpen, AudioLines } from "lucide-react";
 import type { ReactNode } from "react";
 import { JumpPalette } from "./jump-palette";
 import { ieltsNav, ieltsPractice, modules, studyNav, studyWorkspace } from "@/lib/navigation";
@@ -23,7 +23,15 @@ function toggleTheme() {
 
 type NavItem = (typeof studyNav)[number];
 
-function SidebarLinks({ items, path }: { items: NavItem[]; path: string }) {
+function toggleMotion() {
+  const root = document.documentElement;
+  const reduced = root.dataset.motion !== "reduced";
+  if (reduced) root.dataset.motion = "reduced";
+  else delete root.dataset.motion;
+  try { localStorage.setItem("gradmeridian-motion", reduced ? "reduced" : "system"); } catch {}
+}
+
+function RouteLinks({ items, path }: { items: readonly NavItem[]; path: string }) {
   return items.map(({ href, label, icon: Icon }) => {
     const exact = path === href;
     const current = exact || (href !== "/" && href !== "/ielts" && path.startsWith(href + "/"));
@@ -38,58 +46,92 @@ export function Shell({ children }: { children: ReactNode }) {
   const isIelts = path === "/ielts" || path.startsWith("/ielts/");
   const mainLinks = isIelts ? ieltsNav : studyNav;
   const otherLinks = isIelts ? ieltsPractice : studyWorkspace;
+  const matches = { href: "/my-matches", label: "My Matches", icon: Target };
+  const groups = isIelts
+    ? [["Study tools", otherLinks]] as const
+    : [
+      ["Plan your move", mainLinks.filter(({ href }) => href === "/family" || href === "/planner")],
+      ["Application workspace", otherLinks],
+    ] as const;
+  const primary = isIelts ? mainLinks : [
+    ...mainLinks.filter(({ href }) => href !== "/family" && href !== "/planner"), matches,
+  ];
   const settings = [
-    { href: "/my-matches", label: "My Matches", icon: Target },
     { href: "/profile", label: "Profile", icon: UserRound },
     { href: "/settings", label: "Settings", icon: Settings },
+    { href: "/owner", label: "Owner account", icon: LogIn },
   ];
+
+  const location = [...primary, ...groups.flatMap(([, links]) => links), ...settings].find(({ href }) =>
+    path === href || (href !== "/" && href !== "/ielts" && path.startsWith(href + "/")));
+
+  const closeMenu = (event: React.MouseEvent<HTMLElement>) => {
+    if ((event.target as Element).closest("a")) event.currentTarget.closest("details")?.removeAttribute("open");
+  };
+  const closeOnEscape = (event: React.KeyboardEvent<HTMLElement>) => {
+    if (event.key !== "Escape") return;
+    const menu = (event.target as Element).closest("details[open]");
+    if (!menu) return;
+    event.preventDefault();
+    menu.removeAttribute("open");
+    menu.querySelector("summary")?.focus();
+  };
+  const moduleLabel = modules[isIelts ? 1 : 0].label;
 
   return <>
     <a href="#main" className="skip">Skip to content</a>
-    <header className="top">
-      <Link href="/" prefetch={false} className="wordmark">
-        {/* The fixed-size local SVG needs no optimizer or inline styles. */}
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/meridian.svg" alt="" width={36} height={36} />
-        GradMeridian
-      </Link>
-      <nav aria-label="Product modules" className="switch">
-        {modules.map(({ href, label, icon: Icon }) => <Link key={href} href={href} prefetch={false}
-          aria-current={(href === "/ielts") === isIelts ? "location" : undefined}>
-          <Icon size={16} aria-hidden="true" /> {label}
-        </Link>)}
-      </nav>
-      <div className="top-actions">
-        <JumpPalette />
-        <button type="button" className="theme" aria-label="Switch color theme" onClick={toggleTheme}>
-          <Moon size={18} className="moon" aria-hidden="true" />
-          <Sun size={18} className="sun" aria-hidden="true" />
-        </button>
-      </div>
-    </header>
-    <div className="shell">
-      <aside className="sidebar">
-        <nav aria-label={isIelts ? "IELTS navigation" : "Study Abroad navigation"}>
-          <p className="nav-label">{isIelts ? "IELTS Academy" : "Study Abroad"}</p>
-          <SidebarLinks items={mainLinks} path={path} />
-          <p className="nav-label secondary-label">{isIelts ? "Study and resources" : "My workspace"}</p>
-          <SidebarLinks items={otherLinks} path={path} />
-          <div className="sidebar-settings"><SidebarLinks items={settings} path={path} /></div>
+    <header className="app-header">
+      <div className="app-masthead">
+        <Link href="/" prefetch={false} className="wordmark">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/meridian.svg" alt="" width={32} height={32} />
+          GradMeridian
+        </Link>
+        <nav aria-label="Product modules" className="switch">
+          {modules.map(({ href, label, icon: Icon }) => <Link key={href} href={href} prefetch={false}
+            aria-current={(href === "/ielts") === isIelts ? "location" : undefined}>
+            <Icon size={16} aria-hidden="true" /> {label}
+          </Link>)}
         </nav>
-      </aside>
-      <details className="mobile-nav" key={path}>
-        <summary>{modules[isIelts ? 1 : 0].label} menu <ChevronDown size={17} aria-hidden="true" /></summary>
-        <nav aria-label="Mobile section navigation" onClick={(event) => {
-          if ((event.target as Element).closest("a")) event.currentTarget.closest("details")?.removeAttribute("open");
-        }}>
-          {([[modules[isIelts ? 1 : 0].label, mainLinks], [isIelts ? "Study and resources" : "My workspace", otherLinks],
-            ["Profile and settings", settings]] as const).map(([label, items]) => <div key={label} role="group" aria-label={label}>
+        <div className="top-actions">
+          <JumpPalette />
+          <button type="button" className="theme" aria-label="Switch color theme" onClick={toggleTheme}>
+            <Moon size={18} className="moon" aria-hidden="true" />
+            <Sun size={18} className="sun" aria-hidden="true" />
+          </button>
+        </div>
+      </div>
+      <nav className="app-index" key={path} onKeyDown={closeOnEscape} aria-label={isIelts ? "IELTS navigation" : "Study Abroad navigation"}>
+        <RouteLinks items={primary} path={path} />
+        {[...groups, ["Account", settings] as const].map(([label, items]) => <details key={label}>
+          <summary>{label}<ChevronDown size={14} aria-hidden="true" /></summary>
+          <div className="index-panel" onClick={closeMenu}>
+            <RouteLinks items={items} path={path} />
+            {label === "Account" && <button className="motion-control" type="button" onClick={toggleMotion}><MotionLabel /></button>}
+          </div>
+        </details>)}
+      </nav>
+    </header>
+    <nav className="app-dock" aria-label="Quick navigation" onKeyDown={closeOnEscape}>
+      <Link href="/" prefetch={false} aria-current={path === "/" ? "page" : undefined}><LayoutDashboard size={18} aria-hidden="true" />Home</Link>
+      <Link href="/scholarships" prefetch={false} aria-current={path.startsWith("/scholarships") ? "location" : undefined}><Trophy size={18} aria-hidden="true" />Funding</Link>
+      <Link href="/ielts" prefetch={false} aria-current={isIelts ? "location" : undefined}><BookOpen size={18} aria-hidden="true" />IELTS</Link>
+      <details className="mobile-nav" key={path} data-active={path !== "/" && !isIelts && !path.startsWith("/scholarships") || undefined}>
+        <summary aria-label={`${moduleLabel} menu`}><Menu size={19} aria-hidden="true" />{moduleLabel} menu</summary>
+        <nav aria-label="Mobile section navigation" onClick={closeMenu}>
+          <p className="dock-location">{location?.label ?? moduleLabel}</p>
+          {([[moduleLabel, primary], ...groups, ["Account", settings]] as const).map(([label, items]) => <div key={label} role="group" aria-label={label}>
             <p className="nav-label" aria-hidden="true">{label}</p>
-            <SidebarLinks items={items} path={path} />
+            <RouteLinks items={items} path={path} />
           </div>)}
+          <button className="motion-control" type="button" onClick={toggleMotion}><MotionLabel /></button>
         </nav>
       </details>
-      <main id="main" tabIndex={-1} className="content">{children}</main>
-    </div>
+    </nav>
+    <main id="main" tabIndex={-1} className={`content${isIelts ? " academy" : ""}`}>{children}</main>
   </>;
+}
+
+function MotionLabel() {
+  return <><AudioLines size={16} aria-hidden="true" /><span className="motion-enabled">Reduce motion</span><span className="motion-reduced">Use system motion setting</span></>;
 }

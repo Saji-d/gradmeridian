@@ -52,7 +52,7 @@ export async function StudyCatalog({ section, slug, query }: { section: Section;
   if (!slug) return <>
     <SnapshotNotice />
     <Heading title={studyTitles[section]} description={descriptions[section]} date={verifiedOn} />
-    <div className="listing">{countryItems.map((item) =>
+    <div className="listing destination-index">{countryItems.map((item) =>
       <Row key={item.slug} title={item.name} href={`/countries/${item.slug}`} meta={item.region ?? undefined}>
         {item.overview && <p>{item.overview}</p>}
         <p>{destinationAwards(item.code).length} {destinationAwards(item.code).length === 1 ? "scholarship" : "scholarships"} in the catalogue</p>
@@ -75,7 +75,7 @@ export async function StudyCatalog({ section, slug, query }: { section: Section;
   const associated = ("scholarshipSlugs" in item ? item : university)?.scholarshipSlugs ?? [];
   const linkedAwards = awards.filter((award) => associated.includes(award.slug));
 
-  return <div className="detail">
+  return <div className="detail catalogue-record">
     <SnapshotNotice />
     <Crumbs items={[[`/${section}`, studyTitles[section]]]} />
     <Heading title={item.name} date={"verifiedOn" in item ? item.verifiedOn : verifiedOn} />

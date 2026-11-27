@@ -1,5 +1,5 @@
 import { devices, expect, test, type APIRequestContext, type Download, type Page } from "@playwright/test";
-import { execFileSync } from "node:child_process";
+import { fixtureSql } from "./disposable-fixture";
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -7,7 +7,7 @@ import { join } from "node:path";
 const api = process.env.SUPABASE_URL ?? "";
 const key = process.env.SUPABASE_PUBLISHABLE_KEY ?? "";
 const serviceKey = process.env.OWNER_TEST_SERVICE_KEY ?? "";
-const local = /^http:\/\/(127\.0\.0\.1|localhost):\d+\/?$/.test(api) && Boolean(key && serviceKey);
+const configured = Boolean(api || key || serviceKey || process.env.OWNER_TEST_DISPOSABLE);
 const privatePaths = ["/profile", "/settings", "/my-matches", "/owner"];
 
 test("shows a plain unavailable state without a database", async ({ page }) => {
@@ -33,8 +33,7 @@ const secret = `FictionalOwnerSentinel${suffix}`;
 const guest = "FictionalGuestSentinel";
 
 function sql(statement: string) {
-  return execFileSync("docker", ["exec", "-i", "supabase_db_GradMeridian", "psql", "-X", "-qtA", "-v", "ON_ERROR_STOP=1",
-    "-U", "postgres"], { input: statement }).toString().trim();
+  return fixtureSql(api, statement);
 }
 
 async function tokenFor(request: APIRequestContext, email: string) {
@@ -56,25 +55,29 @@ function files(directory: string): string[] {
 }
 
 test.describe("with the local stack", () => {
-  test.skip(!local, "Set the loopback database variables to run owner sign-in tests.");
+  test.skip(!configured, "Set the disposable fixture variables to run owner sign-in tests.");
   test.describe.configure({ mode: "serial" });
 
   test.beforeAll(async ({ playwright }) => {
-    const request = await playwright.request.newContext();
+    if (!key || !serviceKey) throw new Error("Owner fixtures need the disposable stack keys.");
+    sql("select 1;");
+    const request = await playwright.request.newContext({ maxRedirects: 0 });
     for (const user of [owner, other]) {
       const response = await request.post(`${api}/auth/v1/admin/users`, {
         headers: { apikey: serviceKey, Authorization: `Bearer ${serviceKey}` },
         data: { email: user.email, password, email_confirm: true },
       });
       expect(response.status()).toBe(200);
-      user.id = (await response.json()).id;
+      const { id } = await response.json();
+      expect(id).toMatch(/^[\da-f]{8}(?:-[\da-f]{4}){3}-[\da-f]{12}$/i);
+      user.id = id;
     }
     await request.dispose();
     sql("delete from owner_private.owner; delete from public.owner_profile; delete from public.owner_record;");
   });
 
   test.afterAll(() => {
-    if (owner.id) sql(`delete from auth.users where id in ('${owner.id}', '${other.id}');`);
+    if (owner.id) sql(`delete from auth.users where id::text in ('${owner.id}', '${other.id}');`);
   });
 
   test("is unavailable before an owner is designated", async ({ page, context }) => {

@@ -109,7 +109,7 @@ export function BookmarkButton({ slug, name, kind }: { slug: string; name?: stri
       } catch {
         setError(true);
       }
-    }}><Bookmark size={16} aria-hidden="true" fill={saved ? "currentColor" : "none"} />Bookmark</Button>
+    }}><Bookmark size={16} aria-hidden="true" fill={saved ? "currentColor" : "none"} /><span className="bookmark-label">Bookmark</span></Button>
     {error && <p role="status">{mode === "browser" ? "Browser storage is unavailable." : "Your account could not be reached."}</p>}
   </div>;
 }

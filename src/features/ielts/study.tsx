@@ -75,7 +75,7 @@ export function StudyWorkspace({ page }: { page: "plan" | "progress" }) {
     if (save((previous) => ({ ...previous, sessions: [...previous.sessions, result.data] }))) form.reset();
   }
 
-  return <div className="workspace-narrow">
+  return <div className="workspace-narrow study-workspace">
     <nav className="chips tabs" aria-label="IELTS study workspace">
       <Link className="chip" href="/ielts/study-plan" aria-current={page === "plan" ? "page" : undefined}>Study plan</Link>
       <Link className="chip" href="/ielts/progress" aria-current={page === "progress" ? "page" : undefined}>Practice history</Link>
@@ -97,8 +97,9 @@ export function StudyWorkspace({ page }: { page: "plan" | "progress" }) {
       {priority && <p className="workspace-notice">Based on logged accuracy, spend your next review on {priority}.</p>}
       {plan && schedule(plan).map((days, index) => days.length > 0 && <details key={index} className="workspace-panel" open={index === 0}>
         <summary>Week {index + 1} · {days.filter(({ date }) => completed.includes(date)).length} of {days.length} complete</summary>
+        <progress className="study-progress" aria-label={`Week ${index + 1} progress`} max={days.length} value={days.filter(({ date }) => completed.includes(date)).length} />
         <ul className="workspace-event-list">{days.map(({ date, skill, task }) => <li key={date}>
-          <label><input type="checkbox" checked={completed.includes(date)} onChange={(event) => {
+          <label className="workspace-check"><input type="checkbox" checked={completed.includes(date)} onChange={(event) => {
             const checked = event.target.checked;
             save((previous) => ({ ...previous, completed: checked
               ? [...new Set([...previous.completed, date])] : previous.completed.filter((value) => value !== date) }));
@@ -106,7 +107,7 @@ export function StudyWorkspace({ page }: { page: "plan" | "progress" }) {
         </li>)}</ul>
       </details>)}
       {plan?.exam && plan.exam <= plan.start && <p className="workspace-notice">Use an exam date after your start date to schedule practice.</p>}
-    </> : <>
+    </> : <div className="progress-board">
       <form onSubmit={logSession} className="workspace-panel workspace-form">
         <h2>Log a session</h2>
         <div className="workspace-grid">
@@ -126,7 +127,7 @@ export function StudyWorkspace({ page }: { page: "plan" | "progress" }) {
         <ul className="workspace-event-list">{totals.map(({ skill, minutes, correct, total }) => <li key={skill}>{humanize(skill)} · {minutes} min
           {total > 0 && <> · {correct}/{total} correct <meter min={0} max={total} value={correct} aria-label={`${skill} accuracy`} /></>}</li>)}</ul>
       </section>
-      <section className="workspace-panel"><h2>Session history</h2>
+      <section className="workspace-panel progress-history"><h2>Session history</h2>
         {sessions.length === 0 && <p>Log your first practice session to start tracking your work.</p>}
         {undo.notice}
         <ShowMore noun="sessions" step={5}>{[...sessions].sort((a, b) => b.date.localeCompare(a.date)).map((entry) => <article className="session" key={entry.id}>
@@ -137,7 +138,7 @@ export function StudyWorkspace({ page }: { page: "plan" | "progress" }) {
             onClick={() => removeSession(entry)}>Remove session</Button>
         </article>)}</ShowMore>
       </section>
-    </>}
+    </div>}
     <LocalBackup storage={storage} name="gradmeridian-ielts" />
   </div>;
 }

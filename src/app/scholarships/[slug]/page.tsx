@@ -6,7 +6,7 @@ import { countries, destination, formatDate, humanize } from "@/lib/catalog";
 import { BookmarkButton } from "@/components/scholarship-bookmarks";
 import { getAcademics, getScholarships } from "@/lib/scholarship-data";
 import { SnapshotNotice } from "@/components/snapshot-notice";
-import { FamilyDetails, FamilySummary } from "@/components/family-details";
+import { FamilyDetails, FamilyRestrictions, FamilySummary } from "@/components/family-details";
 import { familyFor } from "@/lib/family";
 import { buttonVariants } from "@/components/ui/button";
 import { applicationWindow, countdown, describeDeadline, shortDeadline, windowLabels } from "@/lib/deadline";
@@ -39,7 +39,7 @@ export default async function ScholarshipDetail({ params }: Props) {
   const sections = [["funding", "Funding"], ["eligibility", "Eligibility"], ["application", "Application and documents"],
     ["family", "Spouse, visa and costs"], ["gaps", "Verification gaps"], ["verification", "Verification"]];
 
-  return <div className="record"><div className="detail">
+  return <div className="award-dossier"><div className="dossier-header">
     <SnapshotNotice />
     <Crumbs items={[["/scholarships", "Scholarships"], [`/scholarships?country=${item.countryCode}`, destination(item.countryCode)]]} />
     <Heading title={item.name} description={item.summary} date={item.verifiedOn} />
@@ -47,6 +47,18 @@ export default async function ScholarshipDetail({ params }: Props) {
       <BookmarkButton slug={item.slug} name={item.name} />
       <Link href="/compare">Compare saved scholarships</Link>
     </div>
+  </div>
+  <aside className="dossier-deadline" aria-label="Application summary">
+    <div>
+      <p><strong>{windowLabels[applicationWindow(item, now)] ?? applicationWindow(item, now)}</strong></p>
+      <p>{shortDeadline(item.cycle) ?? "No deadline recorded"}</p>
+      <p className="muted">{countdown(item.cycle, now)}</p>
+      <p><a className={buttonVariants()} href={item.applicationUrl ?? item.officialUrl}>
+        {item.applicationUrl ? "Apply on the official site" : "Read the official page"}</a></p>
+    </div>
+    </aside>
+    <nav className="dossier-index" aria-label="On this page">{sections.map(([id, label]) => <a key={id} href={`#${id}`}>{label}</a>)}</nav>
+  <div className="detail dossier-body">
     <Facts items={[
       ["Destination", country ? <Link href={`/countries/${country.slug}`}>{country.name}</Link> : destination(item.countryCode)], ["Provider", item.provider],
       ["Provider type", humanize(item.providerType)], ["Status", humanize(item.status)],
@@ -84,7 +96,7 @@ export default async function ScholarshipDetail({ params }: Props) {
     <section className="detail-section" id="family"><h2>Spouse, visa and costs</h2>
       <p>This is about immigration in {destination(item.countryCode)}, not what this award pays. Funding for you does not mean
         funding or a visa for a spouse.</p>
-      {spouse ? <><FamilySummary record={spouse} /><FamilyDetails record={spouse} /></>
+      {spouse ? <><FamilySummary record={spouse} /><FamilyRestrictions record={spouse} /><FamilyDetails record={spouse} /></>
         : <p>Spouse and visa rules for this destination have not been researched yet.</p>}
       <p>Living costs for two and a budget in taka are not calculated yet.</p>
       {country?.immigrationUrl && <p><a href={country.immigrationUrl}>Official student immigration guidance</a></p>}
@@ -109,14 +121,5 @@ export default async function ScholarshipDetail({ params }: Props) {
     </section>
     <Sources items={item.sources} />
   </div>
-  <aside className="record-aside" aria-label="Application summary">
-    <div>
-      <p><strong>{windowLabels[applicationWindow(item, now)] ?? applicationWindow(item, now)}</strong></p>
-      <p>{shortDeadline(item.cycle) ?? "No deadline recorded"}</p>
-      <p className="muted">{countdown(item.cycle, now)}</p>
-      <p><a className={buttonVariants()} href={item.applicationUrl ?? item.officialUrl}>
-        {item.applicationUrl ? "Apply on the official site" : "Read the official page"}</a></p>
-    </div>
-    <nav aria-label="On this page">{sections.map(([id, label]) => <a key={id} href={`#${id}`}>{label}</a>)}</nav>
-  </aside></div>;
+  </div>;
 }
