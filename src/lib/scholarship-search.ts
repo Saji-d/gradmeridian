@@ -7,12 +7,15 @@ import { eligibilityLabel, scholarshipRegion, scholarshipSearchText, searchWords
 import { confirmedTuitionStatus, fundingFor, hasNoApplicationFee } from "./scholarship-funding";
 
 type Filter = { name: string; label: string; values: (item: Scholarship, now: Date) => (string | null | undefined)[]; display?: (value: string) => string };
+export const fundingCategory = (item: Scholarship) => item.fundingType ?? "unknown";
+export const fundingLabel = (value: string) => value === "unknown" ? "Funding not recorded" : humanize(value);
+
 export const filters: Filter[] = [
   { name: "country", label: "Destination", values: (item) => [item.countryCode], display: destination },
   { name: "region", label: "Region", values: (item) => [scholarshipRegion(item.countryCode, countries.items)] },
   { name: "provider", label: "Provider", values: (item) => [item.provider] },
   { name: "type", label: "Provider type", values: (item) => [item.providerType], display: humanize },
-  { name: "funding", label: "Funding", values: (item) => [item.fundingType], display: humanize },
+  { name: "funding", label: "Funding", values: (item) => [fundingCategory(item)], display: fundingLabel },
   { name: "coverage", label: "Verified tuition coverage", values: (item) =>
     [confirmedTuitionStatus(fundingFor(item.slug, item.officialUrl))],
   display: (value) => ({ full: "Full tuition", partial: "Partial tuition", variable: "Varies by award", none: "No tuition coverage" })[value] ?? value },

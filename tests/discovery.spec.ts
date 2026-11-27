@@ -150,3 +150,18 @@ test("shortlists master’s awards using sourced spouse, funding and couple-cost
   await expect(page.getByRole("article").filter({ hasText: "Chevening" })).toHaveCount(0);
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
 });
+
+test("homepage chart counts match their filtered scholarship lists", async ({ page }) => {
+  await page.goto("/");
+  const catalogue = page.getByRole("region", { name: "Scholarship catalogue" });
+  for (const facet of ["month", "funding", "country"]) {
+    const links = catalogue.locator(`a[href^="/scholarships?${facet}="]`);
+    // The reviewed catalogue's dates eventually pass.
+    if (facet === "month" && await links.count() === 0) continue;
+    const link = facet === "funding" ? catalogue.getByRole("link", { name: /Funding not recorded/ }) : links.first();
+    const count = Number.parseInt(await link.locator("strong").innerText(), 10);
+    await link.click();
+    await expect(page.getByRole("heading", { name: `${count} ${count === 1 ? "scholarship" : "scholarships"}` })).toBeVisible();
+    await page.goBack();
+  }
+});
