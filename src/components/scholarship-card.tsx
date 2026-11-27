@@ -70,7 +70,7 @@ export function ScholarshipCard({ item, now, universities }: {
         sourceUrl={funding.scholarshipApplicationFee.sourceUrl} verifiedOn={funding.scholarshipApplicationFee.verifiedOn} />
       <Fact label="Sources checked" value={`${formatDate(item.verifiedOn)}${item.status === "needs_review" ? ", needs review" : ""}`} />
     </dl>
-    {spouse ? <FamilySummary record={spouse} /> : <p className="award-status"><span className="pill">Spouse visa not researched</span></p>}
+    {spouse ? <FamilySummary record={spouse} compact /> : <p className="award-status"><span className="pill">Spouse visa not researched</span></p>}
     <details>
       <summary>Details<span className="sr-only"> for {item.name}</span></summary>
       <p>{item.summary}</p>

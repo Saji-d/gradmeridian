@@ -9,21 +9,26 @@ function Source({ href }: { href: string | null }) {
   return href && <> <a href={href}>Official source<span className="sr-only"> on {new URL(href).hostname}</span></a></>;
 }
 
-export function FamilySummary({ record }: { record: FamilyRecord }) {
+export function FamilySummary({ record, compact = false }: { record: FamilyRecord; compact?: boolean }) {
+  const restriction = record.upcomingRestriction;
+  const status = restriction?.status === "passed-not-in-force" ? "Passed, not in force." : "Proposed restriction.";
+  const notice = restriction && <>
+    {restriction.text}{" "}
+    {restriction.effectiveDate ? `Effective ${formatDate(restriction.effectiveDate)}.` : "Effective date not confirmed."}
+    <Source href={restriction.sourceUrl} />
+  </>;
   return <>
     <p className="award-status">
       <span className={`pill${tone(record.spouseVisa.status)}`}>{spouseLabels[record.spouseVisa.status]}</span>
       <span className={`pill${tone(record.together.status)}`}>{togetherLabels[record.together.status]}</span>
       <span className={`pill${tone(record.workRights.status)}`}>{workLabels[record.workRights.status]}</span>
     </p>
-    {record.upcomingRestriction && <p className="workspace-notice">
-      <strong>{record.upcomingRestriction.status === "passed-not-in-force" ? "Passed, not in force." : "Proposed restriction."}</strong>{" "}
-      {record.upcomingRestriction.text}{" "}
-      {record.upcomingRestriction.effectiveDate
-        ? `Effective ${formatDate(record.upcomingRestriction.effectiveDate)}.`
-        : "Effective date not confirmed."}
-      <Source href={record.upcomingRestriction.sourceUrl} />
-    </p>}
+    {restriction && (compact
+      ? <details className="award-restriction">
+        <summary>{status} <span>Spouse rule changes</span></summary>
+        <p>{notice}</p>
+      </details>
+      : <p className="workspace-notice"><strong>{status}</strong>{" "}{notice}</p>)}
   </>;
 }
 

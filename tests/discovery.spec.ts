@@ -1,8 +1,10 @@
 import { expect, test } from "@playwright/test";
 
 test("shows key facts on each scholarship and filters from chips and the deadline strip", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
   await page.goto("/scholarships");
   const first = page.getByRole("article").first();
+  await expect(first.getByRole("heading")).toBeInViewport();
   for (const label of ["Funding", "Tuition covered", "Bangladeshi applicants", "University application fee",
     "Scholarship application fee", "Sources checked"]) {
     await expect(first.getByText(label, { exact: true })).toBeVisible();
