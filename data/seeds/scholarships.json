@@ -1307,10 +1307,10 @@
         "label": "Winter 2027 intake",
         "opens": "2026-08-31",
         "closes": null,
-        "notes": "The opening date refers to the Scholars Program application process. Check the official admissions page for submission instructions.",
+        "notes": "Closed. The initial expression-of-interest stage opened on 31 August 2026. Invited candidates applied to their UBC faculties from 1 to 20 November 2026.",
         "academicYear": null,
         "intake": "Winter 2027",
-        "confirmedClosed": false
+        "confirmedClosed": true
       },
       "summary": "Funding for eligible master’s study at the University of British Columbia for citizens or refugees of an African country.",
       "officialUrl": "https://mastercardfdn.scholars.ubc.ca/graduate-admissions/",

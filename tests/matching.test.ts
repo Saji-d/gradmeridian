@@ -107,7 +107,8 @@ test("lists dated open deadlines first, before undated and closed awards", () =>
   const orders = items.filter(({ tier }) => tier === 0).map(({ order }) => order);
   expect(orders).toEqual([...orders].sort((a, b) => a - b));
   const ubc = items.find(({ award }) => award.slug === "ubc-mastercard-foundation-scholars")!;
-  expect(ubc.tier).toBe(0);
+  expect(ubc.tier).toBe(2);
+  expect(ubc.closed).toBe(true);
   expect(mandatoryStatus(ubc.requirements)).toBe("Needs verification");
 });
 
