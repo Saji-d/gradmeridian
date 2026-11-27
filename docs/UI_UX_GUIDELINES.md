@@ -2,17 +2,17 @@
 
 GradMeridian is an academic intelligence tool: readable, compact and practical, not a generic dashboard. The globe mark uses a meridian and an equator. Keep the brand name visible next to it.
 
-Use the semantic tokens in `src/app/globals.css`. Light mode uses lilac paper, violet ink and white reading surfaces. Dark mode uses aubergine, pale lilac and a brighter violet accent. Status badges keep textual labels and distinct semantic colors. Body text is DM Sans and headings are Source Serif 4, bundled with their licenses and served through Next.js. See the [v2 design record](REDESIGN_V2.md). The Content Security Policy forbids inline styles, so style with classes.
+Use the semantic tokens in `src/app/globals.css`. Light mode uses cool paper, white surfaces and slate text. Dark mode uses graphite surfaces and light slate text. Indigo marks important actions and selection in both themes. Status badges keep textual labels and distinct semantic colors. DM Sans serves headings, controls and body text. The bundled variable font is served through Next.js. See the [v2 design record](REDESIGN_V2.md). The Content Security Policy forbids inline styles, so style with classes.
 
 ## Listings
 
 - A row answers "can I apply, by when, what does it pay" before it is opened: status, deadline in Asia/Dhaka, funding, tuition coverage, living support, Bangladeshi eligibility, application fee and verification date. Longer text goes in the row's disclosure.
 - Unknown is shown as "Not verified" or "Not researched yet". It is never zero, free or confirmed.
-- Keep the twelve-month deadline strip in a disclosure near the scholarship filters and results. Open it when a deadline month is selected. Use ruled rows and tabular numerals for dates and financial values.
+- Keep the twelve-month deadline strip in a disclosure near the scholarship filters and results. Open it when a deadline month is selected. Keep desktop filters beside the results and put them in the mobile filter sheet. Leave material restrictions visible in the compact row. Use ruled rows and tabular numerals for dates and financial values.
 
 ## Overview and long pages
 
-- The overview places quick entry above the saved-work register and upcoming deadline timeline. Personal blocks are client-only and read browser storage after mounting. An empty browser gets starting actions, never zero counts.
+- The overview leads with search and quick entry. It shows recently verified opportunities for new visitors and saved activity and profile-based possibilities for the authenticated owner. Personal blocks are client-only and read browser storage after mounting. An empty browser gets starting actions, never zero counts.
 - Catalogue rows reuse the scholarship row: title, place, short facts, notes, verification date. Counts of nothing read "None listed here". A ranking appears only as a recorded provider and edition.
 - Filtered lists show a result count, one removable chip per filter and an empty state with a way back.
 - Long lists show the first few items and a "Show all" button (`ShowMore`). Long forms use disclosure sections whose closed fields still submit, and an invalid field opens its section.
