@@ -93,11 +93,14 @@ test.describe("with the local stack", () => {
     const cycleId = `${slug}:synthetic-owner-cycle`;
     const records = () => sql("select record from public.owner_record where key = 'bookmarks'");
     await signIn(page, owner.email);
-    await page.getByRole("button", { name: /sign out/i }).waitFor();
+    await expect(page).toHaveURL(/\/profile$/);
     await page.goto(`/scholarships/${slug}`);
     const bookmark = page.getByRole("button", { name: /Bookmark Chevening/ });
     await expect(bookmark).toBeVisible();
-    await bookmark.click();
+    await expect(async () => {
+      if (await bookmark.getAttribute("aria-pressed") === "false") await bookmark.click();
+      await expect(bookmark).toHaveAttribute("aria-pressed", "true", { timeout: 750 });
+    }).toPass();
     await expect.poll(records).toContain(slug);
     await page.goto("/bookmarks");
     const update = page.getByRole("button", { name: /mark .* synthetic intake update as read/i });
@@ -114,7 +117,7 @@ test.describe("with the local stack", () => {
       await expect(otherDevice.getByRole("link", { name: /Chevening Scholarships/ })).toHaveCount(0);
       expect(await (await request.get("/bookmarks")).text()).not.toContain('"readIntakes"');
       await signIn(otherDevice, owner.email);
-      await otherDevice.getByRole("button", { name: /sign out/i }).waitFor();
+      await expect(otherDevice).toHaveURL(/\/profile$/);
       await otherDevice.goto("/bookmarks");
       await expect(otherDevice.getByRole("link", { name: /Chevening Scholarships/ })).toBeVisible();
       await expect(otherDevice.getByText("No unread updates for your bookmarks.")).toBeVisible();
