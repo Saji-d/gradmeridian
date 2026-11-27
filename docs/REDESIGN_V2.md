@@ -22,3 +22,11 @@ Index and Agenda gives the overview and the route system a common hierarchy. Its
 - Award details start with a dossier heading and application summary. A full-width section index leads into a fact sheet and the evidence sections. Visa research provides a destination index and a horizontally scrollable statistics table with row and column headers.
 - Budget plans put the funding-gap estimate before the long input ledger. Applications, documents, calendar and reminders have a local route index. Calendar and reminders align dates with tasks. IELTS starts with a skill list and a guided sequence and shows native progress in the study plan.
 - CSS motion indicates a newly active route, an opened panel, an updated result set and a completed study task. The system reduced-motion preference is respected. The Account menu or mobile dock menu can disable motion on the current device. CSP stays in force.
+
+## Round 3 refinement
+
+Neutral paper and graphite replace the violet-tinted surfaces. Indigo marks actions and selection. DM Sans handles headings, labels and reading copy, and numbers use tabular spacing where values need comparison.
+
+The desktop funding ledger puts deadlines beside identity, six facts on a raised strip and spouse status beside one evidence disclosure. Material visa notices stay visible. A native filter sheet keeps results first at compact widths and shares the same filter controls with the desktop rail. Universities, programmes, and IELTS resources use the same mobile search and filter pattern.
+
+Anonymous home leads with recently verified opportunities. An authenticated overview adds ranked possibilities from the verified owner profile and keeps personal activity in the account workspace. Existing local visitor activity remains available. IELTS adds the next scheduled task, target and actual saved progress, while the practice tools display their live results, drafts and timers. Budget summaries distinguish tuition, living costs, expenses, funding and gap, with proof shown separately. Visa and shortlist views group claims, costs and their source evidence without combining incompatible statistics.

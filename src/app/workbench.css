@@ -446,3 +446,8 @@
 .shortlist-columns > section h3 { margin-bottom: .35rem; font-weight: 730; }
 .shortlist-costs { padding: .75rem; background: var(--paper); border: 1px solid var(--line); border-radius: 6px; }
 @media (max-width: 690px) { .shortlist-columns { grid-template-columns: minmax(0,1fr); } }
+@media (max-width: 800px) {
+  .award-results .bookmark-action .bookmark-label { display: none; }
+  .award-results .bookmark-action button { min-width: 44px; padding-inline: .55rem; }
+  .funding-search .page-heading > p:not(.verified) { font-size: .87rem; }
+}

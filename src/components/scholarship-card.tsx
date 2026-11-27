@@ -9,7 +9,7 @@ import { daysBetween, dhakaDate } from "@/lib/format-date";
 import { eligibilityLabel } from "@/lib/scholarship-text";
 import type { Scholarship } from "@/lib/scholarship-schema";
 import { fundingForDisplay, feeText, stipendText, tuitionText, universityApplicationFee } from "@/lib/scholarship-funding";
-import { ScholarshipFundingSummary, ScholarshipFundingDetails } from "./scholarship-funding";
+import { ScholarshipFundingDetails } from "./scholarship-funding";
 
 const support = /stipend|living|allowance/i;
 
@@ -40,11 +40,11 @@ export function ScholarshipCard({ item, now, universities }: {
         <p className="award-where">{destination(item.countryCode)}, {universities.length ? universities.map(({ name }) => name).join(", ") : item.provider}</p>
       </div>
       <BookmarkButton slug={item.slug} name={item.name} />
-    <p className="award-status application-window">
-      <span className={`pill${soon ? " pill-soon" : open ? " pill-open" : ""}`}>{window === "Scheduled" && item.cycle?.opens ? `Opens ${formatDate(item.cycle.opens)}` : windowLabels[window] ?? window}</span>
-      {shortDeadline(item.cycle) && <span>Deadline {shortDeadline(item.cycle)}</span>}
-      {left && <strong>{left}</strong>}
-    </p>
+      <p className="award-status application-window">
+        <span className={`pill${soon ? " pill-soon" : open ? " pill-open" : ""}`}>{window === "Scheduled" && item.cycle?.opens ? `Opens ${formatDate(item.cycle.opens)}` : windowLabels[window] ?? window}</span>
+        {shortDeadline(item.cycle) && <span>Deadline {shortDeadline(item.cycle)}</span>}
+        {left && <strong>{left}</strong>}
+      </p>
     </div>
     <AwardPersonalStatus award={item} today={dhakaDate(now)} />
     <dl className="key-facts">
@@ -56,19 +56,18 @@ export function ScholarshipCard({ item, now, universities }: {
       <Fact label="Scholarship application fee" value={feeText(funding.scholarshipApplicationFee)} />
     </dl>
     <div className="award-footer">
-    {spouse ? <FamilySummary record={spouse} compact /> : <p className="award-status"><span className="pill">Spouse visa not researched</span></p>}
-    <details className="award-evidence">
-      <summary>Details <span className="evidence-date">· <span>Sources checked</span> {formatDate(item.verifiedOn)}{item.status === "needs_review" ? ", needs review" : ""}</span><span className="sr-only"> for {item.name}</span></summary>
-      <p>{item.summary}</p>
-      {money.map(({ label, detail }) => <p key={label + detail}><strong>{label}.</strong> {detail}</p>)}
-      <ScholarshipFundingSummary record={funding} />
-      <ScholarshipFundingDetails record={funding}
-        universityNames={Object.fromEntries(universities.map(({ slug, name }) => [slug, name]))} />
-      {item.cycle?.notes && <p><strong>Dates.</strong> {item.cycle.notes}</p>}
-      {spouse && <p><strong>Spouse.</strong> {spouse.spouseVisa.summary} <Link href={`/family#${item.countryCode}`} prefetch={false}>All spouse and visa details</Link></p>}
-      <p><strong>Costs for two.</strong> Not calculated yet.</p>
-      <p><Link href={`/scholarships/${item.slug}`} prefetch={false}>Full requirements and sources</Link></p>
-    </details>
+      {spouse ? <FamilySummary record={spouse} compact /> : <p className="award-status"><span className="pill">Spouse visa not researched</span></p>}
+      <details className="award-evidence">
+        <summary>Details <span className="evidence-date">· <span>Sources checked</span> {formatDate(item.verifiedOn)}{item.status === "needs_review" ? ", needs review" : ""}</span><span className="sr-only"> for {item.name}</span></summary>
+        <p>{item.summary}</p>
+        {money.map(({ label, detail }) => <p key={label + detail}><strong>{label}.</strong> {detail}</p>)}
+        <ScholarshipFundingDetails record={funding}
+          universityNames={Object.fromEntries(universities.map(({ slug, name }) => [slug, name]))} />
+        {item.cycle?.notes && <p><strong>Dates.</strong> {item.cycle.notes}</p>}
+        {spouse && <p><strong>Spouse.</strong> {spouse.spouseVisa.summary} <Link href={`/family#${item.countryCode}`} prefetch={false}>All spouse and visa details</Link></p>}
+        <p><strong>Costs for two.</strong> Not calculated yet.</p>
+        <p><Link href={`/scholarships/${item.slug}`} prefetch={false}>Full requirements and sources</Link></p>
+      </details>
     </div>
   </article>;
 }
