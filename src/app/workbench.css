@@ -316,3 +316,11 @@
   .reminder-board > :nth-child(3), .visa-place > :is(.award-where, .workspace-notice, p:last-child) { grid-column: auto; }
   .agenda-events li { grid-template-columns: 1fr auto; grid-template-areas: "name name" "date due"; }
 }
+
+/* Keep the timeline in place while the browser resolves saved work on stacked screens. */
+@media (max-width: 690px) {
+  .command-work .overview { min-block-size: 23rem; }
+}
+@media (max-width: 460px) {
+  .command-work .overview { min-block-size: 28rem; }
+}
