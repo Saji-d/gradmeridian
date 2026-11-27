@@ -10,6 +10,7 @@ const cycle = z.strictObject({
   source: url,
   reviewedOn: date,
   notes: str.optional(),
+  references: z.array(z.strictObject({ label: str, detail: str, source: url })).optional(),
   intakeYear: z.number().int().min(2026).optional(),
   announcement: z.literal(true).optional(),
 }).refine(({ opens, closes }) => !opens || !closes || opens <= closes, "Opening follows closing")
@@ -18,6 +19,7 @@ const cycle = z.strictObject({
 export const preparationSchema = z.array(z.strictObject({
   slug,
   estimate: z.strictObject({ window: str, basis: str, source: url }).optional(),
+  guidance: str.optional(),
   cycles: z.array(cycle),
 })).superRefine((entries, context) => {
   const slugs = new Set<string>();

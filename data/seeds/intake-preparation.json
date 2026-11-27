@@ -11,7 +11,8 @@
         "reviewedOn": "2026-11-28",
         "notes": "DAAD directs applicants to the selected course for dates and submission."
       }
-    ]
+    ],
+    "guidance": "Pick courses first and track each deadline independently. Request employer verification covering post-degree work and prepare a development-focused motivation letter."
   },
   {
     "slug": "erasmus-mundus-joint-masters",
@@ -20,7 +21,8 @@
       "window": "October 2027 to January 2028",
       "basis": "The European Commission describes this as the usual season for the following academic year. Each consortium sets its own dates.",
       "source": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
-    }
+    },
+    "guidance": "Choose individual consortia and record each scholarship deadline, degree and English requirement, fee, and mobility route."
   },
   {
     "slug": "chevening-bangladesh",
@@ -32,14 +34,27 @@
         "closes": null,
         "source": "https://www.chevening.org/scholarships/application-timeline/",
         "reviewedOn": "2026-11-28",
-        "notes": "The programme timeline records August to October 2026. Exact dates for Bangladesh are unverified."
+        "notes": "The programme timeline records August to October 2026. Exact dates for Bangladesh are unverified.",
+        "references": [
+          {
+            "label": "Interview documents",
+            "detail": "The 2027/28 timeline required interview invitees to upload photo ID, undergraduate degree evidence and references at least seven working days before interview.",
+            "source": "https://www.chevening.org/scholarships/application-timeline/"
+          },
+          {
+            "label": "Application route",
+            "detail": "Chevening directs Bangladeshi applicants to its country page for the application link when the call is open.",
+            "source": "https://www.chevening.org/scholarship/bangladesh/"
+          }
+        ]
       }
     ],
     "estimate": {
       "window": "August to October 2027",
       "basis": "Based on the official programme schedule for the 2027/28 intake.",
       "source": "https://www.chevening.org/scholarships/application-timeline/"
-    }
+    },
+    "guidance": "Calculate eligible post-degree work hours, shortlist three courses, request references, and check each university’s English requirements."
   },
   {
     "slug": "commonwealth-masters",
@@ -51,14 +66,27 @@
         "closes": "2026-10-20",
         "source": "https://cscuk.fcdo.gov.uk/commonwealth-scholars-from-small-island-developing-states-selected-for-2026-27-masters-scholarships/",
         "reviewedOn": "2026-11-28",
-        "notes": "The CSC deadline was 16:00 BST. Bangladesh nomination has a separate deadline."
+        "notes": "The CSC deadline was 16:00 BST. Bangladesh nomination has a separate deadline.",
+        "references": [
+          {
+            "label": "Financial support",
+            "detail": "The 2027/28 call lists £1,712 per month, or £2,000 in metropolitan London, at its quoted rates. It excludes dependant airfare and lists a conditional child allowance for single parents. Spouse allowance is unverified.",
+            "source": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/"
+          },
+          {
+            "label": "Application portal",
+            "detail": "Use CSC Central and follow the approved nomination process.",
+            "source": "https://portal.csccentralonline.org.uk/application"
+          }
+        ]
       }
     ],
     "estimate": {
       "window": "September to October 2027",
       "basis": "The CSC opened in September and closed in October for the 2027/28 intake. Check the Bangladesh nominator separately.",
       "source": "https://cscuk.fcdo.gov.uk/commonwealth-scholars-from-small-island-developing-states-selected-for-2026-27-masters-scholarships/"
-    }
+    },
+    "guidance": "Draft the development-impact statement, select taught master’s courses, and check the Bangladesh nominator and CSC Central instructions separately."
   },
   {
     "slug": "maeci-italian-government-grants",
@@ -96,14 +124,32 @@
         "closes": null,
         "source": "https://www.bd.emb-japan.go.jp/itpr_ja/00_000706.html",
         "reviewedOn": "2026-11-28",
-        "notes": "The Bangladesh Ministry of Education published the call on 28 April 2026. Exact submission dates are unverified."
+        "notes": "The embassy confirmed closure. Exact submission dates are unverified.",
+        "references": [
+          {
+            "label": "Research and documents",
+            "detail": "The 2027 forms required a detailed research plan. Thesis abstracts and an employer reference were conditional, and applicants with English or Japanese certificates could submit them under the guideline’s validity rule.",
+            "source": "https://www.bd.emb-japan.go.jp/files/101020577.pdf"
+          },
+          {
+            "label": "Spouse planning",
+            "detail": "The 2027 guidelines ask scholars to secure housing in Japan before bringing dependants. Check immigration eligibility separately.",
+            "source": "https://www.bd.emb-japan.go.jp/files/101020577.pdf"
+          },
+          {
+            "label": "Bangladesh call",
+            "detail": "The ministry published the 2027 call on 28 April 2026.",
+            "source": "https://shed.gov.bd/pages/moedu-scholarships/জাপান-সরকারের-ministry-of-education-culture-sports-scienccand-technolory-mext-scholarsh-ip-2027-এর-জন্য-আবেদন-আহ্বান-dhch2p-69f0b0c1e8be323b8da21193"
+          }
+        ]
       }
     ],
     "estimate": {
       "window": "April to May 2027",
       "basis": "The Japanese embassy’s indicative schedule uses April for the Bangladesh notice and May for ministry submissions. Watch the ministry for the exact local window.",
       "source": "https://www.bd.emb-japan.go.jp/itpr_en/scholarshipnotice.html"
-    }
+    },
+    "guidance": "Draft a field-of-study and research plan and shortlist Japanese graduate schools for provisional placement. Use Bangladesh’s ministry notice for the first submission."
   },
   {
     "slug": "global-korea-scholarship-graduate",
@@ -121,7 +167,8 @@
       "window": "February to March 2028",
       "basis": "Study in Korea gives February to March as the general graduate application period. Bangladesh Embassy and University Track dates vary.",
       "source": "https://www.studyinkorea.go.kr/graduate/plan/scholarship.do?tab=etc-tab1"
-    }
+    },
+    "guidance": "Compare Embassy and University Tracks. Check graduation evidence and document authentication lead times before choosing a track."
   },
   {
     "slug": "turkiye-scholarships-graduate",
@@ -165,7 +212,8 @@
       "window": "November 2027",
       "basis": "ETH Zurich lists November as its first application window. The Autumn 2027 cohort applied in November 2026.",
       "source": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html/"
-    }
+    },
+    "guidance": "Prepare an original thesis pre-proposal and check your standing in the bachelor’s cohort before applying in the first round."
   },
   {
     "slug": "australia-awards-bangladesh",
@@ -243,6 +291,21 @@
     "slug": "swedish-institute-global-professionals-2027",
     "cycles": [
       {
+        "id": "autumn-2022",
+        "intake": "Autumn 2022",
+        "opens": "2022-02-10",
+        "closes": "2022-02-28",
+        "reviewedOn": "2026-11-28",
+        "source": "https://www.swedenabroad.se/en/embassies/armenia-yerevan/current/news/swedish-institute-scholarships-for-global-professionals2/",
+        "references": [
+          {
+            "label": "Funding in 2022",
+            "detail": "The 2022 award included SEK 10,000 per month and a travel grant for eligible Bangladesh scholars. It excluded additional family grants and the University Admissions fee.",
+            "source": "https://www.swedenabroad.se/en/embassies/armenia-yerevan/current/news/swedish-institute-scholarships-for-global-professionals2/"
+          }
+        ]
+      },
+      {
         "id": "autumn-2027-2027-28",
         "intake": "Autumn 2027",
         "opens": "2027-02-08",
@@ -250,7 +313,13 @@
         "source": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
         "reviewedOn": "2026-11-26"
       }
-    ]
+    ],
+    "estimate": {
+      "window": "February 2028",
+      "basis": "Sweden Abroad describes a February scholarship stage after January admissions. The Autumn 2022 and Autumn 2027 records both show February windows.",
+      "source": "https://www.swedenabroad.se/en/embassies/tanzania-dar-es-salaam/faq-to-the-embassy/how-do-i-study-or-get-a-scholarship-in-sweden/"
+    },
+    "guidance": "Apply for eligible master’s programmes before the scholarship stage. Gather work and leadership evidence, and use the current SI forms when available."
   },
   {
     "slug": "si-pioneering-women-stem-2027",
@@ -282,7 +351,8 @@
       "window": "December 2027 to January 2028",
       "basis": "The Autumn 2027 cohort applied from December 2026 to January 2027.",
       "source": "https://www.kth.se/en/studies/master/kth-scholarship-1.72827"
-    }
+    },
+    "guidance": "Check whether your programme qualifies, rank KTH first, and submit complete admission documents and the fee before their respective deadlines."
   },
   {
     "slug": "uppsala-global-scholarship-2027",

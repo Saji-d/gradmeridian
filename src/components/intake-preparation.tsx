@@ -28,11 +28,13 @@ export function IntakePreparation({ preparation, item }: { preparation: Preparat
     {window.status === "tentative" && <p><strong>Tentative 2028 window.</strong> {window.estimate.window}. {window.estimate.basis} <a href={window.estimate.source}>Source for estimate</a></p>}
     {window.status === "unknown" && <p>Tentative 2028 window unavailable.</p>}
     <p>Use the <a href="#eligibility">eligibility</a> and <a href="#application">document</a> sections to assemble evidence, then check the official call for updated criteria. Review <a href="#funding">funding</a> and <a href="#family">spouse visa rules</a> before budgeting for two.</p>
+    {preparation.guidance && <p>{preparation.guidance}</p>}
     <h3>Reviewed application cycles</h3>
     {cycles.length ? <ol>{cycles.map((cycle) => <li key={cycle.id}>
       <strong>{cycle.intake}</strong>{cycle.announcement && " · Official announcement"}
       <Facts items={[["Opens", cycle.opens && formatDate(cycle.opens)], ["Closes", cycle.closes && formatDate(cycle.closes)]]} />
       {cycle.notes && <p>{cycle.notes}</p>}
+      {cycle.references?.map(({ label, detail, source }) => <p key={label}><strong>{label}.</strong> {detail} <a href={source}>Official {label.toLowerCase()} source</a></p>)}
       <p><a href={cycle.source}>Official cycle evidence</a> · reviewed <time dateTime={cycle.reviewedOn}>{formatDate(cycle.reviewedOn)}</time></p>
     </li>)}</ol> : <p>No dated cycle is verified for this award.</p>}
     <p><a href={item.officialUrl}>Official award page</a>{item.applicationUrl && <> · <a href={item.applicationUrl}>Application portal</a></>}</p>

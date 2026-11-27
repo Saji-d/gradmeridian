@@ -87,6 +87,43 @@ test.describe("with the local stack", () => {
     sql(`insert into owner_private.owner (user_id) values ('${owner.id}');`);
   });
 
+  test("syncs a reviewed notification without exposing the read state to guests", async ({ page, browser, baseURL, request }) => {
+    test.skip(process.env.OWNER_TEST_INTAKE !== "1", "Requires the disposable intake announcement fixture.");
+    const slug = "chevening-bangladesh";
+    const cycleId = `${slug}:synthetic-owner-cycle`;
+    const records = () => sql("select record from public.owner_record where key = 'bookmarks'");
+    await signIn(page, owner.email);
+    await page.getByRole("button", { name: /sign out/i }).waitFor();
+    await page.goto(`/scholarships/${slug}`);
+    const bookmark = page.getByRole("button", { name: /Bookmark Chevening/ });
+    await expect(bookmark).toBeVisible();
+    await bookmark.click();
+    await expect.poll(records).toContain(slug);
+    await page.goto("/bookmarks");
+    const update = page.getByRole("button", { name: /mark .* synthetic intake update as read/i });
+    await expect(update).toBeVisible();
+    await update.click();
+    await expect.poll(records).toContain(cycleId);
+    await expect(update).toHaveCount(0);
+    expect(await page.evaluate(() => localStorage.getItem("gradmeridian-bookmarks-v1"))).toBeNull();
+
+    const second = await browser.newContext({ baseURL });
+    try {
+      const otherDevice = await second.newPage();
+      await otherDevice.goto("/bookmarks");
+      await expect(otherDevice.getByRole("link", { name: /Chevening.*Bangladesh/ })).toHaveCount(0);
+      expect(await (await request.get("/bookmarks")).text()).not.toContain('"readIntakes"');
+      await signIn(otherDevice, owner.email);
+      await otherDevice.getByRole("button", { name: /sign out/i }).waitFor();
+      await otherDevice.goto("/bookmarks");
+      await expect(otherDevice.getByRole("link", { name: /Chevening.*Bangladesh/ })).toBeVisible();
+      await expect(otherDevice.getByText("No unread updates for your bookmarks.")).toBeVisible();
+    } finally {
+      await second.close();
+      sql("delete from public.owner_record where key = 'bookmarks';");
+    }
+  });
+
   for (const device of ["Desktop Chrome", "Pixel 7"] as const) {
     test(`${device}: signs in, imports, saves and signs out without leaving private data`, async ({ browser, baseURL }) => {
       sql("delete from public.owner_profile;");

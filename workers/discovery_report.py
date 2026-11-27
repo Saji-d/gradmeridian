@@ -26,7 +26,7 @@ def main():
     new = sum(event["event"] == "new_lead" for event in events)
     lines = [f"Scholarship discovery review   {run['started_at']}",
              f"{new} new leads and {len(events) - new} timing changes this run.",
-             "Verify provider terms before adding any entry to the catalogue.", "", "Source status"]
+             "Verify provider terms before adding any entry to the catalogue. See the intake publication steps in docs/WORKER_ARCHITECTURE.md.", "", "Source status"]
     for key in FOCUS:
         if key not in results:
             continue
@@ -60,6 +60,8 @@ def main():
                 lines.append(f"  Catalogue: {', '.join(event['catalogue_matches'])}")
             if event["partner_url"]:
                 lines.append(f"  Listed consortium URL: {event['partner_url']}")
+            if event["event"] != "new_lead":
+                lines.append("  After confirming a new official call, append the reviewed cycle under the stable award slug in data/seeds/intake-preparation.json.")
     # Plain text only, with control and bidi formatting characters removed.
     Path("scholarship-discovery.txt").write_text(
         "\n".join("".join(c for c in line if category(c) not in {"Cc", "Cf"}) for line in lines) + "\n",
