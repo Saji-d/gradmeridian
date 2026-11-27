@@ -23,7 +23,7 @@ function toggleTheme() {
 
 type NavItem = (typeof studyNav)[number];
 
-function SidebarLinks({ items, path }: { items: NavItem[]; path: string }) {
+function SidebarLinks({ items, path }: { items: readonly NavItem[]; path: string }) {
   return items.map(({ href, label, icon: Icon }) => {
     const exact = path === href;
     const current = exact || (href !== "/" && href !== "/ielts" && path.startsWith(href + "/"));
