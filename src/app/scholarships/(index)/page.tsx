@@ -127,7 +127,8 @@ export default async function ScholarshipList({ searchParams }: {
   </>;
   const listing = <section className="award-results" key={pageLink(page)} aria-label="Scholarship search results">
     <div className="section-heading results"><h2>{total} {total === 1 ? "scholarship" : "scholarships"}</h2>
-      <p className="muted">Closed cycles are listed last.</p>
+      <p className="muted results-note">Closed cycles are listed last.</p>
+      <Link href="/compare">Compare saved awards</Link>
       {filtered && <Link href="/scholarships">Clear filters</Link>}
     </div>
     {active.length > 0 && <ul className="chips" aria-label="Active filters">{active.map(({ name, text }) =>

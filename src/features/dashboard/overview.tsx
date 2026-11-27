@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { useAccountMode } from "@/features/sync/account";
 import { useBookmarks } from "@/components/scholarship-bookmarks";
 import { applicationsSchema, emptyApplications } from "@/features/applications/record";
 import { useStudyRecord } from "@/features/ielts/study";
@@ -30,7 +31,8 @@ const starts = [
   ["/ielts/study-plan", "Make an IELTS study plan", "Get a dated next step for your target band."],
 ] as const;
 
-export function BrowserOverview({ names }: { names: RecordNames }) {
+export function BrowserOverview({ names, discovery }: { names: RecordNames; discovery: ReactNode }) {
+  const mode = useAccountMode();
   const applications = useLocalRecord("gradmeridian-applications-v1", applicationsSchema, emptyApplications);
   const study = useStudyRecord();
   const bookmarks = {
@@ -38,7 +40,7 @@ export function BrowserOverview({ names }: { names: RecordNames }) {
   };
 
   // Browser records are read after mounting, so the server never renders anything personal.
-  if (!applications.record || !study.record) return <p role="status">Loading saved work…</p>;
+  if (!applications.record || !study.record) return mode === "browser" ? discovery : <p role="status">Loading account workspace…</p>;
 
   const today = dhakaDate();
   const { record } = applications;
@@ -50,17 +52,18 @@ export function BrowserOverview({ names }: { names: RecordNames }) {
   const untouched = !warning && !record.applications.length && !record.documents.length && !saved.length
     && !study.record.plan && !study.record.sessions.length;
 
-  if (untouched) return <>
+  if (untouched && mode === "browser") return discovery;
+  if (untouched) return <section aria-labelledby="yours"><h2 id="yours">Your saved work</h2><div className="overview">
     <p className="muted">Nothing is saved yet. Start with any of these.</p>
     <ul className="overview-start">{starts.map(([href, title, text]) =>
       <li key={href}><Link href={href} prefetch={false}><strong>{title}</strong><span>{text}</span></Link></li>)}</ul>
-  </>;
+  </div></section>;
 
   const deadlines = applicationDeadlines(record);
   const counts = statusCounts(record);
   const documents = pendingDocuments(record);
 
-  return <>
+  return <section aria-labelledby="yours"><h2 id="yours">Your saved work</h2><div className="overview overview-active">
     {warning && <p className="workspace-notice">Some saved data could not be loaded. Open <Link href="/applications">Applications</Link> or <Link href="/ielts/progress">IELTS progress</Link> to restore a backup.</p>}
     <Block title="Your application deadlines">
       {deadlines.length ? <ul className="overview-list">{deadlines.slice(0, 3).map(({ id, name, date }) => <li key={id}>
@@ -94,5 +97,5 @@ export function BrowserOverview({ names }: { names: RecordNames }) {
         <p><Link className="standalone" href="/bookmarks" prefetch={false}>All {saved.length} {saved.length === 1 ? "bookmark" : "bookmarks"}</Link></p>
       </> : <p className="muted">Nothing bookmarked yet.</p>}
     </Block>
-  </>;
+  </div></section>;
 }

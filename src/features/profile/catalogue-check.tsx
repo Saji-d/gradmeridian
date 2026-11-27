@@ -2,7 +2,7 @@
 
 import { ExplorerFilters } from "@/components/explorer-filters";
 import Link from "next/link";
-import { createContext, useContext, useState, type ReactNode } from "react";
+import { createContext, useContext, useRef, useState, type ReactNode } from "react";
 import type { Scholarship } from "@/lib/scholarship-schema";
 import { ProfileForm } from "./editor";
 import { evaluate, personalStatus } from "./matching";
@@ -15,6 +15,7 @@ export function CatalogueCheck({ children, filters, query }: { children: ReactNo
   const storage = useProfileStorage();
   const [temporary, setTemporary] = useState<Profile | null>(null);
   const [formVersion, setFormVersion] = useState(0);
+  const eligibility = useRef<HTMLDetailsElement>(null);
   const saved = storage?.record.profile;
   const profile = hasProfile(saved) ? saved : temporary;
   return <CheckProfile.Provider value={profile}>
@@ -22,11 +23,12 @@ export function CatalogueCheck({ children, filters, query }: { children: ReactNo
       <ExplorerFilters path="/scholarships" query={query} sortable>
         {filters}
     {!storage ? <p role="status" className="workspace-panel eligibility-stage">Loading eligibility options…</p>
-      : !storage.account && !hasProfile(saved) ? <details className="workspace-panel eligibility-stage">
+      : !storage.account && !hasProfile(saved) ? <details className="workspace-panel eligibility-stage" ref={eligibility}>
       <summary>Temporary eligibility check</summary>
       <p>Results appear on scholarship rows. Your answers stay on this page until you clear them or leave.</p>
       <ProfileForm key={formVersion} profile={temporary ?? {}} defaults={{}} temporary onSave={async (input) => {
         setTemporary(hasProfile(input) ? input : null);
+        if (hasProfile(input)) eligibility.current?.closest<HTMLElement>(".explorer-sheet:popover-open")?.hidePopover();
         return hasProfile(input) ? "Eligibility checks updated below." : "Enter a profile detail to run the check.";
       }} />
       <button type="button" onClick={() => {

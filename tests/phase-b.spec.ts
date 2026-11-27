@@ -9,9 +9,9 @@ test("starts an empty browser with useful actions and no zeros, then shows saved
   // Nothing personal is rendered on the server.
   expect(await response!.text()).not.toMatch(/Your application deadlines|Nothing is saved/);
   const yours = page.getByRole("region", { name: "Your saved work" });
-  await expect(yours.getByText("Nothing is saved yet.", { exact: false })).toBeVisible();
-  await expect(yours.getByRole("link", { name: /Track an application/ })).toBeVisible();
-  await expect(yours.getByText(/\b0\b/)).toHaveCount(0);
+  await expect(page.getByRole("region", { name: "Recently verified opportunities" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Track an application" })).toBeVisible();
+  await expect(yours).toHaveCount(0);
   await expect(page.getByRole("region", { name: "Next scholarship deadlines" })).toBeVisible();
 
   await page.evaluate(([deadline, start]) => {

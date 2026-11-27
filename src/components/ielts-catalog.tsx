@@ -4,6 +4,7 @@ import { ArrowRight } from "lucide-react";
 import { Facts, Heading, Row, Sources, TextList } from "@/components/editorial";
 import { format, humanize, mocks, resources } from "@/lib/catalog";
 import { ObjectivePractice } from "@/features/ielts/objective";
+import { NextPractice } from "@/features/ielts/next-practice";
 import { lessons } from "@/features/ielts/lessons";
 import { WritingPractice } from "@/features/ielts/writing";
 import { SpeakingPractice } from "@/features/ielts/speaking";
@@ -77,6 +78,7 @@ export function IeltsLanguage({ section }: { section: keyof typeof languageTitle
 export function IeltsOverview() {
   return <>
     <Heading title="IELTS Academy" description="Understand the Academic test format and prepare with practice material from IELTS providers and other publishers." date={format.verifiedOn} />
+    <NextPractice />
     <div className="learning-board">
       <section aria-labelledby="practice-skills">
         <h2 id="practice-skills">Choose a skill</h2>
@@ -97,6 +99,10 @@ export function IeltsOverview() {
         <li>Use a provider practice test to identify which skill needs more time.</li>
         <li>Set a study plan and log the results you want to compare as you practise.</li>
       </ol>
+      <div className="library-links">
+        <Link className="standalone" href="/ielts/mock-tests?access=free">Free mock exams</Link>
+        <Link className="standalone" href="/ielts/reading">Try a scored reading exercise</Link>
+      </div>
     </section>
     </div>
     <section className="detail-section"><h2>Study and practice</h2>

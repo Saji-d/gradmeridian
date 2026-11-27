@@ -39,6 +39,8 @@ export async function proxy(request: NextRequest) {
   if (privatePage) {
     response.headers.set("Cache-Control", "private, no-store");
     response.headers.set("X-Robots-Tag", "noindex");
+  } else if (request.nextUrl.pathname === "/" && (request.cookies.has(accessCookie) || request.cookies.has(refreshCookie))) {
+    response.headers.set("Cache-Control", "private, no-store");
   }
   return response;
 }

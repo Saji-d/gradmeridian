@@ -58,7 +58,7 @@ export function ScholarshipCard({ item, now, universities }: {
     <div className="award-footer">
     {spouse ? <FamilySummary record={spouse} compact /> : <p className="award-status"><span className="pill">Spouse visa not researched</span></p>}
     <details className="award-evidence">
-      <summary>Details <span className="evidence-date">· Sources checked {formatDate(item.verifiedOn)}{item.status === "needs_review" ? ", needs review" : ""}</span><span className="sr-only"> for {item.name}</span></summary>
+      <summary>Details <span className="evidence-date">· <span>Sources checked</span> {formatDate(item.verifiedOn)}{item.status === "needs_review" ? ", needs review" : ""}</span><span className="sr-only"> for {item.name}</span></summary>
       <p>{item.summary}</p>
       {money.map(({ label, detail }) => <p key={label + detail}><strong>{label}.</strong> {detail}</p>)}
       <ScholarshipFundingSummary record={funding} />

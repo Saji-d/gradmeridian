@@ -316,6 +316,13 @@ function Scenario({
   const estimate = award
     ? calculateBudget(costs, support, validMonths, rateData.rates)
     : { complete: false, gapBdt: null, expensesBdt: null, fundingBdt: null, missing: ["Choose a scholarship award."] };
+  const tuition = costs.find(line => line.id === "tuition");
+  const living = costs.filter(line => line.id === "living" || line.id in livingCategories);
+  const monthlyLiving = living.map(line => line.period === "monthly" || line.period === "yearly"
+    ? lineBdt(line, 1, rateData.rates) : null);
+  const livingBdt = monthlyLiving.length && monthlyLiving.every(value => value !== null)
+    ? monthlyLiving.reduce<number>((sum, value) => sum + (value ?? 0), 0) : null;
+  const metric = (value: number | null) => value === null ? "Unverified or incomplete" : `BDT ${displayNumber(value)}`;
   const proofs = proofAmounts(award?.countryCode ?? "");
 
   const replace = (id: string, key: keyof DraftValue, value: string | boolean) => {
@@ -349,10 +356,14 @@ function Scenario({
         : <><p className="planner-total">Incomplete estimate</p>
           <p>Missing or unconfirmed:</p>
           <ul>{estimate.missing.map((item) => <li key={item}>{item}</li>)}</ul></>}
-      {estimate.complete && <>
-        <p>Costs: BDT {displayNumber(estimate.expensesBdt!)} · confirmed stipend and family allowance: BDT {displayNumber(estimate.fundingBdt!)}</p>
-        <p>A negative gap is an estimated surplus, not a guarantee of affordability.</p>
-      </>}
+      <dl className="planner-metrics">
+        <div><dt>Total estimated expenses</dt><dd>{metric(estimate.expensesBdt)}</dd></div>
+        <div><dt>Confirmed scholarship funding</dt><dd>{metric(estimate.fundingBdt)}</dd></div>
+        <div><dt>Remaining tuition</dt><dd>{metric(tuition ? lineBdt(tuition, validMonths, rateData.rates) : null)}</dd></div>
+        <div><dt>Monthly living expenses for two</dt><dd>{metric(livingBdt)}</dd></div>
+      </dl>
+      {estimate.complete && <p>A negative gap is an estimated surplus. Verify what the award covers before making a decision.</p>}
+      {award && <a className="standalone" href={`#proof-${index}`}>See proof of funds separately</a>}
     </section>
     {award && <>
       <p className="planner-country">{destination(award.countryCode)} · {award.name}</p>

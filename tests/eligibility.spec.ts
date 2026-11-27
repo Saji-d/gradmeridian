@@ -9,6 +9,7 @@ test("checks a temporary profile at 390px without persisting or sending answers"
   await page.goto(url);
   const status = page.getByText(/^Personal eligibility ·/);
   await expect(status).toHaveCount(0);
+  await page.getByRole("button", { name: "Filter", exact: true }).click();
   await page.getByText("Temporary eligibility check", { exact: true }).click();
   await page.getByLabel("Nationality").fill("SE");
   const submitted: string[] = [];
@@ -22,6 +23,7 @@ test("checks a temporary profile at 390px without persisting or sending answers"
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
   expect(await page.evaluate(() => localStorage.getItem("gradmeridian-profile"))).toBeNull();
   expect(submitted).toEqual([]);
+  await page.getByRole("button", { name: "Filter", exact: true }).click();
   await page.getByRole("button", { name: "Clear temporary check" }).click();
   await expect(status).toHaveCount(0);
   await expect(page.getByLabel("Nationality")).toHaveValue("");

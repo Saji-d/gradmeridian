@@ -142,7 +142,11 @@ test("keeps filter controls, mobile menu and unsaved drafts honest", async ({ pa
   const menu = page.getByRole("navigation", { name: "Mobile section navigation" });
   await menu.getByRole("link", { name: "Programs" }).click();
   await expect(page).toHaveURL(/\/programs$/);
+  await page.getByRole("button", { name: "Filter", exact: true }).press("Enter");
+  await expect(page.getByLabel("Country")).toBeVisible();
   await expect(page.getByLabel("Country")).toHaveValue("");
+  await page.keyboard.press("Escape");
+  await expect(page.getByLabel("Country")).toBeHidden();
   await expect(menu).toBeHidden();
   await page.getByText("Study Abroad menu", { exact: true }).click();
   await menu.getByRole("link", { name: "Programs" }).click();
