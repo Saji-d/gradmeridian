@@ -19,7 +19,7 @@ for (const width of [390, 1280]) {
     await expect(bookmark).toHaveAttribute("aria-pressed", "true");
 
     await page.goto("/bookmarks");
-    await expect(page.getByRole("link", { name: /Chevening Scholarships/ })).toBeVisible();
+    await expect(page.getByRole("article").getByRole("link", { name: "Chevening Scholarships" })).toBeVisible();
     if (process.env.OWNER_TEST_INTAKE !== "1") await expect(page.getByText("No unread updates for your bookmarks.")).toBeVisible();
     const anonymous = await request.get("/bookmarks");
     expect(await anonymous.text()).not.toContain('"scholarships":["chevening-bangladesh"]');
