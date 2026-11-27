@@ -9,7 +9,7 @@ export type { State } from "./eligibility-rules";
 type Requirement = Result & { label: string; evidence?: Evidence };
 
 const australia: Evidence = {
-  url: "https://www.dfat.gov.au/sites/default/files/australia-awards-bangladesh-information-for-intake.pdf",
+  url: "https://australiaawardsbangladesh.org/wp-content/uploads/sites/3/2026/01/Country-Profile-Intake-2027-Bangladesh-Final-30-11-2025-1.pdf",
   reviewedOn: "2026-11-27",
   catalogueReviewedOn: "2026-11-25",
   cycle: "2027 entry",
@@ -21,32 +21,8 @@ const bangladeshRoutes = new Set([
   "mext-research-bangladesh", "stipendium-hungaricum",
 ]);
 
-const mext: Evidence = {
-  url: "https://www.bd.emb-japan.go.jp/itpr_ja/00_000706.html",
-  reviewedOn: "2026-11-27",
-  catalogueReviewedOn: "2026-11-25",
-  cycle: "2027 Embassy recommendation",
-};
-
 const rulebook: Record<string, ReviewedRules> = {
   ...expandedRules,
-  "mext-research-bangladesh": {
-    mandatory: [
-      {
-        label: "Citizenship",
-        evidence: mext,
-        evaluate: () => ({ state: "satisfied", reason: "Your citizenship meets the Bangladesh embassy route condition." }),
-      },
-      {
-        label: "Age",
-        evidence: mext,
-        evaluate: ({ birthDate }) => !birthDate
-          ? { state: "unknown", reason: "Add your date of birth to check the age criterion." }
-          : { state: birthDate >= "1992-04-02" ? "satisfied" : "unknown",
-            reason: "The published standard cutoff is 2 April 1992. Check the full guidelines for exceptions." },
-      },
-    ],
-  },
   "australia-awards-bangladesh": {
     mandatory: [
       {
