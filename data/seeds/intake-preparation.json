@@ -243,7 +243,13 @@
   },
   {
     "slug": "kaust-fellowship",
-    "cycles": []
+    "cycles": [],
+    "estimate": {
+      "window": "Late 2027 to early 2028 for a possible later round",
+      "basis": "KAUST’s provisional schedule for the Fall 2027 second round spanned September 2026 to January 2027. The fellowship is tied to admission.",
+      "source": "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines"
+    },
+    "guidance": "Check the current admissions round and dedicated English requirements. The Fall 2027 admission calendar listed provisional second-round dates of 28 September 2026 to 3 January 2027. The Spring 2027 intake was PhD-only."
   },
   {
     "slug": "oxford-clarendon",
@@ -281,7 +287,12 @@
         "source": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
         "reviewedOn": "2026-11-26"
       }
-    ]
+    ],
+    "estimate": {
+      "window": "October 2027 to February 2028",
+      "basis": "The 2027/28 scholarship form was open from October 2026 until February 2027. Apply for programme admission before the scholarship stage.",
+      "source": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+    }
   },
   {
     "slug": "ireland-international-education-scholarship",
@@ -375,7 +386,13 @@
   },
   {
     "slug": "lund-global-scholarship-2027",
-    "cycles": []
+    "cycles": [],
+    "estimate": {
+      "window": "Early February 2028 for the opening",
+      "basis": "Lund says this award usually opens in early February each year. The provider posts its application form on the scholarship page.",
+      "source": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship"
+    },
+    "guidance": "Apply for admission first. Prepare the separate scholarship motivation letter and budget for living costs."
   },
   {
     "slug": "liu-international-scholarship-2027",
@@ -406,7 +423,12 @@
         "source": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
         "reviewedOn": "2026-11-26"
       }
-    ]
+    ],
+    "estimate": {
+      "window": "December 2027 to January 2028",
+      "basis": "The scholarship request was part of the annual master’s admission form, open from December 2026 to January 2027 for Autumn 2027. Joint programmes may differ.",
+      "source": "https://www.aalto.fi/en/admission-services/apply-to-masters-programmes"
+    }
   },
   {
     "slug": "helsinki-scholarship-programme-2027",
@@ -557,9 +579,22 @@
         "opens": "2026-06-01",
         "closes": "2026-10-21",
         "source": "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/",
-        "reviewedOn": "2026-11-28"
+        "reviewedOn": "2026-11-28",
+        "references": [
+          {
+            "label": "English for the Bangladesh call",
+            "detail": "The 2027/28 listing specifies IELTS 6.0 or TOEFL iBT 80 as minimum scores for English. Individual universities may set higher thresholds.",
+            "source": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?daad=&detail=57742130&intention=&origin=5&page=1&q=&status=&subjectGrps="
+          }
+        ]
       }
-    ]
+    ],
+    "estimate": {
+      "window": "Around October 2027 for the deadline",
+      "basis": "DAAD says deadlines are refreshed in the second quarter and usually fall in the previous year’s period. The Bangladesh 2027/28 deadline was 21 October 2026.",
+      "source": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?daad=&detail=57742130&intention=&origin=5&page=1&q=&status=&subjectGrps="
+    },
+    "guidance": "Check that your shortlist is tuition-free, then check the Bangladesh DAAD listing and university language thresholds separately."
   },
   {
     "slug": "bonn-deutschlandstipendium-2026",
