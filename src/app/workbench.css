@@ -243,9 +243,6 @@
   .quick-entry a + a { border-left: 0; border-top: 1px solid var(--line); }
   .funding-search .page-heading { grid-template-columns: minmax(0, 1fr); }
   .funding-search .page-heading .verified { grid-column: 1; grid-row: 3; }
-  .filter-pane > nav .chip { border: 1px solid var(--line); border-radius: 5px; white-space: nowrap; }
-  .filter-pane .scholarship-filters > label:has(select[name="sort"]) { grid-column: 1; grid-row: 3; }
-  .filter-pane .scholarship-filters > button { grid-column: 2; grid-row: 3; }
   .dossier-deadline { margin-top: 0; }
   .dossier-body > .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
@@ -355,6 +352,9 @@
 .award-results .award-personal { margin: 0; }
 @media (max-width: 800px) {
   .search-workbench { display: block; }
+  .filter-pane .scholarship-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .filter-pane .scholarship-filters > label:has(select[name="sort"]) { grid-column: auto; grid-row: auto; }
+  .filter-pane .scholarship-filters > :is(label:first-of-type, .scholarship-groups, button) { grid-column: 1 / -1; }
   .explorer-toolbar { display: flex; flex-wrap: wrap; gap: .35rem; margin-bottom: .7rem; }
   .explorer-toolbar form { display: flex; flex: 1 1 10rem; min-width: 0; }
   .explorer-toolbar input { width: 100%; min-width: 0; min-height: 44px; padding-inline: .6rem; border: 1px solid var(--control); border-radius: 6px 0 0 6px; background: var(--surface); }

@@ -13,7 +13,7 @@ test("shows key facts on each scholarship and filters from chips and the deadlin
   await expect(first.getByText(/\bfree\b/i)).toHaveCount(0);
 
   const sidebar = page.getByRole("complementary", { name: "Filters" });
-  const quick = sidebar.locator("details.filter-group").filter({ hasText: "Fully funded" });
+  const quick = sidebar.locator("details.filter-group").filter({ has: page.locator("summary").filter({ hasText: /^Funding/ }) });
   const funding = quick.locator("summary");
   await expect(quick).not.toHaveAttribute("open");
   expect((await sidebar.boundingBox())!.y + (await sidebar.boundingBox())!.height).toBeLessThan(900);
@@ -136,6 +136,7 @@ test("shortlists master’s awards using sourced spouse, funding and couple-cost
   await page.keyboard.press("Escape");
   await expect(page.getByRole("button", { name: "Close filters" })).toBeHidden();
   await filter.click();
+  await page.getByText("Spouse", { exact: true }).click();
   await page.getByRole("link", { name: "Spouse-friendly and fully funded shortlist" }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Spouse-friendly and fully funded shortlist");
   const sweden = page.getByRole("article").filter({ hasText: "Swedish Institute Scholarship for Global Professionals" });
