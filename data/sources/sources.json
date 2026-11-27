@@ -714,6 +714,45 @@
       "extraction": "manual",
       "crawlPermission": "unknown",
       "refreshDays": 30
+    },
+    {
+      "id": "emildai-source",
+      "name": "EMILDAI Consortium",
+      "owner": "EMILDAI Consortium",
+      "countryCode": "EU",
+      "type": "erasmus_mundus_programme",
+      "baseUrl": "https://emildai.eu/",
+      "trust": "official_provider",
+      "accessRestrictions": "Manually reviewed public official pages on 2026-11-28. Automated-use terms and robots policies not reviewed; manual-only.",
+      "extraction": "manual",
+      "crawlPermission": "unknown",
+      "refreshDays": 30
+    },
+    {
+      "id": "codas-source",
+      "name": "CoDaS Consortium",
+      "owner": "CoDaS Consortium",
+      "countryCode": "EU",
+      "type": "erasmus_mundus_programme",
+      "baseUrl": "https://codas.dice.aalto.fi/",
+      "trust": "official_provider",
+      "accessRestrictions": "Manually reviewed public official pages on 2026-11-28. Automated-use terms and robots policies not reviewed; manual-only.",
+      "extraction": "manual",
+      "crawlPermission": "unknown",
+      "refreshDays": 30
+    },
+    {
+      "id": "edisu-source",
+      "name": "EDISU Piemonte",
+      "owner": "EDISU Piemonte",
+      "countryCode": "IT",
+      "type": "regional_scholarship",
+      "baseUrl": "https://www.edisu.piemonte.it/",
+      "trust": "official_provider",
+      "accessRestrictions": "Manually reviewed public official pages on 2026-11-28. Automated-use terms and robots policies not reviewed; manual-only.",
+      "extraction": "manual",
+      "crawlPermission": "unknown",
+      "refreshDays": 30
     }
   ]
 }

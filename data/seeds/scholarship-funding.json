@@ -3020,6 +3020,246 @@
         "verifiedOn": "2026-11-28"
       },
       "linkedUniversities": {}
+    },
+    "emildai-scholarships-and-waivers-2027": {
+      "sourceUrl": "https://emildai.eu/admissions/scholarships-and-fee-waivers/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No application fee statement found on the checked scholarship sources.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No scholarship-specific fee statement found on the checked sources.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "tuitionCoverage": {
+        "status": "variable",
+        "percentage": null,
+        "detail": "Up to 12 full Erasmus Mundus scholarships cover tuition for both years; six full fee waivers cover both years, and four partial fee waivers waive year two only.",
+        "sourceUrl": "https://emildai.eu/admissions/scholarships-and-fee-waivers/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "conditional",
+        "amount": 1400,
+        "currency": "EUR",
+        "period": "month",
+        "duration": "Up to 24 months",
+        "detail": "Full Erasmus Mundus scholarship provides €1,400/month for 24 months; fee waivers do not include this stipend.",
+        "sourceUrl": "https://emildai.eu/admissions/scholarships-and-fee-waivers/",
+        "verifiedOn": "2026-11-28"
+      },
+      "travel": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "Travel support is not separately stated.",
+        "sourceUrl": "https://emildai.eu/admissions/scholarships-and-fee-waivers/",
+        "verifiedOn": "2026-11-28"
+      },
+      "insurance": {
+        "status": "provided",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "All students receive health and accident insurance; extending coverage to family members incurs extra student costs.",
+        "sourceUrl": "https://emildai.eu/admissions/scholarships-and-fee-waivers/",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No spouse/dependant cash allowance is stated. EMILDAI health insurance may extend to family members at extra cost.",
+        "sourceUrl": "https://emildai.eu/admissions/scholarships-and-fee-waivers/",
+        "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {}
+    },
+    "codas-scholarships-2027": {
+      "sourceUrl": "https://codas.dice.aalto.fi/scholarship.html",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No application fee statement found on the checked scholarship sources.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No scholarship-specific fee statement found on the checked sources.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Erasmus Mundus and CoDaS fee scholarships cover the €8,000/year programme fee for the normative two-year programme; the fee includes tuition and insurance.",
+        "sourceUrl": "https://codas.dice.aalto.fi/scholarship.html",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "conditional",
+        "amount": 1400,
+        "currency": "EUR",
+        "period": "month",
+        "duration": "Up to 24 months",
+        "detail": "Erasmus Mundus award provides €1,400/month for up to 24 months; CoDaS Premium monthly support amount is set by intake and its 2027 value is not published.",
+        "sourceUrl": "https://codas.dice.aalto.fi/scholarship.html",
+        "verifiedOn": "2026-11-28"
+      },
+      "travel": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "EMJM support is for subsistence costs; no separate travel allowance specified on current page.",
+        "sourceUrl": "https://codas.dice.aalto.fi/scholarship.html",
+        "verifiedOn": "2026-11-28"
+      },
+      "insurance": {
+        "status": "provided",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "Insurance is included in programme fee covered by scholarship.",
+        "sourceUrl": "https://codas.dice.aalto.fi/scholarship.html",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No spouse/family allowance stated on the checked official pages.",
+        "sourceUrl": "https://codas.dice.aalto.fi/scholarship.html",
+        "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {}
+    },
+    "edisu-piemonte-scholarship-2026": {
+      "sourceUrl": "https://www.edisu.piemonte.it/en/scholarships-and-grants/financial-benefits/scholarship-and-grants",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No application fee statement found on the checked scholarship sources.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "variants": [],
+        "refundability": "unknown",
+        "waiver": "unknown",
+        "waiverDetails": null,
+        "waiverSourceUrl": null,
+        "waiverVerifiedOn": null,
+        "detail": "No scholarship-specific fee statement found on the checked sources.",
+        "sourceUrl": null,
+        "verifiedOn": null
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "The checked summary sources describe financial support, services and accommodation but do not establish a tuition waiver.",
+        "sourceUrl": "https://www.edisu.piemonte.it/en/scholarships-and-grants/financial-benefits/scholarship-and-grants",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "Annual competition provides a financial contribution with variable amount and benefits determined in the annual call.",
+        "sourceUrl": "https://www.edisu.piemonte.it/en/scholarships-and-grants/financial-benefits/scholarship-and-grants",
+        "verifiedOn": "2026-11-28"
+      },
+      "travel": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No travel support statement found.",
+        "sourceUrl": "https://www.edisu.piemonte.it/en/scholarships-and-grants/financial-benefits/scholarship-and-grants",
+        "verifiedOn": "2026-11-28"
+      },
+      "insurance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No insurance support statement found.",
+        "sourceUrl": "https://www.edisu.piemonte.it/en/scholarships-and-grants/financial-benefits/scholarship-and-grants",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null,
+        "period": "unknown",
+        "duration": null,
+        "detail": "No spouse/family allowance stated on the checked official pages.",
+        "sourceUrl": "https://www.edisu.piemonte.it/en/scholarships-and-grants/financial-benefits/scholarship-and-grants",
+        "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {}
     }
   }
 }

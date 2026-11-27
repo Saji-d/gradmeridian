@@ -228,16 +228,16 @@ test("checks the recovered official sources conservatively", () => {
 
 test("counts only cycle-bound verified rules against the bundled catalogue", () => {
   const covered = eligibilityCoverage(scholarships.items, "2026-11-27");
-  expect(scholarships.items).toHaveLength(51);
+  expect(scholarships.items).toHaveLength(54);
   expect(covered).toHaveLength(25);
   expect(scholarships.items.filter((award) => !covered.includes(award)).map(({ slug }) => slug).sort()).toEqual([
-    "axel-adler-scholarship-2027", "bonn-deutschlandstipendium-2026",
+    "axel-adler-scholarship-2027", "bonn-deutschlandstipendium-2026", "codas-scholarships-2027",
     "cybersure-emjm-scholarship-2027", "cyberus-consortium-scholarship-2027",
     "daad-study-scholarships-stem-2027", "deai-erasmus-mundus-scholarship-2027",
     "dsu-toscana-university-of-pisa-2026", "ediss-consortium-scholarship-2027",
     "ediss-erasmus-mundus-scholarship-2027", "ediss-tuition-waiver-2027",
-    "edisu-pavia-ordinary-scholarship-2026",
-    "emai-tuition-fee-waiver-2027",
+    "edisu-pavia-ordinary-scholarship-2026", "edisu-piemonte-scholarship-2026",
+    "emai-tuition-fee-waiver-2027", "emildai-scholarships-and-waivers-2027",
     "erasmus-mundus-joint-masters", "ipcvai-erasmus-mundus-scholarship-2027",
     "ireland-international-education-scholarship",
     "jyu-continuing-student-scholarship-2027", "lund-global-scholarship-2027",

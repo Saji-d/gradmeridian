@@ -4071,6 +4071,273 @@
       "verifiedOn": "2026-11-28",
       "applicationProcedure": "Apply through the consortium’s online admissions process by the published 2027 deadline.",
       "applicationFee": "Unknown; no application fee statement found on the checked official pages."
+    },
+    {
+      "slug": "emildai-scholarships-and-waivers-2027",
+      "name": "EMILDAI Scholarships and Fee Waivers 2027–29",
+      "provider": "EMILDAI Consortium",
+      "providerType": "intergovernmental",
+      "countryCode": "EU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Data science",
+        "Artificial intelligence",
+        "Computer science",
+        "Cybersecurity",
+        "Information systems",
+        "Law and technology"
+      ],
+      "fundingType": "variable",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Tuition / participation costs",
+          "detail": "Up to 12 full Erasmus Mundus scholarships cover tuition for both years; six full fee waivers cover both years, and four partial fee waivers waive year two only."
+        },
+        {
+          "label": "Stipend",
+          "detail": "Full Erasmus Mundus scholarship provides €1,400/month for 24 months; fee waivers do not include this stipend."
+        },
+        {
+          "label": "Insurance",
+          "detail": "All students receive health and accident insurance; extending coverage to family members incurs extra student costs."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Nationality",
+          "detail": "All applicants regardless of nationality are considered for the programme funding awards.",
+          "mandatory": true
+        },
+        {
+          "label": "Degree",
+          "detail": "Meet the published relevant degree requirements for the computing stream or other selected track.",
+          "mandatory": true
+        },
+        {
+          "label": "Language",
+          "detail": "Meet English and, for tracks A/B, French or Spanish language proficiency requirements.",
+          "mandatory": true
+        },
+        {
+          "label": "Prior EMJM",
+          "detail": "Applicants who already received an Erasmus Mundus Joint Master scholarship cannot receive an additional EMJM scholarship.",
+          "mandatory": true
+        }
+      ],
+      "english": "English required; French or Spanish is additionally required for study tracks A and B.",
+      "documents": [],
+      "cycle": {
+        "label": "2027/29 intake",
+        "opens": "2026-11-16",
+        "closes": "2027-01-17",
+        "notes": "Application period published for the 2027 intake.",
+        "academicYear": "2027/29",
+        "intake": "2027/29",
+        "confirmedClosed": false
+      },
+      "summary": "EMILDAI Scholarships and Fee Waivers 2027–29 supports eligible students through the published consortium or annual regional scholarship conditions.",
+      "officialUrl": "https://emildai.eu/admissions/scholarships-and-fee-waivers/",
+      "applicationUrl": "https://emildai.eu/admissions/how-to-apply/",
+      "sources": [
+        {
+          "url": "https://emildai.eu/admissions/scholarships-and-fee-waivers/",
+          "covers": "2027/29 award counts, tuition fee waivers, €1,400 stipend for up to 24 months, global nationality eligibility, EMJM prior-award exclusion and family insurance extension."
+        },
+        {
+          "url": "https://emildai.eu/admissions/how-to-apply/",
+          "covers": "2027/29 deadlines, scholarship application, global recruitment and entry requirements."
+        },
+        {
+          "url": "https://emildai.eu/admissions/tuition-fees-and-loans/",
+          "covers": "2027/29 fees, tuition waivers, €750 deposit and refund rules."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "No dependent/family allowance is stated. Application fee is unknown unless the provider explicitly publishes otherwise."
+      ],
+      "verifiedOn": "2026-11-28",
+      "applicationProcedure": "Apply through the official consortium application or regional benefits portal by the published deadline.",
+      "applicationFee": "Unknown; no application fee statement found on the checked pages."
+    },
+    {
+      "slug": "codas-scholarships-2027",
+      "name": "CoDaS Erasmus Mundus and Programme Fee Scholarships 2027",
+      "provider": "CoDaS Consortium",
+      "providerType": "intergovernmental",
+      "countryCode": "EU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Data science",
+        "Communications engineering",
+        "Machine learning",
+        "Computer science",
+        "Information security"
+      ],
+      "fundingType": "variable",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Tuition / participation costs",
+          "detail": "Erasmus Mundus and CoDaS fee scholarships cover the €8,000/year programme fee for the normative two-year programme; the fee includes tuition and insurance."
+        },
+        {
+          "label": "Stipend",
+          "detail": "Erasmus Mundus award provides €1,400/month for up to 24 months; CoDaS Premium monthly support amount is set by intake and its 2027 value is not published."
+        },
+        {
+          "label": "Insurance",
+          "detail": "Insurance is included in programme fee covered by scholarship."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Nationality",
+          "detail": "Applicants from all nationalities may apply; for EMJM scholarships, no more than 10% of the total scholarships are awarded to one nationality during 2024–2027 action implementation.",
+          "mandatory": true
+        },
+        {
+          "label": "Degree",
+          "detail": "High-quality bachelor degree in communications engineering, computer science, electrical engineering with communications major, or software engineering.",
+          "mandatory": true
+        },
+        {
+          "label": "English",
+          "detail": "Meet the published English language evidence requirements.",
+          "mandatory": true
+        },
+        {
+          "label": "Prior EMJM",
+          "detail": "Students who already received an Erasmus Mundus Joint Master scholarship cannot receive another EMJM scholarship.",
+          "mandatory": true
+        }
+      ],
+      "english": "See the consortium admission page for current accepted tests and exemptions.",
+      "documents": [],
+      "cycle": {
+        "label": "Autumn 2027 intake",
+        "opens": "2026-12-01",
+        "closes": "2027-01-05",
+        "notes": "Application period published for the 2027 intake.",
+        "academicYear": "2027/29",
+        "intake": "2027/29",
+        "confirmedClosed": false
+      },
+      "summary": "CoDaS Erasmus Mundus and Programme Fee Scholarships 2027 supports eligible students through the published consortium or annual regional scholarship conditions.",
+      "officialUrl": "https://codas.dice.aalto.fi/scholarship.html",
+      "applicationUrl": "https://codas.dice.aalto.fi/admission.html",
+      "sources": [
+        {
+          "url": "https://codas.dice.aalto.fi/scholarship.html",
+          "covers": "€8,000/year programme fee, two-year fee coverage for Erasmus Mundus and CoDaS fee awards, €1,400/month EMJM subsistence, nationality restrictions and scholarship conditions."
+        },
+        {
+          "url": "https://codas.dice.aalto.fi/admission.html",
+          "covers": "Autumn 2027 dates, degree and admission application timeline."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "No dependent/family allowance is stated. Application fee is unknown unless the provider explicitly publishes otherwise."
+      ],
+      "verifiedOn": "2026-11-28",
+      "applicationProcedure": "Apply through the official consortium application or regional benefits portal by the published deadline.",
+      "applicationFee": "Unknown; no application fee statement found on the checked pages."
+    },
+    {
+      "slug": "edisu-piemonte-scholarship-2026",
+      "name": "EDISU Piemonte Scholarship 2026/27",
+      "provider": "EDISU Piemonte",
+      "providerType": "public_agency",
+      "countryCode": "IT",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "All fields",
+        "Computer science",
+        "Engineering",
+        "Information systems",
+        "Data science",
+        "Artificial intelligence"
+      ],
+      "fundingType": "variable",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Tuition / participation costs",
+          "detail": "The checked summary sources describe financial support, services and accommodation but do not establish a tuition waiver."
+        },
+        {
+          "label": "Cash scholarship",
+          "detail": "Annual competition provides a financial contribution with variable amount and benefits determined in the annual call."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Nationality",
+          "detail": "EDISU guidance explicitly covers EU and non-EU international students, including applicants with household income/assets abroad.",
+          "mandatory": true
+        },
+        {
+          "label": "Enrolment",
+          "detail": "Enrolled or intending to enrol in an eligible master degree at a Piedmont university.",
+          "mandatory": true
+        },
+        {
+          "label": "Merit",
+          "detail": "Meet the academic credit/merit requirements for first or subsequent year in the annual competition.",
+          "mandatory": true
+        },
+        {
+          "label": "Financial circumstances",
+          "detail": "Meet household financial criteria; overseas household records and consular documentation apply for non-EU applicants.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2026/27",
+        "opens": "2026-07-22",
+        "closes": "2026-09-04",
+        "notes": "Call dates are source-published. 2026/27 regional scholarship call is closed.",
+        "academicYear": "2026/27",
+        "intake": "2026/27",
+        "confirmedClosed": true
+      },
+      "summary": "EDISU Piemonte Scholarship 2026/27 supports eligible students through the published consortium or annual regional scholarship conditions.",
+      "officialUrl": "https://www.edisu.piemonte.it/en/scholarships-and-grants/financial-benefits/scholarship-and-grants",
+      "applicationUrl": "https://www.edisu.piemonte.it/en/scholarships-and-grants/financial-benefits/scholarship-and-grants",
+      "sources": [
+        {
+          "url": "https://www.edisu.piemonte.it/en/scholarships-and-grants/financial-benefits/scholarship-and-grants",
+          "covers": "Annual competition for bachelor/master students enrolled or intending to enrol at Piedmont universities, merit and financial criteria, 2026/27 deadline, application and accommodation benefits."
+        },
+        {
+          "url": "https://www.edisu.piemonte.it/en/international-students",
+          "covers": "EU/non-EU applicants, overseas household income/assets documentation, Temporary Access Code and non-EU consular document submission."
+        },
+        {
+          "url": "https://edisu.piemonte.it/sites/default/files/schede-informative-borse-e-contributi-documenti/bando-20262027/Table_of_main_procedural_deadlines_and_classification_dates.pdf",
+          "covers": "2026/27 masters/bachelor scholarship application period 22 July to 4 September 2026 noon."
+        }
+      ],
+      "status": "officially_sourced",
+      "missing": [
+        "No dependent/family allowance is stated. Application fee is unknown unless the provider explicitly publishes otherwise."
+      ],
+      "verifiedOn": "2026-11-28",
+      "applicationProcedure": "Apply through the official consortium application or regional benefits portal by the published deadline.",
+      "applicationFee": "Unknown; no application fee statement found on the checked pages."
     }
   ]
 }

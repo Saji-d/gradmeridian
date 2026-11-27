@@ -85,16 +85,16 @@ test("shows and clears an empty scholarship search", async ({ page }) => {
   await expect(page.getByText(/No scholarships match these filters/)).toBeVisible();
   await page.getByRole("link", { name: "Clear all filters" }).click();
   await expect(page.getByRole("textbox", { name: "Search" })).toHaveValue("");
-  await expect(page.getByRole("link", { name: /Development-Related Postgraduate Courses/ })).toBeVisible();
+  await expect(page.getByRole("article").first()).toBeVisible();
 });
 
 test("shares filter and pagination state and connects country profiles", async ({ page }) => {
   await page.goto("/scholarships?sort=country&page=2");
   await expect(page.getByLabel("Sort by")).toHaveValue("country");
-  await expect(page.getByText("Page 2 of 6")).toBeVisible();
+  await expect(page.getByText("Page 2 of 7")).toBeVisible();
   await page.getByRole("link", { name: "Next page" }).click();
   await expect(page).toHaveURL(/sort=country&page=3/);
-  await expect(page.getByText("Page 3 of 6")).toBeVisible();
+  await expect(page.getByText("Page 3 of 7")).toBeVisible();
   await page.getByText("Provider and verification").click();
   await page.getByLabel("Provider type").selectOption("university");
   await page.getByRole("button", { name: "Apply filters" }).click();
