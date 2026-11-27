@@ -2285,12 +2285,17 @@
         },
         {
           "label": "English",
-          "detail": "IELTS Academic 6.5 overall with no individual score below 6, or TOEFL iBT 93 minimum.",
+          "detail": "IELTS Academic 6.5 with each component at least 6, or TOEFL iBT as specified for the test date (legacy minimum 93 or updated minimum 4.5 with each component at least 4). Home Edition and IELTS Online are excluded. Published exemptions apply.",
           "mandatory": true
         },
         {
           "label": "Academic background",
           "detail": "Knowledge of basic computer science, software engineering and applied mathematics; relevant programming, algorithms/data structures, architecture, networks and mathematics coursework is expected.",
+          "mandatory": true
+        },
+        {
+          "label": "Previous awards",
+          "detail": "Prior EMJM, Erasmus Mundus Master Course or Joint Doctorate scholarship holders are ineligible. An EMJM scholarship cannot be combined with another EU-funded scholarship for the same course.",
           "mandatory": true
         }
       ],
@@ -2330,7 +2335,7 @@
       ],
       "verifiedOn": "2026-11-28",
       "applicationProcedure": null,
-      "applicationFee": "Unknown; no scholarship application fee information was published on the checked pages."
+      "applicationFee": "Programme-specific fee confirmation was not found for this application route."
     },
     {
       "slug": "ediss-consortium-scholarship-2027",
@@ -2371,7 +2376,7 @@
         },
         {
           "label": "English",
-          "detail": "IELTS Academic 6.5 overall with no individual score below 6, or TOEFL iBT 93 minimum.",
+          "detail": "IELTS Academic 6.5 with each component at least 6, or TOEFL iBT as specified for the test date (legacy minimum 93 or updated minimum 4.5 with each component at least 4). Home Edition and IELTS Online are excluded. Published exemptions apply.",
           "mandatory": true
         },
         {
@@ -2416,7 +2421,7 @@
       ],
       "verifiedOn": "2026-11-28",
       "applicationProcedure": null,
-      "applicationFee": "Unknown; no scholarship application fee information was published on the checked pages."
+      "applicationFee": "Programme-specific fee confirmation was not found for this application route."
     },
     {
       "slug": "ediss-tuition-waiver-2027",
@@ -2449,7 +2454,7 @@
         },
         {
           "label": "English",
-          "detail": "IELTS Academic 6.5 overall with no individual score below 6, or TOEFL iBT 93 minimum.",
+          "detail": "IELTS Academic 6.5 with each component at least 6, or TOEFL iBT as specified for the test date (legacy minimum 93 or updated minimum 4.5 with each component at least 4). Home Edition and IELTS Online are excluded. Published exemptions apply.",
           "mandatory": true
         },
         {
@@ -2494,7 +2499,7 @@
       ],
       "verifiedOn": "2026-11-28",
       "applicationProcedure": null,
-      "applicationFee": "Unknown; no scholarship application fee information was published on the checked pages."
+      "applicationFee": "Programme-specific fee confirmation was not found for this application route."
     },
     {
       "slug": "emai-tuition-fee-waiver-2027",
@@ -2543,7 +2548,7 @@
         "label": "2027–29 fee waiver",
         "opens": "2026-11-25",
         "closes": "2027-02-02",
-        "notes": "Two fee-waiver places are allocated to non-EU students. Application portal gives a 23:59 CET deadline on 2 February 2027 for the scholarship round.",
+        "notes": "Two tuition waivers are reserved for non-EU applicants. The fifth cohort offers tuition waivers only.",
         "academicYear": "2027–29",
         "intake": "September 2027",
         "confirmedClosed": false,
@@ -2555,29 +2560,33 @@
       "applicationUrl": "https://www.upf.edu/web/emai/access-admission",
       "sources": [
         {
-          "url": "https://www.upf.edu/en/web/emai/scholarships-fees",
+          "url": "https://www.upf.edu/web/emai/scholarships-fees",
           "covers": "2027–29 cohort funding, four fee waivers including two non-EU places, tuition, insurance and award coverage."
         },
         {
-          "url": "https://www.upf.edu/en/web/emai/access-admission",
+          "url": "https://www.upf.edu/web/emai/access-admission",
           "covers": "2027–29 application period and academic entry requirements."
         },
         {
-          "url": "https://www.upf.edu/en/web/emai/faqs",
+          "url": "https://www.upf.edu/web/emai/faqs",
           "covers": "No application fee for fee-waiver applicants; application process and limits of fee waivers."
         },
         {
-          "url": "https://www.upf.edu/en/web/emai/about-this-master",
+          "url": "https://www.upf.edu/web/emai/about-this-master",
           "covers": "AI programme scope, length and recommended academic backgrounds."
+        },
+        {
+          "url": "https://www.upf.edu/web/emai/news/-/asset_publisher/2BG58e3qObnh/content/applications-now-open-for-the-fifth-cohort/maximized",
+          "covers": "Fifth-cohort opening and two funded tuition waivers allocated to non-EU candidates."
         }
       ],
       "status": "officially_sourced",
       "missing": [
-        "No stipend or living-cost support is attached to a fee waiver. Family/dependant support is not stated."
+        "Living, travel and visa costs are the student’s responsibility. Family support remains unknown."
       ],
       "verifiedOn": "2026-11-28",
       "applicationProcedure": null,
-      "applicationFee": "No registration or application fee for applicants applying for fee waivers."
+      "applicationFee": "EMAI does not charge an admissions application fee for tuition fee waiver candidates."
     },
     {
       "slug": "polimi-platinum-scholarship-2027",
@@ -2657,6 +2666,10 @@
         {
           "url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/computer-science-and-engineering",
           "covers": "The MSc in Computer Science and Engineering is offered in English at Milano Leonardo; the programme includes AI, big data/data science and software engineering tracks."
+        },
+        {
+          "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/deadlines",
+          "covers": "Admission application fee and payment conditions."
         }
       ],
       "status": "officially_sourced",
@@ -2666,7 +2679,7 @@
       ],
       "verifiedOn": "2026-11-28",
       "applicationProcedure": null,
-      "applicationFee": "Unknown; the linked admission application fee amount is not stated in the 2027/28 scholarship call."
+      "applicationFee": "The qualifying early application period costs €50. Pay by 1 December 2026 to qualify for this scholarship."
     },
     {
       "slug": "polimi-gold-scholarship-2027",
@@ -2746,6 +2759,10 @@
         {
           "url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/computer-science-and-engineering",
           "covers": "The MSc in Computer Science and Engineering is offered in English at Milano Leonardo; the programme includes AI, big data/data science and software engineering tracks."
+        },
+        {
+          "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/deadlines",
+          "covers": "Admission application fee and payment conditions."
         }
       ],
       "status": "officially_sourced",
@@ -2755,7 +2772,7 @@
       ],
       "verifiedOn": "2026-11-28",
       "applicationProcedure": null,
-      "applicationFee": "Unknown; the linked admission application fee amount is not stated in the 2027/28 scholarship call."
+      "applicationFee": "The qualifying early application period costs €50. Pay by 1 December 2026 to qualify for this scholarship."
     },
     {
       "slug": "dsu-toscana-university-of-pisa-2026",
@@ -2803,7 +2820,7 @@
       "documents": [],
       "cycle": {
         "label": "2026/27",
-        "opens": null,
+        "opens": "2026-07-20",
         "closes": "2026-09-07",
         "notes": "Closed. The University of Pisa page states the 7 September 2026, 13:00 deadline. The 2027/28 call was not published on the checked page.",
         "academicYear": "2026/27",
@@ -2819,6 +2836,10 @@
         {
           "url": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/dsu-scholarship-university-of-pisa/",
           "covers": "2026/27 deadline, supported degree levels, worldwide nationality eligibility, income/merit documentation and benefits."
+        },
+        {
+          "url": "https://www.dsu.toscana.it/borsa-di-studio/",
+          "covers": "Regional authority’s 2026/27 call dates, monetary award, meals and housing."
         }
       ],
       "status": "officially_sourced",
@@ -2908,6 +2929,10 @@
         {
           "url": "https://www.gu.se/en/study-gothenburg/software-and-ai-engineering-masters-programme-n2ase",
           "covers": "Software and AI Engineering is a 2027 English-taught, campus-based master’s programme in the Department of Computer Science and Engineering."
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+          "covers": "Admission application fee and payment conditions."
         }
       ],
       "status": "officially_sourced",
@@ -2916,7 +2941,7 @@
       ],
       "verifiedOn": "2026-11-28",
       "applicationProcedure": null,
-      "applicationFee": "Unknown; the university admissions fee is required but its amount is not stated on the checked scholarship pages."
+      "applicationFee": "University Admissions charges fee-liable applicants SEK 900 once per semester."
     },
     {
       "slug": "daad-study-scholarships-stem-2027",
@@ -2934,8 +2959,8 @@
         "Engineering",
         "Mathematics"
       ],
-      "fundingType": "full",
-      "tuitionCoveragePct": 100,
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
       "benefits": [
         {
           "label": "Stipend",
@@ -3001,8 +3026,8 @@
           "covers": "STEM subject/degree scope, tuition-free requirement, award, duration and benefits."
         },
         {
-          "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database.pdf?daad=1&detail=57742130&intention=1&origin=54&page=1&q=&status=3&subjectGrps=",
-          "covers": "Bangladesh country-filtered application deadline and selection timing."
+          "url": "https://www.daad-bangladesh.org/en/find-funding/scholarship-database/",
+          "covers": "DAAD Bangladesh lists 21 October 2026 and funding from October 2027."
         },
         {
           "url": "https://www.daad.de/en/study-and-research-in-germany/scholarships/important-information-for-scholarship-applicants/",
@@ -3084,6 +3109,10 @@
         {
           "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database.pdf?daad=&detail=10000207&intention=&origin=&page=1&q=br&status=&subjectGrps=",
           "covers": "Federal Deutschlandstipendium value, duration, application criteria and institution-specific selection."
+        },
+        {
+          "url": "https://www.uni-bonn.de/en/studying/consultation-and-service/financing-and-support/the-deutschlandstipendium/new-applications",
+          "covers": "18 May 2026 deadline for new applicants."
         }
       ],
       "status": "officially_sourced",
@@ -3146,10 +3175,12 @@
         "label": "2027 intake",
         "opens": "2026-10-01",
         "closes": "2027-03-31",
-        "notes": "Applications for regular master’s admissions for autumn 2027. Scholarship for the second year is assessed after first academic year; no initial scholarship application is described.",
+        "notes": "Rolling degree admission dates. LUT checks continuing scholarship eligibility automatically at the end of year one.",
         "academicYear": "2027/28",
         "intake": "Autumn 2027",
-        "confirmedClosed": false
+        "confirmedClosed": false,
+        "closesTime": "23:59",
+        "timeZone": "Europe/Helsinki"
       },
       "summary": "Progress-based partial tuition reduction in the second academic year for regular master’s students at LUT University.",
       "officialUrl": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
@@ -3160,8 +3191,12 @@
           "covers": "2027 intake scholarship amount and academic progress conditions."
         },
         {
-          "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/regular-admission-masters-studies",
+          "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies",
           "covers": "2027 admissions dates and tuition amount/application fee references."
+        },
+        {
+          "url": "https://www.oph.fi/en/news/2025/joint-application-higher-education-degree-programmes-english-begins-8th-january",
+          "covers": "Finnish national admissions fee for fee-liable degree applicants."
         }
       ],
       "status": "officially_sourced",
@@ -3170,7 +3205,7 @@
       ],
       "verifiedOn": "2026-11-28",
       "applicationProcedure": "Apply for an eligible regular master’s programme in the 2027 admission round; second-year scholarship is automatically awarded after required progress.",
-      "applicationFee": "Unknown; a national €100 application fee applies to non-EU/EEA applicants and amount is sourced in the university admissions FAQ."
+      "applicationFee": "The Finnish national admissions application fee is €100 for fee-liable applicants. It applies at degree admission."
     },
     {
       "slug": "jyu-continuing-student-scholarship-2027",
@@ -3236,6 +3271,10 @@
         {
           "url": "https://www.jyu.fi/en/study-with-us/faq/faq-tuition-fees-scholarships",
           "covers": "Tuition fees and 2027 scholarship FAQ."
+        },
+        {
+          "url": "https://www.oph.fi/en/news/2025/joint-application-higher-education-degree-programmes-english-begins-8th-january",
+          "covers": "Finnish national admissions fee for fee-liable degree applicants."
         }
       ],
       "status": "officially_sourced",
@@ -3244,7 +3283,7 @@
       ],
       "verifiedOn": "2026-11-28",
       "applicationProcedure": "Apply to a JYU master’s programme for autumn 2027; after year one apply in the spring scholarship round and meet 55-ECTS progress requirement.",
-      "applicationFee": "Unknown; university page does not state a separate application fee for the continuing scholarship."
+      "applicationFee": "The Finnish national admissions application fee is €100 for fee-liable applicants. It applies at degree admission."
     },
     {
       "slug": "oulu-masters-continuing-tuition-waiver-2027",
@@ -3294,7 +3333,7 @@
         "label": "2027 intake",
         "opens": "2027-01-07",
         "closes": "2027-01-21",
-        "notes": "Joint application for autumn 2027. The waiver applies from year two after academic progress; no separate scholarship application deadline is stated.",
+        "notes": "Dates are for admission to the degree. Continuing scholarship eligibility depends on first-year progress.",
         "academicYear": "2027/28",
         "intake": "Autumn 2027",
         "confirmedClosed": false
@@ -3314,6 +3353,10 @@
         {
           "url": "https://www.oulu.fi/en/apply/how-apply/applying-masters-programmes/deadlines",
           "covers": "2027 joint application and document timeline."
+        },
+        {
+          "url": "https://www.oph.fi/en/news/2025/joint-application-higher-education-degree-programmes-english-begins-8th-january",
+          "covers": "Finnish national admissions fee for fee-liable degree applicants."
         }
       ],
       "status": "officially_sourced",
@@ -3322,7 +3365,7 @@
       ],
       "verifiedOn": "2026-11-28",
       "applicationProcedure": "Apply through the 2027 Finnish joint application; progress is assessed after the first academic year.",
-      "applicationFee": "Unknown; national application fee is payable for non-EU applicants but the amount is not stated on these Oulu pages."
+      "applicationFee": "The Finnish national admissions application fee is €100 for fee-liable applicants. It applies at degree admission."
     },
     {
       "slug": "padua-international-excellence-2026",
@@ -3373,6 +3416,11 @@
           "label": "Selection",
           "detail": "Teaching committee selects admitted candidates based on academic excellence and prior academic career.",
           "mandatory": true
+        },
+        {
+          "label": "Credit progress",
+          "detail": "The programme can revoke the award if the recipient does not earn at least 20 ECTS by 30 November of the following academic year.",
+          "mandatory": true
         }
       ],
       "english": null,
@@ -3395,7 +3443,7 @@
           "covers": "Award amount, fee exemption, nationality/residence/degree requirements, duration and selection conditions."
         },
         {
-          "url": "https://www.protocollo.unipd.it/albo/viewer?view=files%2F016443011-UNPD0Z9-867fef6f-acdf-40fc-99f6-a49c973d9263-001.pdf",
+          "url": "https://protocollo.unipd.it/albo/viewer?view=files%2F016443011-UNPD0Z9-867fef6f-acdf-40fc-99f6-a49c973d9263-001.pdf",
           "covers": "Official 2026/27 selection call and programme-level award allocation."
         },
         {
@@ -3483,6 +3531,10 @@
         {
           "url": "https://www.unipd.it/en/borse-studio-agevolazioni-studenti-internazionali",
           "covers": "Financial support opportunities for international students."
+        },
+        {
+          "url": "https://www.unipd.it/en/isee",
+          "covers": "Regional scholarship application deadline and foreign household means documentation."
         }
       ],
       "status": "officially_sourced",
@@ -3556,6 +3608,10 @@
         {
           "url": "https://www.su.se/english/education/how-to-apply",
           "covers": "General international master’s application process and deadlines."
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+          "covers": "Admission application fee and payment conditions."
         }
       ],
       "status": "officially_sourced",
@@ -3564,7 +3620,7 @@
       ],
       "verifiedOn": "2026-11-28",
       "applicationProcedure": "Apply to an eligible Stockholm University master’s programme in the first international admission round; eligible candidates are sent scholarship instructions after admission results.",
-      "applicationFee": "Unknown; national university-admission application fee applies to fee-paying applicants, but amount is not stated on the scholarship page."
+      "applicationFee": "University Admissions charges fee-liable applicants SEK 900 once per semester."
     },
     {
       "slug": "edisu-pavia-ordinary-scholarship-2026",
@@ -3634,7 +3690,9 @@
         "notes": "Closed. Application deadline was 15:00 on 15 September 2026.",
         "academicYear": "2026/27",
         "intake": "2026/27",
-        "confirmedClosed": true
+        "confirmedClosed": true,
+        "closesTime": "15:00",
+        "timeZone": "Europe/Rome"
       },
       "summary": "Need-based regional support for eligible students enrolled at the University of Pavia, combining a variable cash share and services with conditional tuition relief.",
       "officialUrl": "https://www.edisu.pv.it/en/services/call-for-ordinary-scholarship/",
@@ -3645,7 +3703,7 @@
           "covers": "2026/27 call, University of Pavia enrolment, online application and 15 September 2026 deadline."
         },
         {
-          "url": "https://www.edisu.pv.it/en/download/4769/?tmstv=1795809854",
+          "url": "https://www.edisu.pv.it/en/download/4769/",
           "covers": "2026/27 call rules for foreign students, income documentation, spouse/household composition, merit, cash/services and tuition fee exemption."
         }
       ],
@@ -3690,7 +3748,7 @@
         },
         {
           "label": "Academic progress",
-          "detail": "Scholarship is based on studies completed at the University of Turku and the student must meet the predetermined progress criteria.",
+          "detail": "Pay tuition for the first year and complete at least 55 credits within the annual progress assessment window, including at least 4 credits of Finnish before first applying.",
           "mandatory": true
         }
       ],
@@ -3700,7 +3758,7 @@
         "label": "2027/28 continuing students",
         "opens": null,
         "closes": null,
-        "notes": "2027/28 dates not published. This continuing-student award is based on academic progress; it is not an entry scholarship.",
+        "notes": "The published policy applies to the 2026 admission cohort seeking support for its second year. Admissions Services invites eligible students in spring. Exact application dates are unconfirmed.",
         "academicYear": "2027/28",
         "intake": "2027/28",
         "confirmedClosed": false
@@ -3716,6 +3774,10 @@
         {
           "url": "https://www.utu.fi/en/news/press-release/university-of-turkus-international-degree-programmes-open-for-applications-on-7",
           "covers": "Confirms since 2026 entry awards are not provided and continuing students may receive 50% tuition coverage if progress criteria are met."
+        },
+        {
+          "url": "https://www.oph.fi/en/news/2025/joint-application-higher-education-degree-programmes-english-begins-8th-january",
+          "covers": "Finnish national admissions fee for fee-liable degree applicants."
         }
       ],
       "status": "officially_sourced",
@@ -3724,7 +3786,7 @@
       ],
       "verifiedOn": "2026-11-28",
       "applicationProcedure": "Follow University of Turku continuing-student scholarship procedures and meet the predetermined study progress criteria.",
-      "applicationFee": "Unknown; no separate fee statement for this continuing scholarship."
+      "applicationFee": "The Finnish national admissions application fee is €100 for fee-liable applicants. It applies at degree admission."
     },
     {
       "slug": "cybersure-emjm-scholarship-2027",
@@ -3785,7 +3847,9 @@
         "notes": "2027 intake dates published by the consortium; scholarship amounts/conditions vary by award type as noted.",
         "academicYear": "2027-29",
         "intake": "2027",
-        "confirmedClosed": false
+        "confirmedClosed": false,
+        "closesTime": "23:59",
+        "timeZone": "Europe/Oslo"
       },
       "summary": "Full and partial Erasmus Mundus scholarships for a two-year cybersecurity and assurance joint master taught by seven European universities.",
       "officialUrl": "https://www.cybersure-master.eu/admission",
@@ -3798,15 +3862,23 @@
         {
           "url": "https://www.cybersure-master.eu/admission/scholarships",
           "covers": "Scholarship coverage includes participation fees, travel and monthly living allowance; detailed 2027 amounts not specified."
+        },
+        {
+          "url": "https://cybersure-master.eu/admission/how-to-apply.md",
+          "covers": "2027 application timetable, worldwide eligibility and full and partial scholarship details."
+        },
+        {
+          "url": "https://cybersure-master.eu/faq",
+          "covers": "Application fee, deadline time and non-EU degree document deadline."
         }
       ],
       "status": "officially_sourced",
       "missing": [
-        "No application fee details found on checked programme pages. Family/dependant allowance is not stated."
+        "The amount of monthly support and partial award coverage are unpublished. Family support remains unknown."
       ],
       "verifiedOn": "2026-11-28",
       "applicationProcedure": "Apply through the consortium’s online admissions process by the published 2027 deadline.",
-      "applicationFee": "Unknown; no application fee statement found on the checked official pages."
+      "applicationFee": "CYBERSURE charges no fee for the application."
     },
     {
       "slug": "cyberus-consortium-scholarship-2027",
@@ -3864,7 +3936,7 @@
         "label": "2027 intake",
         "opens": "2026-12-01",
         "closes": "2027-03-31",
-        "notes": "2027 intake dates published by the consortium; scholarship amounts/conditions vary by award type as noted.",
+        "notes": "The consortium plans five fee-waiver scholarships for this intake. The published intake conditions describe consortium funding.",
         "academicYear": "2027-29",
         "intake": "2027",
         "confirmedClosed": false
@@ -3947,6 +4019,11 @@
           "label": "English",
           "detail": "B2 CEFR, for example IELTS Academic 6.5 or TOEFL iBT 90, with listed exemptions.",
           "mandatory": true
+        },
+        {
+          "label": "Previous Erasmus Mundus award",
+          "detail": "Students who already received an Erasmus Mundus Joint Master scholarship are ineligible for an additional one.",
+          "mandatory": true
         }
       ],
       "english": "B2 CEFR; official page gives IELTS Academic 6.5 and TOEFL iBT 90 examples and language exemptions.",
@@ -3958,7 +4035,9 @@
         "notes": "2027 intake dates published by the consortium; scholarship amounts/conditions vary by award type as noted.",
         "academicYear": "2027-29",
         "intake": "2027",
-        "confirmedClosed": false
+        "confirmedClosed": false,
+        "closesTime": "12:00",
+        "timeZone": "Europe/Paris"
       },
       "summary": "Full Erasmus Mundus scholarships support the two-year AI for Image Processing and Computer Vision joint master.",
       "officialUrl": "https://ipcv.eu/application-and-selection/application/",
@@ -4034,18 +4113,25 @@
           "label": "Selection",
           "detail": "Applicants are ranked on computer science credits, academic results, relevant studies and experience, cover letter and references; no more than 10% of selected applicants may hold the same nationality.",
           "mandatory": true
+        },
+        {
+          "label": "Previous Erasmus Mundus award",
+          "detail": "Anyone who previously received an EMJM scholarship is ineligible for the full DEAI award.",
+          "mandatory": true
         }
       ],
       "english": "B2 CEFR; examples include IELTS Academic 5.5 and TOEFL iBT 72.",
       "documents": [],
       "cycle": {
         "label": "2027 intake",
-        "opens": "2026-10-20",
+        "opens": "2026-11-16",
         "closes": "2027-01-11",
-        "notes": "2027 intake dates published by the consortium; scholarship amounts/conditions vary by award type as noted.",
+        "notes": "The consortium announced its new portal on 16 November. The application deadline is 11 January at 11:00 UTC.",
         "academicYear": "2027-29",
         "intake": "2027",
-        "confirmedClosed": false
+        "confirmedClosed": false,
+        "closesTime": "11:00",
+        "timeZone": "UTC"
       },
       "summary": "Full and partial Erasmus Mundus scholarships for DEAI, a two-year data engineering and artificial intelligence joint master.",
       "officialUrl": "https://deai.ulb.be/home/students/admission/",
@@ -4062,15 +4148,23 @@
         {
           "url": "https://deai.ulb.be/",
           "covers": "Programme field and five partner universities."
+        },
+        {
+          "url": "https://deai.ulb.be/applications-now-open-new-online-application-system-available/",
+          "covers": "New application portal opened 16 November 2026 and closes 11 January 2027 at 11:00 UTC."
+        },
+        {
+          "url": "https://deai.ulb.be/files/application_manual_deai.pdf",
+          "covers": "Full and partial scholarship application routes and no application fee."
         }
       ],
       "status": "officially_sourced",
       "missing": [
-        "No application fee details found on checked programme pages. Family/dependant allowance is not stated."
+        "Separate travel support and family allowance remain unknown."
       ],
       "verifiedOn": "2026-11-28",
       "applicationProcedure": "Apply through the consortium’s online admissions process by the published 2027 deadline.",
-      "applicationFee": "Unknown; no application fee statement found on the checked official pages."
+      "applicationFee": "The DEAI consortium charges no application fee for full or partial scholarship applicants."
     },
     {
       "slug": "emildai-scholarships-and-waivers-2027",
@@ -4114,7 +4208,7 @@
         },
         {
           "label": "Degree",
-          "detail": "Meet the published relevant degree requirements for the computing stream or other selected track.",
+          "detail": "Computing applicants normally need at least a 2.1 honours bachelor’s degree or equivalent in computing, computer science or a related discipline. See the programme’s separate rules for recognition of prior learning and for the law stream.",
           "mandatory": true
         },
         {
@@ -4139,7 +4233,7 @@
         "intake": "2027/29",
         "confirmedClosed": false
       },
-      "summary": "EMILDAI Scholarships and Fee Waivers 2027–29 supports eligible students through the published consortium or annual regional scholarship conditions.",
+      "summary": "Two-year joint master in law, data and artificial intelligence, with distinct computing and legal streams and full or partial funding.",
       "officialUrl": "https://emildai.eu/admissions/scholarships-and-fee-waivers/",
       "applicationUrl": "https://emildai.eu/admissions/how-to-apply/",
       "sources": [
@@ -4153,16 +4247,16 @@
         },
         {
           "url": "https://emildai.eu/admissions/tuition-fees-and-loans/",
-          "covers": "2027/29 fees, tuition waivers, €750 deposit and refund rules."
+          "covers": "Programme tuition, waiver structure and separate enrolment deposit terms."
         }
       ],
       "status": "officially_sourced",
       "missing": [
-        "No dependent/family allowance is stated. Application fee is unknown unless the provider explicitly publishes otherwise."
+        "The consortium publishes a self-funded deposit separately. Family insurance extension is at the student’s expense."
       ],
       "verifiedOn": "2026-11-28",
-      "applicationProcedure": "Apply through the official consortium application or regional benefits portal by the published deadline.",
-      "applicationFee": "Unknown; no application fee statement found on the checked pages."
+      "applicationProcedure": "Use the programme’s first-round application form for scholarship consideration.",
+      "applicationFee": "EMILDAI charges no application fee."
     },
     {
       "slug": "codas-scholarships-2027",
@@ -4228,9 +4322,11 @@
         "notes": "Application period published for the 2027 intake.",
         "academicYear": "2027/29",
         "intake": "2027/29",
-        "confirmedClosed": false
+        "confirmedClosed": false,
+        "closesTime": "15:00",
+        "timeZone": "Europe/Helsinki"
       },
-      "summary": "CoDaS Erasmus Mundus and Programme Fee Scholarships 2027 supports eligible students through the published consortium or annual regional scholarship conditions.",
+      "summary": "Joint master in communications engineering and data science with Erasmus Mundus and consortium awards.",
       "officialUrl": "https://codas.dice.aalto.fi/scholarship.html",
       "applicationUrl": "https://codas.dice.aalto.fi/admission.html",
       "sources": [
@@ -4248,7 +4344,7 @@
         "No dependent/family allowance is stated. Application fee is unknown unless the provider explicitly publishes otherwise."
       ],
       "verifiedOn": "2026-11-28",
-      "applicationProcedure": "Apply through the official consortium application or regional benefits portal by the published deadline.",
+      "applicationProcedure": "Request scholarship consideration on the CoDaS admission application.",
       "applicationFee": "Unknown; no application fee statement found on the checked pages."
     },
     {
@@ -4312,7 +4408,9 @@
         "notes": "Call dates are source-published. 2026/27 regional scholarship call is closed.",
         "academicYear": "2026/27",
         "intake": "2026/27",
-        "confirmedClosed": true
+        "confirmedClosed": true,
+        "closesTime": "12:00",
+        "timeZone": "Europe/Rome"
       },
       "summary": "EDISU Piemonte Scholarship 2026/27 supports eligible students through the published consortium or annual regional scholarship conditions.",
       "officialUrl": "https://www.edisu.piemonte.it/en/scholarships-and-grants/financial-benefits/scholarship-and-grants",
@@ -4329,6 +4427,10 @@
         {
           "url": "https://edisu.piemonte.it/sites/default/files/schede-informative-borse-e-contributi-documenti/bando-20262027/Table_of_main_procedural_deadlines_and_classification_dates.pdf",
           "covers": "2026/27 masters/bachelor scholarship application period 22 July to 4 September 2026 noon."
+        },
+        {
+          "url": "https://edisu.piemonte.it/sites/default/files/documentazione/bandi-di-concorso/Notice_of_competition_scholarship_accomodation_degree_award_and_contribution_for_students_with_a_disability_of_46_p._or_more_registered_for_targeted_employment_a.y_2026_27_1.pdf",
+          "covers": "Full 2026/27 competition rules, overseas households and regional degree eligibility."
         }
       ],
       "status": "officially_sourced",

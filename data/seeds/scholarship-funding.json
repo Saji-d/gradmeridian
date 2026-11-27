@@ -1179,7 +1179,7 @@
         "waiverDetails": null,
         "waiverSourceUrl": null,
         "waiverVerifiedOn": null,
-        "detail": "Scholarship applicants must pay the admission application fee; the amount is not stated in the scholarship call.",
+        "detail": "Programme-specific fee confirmation was not found for this application route.",
         "sourceUrl": null,
         "verifiedOn": null
       },
@@ -1193,7 +1193,7 @@
         "waiverDetails": null,
         "waiverSourceUrl": null,
         "waiverVerifiedOn": null,
-        "detail": "Scholarship applicants must pay the admission application fee; the amount is not stated in the scholarship call.",
+        "detail": "Programme-specific fee confirmation was not found for this application route.",
         "sourceUrl": null,
         "verifiedOn": null
       },
@@ -1209,7 +1209,7 @@
         "amount": 1400,
         "currency": "EUR",
         "period": "month",
-        "duration": null,
+        "duration": "24 months",
         "detail": "€1,400 per month for 24 months. The participation costs are separately waived.",
         "sourceUrl": "https://www.master-ediss.eu/scholarship/",
         "verifiedOn": "2026-11-28",
@@ -1261,7 +1261,7 @@
         "waiverDetails": null,
         "waiverSourceUrl": null,
         "waiverVerifiedOn": null,
-        "detail": "Scholarship applicants must pay the admission application fee; the amount is not stated in the scholarship call.",
+        "detail": "Programme-specific fee confirmation was not found for this application route.",
         "sourceUrl": null,
         "verifiedOn": null
       },
@@ -1275,7 +1275,7 @@
         "waiverDetails": null,
         "waiverSourceUrl": null,
         "waiverVerifiedOn": null,
-        "detail": "Scholarship applicants must pay the admission application fee; the amount is not stated in the scholarship call.",
+        "detail": "Programme-specific fee confirmation was not found for this application route.",
         "sourceUrl": null,
         "verifiedOn": null
       },
@@ -1364,7 +1364,7 @@
         "waiverDetails": null,
         "waiverSourceUrl": null,
         "waiverVerifiedOn": null,
-        "detail": "Scholarship applicants must pay the admission application fee; the amount is not stated in the scholarship call.",
+        "detail": "Programme-specific fee confirmation was not found for this application route.",
         "sourceUrl": null,
         "verifiedOn": null
       },
@@ -1378,7 +1378,7 @@
         "waiverDetails": null,
         "waiverSourceUrl": null,
         "waiverVerifiedOn": null,
-        "detail": "Scholarship applicants must pay the admission application fee; the amount is not stated in the scholarship call.",
+        "detail": "Programme-specific fee confirmation was not found for this application route.",
         "sourceUrl": null,
         "verifiedOn": null
       },
@@ -1436,7 +1436,7 @@
       "sourceUrl": "https://www.upf.edu/en/web/emai/scholarships-fees",
       "checkedOn": "2026-11-28",
       "universityApplicationFee": {
-        "status": "unknown",
+        "status": "no-fee",
         "amount": null,
         "currency": null,
         "variants": [],
@@ -1445,9 +1445,9 @@
         "waiverDetails": null,
         "waiverSourceUrl": null,
         "waiverVerifiedOn": null,
-        "detail": "Scholarship applicants must pay the admission application fee; the amount is not stated in the scholarship call.",
-        "sourceUrl": null,
-        "verifiedOn": null
+        "detail": "EMAI does not charge an admissions application fee for tuition fee waiver candidates.",
+        "sourceUrl": "https://www.upf.edu/web/emai/faqs",
+        "verifiedOn": "2026-11-28"
       },
       "scholarshipApplicationFee": {
         "status": "no-fee",
@@ -1518,18 +1518,18 @@
       "sourceUrl": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
       "checkedOn": "2026-11-28",
       "universityApplicationFee": {
-        "status": "unknown",
-        "amount": null,
-        "currency": null,
+        "status": "fee",
+        "amount": 50,
+        "currency": "EUR",
         "variants": [],
-        "refundability": "unknown",
+        "refundability": "non-refundable",
         "waiver": "unknown",
         "waiverDetails": null,
         "waiverSourceUrl": null,
         "waiverVerifiedOn": null,
-        "detail": "Scholarship applicants must pay the admission application fee; the amount is not stated in the scholarship call.",
-        "sourceUrl": null,
-        "verifiedOn": null
+        "detail": "The qualifying early application period costs €50. Pay by 1 December 2026 to qualify for this scholarship.",
+        "sourceUrl": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/deadlines",
+        "verifiedOn": "2026-11-28"
       },
       "scholarshipApplicationFee": {
         "status": "unknown",
@@ -1599,18 +1599,18 @@
       "sourceUrl": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
       "checkedOn": "2026-11-28",
       "universityApplicationFee": {
-        "status": "unknown",
-        "amount": null,
-        "currency": null,
+        "status": "fee",
+        "amount": 50,
+        "currency": "EUR",
         "variants": [],
-        "refundability": "unknown",
+        "refundability": "non-refundable",
         "waiver": "unknown",
         "waiverDetails": null,
         "waiverSourceUrl": null,
         "waiverVerifiedOn": null,
-        "detail": "Scholarship applicants must pay the admission application fee; the amount is not stated in the scholarship call.",
-        "sourceUrl": null,
-        "verifiedOn": null
+        "detail": "The qualifying early application period costs €50. Pay by 1 December 2026 to qualify for this scholarship.",
+        "sourceUrl": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/deadlines",
+        "verifiedOn": "2026-11-28"
       },
       "scholarshipApplicationFee": {
         "status": "unknown",
@@ -1761,18 +1761,18 @@
       "sourceUrl": "https://www.gu.se/en/study-in-gothenburg/apply/scholarships-for-fee-paying-students/axel-adler-scholarship",
       "checkedOn": "2026-11-28",
       "universityApplicationFee": {
-        "status": "unknown",
-        "amount": null,
-        "currency": null,
+        "status": "fee",
+        "amount": 900,
+        "currency": "SEK",
         "variants": [],
-        "refundability": "unknown",
+        "refundability": "non-refundable",
         "waiver": "unknown",
         "waiverDetails": null,
         "waiverSourceUrl": null,
         "waiverVerifiedOn": null,
-        "detail": null,
-        "sourceUrl": null,
-        "verifiedOn": null
+        "detail": "University Admissions charges fee-liable applicants SEK 900 once per semester.",
+        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+        "verifiedOn": "2026-11-28"
       },
       "scholarshipApplicationFee": {
         "status": "unknown",
@@ -1796,14 +1796,14 @@
         "verifiedOn": "2026-11-28"
       },
       "stipend": {
-        "status": "unknown",
+        "status": "not-included",
         "amount": null,
         "currency": null,
         "period": "unknown",
         "duration": null,
-        "detail": null,
-        "sourceUrl": null,
-        "verifiedOn": null
+        "detail": "The scholarship covers tuition. Living costs are the student’s responsibility.",
+        "sourceUrl": "https://www.gu.se/en/study-in-gothenburg/apply/scholarships-for-fee-paying-students/axel-adler-scholarship",
+        "verifiedOn": "2026-11-28"
       },
       "travel": {
         "status": "unknown",
@@ -1871,7 +1871,7 @@
       "tuitionCoverage": {
         "status": "none",
         "percentage": null,
-        "detail": "DAAD states it does not cover tuition fees; the supported master programme must itself be tuition-free.",
+        "detail": "DAAD requires a tuition-free programme. DAAD does not pay tuition fees.",
         "sourceUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database.pdf?daad=&detail=57742130&intention=&origin=&page=1&q=stem&status=&subjectGrps=",
         "verifiedOn": "2026-11-28"
       },
@@ -1881,7 +1881,7 @@
         "currency": null,
         "period": "unknown",
         "duration": null,
-        "detail": "Award payments vary by the scholarship category and tuition fee; see source-backed variants.",
+        "detail": "€992 per month for 10–24 months, with a separate €460 annual study allowance.",
         "variants": [
           {
             "amount": 992,
@@ -2032,8 +2032,8 @@
         "waiverDetails": "National application fee charged to non-EU/EEA applicants; exceptions may apply based on status.",
         "waiverSourceUrl": "https://www.lut.fi/en/study-blog/faqs-applying-masters-programmes",
         "waiverVerifiedOn": "2026-11-28",
-        "detail": "Finland national application fee for non-EU/EEA higher-education applicants.",
-        "sourceUrl": "https://www.lut.fi/en/study-blog/faqs-applying-masters-programmes",
+        "detail": "The Finnish national admissions application fee is €100 for fee-liable applicants. It applies at degree admission.",
+        "sourceUrl": "https://www.oph.fi/en/news/2025/joint-application-higher-education-degree-programmes-english-begins-8th-january",
         "verifiedOn": "2026-11-28"
       },
       "scholarshipApplicationFee": {
@@ -2103,18 +2103,18 @@
       "sourceUrl": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
       "checkedOn": "2026-11-28",
       "universityApplicationFee": {
-        "status": "unknown",
-        "amount": null,
-        "currency": null,
+        "status": "fee",
+        "amount": 100,
+        "currency": "EUR",
         "variants": [],
         "refundability": "unknown",
         "waiver": "unknown",
         "waiverDetails": null,
         "waiverSourceUrl": null,
         "waiverVerifiedOn": null,
-        "detail": "No scholarship-specific fee or waiver is stated on the checked official pages.",
-        "sourceUrl": null,
-        "verifiedOn": null
+        "detail": "The Finnish national admissions application fee is €100 for fee-liable applicants. It applies at degree admission.",
+        "sourceUrl": "https://www.oph.fi/en/news/2025/joint-application-higher-education-degree-programmes-english-begins-8th-january",
+        "verifiedOn": "2026-11-28"
       },
       "scholarshipApplicationFee": {
         "status": "unknown",
@@ -2133,59 +2133,18 @@
       "tuitionCoverage": {
         "status": "partial",
         "percentage": null,
-        "detail": "Programme-dependent second-year tuition deduction: €3,000 on €10,000 tuition; €4,000 on €12,000; €5,000 on €14,000; €6,000 on €16,000. It is not a 100% waiver.",
+        "detail": "Second-year tuition discounts are €3,000 on €10,000 tuition, €4,000 on €12,000, €5,000 on €14,000 and €6,000 on €16,000.",
         "sourceUrl": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
         "verifiedOn": "2026-11-28"
       },
       "stipend": {
-        "status": "provided",
+        "status": "not-included",
         "amount": null,
         "currency": null,
         "period": "unknown",
         "duration": null,
-        "detail": "Award payments vary by the scholarship category and tuition fee; see source-backed variants.",
-        "variants": [
-          {
-            "amount": 3000,
-            "maximumAmount": 3000,
-            "currency": "EUR",
-            "period": "year",
-            "duration": "Second year only",
-            "scope": "€10,000 tuition programmes",
-            "sourceUrl": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
-            "verifiedOn": "2026-11-28"
-          },
-          {
-            "amount": 4000,
-            "maximumAmount": 4000,
-            "currency": "EUR",
-            "period": "year",
-            "duration": "Second year only",
-            "scope": "€12,000 tuition programmes",
-            "sourceUrl": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
-            "verifiedOn": "2026-11-28"
-          },
-          {
-            "amount": 5000,
-            "maximumAmount": 5000,
-            "currency": "EUR",
-            "period": "year",
-            "duration": "Second year only",
-            "scope": "€14,000 tuition programmes",
-            "sourceUrl": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
-            "verifiedOn": "2026-11-28"
-          },
-          {
-            "amount": 6000,
-            "maximumAmount": 6000,
-            "currency": "EUR",
-            "period": "year",
-            "duration": "Second year only",
-            "scope": "€16,000 tuition programmes",
-            "sourceUrl": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
-            "verifiedOn": "2026-11-28"
-          }
-        ],
+        "detail": "The €3,000–€6,000 scholarship reduces tuition for the next year. It provides no living stipend.",
+        "variants": [],
         "sourceUrl": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
         "verifiedOn": "2026-11-28"
       },
@@ -2225,18 +2184,18 @@
       "sourceUrl": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
       "checkedOn": "2026-11-28",
       "universityApplicationFee": {
-        "status": "unknown",
-        "amount": null,
-        "currency": null,
+        "status": "fee",
+        "amount": 100,
+        "currency": "EUR",
         "variants": [],
         "refundability": "unknown",
         "waiver": "unknown",
         "waiverDetails": null,
         "waiverSourceUrl": null,
         "waiverVerifiedOn": null,
-        "detail": "No scholarship-specific fee or waiver is stated on the checked official pages.",
-        "sourceUrl": null,
-        "verifiedOn": null
+        "detail": "The Finnish national admissions application fee is €100 for fee-liable applicants. It applies at degree admission.",
+        "sourceUrl": "https://www.oph.fi/en/news/2025/joint-application-higher-education-degree-programmes-english-begins-8th-january",
+        "verifiedOn": "2026-11-28"
       },
       "scholarshipApplicationFee": {
         "status": "not-required",
@@ -2420,12 +2379,12 @@
         "verifiedOn": "2026-11-28"
       },
       "stipend": {
-        "status": "unknown",
+        "status": "provided",
         "amount": null,
         "currency": null,
         "period": "unknown",
         "duration": null,
-        "detail": "A stipend is not specified in the checked source.",
+        "detail": "The award combines cash and services. The cash amount depends on household finances and attendance classification.",
         "sourceUrl": "https://www.unipd.it/en/borse-studio-regionali",
         "verifiedOn": "2026-11-28"
       },
@@ -2465,18 +2424,18 @@
       "sourceUrl": "https://www.su.se/scholarships",
       "checkedOn": "2026-11-28",
       "universityApplicationFee": {
-        "status": "unknown",
-        "amount": null,
-        "currency": null,
+        "status": "fee",
+        "amount": 900,
+        "currency": "SEK",
         "variants": [],
-        "refundability": "unknown",
+        "refundability": "non-refundable",
         "waiver": "unknown",
         "waiverDetails": null,
         "waiverSourceUrl": null,
         "waiverVerifiedOn": null,
-        "detail": "No scholarship-specific fee or waiver is stated on the checked official pages.",
-        "sourceUrl": null,
-        "verifiedOn": null
+        "detail": "University Admissions charges fee-liable applicants SEK 900 once per semester.",
+        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+        "verifiedOn": "2026-11-28"
       },
       "scholarshipApplicationFee": {
         "status": "not-required",
@@ -2625,18 +2584,18 @@
       "sourceUrl": "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees",
       "checkedOn": "2026-11-28",
       "universityApplicationFee": {
-        "status": "unknown",
-        "amount": null,
-        "currency": null,
+        "status": "fee",
+        "amount": 100,
+        "currency": "EUR",
         "variants": [],
         "refundability": "unknown",
         "waiver": "unknown",
         "waiverDetails": null,
         "waiverSourceUrl": null,
         "waiverVerifiedOn": null,
-        "detail": "No university application fee is stated for the scholarship on the checked pages.",
-        "sourceUrl": null,
-        "verifiedOn": null
+        "detail": "The Finnish national admissions application fee is €100 for fee-liable applicants. It applies at degree admission.",
+        "sourceUrl": "https://www.oph.fi/en/news/2025/joint-application-higher-education-degree-programmes-english-begins-8th-january",
+        "verifiedOn": "2026-11-28"
       },
       "scholarshipApplicationFee": {
         "status": "unknown",
@@ -2705,7 +2664,7 @@
       "sourceUrl": "https://www.cybersure-master.eu/admission",
       "checkedOn": "2026-11-28",
       "universityApplicationFee": {
-        "status": "unknown",
+        "status": "no-fee",
         "amount": null,
         "currency": null,
         "variants": [],
@@ -2714,12 +2673,12 @@
         "waiverDetails": null,
         "waiverSourceUrl": null,
         "waiverVerifiedOn": null,
-        "detail": "No university application fee statement found on the checked programme pages.",
-        "sourceUrl": null,
-        "verifiedOn": null
+        "detail": "CYBERSURE charges no fee for the application.",
+        "sourceUrl": "https://cybersure-master.eu/faq",
+        "verifiedOn": "2026-11-28"
       },
       "scholarshipApplicationFee": {
-        "status": "unknown",
+        "status": "no-fee",
         "amount": null,
         "currency": null,
         "variants": [],
@@ -2728,9 +2687,9 @@
         "waiverDetails": null,
         "waiverSourceUrl": null,
         "waiverVerifiedOn": null,
-        "detail": "No scholarship application fee statement found on the checked programme pages.",
-        "sourceUrl": null,
-        "verifiedOn": null
+        "detail": "CYBERSURE charges no fee for the application.",
+        "sourceUrl": "https://cybersure-master.eu/faq",
+        "verifiedOn": "2026-11-28"
       },
       "tuitionCoverage": {
         "status": "variable",
@@ -2755,8 +2714,8 @@
         "currency": null,
         "period": "unknown",
         "duration": null,
-        "detail": "Travel costs are covered under scholarship terms; 2027 page gives no amount or limits.",
-        "sourceUrl": "https://www.cybersure-master.eu/admission/scholarships",
+        "detail": "The consortium includes travel support in the Erasmus Mundus award. The standalone amount is unpublished.",
+        "sourceUrl": "https://cybersure-master.eu/admission/how-to-apply.md",
         "verifiedOn": "2026-11-28"
       },
       "insurance": {
@@ -2820,12 +2779,12 @@
         "verifiedOn": "2026-11-28"
       },
       "stipend": {
-        "status": "unknown",
+        "status": "not-included",
         "amount": null,
         "currency": null,
         "period": "unknown",
         "duration": null,
-        "detail": "No living stipend is described on the 2027 intake or fees pages.",
+        "detail": "The consortium award is a fee waiver. Recipients budget separately for living costs.",
         "sourceUrl": "https://master-cyberus.eu/admission/fees-and-scholarships",
         "verifiedOn": "2026-11-28"
       },
@@ -2905,7 +2864,7 @@
         "currency": "EUR",
         "period": "month",
         "duration": "Up to 24 months",
-        "detail": "€1,400 per month for the two-year programme.",
+        "detail": "The full award provides €1,400 a month for the duration of the two-year programme.",
         "sourceUrl": "https://ipcv.eu/about-ipcv-program-2/costs-and-funding-2/",
         "verifiedOn": "2026-11-28"
       },
@@ -2945,7 +2904,7 @@
       "sourceUrl": "https://deai.ulb.be/home/students/admission/",
       "checkedOn": "2026-11-28",
       "universityApplicationFee": {
-        "status": "unknown",
+        "status": "no-fee",
         "amount": null,
         "currency": null,
         "variants": [],
@@ -2954,12 +2913,12 @@
         "waiverDetails": null,
         "waiverSourceUrl": null,
         "waiverVerifiedOn": null,
-        "detail": "No university application fee statement found on the checked programme pages.",
-        "sourceUrl": null,
-        "verifiedOn": null
+        "detail": "The DEAI consortium charges no application fee for full or partial scholarship applicants.",
+        "sourceUrl": "https://deai.ulb.be/files/application_manual_deai.pdf",
+        "verifiedOn": "2026-11-28"
       },
       "scholarshipApplicationFee": {
-        "status": "unknown",
+        "status": "no-fee",
         "amount": null,
         "currency": null,
         "variants": [],
@@ -2968,9 +2927,9 @@
         "waiverDetails": null,
         "waiverSourceUrl": null,
         "waiverVerifiedOn": null,
-        "detail": "No scholarship application fee statement found on the checked programme pages.",
-        "sourceUrl": null,
-        "verifiedOn": null
+        "detail": "The DEAI consortium charges no application fee for full or partial scholarship applicants.",
+        "sourceUrl": "https://deai.ulb.be/files/application_manual_deai.pdf",
+        "verifiedOn": "2026-11-28"
       },
       "tuitionCoverage": {
         "status": "full",
@@ -2990,14 +2949,14 @@
         "verifiedOn": "2026-11-28"
       },
       "travel": {
-        "status": "conditional",
+        "status": "unknown",
         "amount": null,
         "currency": null,
         "period": "unknown",
         "duration": null,
-        "detail": "Full award provides monthly support intended for living costs; partial-award recipients are responsible for travel and living costs.",
-        "sourceUrl": "https://deai.ulb.be/home/students/tuition-fees-scholarships/",
-        "verifiedOn": "2026-11-28"
+        "detail": "Separate travel support remains unknown.",
+        "sourceUrl": null,
+        "verifiedOn": null
       },
       "insurance": {
         "status": "provided",
@@ -3016,8 +2975,8 @@
         "period": "unknown",
         "duration": null,
         "detail": "No spouse/family allowance is stated.",
-        "sourceUrl": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus",
-        "verifiedOn": "2026-11-28"
+        "sourceUrl": null,
+        "verifiedOn": null
       },
       "linkedUniversities": {}
     },
@@ -3025,7 +2984,7 @@
       "sourceUrl": "https://emildai.eu/admissions/scholarships-and-fee-waivers/",
       "checkedOn": "2026-11-28",
       "universityApplicationFee": {
-        "status": "unknown",
+        "status": "no-fee",
         "amount": null,
         "currency": null,
         "variants": [],
@@ -3034,12 +2993,12 @@
         "waiverDetails": null,
         "waiverSourceUrl": null,
         "waiverVerifiedOn": null,
-        "detail": "No application fee statement found on the checked scholarship sources.",
-        "sourceUrl": null,
-        "verifiedOn": null
+        "detail": "EMILDAI charges no application fee.",
+        "sourceUrl": "https://emildai.eu/admissions/how-to-apply/",
+        "verifiedOn": "2026-11-28"
       },
       "scholarshipApplicationFee": {
-        "status": "unknown",
+        "status": "no-fee",
         "amount": null,
         "currency": null,
         "variants": [],
@@ -3048,9 +3007,9 @@
         "waiverDetails": null,
         "waiverSourceUrl": null,
         "waiverVerifiedOn": null,
-        "detail": "No scholarship-specific fee statement found on the checked sources.",
-        "sourceUrl": null,
-        "verifiedOn": null
+        "detail": "EMILDAI charges no application fee.",
+        "sourceUrl": "https://emildai.eu/admissions/how-to-apply/",
+        "verifiedOn": "2026-11-28"
       },
       "tuitionCoverage": {
         "status": "variable",
