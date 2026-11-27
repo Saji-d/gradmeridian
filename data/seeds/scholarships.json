@@ -4480,6 +4480,1406 @@
       "verifiedOn": "2026-11-28",
       "applicationProcedure": "Apply through EDISU Piemonte’s online student portal during the regional call.",
       "applicationFee": "Unknown; no application fee statement found on the checked pages."
+    },
+    {
+      "slug": "umea-international-scholarship-2027",
+      "name": "Umeå University Scholarship for International Students 2027",
+      "provider": "Umeå University",
+      "providerType": "university",
+      "countryCode": "SE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "English-taught bachelor’s and master’s programmes"
+      ],
+      "fundingType": "tuition waiver",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "Full or partial tuition-fee waiver; no living stipend is stated."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Eligibility",
+          "detail": "Non-EU/EEA/Swiss citizenship; English-taught full degree in the first international round; application fee paid when liable; Umeå programme ranked first; invited eligible applicants register interest; merit selection.",
+          "mandatory": true
+        }
+      ],
+      "english": "Programme-specific English requirements; see degree admission.",
+      "documents": [
+        "Degree application and supporting documents required by University Admissions; separate scholarship documents not described on the reviewed page."
+      ],
+      "cycle": {
+        "label": "2027 autumn intake scholarship",
+        "opens": null,
+        "closes": "2027-03-05",
+        "notes": "2027 timeline: eligible applicants are invited 2–5 February; register interest by 5 March 23:59 CET. The precise opening date of the invitation form is not published.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "Umeå University Scholarship for International Students 2027. Selected international students receive a full or partial tuition-fee waiver; exact award amount depends on selection.",
+      "officialUrl": "https://www.umu.se/en/education/application-and-admission/scholarships/",
+      "applicationUrl": "https://www.universityadmissions.se/",
+      "applicationProcedure": "Apply to a full English-taught programme in the first international round, rank it first, and follow the personal scholarship invitation.",
+      "applicationFee": "University Admissions application fee applies when liable; exact fee not published on the scholarship page.",
+      "status": "officially_sourced",
+      "missing": [
+        "Exact scholarship award percentage is not known before award. Living expenses and spouse/dependant support are not stated; spouse visa and work rights require separate official review."
+      ],
+      "sources": [
+        {
+          "url": "https://www.umu.se/en/education/application-and-admission/scholarships/",
+          "covers": "Official award eligibility, award terms, application route and cycle information."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "karlstad-global-scholarship-2027",
+      "name": "Karlstad University Global Scholarship 2027",
+      "provider": "Karlstad University",
+      "providerType": "university",
+      "countryCode": "SE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Master’s programmes at Karlstad University"
+      ],
+      "fundingType": "partial tuition waiver",
+      "tuitionCoveragePct": 50,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "50% tuition-fee reduction; no stipend or living-cost support stated."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Eligibility",
+          "detail": "Outstanding student from outside EU/EEA/Switzerland; admitted to a Karlstad master’s programme; competitive selection. Exact eligible CSE/IS programme list was not stated on the award page.",
+          "mandatory": true
+        }
+      ],
+      "english": "Programme-specific English requirements.",
+      "documents": [
+        "Degree admission evidence; further award requirements and documents are provided by Karlstad during the application period."
+      ],
+      "cycle": {
+        "label": "2027 application period",
+        "opens": null,
+        "closes": null,
+        "notes": "Official page states January–February 2027; exact opening and closing dates are not yet published.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "Karlstad University Global Scholarship 2027. 50% tuition-fee reduction for admitted master’s students.",
+      "officialUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+      "applicationUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+      "applicationProcedure": "Apply to an eligible master’s programme and follow Karlstad’s scholarship application instructions for the January–February 2027 round.",
+      "applicationFee": "Scholarship fee not stated. Swedish national application fee applies when liable; amount not stated on this award page.",
+      "status": "officially_sourced",
+      "missing": [
+        "Exact 2027 deadline and programme eligibility are unpublished. No living stipend or spouse/dependant support is stated; immigration rights are separate."
+      ],
+      "sources": [
+        {
+          "url": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+          "covers": "Official award eligibility, award terms, application route and cycle information."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "karlstad-eh-international-scholarship-2027",
+      "name": "EH International Programme Scholarship 2027",
+      "provider": "Karlstad University / Eva and Henry Scholarship Fund",
+      "providerType": "university",
+      "countryCode": "SE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Bachelor’s and master’s programmes, subject to eligible programme rules"
+      ],
+      "fundingType": "tuition waiver",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "Tuition-fee support; percentage and living-cost support not stated."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Eligibility",
+          "detail": "Outstanding international applicant from outside EU/EEA/Switzerland admitted to an eligible programme; academic strength and excellence. The page does not specify eligible computing programmes.",
+          "mandatory": true
+        }
+      ],
+      "english": "Programme-specific English requirements.",
+      "documents": [
+        "Degree admission evidence; award instructions and documents are to be checked with Karlstad during the call."
+      ],
+      "cycle": {
+        "label": "2027 application period",
+        "opens": null,
+        "closes": null,
+        "notes": "Official page states January–February 2027; exact dates and scholarship amount are not published.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "EH International Programme Scholarship 2027. The university describes the award as covering tuition fees; no percentage or value is published.",
+      "officialUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+      "applicationUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+      "applicationProcedure": "Apply to an eligible programme and follow the scholarship instructions when the 2027 call opens.",
+      "applicationFee": "Scholarship fee not stated. Swedish national application fee may apply when liable; verify route and amount.",
+      "status": "officially_sourced",
+      "missing": [
+        "No percentage or exact award amount, computing programme scope, exact deadline, stipend or spouse/dependant support stated."
+      ],
+      "sources": [
+        {
+          "url": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+          "covers": "Official award eligibility, award terms, application route and cycle information."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "karlstad-erna-gruppen-scholarship-2027",
+      "name": "Erna Gruppen International Programme Scholarship 2027",
+      "provider": "Karlstad University / Erna Gruppen",
+      "providerType": "university",
+      "countryCode": "SE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Bachelor’s and master’s programmes; award preferably supports media/business fields"
+      ],
+      "fundingType": "tuition reduction",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "SEK 100,000 tuition-fee reduction; no stipend stated."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Eligibility",
+          "detail": "Outstanding non-EU/EEA/Swiss applicant admitted to an eligible programme. Preference is for media and/or business fields, so CSE/Information Systems fit is not confirmed.",
+          "mandatory": true
+        }
+      ],
+      "english": "Programme-specific English requirements.",
+      "documents": [
+        "Degree admission evidence; verify eligible programmes and required scholarship materials with Karlstad."
+      ],
+      "cycle": {
+        "label": "2027 application period",
+        "opens": null,
+        "closes": null,
+        "notes": "Official page states January–February 2027; exact dates not published.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "Erna Gruppen International Programme Scholarship 2027. SEK 100,000 tuition-fee reduction; not stated as a fixed percentage.",
+      "officialUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+      "applicationUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+      "applicationProcedure": "Apply to an eligible master’s programme and follow Karlstad’s scholarship application instructions.",
+      "applicationFee": "Scholarship fee not stated; Swedish national application fee may apply when liable.",
+      "status": "officially_sourced",
+      "missing": [
+        "Bangladeshi applicant eligibility is conditional on programme eligibility; award prefers media/business fields. No living stipend or spouse/dependant support stated."
+      ],
+      "sources": [
+        {
+          "url": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+          "covers": "Official award eligibility, award terms, application route and cycle information."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "karlstad-infrakraft-scholarship-2027",
+      "name": "Infrakraft International Programme Scholarship 2027",
+      "provider": "Karlstad University / Infrakraft",
+      "providerType": "university",
+      "countryCode": "SE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Bachelor’s and master’s programmes; preference for engineering and sustainability-oriented business"
+      ],
+      "fundingType": "tuition reduction",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "SEK 50,000 tuition-fee reduction; no stipend stated."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Eligibility",
+          "detail": "Outstanding non-EU/EEA/Swiss applicant admitted to an eligible bachelor’s or master’s programme. Engineering is a stated preference; the exact CSE programme list is not stated.",
+          "mandatory": true
+        }
+      ],
+      "english": "Programme-specific English requirements.",
+      "documents": [
+        "Degree admission evidence; verify programme-specific award documents with Karlstad."
+      ],
+      "cycle": {
+        "label": "2027 application period",
+        "opens": null,
+        "closes": null,
+        "notes": "Official page states January–February 2027; exact dates not published.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "Infrakraft International Programme Scholarship 2027. SEK 50,000 tuition-fee reduction; no percentage is stated.",
+      "officialUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+      "applicationUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+      "applicationProcedure": "Apply to an eligible master’s programme and follow Karlstad’s scholarship application instructions.",
+      "applicationFee": "Scholarship fee not stated; Swedish national application fee may apply when liable.",
+      "status": "officially_sourced",
+      "missing": [
+        "Exact eligible CSE programme and deadline are unpublished. No stipend or spouse/dependant support stated."
+      ],
+      "sources": [
+        {
+          "url": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+          "covers": "Official award eligibility, award terms, application route and cycle information."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "karlstad-lofbergs-scholarship-2027",
+      "name": "Löfbergs International Programme Scholarship 2027",
+      "provider": "Karlstad University / Löfbergs",
+      "providerType": "university",
+      "countryCode": "SE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Bachelor’s and master’s programmes; primarily intended for applicants from Colombia"
+      ],
+      "fundingType": "tuition reduction",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "SEK 100,000 tuition-fee reduction; no stipend stated."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Eligibility",
+          "detail": "Outstanding non-EU/EEA/Swiss applicant admitted to an eligible programme. Primarily intended for Colombian students; applicants from other countries may be considered if no eligible Colombian applicant is identified.",
+          "mandatory": true
+        }
+      ],
+      "english": "Programme-specific English requirements.",
+      "documents": [
+        "Degree admission evidence; verify programme-specific award documents with Karlstad."
+      ],
+      "cycle": {
+        "label": "2027 application period",
+        "opens": null,
+        "closes": null,
+        "notes": "Official page states January–February 2027; exact dates not published.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "Löfbergs International Programme Scholarship 2027. SEK 100,000 tuition-fee reduction; no percentage is stated.",
+      "officialUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+      "applicationUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+      "applicationProcedure": "Apply to an eligible master’s programme and follow Karlstad’s scholarship application instructions.",
+      "applicationFee": "Scholarship fee not stated; Swedish national application fee may apply when liable.",
+      "status": "officially_sourced",
+      "missing": [
+        "Bangladesh eligibility is conditional: the award prioritizes Colombia. Exact eligible programme and deadline unpublished; no stipend or spouse/dependant support stated."
+      ],
+      "sources": [
+        {
+          "url": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+          "covers": "Official award eligibility, award terms, application route and cycle information."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "karlstad-uddeholms-scholarship-2027",
+      "name": "Uddeholms International Programme Scholarship 2027",
+      "provider": "Karlstad University / Uddeholms AB",
+      "providerType": "university",
+      "countryCode": "SE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Bachelor’s and master’s programmes; preference for STEM"
+      ],
+      "fundingType": "tuition reduction",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "SEK 100,000 tuition-fee reduction; no stipend stated."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Eligibility",
+          "detail": "Outstanding non-EU/EEA/Swiss applicant admitted to an eligible programme; scholarship is preferably awarded in STEM fields. Exact programme list is not published on the award page.",
+          "mandatory": true
+        }
+      ],
+      "english": "Programme-specific English requirements.",
+      "documents": [
+        "Degree admission evidence; verify programme-specific award documents with Karlstad."
+      ],
+      "cycle": {
+        "label": "2027 application period",
+        "opens": null,
+        "closes": null,
+        "notes": "Official page states January–February 2027; exact dates not published.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "Uddeholms International Programme Scholarship 2027. SEK 100,000 tuition-fee reduction; no percentage is stated.",
+      "officialUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+      "applicationUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+      "applicationProcedure": "Apply to an eligible master’s programme and follow Karlstad’s scholarship application instructions.",
+      "applicationFee": "Scholarship fee not stated; Swedish national application fee may apply when liable.",
+      "status": "officially_sourced",
+      "missing": [
+        "Exact eligible computing programme and deadline are unpublished. No stipend or spouse/dependant support stated."
+      ],
+      "sources": [
+        {
+          "url": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+          "covers": "Official award eligibility, award terms, application route and cycle information."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "chalmers-ipoet-scholarship-2027",
+      "name": "Chalmers IPOET Scholarship 2027",
+      "provider": "Chalmers University of Technology",
+      "providerType": "university",
+      "countryCode": "SE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Chalmers master’s programmes, including engineering and computer science options"
+      ],
+      "fundingType": "tuition waiver",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "Historical scholarship regulations state 75% tuition reduction; 2027 award terms and renewal conditions remain unconfirmed."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Eligibility",
+          "detail": "Fee-paying international applicant applying to a master’s programme and submitting the scholarship application separately. 2027 named-award terms are pending publication.",
+          "mandatory": true
+        }
+      ],
+      "english": "Programme-specific English requirements.",
+      "documents": [
+        "Master’s application number and scholarship application; the university requires a separate scholarship application after submitting the programme application."
+      ],
+      "cycle": {
+        "label": "2027 admission round",
+        "opens": null,
+        "closes": null,
+        "notes": "Chalmers says scholarship applications run from late November 2026 to mid-January 2027; page warns named 2027 terms are not yet published.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "Chalmers IPOET Scholarship 2027. The current 2027 scholarship page has not published this award’s 2027 percentage. The latest published Chalmers scholarship regulations state a 75% tuition reduction for IPOET/Avancez scholarships.",
+      "officialUrl": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+      "applicationUrl": "https://www.universityadmissions.se/",
+      "applicationProcedure": "Submit the master’s application, then complete Chalmers’ separate scholarship application. Verify the published 2027 IPOET rules before relying on prior-year terms.",
+      "applicationFee": "Scholarship application fee not stated. Swedish national application fee applies when liable; verify current amount.",
+      "status": "officially_sourced",
+      "missing": [
+        "2027 award amount, award count, and programme allocation are unpublished. Historical 75% regulations are not a confirmed 2027 award. No stipend or spouse/dependant support stated."
+      ],
+      "sources": [
+        {
+          "url": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+          "covers": "Official award eligibility, award terms, application route and cycle information."
+        },
+        {
+          "url": "https://webbpublicering360.portal.chalmers.se/Extern/Home/Download?recordnor=748880%262020_01%26893045_1_1.PDF%26ex",
+          "covers": "Historical Chalmers scholarship regulation: 75% tuition reduction for Avancez and IPOET; 2027 award page says current named terms are not yet published."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "chalmers-avancez-scholarship-2027",
+      "name": "Chalmers Avancez Scholarship 2027",
+      "provider": "Chalmers University of Technology",
+      "providerType": "university",
+      "countryCode": "SE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Chalmers master’s programmes, including engineering and computer science options"
+      ],
+      "fundingType": "tuition waiver",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "Historical scholarship regulations state 75% tuition reduction; 2027 award terms and renewal conditions remain unconfirmed."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Eligibility",
+          "detail": "Fee-paying international applicant applying to a Chalmers master’s programme; separate scholarship application. Education-area award allocation is determined by the university.",
+          "mandatory": true
+        }
+      ],
+      "english": "Programme-specific English requirements.",
+      "documents": [
+        "Master’s application number and separate scholarship application; follow the university’s current checklist."
+      ],
+      "cycle": {
+        "label": "2027 admission round",
+        "opens": null,
+        "closes": null,
+        "notes": "Chalmers says scholarship applications run from late November 2026 to mid-January 2027; page warns named 2027 terms are not yet published.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "Chalmers Avancez Scholarship 2027. The current 2027 scholarship page has not published this award’s 2027 percentage. The latest published Chalmers scholarship regulations state a 75% tuition reduction for IPOET/Avancez scholarships.",
+      "officialUrl": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+      "applicationUrl": "https://www.universityadmissions.se/",
+      "applicationProcedure": "Submit the master’s application and Chalmers scholarship application; recheck named 2027 award rules when published.",
+      "applicationFee": "Scholarship application fee not stated. Swedish national application fee applies when liable; verify current amount.",
+      "status": "officially_sourced",
+      "missing": [
+        "2027 percentage and availability are unpublished. Historical 75% regulations are not a confirmed 2027 award. No stipend or spouse/dependant support stated."
+      ],
+      "sources": [
+        {
+          "url": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+          "covers": "Official award eligibility, award terms, application route and cycle information."
+        },
+        {
+          "url": "https://webbpublicering360.portal.chalmers.se/Extern/Home/Download?recordnor=748880%262020_01%26893045_1_1.PDF%26ex",
+          "covers": "Historical Chalmers scholarship regulation: 75% tuition reduction for Avancez and IPOET; 2027 award page says current named terms are not yet published."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "helsinki-master-scholarship-2027-batch2",
+      "name": "University of Helsinki Scholarship Programme 2027",
+      "provider": "University of Helsinki",
+      "providerType": "university",
+      "countryCode": "FI",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Fee-paying English-taught master’s programmes, including computer/data disciplines where offered"
+      ],
+      "fundingType": "tuition waiver",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "50% or 100% tuition waiver; most are 50%; no living stipend."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Eligibility",
+          "detail": "Eligible for the chosen University of Helsinki master’s programme; non-EU/EEA/Swiss tuition-liable; excellent prior academic performance; scholarship application included with degree application.",
+          "mandatory": true
+        }
+      ],
+      "english": "Programme-specific English requirements.",
+      "documents": [
+        "Studyinfo application, programme-required attachments and scholarship request on same form; document upload deadline 26 January 2027."
+      ],
+      "cycle": {
+        "label": "2027 autumn intake",
+        "opens": "2027-01-05",
+        "closes": "2027-01-19",
+        "notes": "Application 5–19 January 2027; required attachments due 26 January. Tuition waiver continuation requires at least 55 ECTS/year.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "University of Helsinki Scholarship Programme 2027. 2027 round offers 50% and 100% tuition-fee waivers; most awards are 50%. No living-cost scholarship.",
+      "officialUrl": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+      "applicationUrl": null,
+      "applicationProcedure": null,
+      "applicationFee": "Unknown; no scholarship fee statement found on the checked official page.",
+      "status": "officially_sourced",
+      "missing": [
+        "Exact scholarship application fee and spouse/dependant support are not stated. Verify student/dependant immigration separately."
+      ],
+      "sources": [
+        {
+          "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+          "covers": "Official award eligibility, award terms, application route and cycle information."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "tampere-masters-scholarship-2027-batch2",
+      "name": "Tampere University Tuition Fee Scholarship 2027",
+      "provider": "Tampere University",
+      "providerType": "university",
+      "countryCode": "FI",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "English-taught master’s programmes; programme-specific scholarship availability varies"
+      ],
+      "fundingType": "partial tuition waiver",
+      "tuitionCoveragePct": 50,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "50% tuition waiver for awardees; no living-cost funding."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Eligibility",
+          "detail": "Non-EU/EEA/Swiss tuition-liable applicant; apply in the admission form and meet the programme requirements; highly selective academic review.",
+          "mandatory": true
+        }
+      ],
+      "english": "Programme-specific English requirements.",
+      "documents": [
+        "Studyinfo degree application, transcripts and required attachments; scholarship request and any scholarship letter submitted in the same application."
+      ],
+      "cycle": {
+        "label": "2027 autumn intake",
+        "opens": "2026-12-14",
+        "closes": "2027-01-07",
+        "notes": "Application period 14 December 2026–7 January 2027; attachments due 14 January. Scholarship decision accompanies admission.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "Tampere University Tuition Fee Scholarship 2027. Selected applicants receive 50% of tuition fees for the programme duration; only a limited number are awarded, and some programmes make no awards. 2027 master’s tuition is €12,000/year.",
+      "officialUrl": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
+      "applicationUrl": null,
+      "applicationProcedure": null,
+      "applicationFee": "Unknown; no scholarship fee statement found on the checked official page.",
+      "status": "officially_sourced",
+      "missing": [
+        "Exact scholarship application fee and spouse/dependant support are not stated. Verify student/dependant immigration separately."
+      ],
+      "sources": [
+        {
+          "url": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
+          "covers": "Official award eligibility, award terms, application route and cycle information."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "tampere-early-bird-discount-2027",
+      "name": "Tampere University Early Bird Tuition Discount 2027",
+      "provider": "Tampere University",
+      "providerType": "university",
+      "countryCode": "FI",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "English-taught master’s programmes"
+      ],
+      "fundingType": "tuition discount",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "€2,000 first-year tuition reduction only; no stipend."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Eligibility",
+          "detail": "Fee-paying admitted student who has not received Tampere University tuition scholarship; accept offer and pay reduced fee within 21 days of admission.",
+          "mandatory": true
+        }
+      ],
+      "english": "Programme-specific English requirements.",
+      "documents": [
+        "Master’s admission application and required attachments; accept offer and pay within the provider’s 21-day window."
+      ],
+      "cycle": {
+        "label": "2027 autumn intake",
+        "opens": "2026-12-14",
+        "closes": "2027-01-07",
+        "notes": "Scholarship/early-bird dates depend on the offer; official page says the €2,000 offer is available to fee-paying students not receiving the scholarship.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "Tampere University Early Bird Tuition Discount 2027. €2,000 reduction in first-year tuition for fee-paying students who are not awarded a Tampere University scholarship and accept/pay within 21 days of the admission information.",
+      "officialUrl": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
+      "applicationUrl": null,
+      "applicationProcedure": null,
+      "applicationFee": "Unknown; no scholarship fee statement found on the checked official page.",
+      "status": "officially_sourced",
+      "missing": [
+        "Exact scholarship application fee and spouse/dependant support are not stated. Verify student/dependant immigration separately."
+      ],
+      "sources": [
+        {
+          "url": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
+          "covers": "Official award eligibility, award terms, application route and cycle information."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "daad-master-studies-all-disciplines-2027",
+      "name": "DAAD Study Scholarships for Master Studies in All Academic Disciplines 2027/28",
+      "provider": "German Academic Exchange Service (DAAD)",
+      "providerType": "public_agency",
+      "countryCode": "DE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Master’s programmes in all academic disciplines at state or state-recognised German universities; host programme must fit the scholarship route"
+      ],
+      "fundingType": "stipend",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "€992 monthly graduate stipend; €460 annual study allowance; health/accident/liability insurance support; travel allowance on application; conditional rent and accompanying-family allowance."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Eligibility",
+          "detail": "First degree by start of funding; up to 6-year degree age guideline; English/German proof for chosen programme; resident in Germany no longer than 15 months at deadline; third-country applicants should contact DAAD for country-specific rules. Bangladesh-specific programme-country confirmation not resolved in the public selector.",
+          "mandatory": true
+        }
+      ],
+      "english": "Language proof for programme language; accepted certificates depend on selected programme and DAAD country-specific rules.",
+      "documents": [
+        "CV (max 3 pages), 1–3 page motivation, university admission letter (or later), transcripts, degree certificate, language proof, university-teacher recommendation, translations; DAAD portal."
+      ],
+      "cycle": {
+        "label": "2027/28 funding round",
+        "opens": "2026-06-01",
+        "closes": "2026-12-01",
+        "notes": "Official deadline 1 December 2026; selection March 2027; funding from October 2027. Only winter-semester starts.",
+        "academicYear": "2027/28",
+        "intake": "Winter semester 2027",
+        "confirmedClosed": false
+      },
+      "summary": "DAAD Study Scholarships for Master Studies in All Academic Disciplines 2027/28. DAAD does not cover tuition fees; host university tuition and semester charges must be checked independently.",
+      "officialUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50026200",
+      "applicationUrl": null,
+      "applicationProcedure": null,
+      "applicationFee": "Unknown; no scholarship fee statement found on the checked official page.",
+      "status": "officially_sourced",
+      "missing": [
+        "Exact scholarship application fee and spouse/dependant support are not stated. Verify student/dependant immigration separately."
+      ],
+      "sources": [
+        {
+          "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50026200",
+          "covers": "Official award eligibility, award terms, application route and cycle information."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "friedrich-ebert-international-students-masters",
+      "name": "Friedrich Ebert Foundation Scholarship for International Students",
+      "provider": "Friedrich Ebert Foundation",
+      "providerType": "university",
+      "countryCode": "DE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Master’s programmes in any subject at a state-recognised German institution"
+      ],
+      "fundingType": "stipend",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "€992 monthly base amount; health-insurance costs; conditional child allowance of €160/month as listed by DAAD. No spouse allowance stated."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Eligibility",
+          "detail": "International applicants from eligible Global South countries including Asia; must already study in Germany, demonstrate above-average results and social/political engagement aligned with social democracy; German language at least DSH2/TestDaF4/Goethe C1/DSD II/telc C1 Hochschule even for English-taught programmes. Confirm country through provider selector.",
+          "mandatory": true
+        }
+      ],
+      "english": "Strong German required (minimum specified equivalency); English requirements set by degree programme.",
+      "documents": [
+        "Online FES scholarship application; academic records, proof of German and engagement evidence per current provider instructions. Exact country-specific list must be confirmed."
+      ],
+      "cycle": {
+        "label": "recurring application procedures",
+        "opens": null,
+        "closes": null,
+        "notes": "Provider accepts applications year-round but uses specific timelines; no next exact deadline on the checked DAAD record.",
+        "academicYear": null,
+        "intake": "Master’s study in Germany",
+        "confirmedClosed": false
+      },
+      "summary": "Friedrich Ebert Foundation Scholarship for International Students. Scholarship does not itself state tuition coverage; university charges remain separate.",
+      "officialUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=10000153",
+      "applicationUrl": null,
+      "applicationProcedure": null,
+      "applicationFee": "Unknown; no scholarship fee statement found on the checked official page.",
+      "status": "officially_sourced",
+      "missing": [
+        "Exact scholarship application fee and spouse/dependant support are not stated. Verify student/dependant immigration separately."
+      ],
+      "sources": [
+        {
+          "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=10000153",
+          "covers": "Official award eligibility, award terms, application route and cycle information."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "kaist-international-graduate-scholarship",
+      "name": "KAIST Scholarship for International Graduate Students",
+      "provider": "Korea Advanced Institute of Science and Technology (KAIST)",
+      "providerType": "university",
+      "countryCode": "KR",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "International graduate programmes across KAIST departments except the named GDI-GTIP track"
+      ],
+      "fundingType": "full funding",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "Full tuition; monthly stipend varies by department/research involvement; national health insurance."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Eligibility",
+          "detail": "Open to international graduate applicants in eligible departments; select KAIST Scholarship in the admission application; department/advisor funding conditions apply.",
+          "mandatory": true
+        }
+      ],
+      "english": "Programme-specific English-language requirements.",
+      "documents": [
+        "International graduate admission application, academic records, recommendation and required programme documents; choose KAIST Scholarship as financial resource."
+      ],
+      "cycle": {
+        "label": "spring/fall graduate admission",
+        "opens": null,
+        "closes": null,
+        "notes": "KAIST publishes spring and fall admission rounds; no 2028 schedule verified. Applicants are considered through the graduate application.",
+        "academicYear": null,
+        "intake": "Spring or fall entry",
+        "confirmedClosed": false
+      },
+      "summary": "KAIST Scholarship for International Graduate Students. Full tuition coverage; stipend amount varies by college, research participation and advisor. National health insurance is included.",
+      "officialUrl": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship/",
+      "applicationUrl": null,
+      "applicationProcedure": null,
+      "applicationFee": "Unknown; no scholarship fee statement found on the checked official page.",
+      "status": "officially_sourced",
+      "missing": [
+        "Exact scholarship application fee and spouse/dependant support are not stated. Verify student/dependant immigration separately."
+      ],
+      "sources": [
+        {
+          "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship/",
+          "covers": "Official award eligibility, award terms, application route and cycle information."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "kaist-global-presidential-scholarship-masters",
+      "name": "KAIST Global Presidential Scholarship (KGPS) for Master’s Students",
+      "provider": "Korea Advanced Institute of Science and Technology (KAIST)",
+      "providerType": "university",
+      "countryCode": "KR",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "International master’s and integrated master’s/PhD degrees in eligible KAIST departments"
+      ],
+      "fundingType": "full funding",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "Full tuition; KRW 1,000,000/month for four regular semesters; no separate application."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Eligibility",
+          "detail": "International applicant to eligible KAIST master’s or integrated programme; select KAIST Scholarship; top candidates may be recommended by department head. GDI-GTIP track excluded.",
+          "mandatory": true
+        }
+      ],
+      "english": "Programme-specific English-language requirements.",
+      "documents": [
+        "International graduate application, required academic documents and recommendations; no separate KGPS application."
+      ],
+      "cycle": {
+        "label": "spring/fall graduate admission",
+        "opens": null,
+        "closes": null,
+        "notes": "KGPS is a named automatic-selection track under KAIST graduate admission. No 2028 dates announced.",
+        "academicYear": null,
+        "intake": "Spring or fall entry",
+        "confirmedClosed": false
+      },
+      "summary": "KAIST Global Presidential Scholarship (KGPS) for Master’s Students. Full tuition and KRW 1,000,000 monthly stipend for four regular semesters. Highly competitive; automatic consideration through KAIST scholarship application.",
+      "officialUrl": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship/",
+      "applicationUrl": null,
+      "applicationProcedure": null,
+      "applicationFee": "Unknown; no scholarship fee statement found on the checked official page.",
+      "status": "officially_sourced",
+      "missing": [
+        "Exact scholarship application fee and spouse/dependant support are not stated. Verify student/dependant immigration separately."
+      ],
+      "sources": [
+        {
+          "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship/",
+          "covers": "Official award eligibility, award terms, application route and cycle information."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "gist-international-graduate-scholarship",
+      "name": "GIST Scholarship for International Graduate Students",
+      "provider": "Gwangju Institute of Science and Technology",
+      "providerType": "university",
+      "countryCode": "KR",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "International research master’s and doctoral programmes, including computing/AI engineering programmes"
+      ],
+      "fundingType": "full funding",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "Full tuition waiver; monthly student allowances, research assistantship, health-insurance support and one-way flight reimbursement are listed; stipend amounts and eligibility conditions vary and require current funding schedule."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Eligibility",
+          "detail": "International graduate admission and accepted programme; scholarship is automatic. English proof required except specified exemptions; IELTS minimum 6.5 or accepted equivalent on the published FAQ; current term and document rules govern.",
+          "mandatory": true
+        }
+      ],
+      "english": "IELTS 6.5, TOEFL iBT 80, PBT 550, TOEIC 750, or NEW TEPS 285 on the checked FAQ, with limited conditional-admission exceptions.",
+      "documents": [
+        "Graduate admission application, degree/transcript and English evidence, recommendations and programme-specific documents; documents in English; apply online."
+      ],
+      "cycle": {
+        "label": "2027 spring intake",
+        "opens": "2026-09-07",
+        "closes": "2026-10-07",
+        "notes": "Official application closed 7 October 2026 at 17:00 KST; results and enrollment dates are in the official notice.",
+        "academicYear": "2027",
+        "intake": "Spring 2027",
+        "confirmedClosed": true
+      },
+      "summary": "GIST Scholarship for International Graduate Students. International graduate students receive full tuition waiver without separate scholarship application. One-time KRW 680,000 matriculation fee is charged to newly admitted students unless exempt. Monthly allowances and other support have differing conditions.",
+      "officialUrl": "https://www.gist.ac.kr/iadm/html/sub05/0503.html",
+      "applicationUrl": null,
+      "applicationProcedure": null,
+      "applicationFee": "Unknown; no scholarship fee statement found on the checked official page.",
+      "status": "officially_sourced",
+      "missing": [
+        "Exact scholarship application fee and spouse/dependant support are not stated. Verify student/dependant immigration separately."
+      ],
+      "sources": [
+        {
+          "url": "https://www.gist.ac.kr/iadm/html/sub05/0503.html",
+          "covers": "Official award eligibility, award terms, application route and cycle information."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "posco-global-scholarship-korea",
+      "name": "POSCO Global Scholarship in Korea",
+      "provider": "POSCO TJ Park Foundation",
+      "providerType": "university",
+      "countryCode": "KR",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Master’s or doctoral programmes at Korean graduate schools; admission institution recommendation required"
+      ],
+      "fundingType": "full funding",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "Full tuition; KRW 1,000,000 monthly for 22 months; KRW 1,000,000 one-time settlement amount; national health insurance and other listed support."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Eligibility",
+          "detail": "Non-Korean nationality; admitted to a Korean graduate school master’s programme and recommended by that institution; only nationalities designated by the Foundation qualify and list may change. Bangladeshi status must be checked against current designation list.",
+          "mandatory": true
+        }
+      ],
+      "english": "University-specific English requirements.",
+      "documents": [
+        "Apply to a Korean graduate school; after admission, the institution submits recommendation to the Foundation. The Foundation publishes a multi-stage selection process."
+      ],
+      "cycle": {
+        "label": "2027 scholarship selection",
+        "opens": null,
+        "closes": null,
+        "notes": "Foundation lists a recurring annual selection; institution admission/recommendation is scheduled around November–December, interviews around January and decisions around February. Exact 2027 candidate dates not published.",
+        "academicYear": "2027",
+        "intake": "Master’s entry in 2027",
+        "confirmedClosed": false
+      },
+      "summary": "POSCO Global Scholarship in Korea. Master’s: full tuition for four semesters and KRW 1,000,000/month living expenses for 22 months; KRW 1,000,000 settlement allowance and NHIS support. Recipient nationalities can change.",
+      "officialUrl": "https://postf.org/en/asia/abroad/business",
+      "applicationUrl": null,
+      "applicationProcedure": null,
+      "applicationFee": "Unknown; no scholarship fee statement found on the checked official page.",
+      "status": "officially_sourced",
+      "missing": [
+        "Exact scholarship application fee and spouse/dependant support are not stated. Verify student/dependant immigration separately."
+      ],
+      "sources": [
+        {
+          "url": "https://postf.org/en/asia/abroad/business",
+          "covers": "Official award eligibility, award terms, application route and cycle information."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "adb-japan-scholarship-program",
+      "name": "ADB–Japan Scholarship Program (designated master’s courses)",
+      "provider": "Asian Development Bank / Government of Japan",
+      "providerType": "university",
+      "countryCode": "JP",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Approved master’s courses in science and technology, computer science, engineering, business/management and development fields at designated institutions"
+      ],
+      "fundingType": "full funding",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "Full tuition; subsistence allowance including housing; books/materials; medical insurance; travel; possible thesis grant. No spouse/dependant support specified."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Eligibility",
+          "detail": "Bangladeshi citizen of an eligible ADB borrowing/ODA country; designated approved course admission; bachelor’s degree with superior record; at least two years post-degree full-time experience; English proficiency; ordinarily age 35 or younger; return to home country for at least two years; not already enrolled in graduate study.",
+          "mandatory": true
+        }
+      ],
+      "english": "Oral and written English proficiency sufficient for the selected programme; specific tests are institution-defined.",
+      "documents": [
+        "Apply to an approved designated institution, obtain its application form, submit required institutional documents and JSP information sheet; exact checklist varies."
+      ],
+      "cycle": {
+        "label": "2027 partner-institution cycles",
+        "opens": null,
+        "closes": null,
+        "notes": "No single scholarship deadline: designated institutions set dates. The 2027 cycle has institution-specific deadlines; no common 2028 call or timeline was verified.",
+        "academicYear": "2027",
+        "intake": "Institution-specific master’s entry",
+        "confirmedClosed": false
+      },
+      "summary": "ADB–Japan Scholarship Program (designated master’s courses). Full tuition, monthly subsistence including housing, books/materials, medical insurance and travel; thesis-preparation support may be available. Institution-specific course and application dates apply.",
+      "officialUrl": "https://www.adb.org/work-with-us/careers/japan-scholarship-program",
+      "applicationUrl": null,
+      "applicationProcedure": null,
+      "applicationFee": "Unknown; no scholarship fee statement found on the checked official page.",
+      "status": "officially_sourced",
+      "missing": [
+        "Exact scholarship application fee and spouse/dependant support are not stated. Verify student/dependant immigration separately."
+      ],
+      "sources": [
+        {
+          "url": "https://www.adb.org/work-with-us/careers/japan-scholarship-program",
+          "covers": "Official award eligibility, award terms, application route and cycle information."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "tudelft-van-effen-excellence-2027",
+      "name": "Justus & Louise van Effen Excellence Scholarship 2027",
+      "provider": "TU Delft University Fund",
+      "providerType": "university",
+      "countryCode": "NL",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Two-year regular TU Delft MSc programmes, excluding international joint programmes"
+      ],
+      "fundingType": "full funding",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "Full tuition; living-cost contribution pegged to IND requirement; two awards per faculty; no dependent allowance stated."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Eligibility",
+          "detail": "Excellent international applicant conditionally admitted to a regular 2-year MSc; very strong academic record (top 10% indication); complete application before scholarship deadline; English language certificate included unless exempt.",
+          "mandatory": true
+        }
+      ],
+      "english": "TU Delft admission English requirements; English test result must be in the scholarship file by deadline unless exempt.",
+      "documents": [
+        "Complete MSc admission application; scholarship form; one reference letter; English test evidence or verified exemption."
+      ],
+      "cycle": {
+        "label": "2027 autumn intake",
+        "opens": "2026-10-15",
+        "closes": "2026-12-01",
+        "notes": "Scholarship deadline 1 December 2026 at 23:59 CET; admission and funding conditional on meeting course criteria.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "Justus & Louise van Effen Excellence Scholarship 2027. Full tuition for the MSc and living-cost contribution. For 2026–27 the official living-cost amount is €14,200; the provider updates it annually. At least 48/60 ECTS required after year one for year-two support.",
+      "officialUrl": "https://www.tudelft.nl/onderwijs/studievoorlichting/praktische-zaken/scholarships",
+      "applicationUrl": null,
+      "applicationProcedure": null,
+      "applicationFee": "Unknown; no scholarship fee statement found on the checked official page.",
+      "status": "officially_sourced",
+      "missing": [
+        "Exact scholarship application fee and spouse/dependant support are not stated. Verify student/dependant immigration separately."
+      ],
+      "sources": [
+        {
+          "url": "https://www.tudelft.nl/onderwijs/studievoorlichting/praktische-zaken/scholarships",
+          "covers": "Official award eligibility, award terms, application route and cycle information."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "tudelft-microelectronics-scholarship-2027",
+      "name": "TU Delft Microelectronics Scholarship 2027",
+      "provider": "TU Delft EEMCS Faculty / Microelectronics Department",
+      "providerType": "university",
+      "countryCode": "NL",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Regular TU Delft MSc Electrical Engineering, Microelectronics track"
+      ],
+      "fundingType": "partial tuition support",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "Partial tuition support; up to two awards; no stipend or spouse support stated."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Eligibility",
+          "detail": "Excellent international applicant admitted to regular two-year TU Delft MSc Electrical Engineering Microelectronics track; cumulative bachelor’s GPA at least 80% of scale maximum; scholarship application by deadline.",
+          "mandatory": true
+        }
+      ],
+      "english": "English test evidence included by deadline unless exempt under programme rules.",
+      "documents": [
+        "MSc admission application, scholarship application form, one reference letter, English certificate or exemption."
+      ],
+      "cycle": {
+        "label": "2027 autumn intake",
+        "opens": "2026-10-15",
+        "closes": "2026-12-01",
+        "notes": "Official deadline 1 December 2026 at 23:59 CET; course-specific award, not a general CSE scholarship.",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "confirmedClosed": false
+      },
+      "summary": "TU Delft Microelectronics Scholarship 2027. Partial tuition support; amount not stated. Up to two awards. Year-two extension requires an 8.0/10 average. A 9/10 or higher MSc thesis may lead to an offered PhD position in the department.",
+      "officialUrl": "https://www.tudelft.nl/onderwijs/studievoorlichting/praktische-zaken/scholarships",
+      "applicationUrl": null,
+      "applicationProcedure": null,
+      "applicationFee": "Unknown; no scholarship fee statement found on the checked official page.",
+      "status": "officially_sourced",
+      "missing": [
+        "Exact scholarship application fee and spouse/dependant support are not stated. Verify student/dependant immigration separately."
+      ],
+      "sources": [
+        {
+          "url": "https://www.tudelft.nl/onderwijs/studievoorlichting/praktische-zaken/scholarships",
+          "covers": "Official award eligibility, award terms, application route and cycle information."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "sydney-rtp-international-research-masters-2028",
+      "name": "University of Sydney RTP International Scholarship Package (Research Master’s)",
+      "provider": "Australian Government / University of Sydney",
+      "providerType": "university",
+      "countryCode": "AU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Higher degree by research, including Master’s by Research in eligible computing/engineering research areas"
+      ],
+      "fundingType": "full funding",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "AU$44,293 yearly stipend at 2027 rate; relocation/thesis allowance; full research-master’s tuition fee offset; single OSHC. No spouse OSHC is included."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Eligibility",
+          "detail": "International applicant admitted to eligible full-time higher-degree-by-research course; strong academic merit and research experience; apply for admission and separate scholarship form by research-period deadline.",
+          "mandatory": true
+        }
+      ],
+      "english": "English requirements are set by the research degree and faculty.",
+      "documents": [
+        "Research proposal, CV, academic transcripts, supervisor/course application, referee reports and RTP scholarship application form."
+      ],
+      "cycle": {
+        "label": "2028 research periods 1 and 2",
+        "opens": "2027-09-10",
+        "closes": "2027-09-10",
+        "notes": "Official 2028 deadline: 10 September 2027; outcomes start 16 November and finalise 20 December 2027. 2028 research periods 3–4 timing is explicitly estimated by the university.",
+        "academicYear": "2028",
+        "intake": "Research Periods 1–2 2028",
+        "confirmedClosed": false
+      },
+      "summary": "University of Sydney RTP International Scholarship Package (Research Master’s). RTP stipend is AU$44,293/year at the 2027 rate; RTP fee offset covers 100% tuition for up to 33 months for a research master’s and includes single OSHC. Scholarship award is competitive.",
+      "officialUrl": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+      "applicationUrl": null,
+      "applicationProcedure": null,
+      "applicationFee": "Unknown; no scholarship fee statement found on the checked official page.",
+      "status": "officially_sourced",
+      "missing": [
+        "Exact scholarship application fee and spouse/dependant support are not stated. Verify student/dependant immigration separately."
+      ],
+      "sources": [
+        {
+          "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+          "covers": "Official award eligibility, award terms, application route and cycle information."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "waterloo-international-masters-award-excellence",
+      "name": "University of Waterloo International Master’s Award of Excellence",
+      "provider": "University of Waterloo",
+      "providerType": "university",
+      "countryCode": "CA",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Research-based international master’s programmes, including Cheriton Computer Science research degrees"
+      ],
+      "fundingType": "partial stipend",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "CAD 2,500 per term for maximum five terms; tuition coverage is not stated in the award page."
+        }
+      ],
+      "bangladeshEligibility": "eligible",
+      "eligibility": [
+        {
+          "label": "Eligibility",
+          "detail": "Eligible international master’s student normally entering a research-based graduate programme; faculty nominates within its allocation; academic excellence. Course-based master’s awards are not confirmed.",
+          "mandatory": true
+        }
+      ],
+      "english": "Programme-specific English requirements.",
+      "documents": [
+        "Apply to eligible research master’s programme; no separate IMAE application is required; faculty considers eligible applicants automatically."
+      ],
+      "cycle": {
+        "label": "admission-linked recurring award",
+        "opens": null,
+        "closes": null,
+        "notes": "No separate scholarship deadline; depends on programme admission and faculty allocation. Current verified amount is CAD 2,500 per term for up to five terms.",
+        "academicYear": null,
+        "intake": "Research master’s entry",
+        "confirmedClosed": false
+      },
+      "summary": "University of Waterloo International Master’s Award of Excellence. CAD 2,500 per term for up to five terms; awarded through faculty nomination based on admission application merit and faculty allocation. Does not by itself state tuition coverage.",
+      "officialUrl": "https://uwaterloo.ca/current-graduate-students/awards-and-funding/international-student-funding",
+      "applicationUrl": null,
+      "applicationProcedure": null,
+      "applicationFee": "Unknown; no scholarship fee statement found on the checked official page.",
+      "status": "officially_sourced",
+      "missing": [
+        "Exact scholarship application fee and spouse/dependant support are not stated. Verify student/dependant immigration separately."
+      ],
+      "sources": [
+        {
+          "url": "https://uwaterloo.ca/current-graduate-students/awards-and-funding/international-student-funding",
+          "covers": "Official award eligibility, award terms, application route and cycle information."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "postech-ruth-satter-international-graduate-scholarship",
+      "name": "Ruth L. Satter Scholarship for Asian Women Graduate Students",
+      "provider": "POSTECH",
+      "providerType": "university",
+      "countryCode": "KR",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Newly admitted Asian female international graduate students in POSTECH graduate programmes, including CSE"
+      ],
+      "fundingType": "partial stipend",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "KRW 5,000,000 per year for up to one master’s year; three recipients per year. No spouse support stated."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Eligibility",
+          "detail": "Newly admitted Asian female international graduate student; selection by POSTECH; subject to annual availability. Bangladeshi women are within Asian nationality scope but current call/nominations must be verified.",
+          "mandatory": true
+        }
+      ],
+      "english": "Programme-specific English requirements.",
+      "documents": [
+        "Graduate admission application; scholarship selection is administered by POSTECH Student Affairs. Confirm any additional materials with the university."
+      ],
+      "cycle": {
+        "label": "recurring annual scholarship",
+        "opens": null,
+        "closes": null,
+        "notes": "POSTECH lists three awards per year; no 2027 deadline or application instructions are published on the reviewed page.",
+        "academicYear": null,
+        "intake": "Master’s programme at POSTECH",
+        "confirmedClosed": false
+      },
+      "summary": "Ruth L. Satter Scholarship for Asian Women Graduate Students. KRW 5,000,000 per year, awarded for up to one year for a master’s programme; no tuition coverage stated for this award.",
+      "officialUrl": "https://adm-g.postech.ac.kr/ENG/graduate-info/support-policy/",
+      "applicationUrl": null,
+      "applicationProcedure": null,
+      "applicationFee": "Unknown; no scholarship fee statement found on the checked official page.",
+      "status": "officially_sourced",
+      "missing": [
+        "Exact scholarship application fee and spouse/dependant support are not stated. Verify student/dependant immigration separately."
+      ],
+      "sources": [
+        {
+          "url": "https://adm-g.postech.ac.kr/ENG/graduate-info/support-policy/",
+          "covers": "Official award eligibility, award terms, application route and cycle information."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
     }
   ]
 }

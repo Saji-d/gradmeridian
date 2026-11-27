@@ -228,7 +228,7 @@ test("checks the recovered official sources conservatively", () => {
 
 test("counts only cycle-bound verified rules against the bundled catalogue", () => {
   const covered = eligibilityCoverage(scholarships.items, "2026-11-27");
-  expect(scholarships.items).toHaveLength(54);
+  expect(scholarships.items).toHaveLength(78);
   expect(covered).toHaveLength(25);
   expect(scholarships.items.filter((award) => !covered.includes(award)).map(({ slug }) => slug).sort()).toEqual([
     "axel-adler-scholarship-2027", "bonn-deutschlandstipendium-2026", "codas-scholarships-2027",
@@ -245,6 +245,15 @@ test("counts only cycle-bound verified rules against the bundled catalogue", () 
     "oxford-clarendon", "padua-international-excellence-2026", "padua-regional-scholarship-2026",
     "polimi-gold-scholarship-2027", "polimi-platinum-scholarship-2027",
     "stockholm-university-scholarship-scheme-2027", "turku-masters-continuing-student-scholarship-2027",
+    "umea-international-scholarship-2027", "karlstad-global-scholarship-2027", "karlstad-eh-international-scholarship-2027",
+    "karlstad-erna-gruppen-scholarship-2027", "karlstad-infrakraft-scholarship-2027", "karlstad-lofbergs-scholarship-2027",
+    "karlstad-uddeholms-scholarship-2027", "chalmers-ipoet-scholarship-2027", "chalmers-avancez-scholarship-2027",
+    "helsinki-master-scholarship-2027-batch2", "tampere-masters-scholarship-2027-batch2", "tampere-early-bird-discount-2027",
+    "daad-master-studies-all-disciplines-2027", "friedrich-ebert-international-students-masters", "kaist-international-graduate-scholarship",
+    "kaist-global-presidential-scholarship-masters", "gist-international-graduate-scholarship", "posco-global-scholarship-korea",
+    "adb-japan-scholarship-program", "tudelft-van-effen-excellence-2027", "tudelft-microelectronics-scholarship-2027",
+    "sydney-rtp-international-research-masters-2028", "waterloo-international-masters-award-excellence",
+    "postech-ruth-satter-international-graduate-scholarship",
   ]);
   expect(eligibilityCoverage(scholarships.items, "2027-11-28")).toHaveLength(25);
   expect(eligibilityCoverage(scholarships.items, "2027-11-29")).toHaveLength(0);
