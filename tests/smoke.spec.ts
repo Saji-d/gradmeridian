@@ -96,6 +96,7 @@ test("shares filter and pagination state and connects country profiles", async (
   await expect(page).toHaveURL(/sort=country&page=3/);
   await expect(page.getByText("Page 3 of 4")).toBeVisible();
   await page.getByText("More filters").click();
+  await page.getByText("Dates and provider").click();
   await page.getByLabel("Provider type").selectOption("university");
   await page.getByRole("button", { name: "Search" }).click();
   await expect(page).toHaveURL(/type=university/);
