@@ -1,5 +1,7 @@
 # Implementation status
 
+**Frontend v2 (preview).** The [Field Notes redesign](REDESIGN_V2.md) updates the navigation, catalogue, application workspace and IELTS Academy using two themes and bundled typefaces. The production layout remains the Phase B release until the owner approves the preview and the redesign is merged.
+
 **Personal eligibility (PR #19).** The bundled rulebook covers selected criteria for 25 of 29 awards. The [official-source audit](ELIGIBILITY_MATCHING.md) records cycle scope, evidence expiry and unresolved conditions. Visitors can check their own answers in browser memory. Signed-in owners use their saved profile. Academic eligibility, funding suitability and spouse immigration are assessed separately.
 
 The bundled seed marks the UBC Mastercard Foundation Scholars Winter 2027 cycle closed. The hosted catalogue is published separately. Use the [owner-only catalogue import](DEPLOYMENT.md#hosted-database-setup) to publish the corrected cycle to production.

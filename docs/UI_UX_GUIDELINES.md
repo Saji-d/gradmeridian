@@ -2,17 +2,17 @@
 
 GradMeridian is an academic intelligence tool: readable, compact and practical, not a generic dashboard. The globe mark uses a meridian and an equator. Keep the brand name visible next to it.
 
-Use the semantic tokens in `src/app/globals.css`. Light mode is cool paper with navy text and one cobalt accent. Dark mode is deep navy with a periwinkle accent. Green, amber and grey carry application status only. Body text is Atkinson Hyperlegible Next and headings are Bricolage Grotesque, both self-hosted by Next.js at build time. The Content Security Policy forbids inline styles, so style with classes.
+Use the semantic tokens in `src/app/globals.css`. Light mode uses chalk, forest and white reading surfaces. Dark mode uses graphite, spruce and celadon. Status badges keep textual labels and distinct semantic colors. Body text is DM Sans and headings are Source Serif 4, bundled with their licenses and served through Next.js. See the [v2 design record](REDESIGN_V2.md). The Content Security Policy forbids inline styles, so style with classes.
 
 ## Listings
 
 - A row answers "can I apply, by when, what does it pay" before it is opened: status, deadline in Asia/Dhaka, funding, tuition coverage, living support, Bangladeshi eligibility, application fee and verification date. Longer text goes in the row's disclosure.
 - Unknown is shown as "Not verified" or "Not researched yet". It is never zero, free or confirmed.
-- The signature element is the twelve-month deadline strip. Keep other decoration quiet.
+- Keep the twelve-month deadline strip close to the scholarship filters and results. Use ruled rows and tabular numerals for dates and financial values.
 
 ## Overview and long pages
 
-- The overview shows what is due next. Personal blocks are client-only and read browser storage after mounting. An empty browser gets starting actions, never zero counts.
+- The overview pairs scholarship discovery with the upcoming deadline ledger and follows with saved work. Personal blocks are client-only and read browser storage after mounting. An empty browser gets starting actions, never zero counts.
 - Catalogue rows reuse the scholarship row: title, place, short facts, notes, verification date. Counts of nothing read "None listed here". A ranking appears only as a recorded provider and edition.
 - Filtered lists show a result count, one removable chip per filter and an empty state with a way back.
 - Long lists show the first few items and a "Show all" button (`ShowMore`). Long forms use disclosure sections whose closed fields still submit, and an invalid field opens its section.
@@ -21,7 +21,7 @@ Use the semantic tokens in `src/app/globals.css`. Light mode is cool paper with 
 
 ## Navigation and interaction
 
-- Keep Study Abroad and IELTS Academy in a shared header. The chosen module controls the sidebar. On compact screens, expose contextual links through a keyboard-operable disclosure.
+- Keep Study Abroad and IELTS Academy in a shared header. The chosen module controls the sidebar. On compact screens, expose the same route groups through a keyboard-operable disclosure that shows the current location.
 - Links that stand on their own are at least 44px tall on touch and narrow screens. Links inside a sentence follow the text.
 - The compact menu is grouped like the sidebar. Workspace tabs use chips with `aria-current`.
 - Use the shadcn-derived Button for actions, links for navigation and labeled native inputs for filters. Preserve 44px controls and visible focus indicators. Form filters use URL query parameters so the results can be shared.
