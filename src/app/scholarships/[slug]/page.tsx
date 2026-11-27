@@ -54,6 +54,7 @@ export default async function ScholarshipDetail({ params }: Props) {
   <aside className="dossier-deadline" aria-label="Application summary">
     <div>
       <p><strong>{windowLabels[applicationWindow(item, now)] ?? applicationWindow(item, now)}</strong></p>
+      {item.cycle && <p className="muted">Catalogue cycle: {item.cycle.label}</p>}
       <p>{shortDeadline(item.cycle) ?? "No deadline recorded"}</p>
       <p className="muted">{countdown(item.cycle, now)}</p>
       <p><a className={buttonVariants()} href={item.applicationUrl ?? item.officialUrl}>

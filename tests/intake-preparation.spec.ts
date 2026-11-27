@@ -10,6 +10,7 @@ for (const width of [390, 1280]) {
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width);
 
     await page.goto("/scholarships?prepare=2028&q=chevening");
+    await expect(page.getByText("Catalogue cycle: 2027/28", { exact: true })).toBeVisible();
     await page.getByRole("link", { name: /Chevening Scholarships/ }).click();
     const preparation = page.locator("#intake-preparation");
     if (process.env.OWNER_TEST_INTAKE !== "1") await expect(preparation.getByText("Tentative 2028 window.")).toBeVisible();

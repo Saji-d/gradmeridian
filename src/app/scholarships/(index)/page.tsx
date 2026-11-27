@@ -141,6 +141,7 @@ export default async function ScholarshipList({ searchParams }: {
       {params.has("region") && <input type="hidden" name="region" value={params.get("region")!} />}
     </form>
   </>;
+  const preparing = params.get("prepare") === "2028";
   const listing = <section className="award-results" key={pageLink(page)} aria-label="Scholarship search results">
     <div className="section-heading results"><h2>{total} {total === 1 ? "scholarship" : "scholarships"}</h2>
       <p className="muted results-note">Closed cycles are listed last.</p>
@@ -151,7 +152,7 @@ export default async function ScholarshipList({ searchParams }: {
         <span className="sr-only">Remove filter </span>{text} <X size={14} aria-hidden="true" /></Link></li>)}
       <li><Link className="chip" href="/scholarships">Clear all filters</Link></li>
     </ul>}
-    {items.length ? <div className="awards">{items.map((item) => <ScholarshipCard key={item.slug} item={item} now={now}
+    {items.length ? <div className="awards">{items.map((item) => <ScholarshipCard key={item.slug} item={item} now={now} showCycle={preparing}
       universities={universities.filter((entry) => entry.scholarshipSlugs.includes(item.slug)).map(({ slug, name }) => ({ slug, name }))} />)}</div>
       : <p className="empty">{catalog.items.length
         ? "No scholarships match these filters. Try a different search or clear the filters."
@@ -162,7 +163,6 @@ export default async function ScholarshipList({ searchParams }: {
       {page < pages && <Link href={pageLink(page + 1)} rel="next">Next page</Link>}
     </nav>}
   </section>;
-  const preparing = params.get("prepare") === "2028";
   return <div className="funding-search">
     <Heading title={preparing ? "2028 Intake Preparation" : "Scholarships"} description={preparing
       ? "Explore master’s funding, including closed calls. Check each award for reviewed dates and tentative windows."
