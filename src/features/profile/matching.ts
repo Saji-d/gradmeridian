@@ -9,7 +9,7 @@ export type { State } from "./eligibility-rules";
 type Requirement = Result & { label: string; evidence?: Evidence };
 
 const australia: Evidence = {
-  url: "https://australiaawardsbangladesh.org/wp-content/uploads/sites/3/2026/01/Country-Profile-Intake-2027-Bangladesh-Final-30-11-2025-1.pdf",
+  url: "https://www.dfat.gov.au/sites/default/files/australia-awards-bangladesh-information-for-intake.pdf",
   reviewedOn: "2026-11-27",
   catalogueReviewedOn: "2026-11-25",
   cycle: "2027 entry",
@@ -143,6 +143,11 @@ function matchesEvidence(award: Scholarship, evidence: Evidence, today: string) 
     age >= 0 && age <= 366 * 86400000;
 }
 
+export function eligibilityCoverage(awards: Scholarship[], today: string) {
+  return awards.filter((award) => Object.hasOwn(rulebook, award.slug) &&
+    rulebook[award.slug].mandatory.some(({ evidence, unverifiable }) => !unverifiable && matchesEvidence(award, evidence, today)));
+}
+
 export function evaluate(award: Scholarship, profile: Profile, today: string) {
   if (bangladeshRoutes.has(award.slug) && profile.nationality !== "BD") {
     const requirement: Requirement = {
@@ -159,8 +164,10 @@ export function evaluate(award: Scholarship, profile: Profile, today: string) {
   }
   const reviewed = Object.hasOwn(rulebook, award.slug) ? rulebook[award.slug] : undefined;
   const rules = (reviewed?.mandatory ?? []).filter(({ evidence }) => matchesEvidence(award, evidence, today));
-  const requirements: Requirement[] = rules.map(({ label, evidence, evaluate }) =>
-    ({ label, evidence, ...evaluate(profile, today) }));
+  const requirements: Requirement[] = rules.map(({ label, evidence, evaluate, unverifiable }) => {
+    const result = evaluate(profile, today);
+    return { label, evidence, ...result, state: unverifiable ? "unknown" : result.state };
+  });
   for (const { label, detail, mandatory } of award.eligibility) {
     if (mandatory === false || requirements.some((entry) => entry.label === label)) continue;
     requirements.push({ label, state: "unknown", reason: detail });

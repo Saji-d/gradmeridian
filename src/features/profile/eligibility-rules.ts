@@ -3,12 +3,11 @@ import type { Profile } from "./profile";
 export type State = "satisfied" | "not satisfied" | "unknown" | "pending" | "not applicable";
 export type Result = { state: State; reason: string };
 export type Evidence = { url: string; reviewedOn: string; cycle: string; catalogueReviewedOn?: string };
-export type Rule = { label: string; evidence: Evidence; evaluate: (profile: Profile, today: string) => Result };
+export type Rule = { label: string; evidence: Evidence; evaluate: (profile: Profile, today: string) => Result; unverifiable?: true };
 export type Factor = Rule & { weight: number };
 export type ReviewedRules = { mandatory: Rule[]; alignment?: Factor[] };
 
 const commonwealth = new Set("BD BZ BW DM SZ FJ GA GM GH GD GY IN JM KE KI LS MW MY MV MU MS MZ NA NR NG PK PG RW SH LC VC WS SL SB ZA LK TZ TG TO TV UG VU ZM".split(" "));
-const euEea = new Set("AT BE BG HR CY CZ DK EE FI FR DE GR HU IS IE IT LV LI LT LU MT NL NO PL PT RO SK SI ES SE".split(" "));
 const africa = new Set("DZ AO BJ BW BF BI CV CM CF TD KM CG CD CI DJ EG GQ ER SZ ET GA GM GH GN GW KE LS LR LY MG MW ML MR MU MA MZ NA NE NG RW ST SN SC SL SO ZA SS SD TZ TG TN UG ZM ZW".split(" "));
 const siCountries = new Set("AM AZ BD BY BO BR CO EC EG ET GE GT ID IQ JO KE LR MY MX MD MA NG PE PH RW SN ZA TZ TH UG UA UZ VN ZM".split(" "));
 const siWomenCountries = new Set("BD ID KE MY NG PH RW ZA TH VN".split(" "));
@@ -19,13 +18,17 @@ function nationalityIn(countries: Set<string>, eligible: string, excluded: strin
       ? { state: "satisfied", reason: eligible }
       : { state: "not satisfied", reason: excluded };
 }
+const euEeaSwitzerland = new Set("AT BE BG HR CY CZ DK EE FI FR DE GR HU IS IE IT LV LI LT LU MT NL NO PL PT RO SK SI ES SE CH".split(" "));
 const outsideEurope = ({ nationality }: Profile): Result => {
   if (!nationality) return { state: "unknown", reason: "Add your citizenship and check any dual citizenship with the provider." };
-  const excluded = euEea.has(nationality) || nationality === "CH";
-  return excluded
+  return euEeaSwitzerland.has(nationality)
     ? { state: "not satisfied", reason: "The citizenship entered is outside the award’s eligible group." }
     : { state: "satisfied", reason: "The citizenship entered meets this condition. Check any dual citizenship with the provider." };
 };
+
+const lundCycleUnconfirmed = (): Result => ({
+  state: "unknown", reason: "Lund lists standing citizenship and fee requirements. Verify their application to the autumn 2027 call.",
+});
 
 function feeStatus(slug: string) {
   return ({ feePayingAwards, feeExemptAwards }: Profile): Result => {
@@ -39,9 +42,9 @@ function feeStatus(slug: string) {
   };
 }
 
-function makeRules(cycle: string, catalogueReviewedOn: string, url: string, checks: [string, Rule["evaluate"]][]): ReviewedRules {
+function makeRules(cycle: string, catalogueReviewedOn: string, url: string, checks: [string, Rule["evaluate"], true?][]): ReviewedRules {
   const evidence = { url, reviewedOn: "2026-11-27", cycle, catalogueReviewedOn };
-  return { mandatory: checks.map(([label, evaluate]) => ({ label, evaluate, evidence })) };
+  return { mandatory: checks.map(([label, evaluate, unverifiable]) => ({ label, evaluate, evidence, unverifiable })) };
 }
 
 const autumn = "Autumn 2027 admission";
@@ -56,7 +59,6 @@ export const feeAwards = {
   "tampere-tuition-scholarship-2027": "Tampere",
   "swedish-institute-global-professionals-2027": "Swedish Institute (Global Professionals)",
   "si-pioneering-women-stem-2027": "Swedish Institute (Women in STEM)",
-  "cambridge-trust-international-masters": "Cambridge Trust",
 };
 
 const feeCheck = (slug: keyof typeof feeAwards): [string, Rule["evaluate"]] => ["Tuition status", feeStatus(slug)];
@@ -70,7 +72,7 @@ export const expandedRules = {
     [["Nationality", outsideEurope], feeCheck("uppsala-global-scholarship-2027")]),
   "lund-global-scholarship-2027": makeRules(autumn, nordicReview,
     "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
-    [["Nationality", outsideEurope], feeCheck("lund-global-scholarship-2027")]),
+    [["Nationality", lundCycleUnconfirmed, true], ["Tuition status", lundCycleUnconfirmed, true]]),
   "liu-international-scholarship-2027": makeRules(autumn, nordicReview,
     "https://liu.se/en/article/scholarships", [feeCheck("liu-international-scholarship-2027"),
       ["Academic minimum", ({ cgpa, gradingScale }) => gradingScale !== 4 || cgpa == null
@@ -89,23 +91,31 @@ export const expandedRules = {
     [feeCheck("tampere-tuition-scholarship-2027")]),
   "swedish-institute-global-professionals-2027": makeRules("Autumn 2027 / 2027-28", "2026-11-26",
     "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
-    [["Citizenship", nationalityIn(siCountries,
-      "Bangladesh is one of the 34 eligible countries for this call.",
-      "The call lists 34 eligible countries; the citizenship entered is not among them.")],
+    [["Citizenship and public-sector exclusion", (profile, today) => {
+      if (profile.nationality === "BY" || profile.nationality === "GE") {
+        return { state: "unknown", reason: "The country is listed. SI excludes public-sector employees in Belarus and Georgia." };
+      }
+      return nationalityIn(siCountries, "The citizenship entered is on SI’s list for this call.",
+        "The citizenship entered is outside the 34 listed countries.")(profile, today);
+    }],
     feeCheck("swedish-institute-global-professionals-2027")]),
   "si-pioneering-women-stem-2027": makeRules("Autumn 2027 / 2027-28", "2026-11-26",
     "https://si.se/en/apply/scholarships/pioneeringwomeninstem/",
     [["Citizenship", nationalityIn(siWomenCountries,
-      "Bangladesh is one of the 10 eligible countries. The call is for women applicants; confirm that condition with SI.",
+      "The citizenship entered is on SI’s list. The call is for women applicants. Confirm that condition with SI.",
       "The call lists 10 eligible countries; the citizenship entered is not among them.")],
     feeCheck("si-pioneering-women-stem-2027")]),
   "france-excellence-eiffel": makeRules("2027 institutional campaign", "2026-11-26",
-    "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+    "https://www.utoulouse.fr/medias/fichier/guide-depot-candidatures-eiffel-2027-v2_1791366925144?ID_FICHE=1144462&INLINE=FALSE",
     [["Nationality", ({ nationality }) => !nationality
       ? { state: "unknown", reason: "Add your citizenship to check this condition." }
       : nationality === "FR"
         ? { state: "not satisfied", reason: "The call is for foreign students; French candidates are not eligible." }
-        : { state: "satisfied", reason: "The call is open to foreign students. A French higher education institution must submit the application." }]]),
+        : { state: "unknown", reason: "The call excludes anyone who also has French citizenship. Confirm all citizenships with the nominating institution." }],
+    ["Master’s age limit", ({ birthDate }) => ({
+      state: !birthDate ? "unknown" : birthDate >= "1997-04-01" ? "satisfied" : "not satisfied",
+      reason: "The 2027 master’s call requires a date of birth on or after 1 April 1997.",
+    })]]),
   "gates-cambridge-international": makeRules("2027/28", "2026-11-25",
     "https://www.student-funding.cam.ac.uk/fund/gates-cambridge-scholarship-2026",
     [["Nationality", ({ nationality, residenceCountry }) => {
@@ -113,12 +123,17 @@ export const expandedRules = {
       if (nationality === "GB") return { state: "not satisfied", reason: "The award is for applicants from outside the UK." };
       if (nationality === "US") return residenceCountry === "US"
         ? { state: "not applicable", reason: "US citizens resident in the US apply through the separate Gates Cambridge US round." }
-        : { state: "unknown", reason: "US citizens apply through the US round when resident in the US. Confirm the correct round with Gates Cambridge." };
-      return { state: "satisfied", reason: "The citizenship entered is outside the UK and eligible for the international round." };
+        : residenceCountry
+          ? { state: "satisfied", reason: "US citizens residing outside the US apply in the international round." }
+          : { state: "unknown", reason: "Add your residence country to determine the Gates Cambridge round." };
+      return { state: "satisfied", reason: "The citizenship entered meets the international-round citizenship condition." };
     }]]),
   "cambridge-trust-international-masters": makeRules("2027/28", "2026-11-25",
     "https://www.cambridgetrust.org/scholarship/cambridge-masters-studentship-international/",
-    [feeCheck("cambridge-trust-international-masters")]),
+    [["Fee status", ({ cambridgeInternationalFeeStatus: status }) => ({
+      state: status === "yes" ? "satisfied" : status === "no" ? "not satisfied" : status ?? "unknown",
+      reason: "Cambridge must classify the applicant at the international fee rate for this studentship.",
+    })]]),
   "daad-epos": makeRules("2027/28 course list", "2026-11-25",
     "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50076777",
     [["Work experience", ({ relevantWorkPeriods, daadApplicationDate }, today) => {
@@ -136,11 +151,9 @@ export const expandedRules = {
       : { state: onsiteMastersStudy === "yes" ? "satisfied" : "not satisfied", reason: "The call funds onsite attendance in Italy." }],
     ["Age", ({ birthDate }) => !birthDate
       ? { state: "unknown", reason: "Add your date of birth to check the age limit." }
-      : birthDate >= "1997-03-27"
-        ? { state: "satisfied", reason: "Master’s applicants must be at most 28 by the 26 March 2026 deadline, born on or after 27 March 1997." }
-        : birthDate >= "1995-03-27"
-          ? { state: "unknown", reason: "Master’s applicants must be born on or after 27 March 1997; PhD applicants on or after 27 March 1995. Confirm the programme level." }
-          : { state: "not satisfied", reason: "The 2026/27 call sets a maximum age of 28 for master’s and 30 for PhD by the 26 March 2026 deadline." }]]),
+      : birthDate >= "1997-03-27" && birthDate <= "2008-03-26"
+        ? { state: "satisfied", reason: "The recorded birth date meets the age requirement for new master’s applicants by 26 March 2026." }
+        : { state: "unknown", reason: "Confirm the programme level and renewal status. The age limits differ by award type and some renewals are exempt." }]]),
   "chevening-bangladesh": makeRules("2027/28", "2026-11-25",
     "https://www.chevening.org/resource-hub/guidance/eligibility/",
     [["Return commitment", ({ cheveningReturnCommitment: commitment }) => ({
@@ -186,18 +199,18 @@ export const expandedRules = {
       };
     }], ["Age", ({ birthDate }) => !birthDate
       ? { state: "unknown", reason: "Add your date of birth to check the age limit." }
-      : { state: birthDate >= "1986-09-02" ? "satisfied" : "not satisfied",
-        reason: "The 2026 call requires applicants under 40, born after 1 September 1986. Professors from ODA recipients have a higher limit." }]]),
+      : { state: birthDate >= "1986-09-02" ? "satisfied" : birthDate >= "1981-09-02" ? "unknown" : "not satisfied",
+        reason: "The 2026 call requires applicants under 40, born after 1 September 1986. Current academic professors in eligible ODA countries can qualify if born after 1 September 1981." }]]),
   "stipendium-hungaricum": makeRules("2026/27", "2026-11-25",
     "https://stipendiumhungaricum.hu/wp-content/uploads/2025/10/BA_MA_OTM_Call_for_Applications_2026_27.pdf",
-    [["Sending partner citizenship", () => ({
-      state: "satisfied", reason: "The call lists Bangladesh as a sending partner for full-time programmes. Nomination is a separate requirement.",
+    [["Sending partner citizenship", ({ nationality }) => ({
+      state: nationality === "BD" ? "satisfied" : "unknown", reason: "The call lists Bangladesh as a sending partner for full-time programmes. Nomination is a separate requirement.",
     })]]),
   "eth-zurich-esop": makeRules("Autumn 2027 entry", nordicReview,
     "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html/",
     [["Prior master’s", ({ ethMastersEnrolledOrCompleted: masters }) => ({
-      state: masters === "yes" ? "not satisfied" : masters === "no" ? "satisfied" : masters ?? "unknown",
-      reason: "ETH excludes applicants already enrolled in a master’s or holding a master’s degree.",
+      state: masters === "no" ? "satisfied" : masters === "pending" ? "pending" : "unknown",
+      reason: "ETH excludes applicants with a master’s degree or current ETH master’s enrolment. Confirm enrolment elsewhere with ETH.",
     })]]),
   "kaust-fellowship": makeRules("Fall 2027 — Round 2", "2026-11-25",
     "https://admissions.kaust.edu.sa/how-to-apply/entry-requirements",
@@ -212,17 +225,16 @@ export const expandedRules = {
       : africa.has(nationality)
         ? { state: "satisfied", reason: "The citizenship entered is an African country. Confirm the listed programme and any refugee-status route with UBC." }
         : { state: "unknown", reason: "The call is for citizens or refugees of an African country. Confirm any refugee status with UBC." }],
-    ["Age", ({ birthDate }) => !birthDate
-      ? { state: "unknown", reason: "Add your date of birth to check the age limit." }
-      : { state: birthDate >= "1990-01-01" ? "satisfied" : "not satisfied",
-        reason: "The Winter 2027 call requires applicants to be 35 or younger at application, stated as born in 1990 or after." }]]),
+    ["Age", () => ({
+      state: "unknown",
+      reason: "UBC lists both a 1990 birth-year cutoff and age 35 at application. Ask UBC which applies to the Winter 2027 intake.",
+    }), true]]),
   "mbzuai-msc-funding": makeRules("Fall 2027 — MSc Artificial Intelligence", "2026-11-25",
-    "https://mbzuai.ac.ae/admissions/graduate-masters-admissions/",
-    [["Minimum CGPA floor", ({ cgpa, gradingScale }) => gradingScale !== 4 || cgpa == null
-      ? { state: "unknown", reason: "Check the programme’s threshold and any official grade equivalence." }
-      : cgpa < 3
-        ? { state: "not satisfied", reason: "The published graduate thresholds start at 3.0 on the original 4.0 scale." }
-        : { state: "unknown", reason: "The published thresholds are 3.0 or 3.5 depending on the programme. Confirm the MSc threshold and degree recognition with MBZUAI." }]]),
+    "https://mbzuai.ac.ae/academics/msc-programs/masters-in-artificial-intelligence",
+    [["Minimum CGPA floor", ({ cgpa, gradingScale }) => ({
+      state: gradingScale === 4 && cgpa != null ? cgpa >= 3 ? "satisfied" : "not satisfied" : "unknown",
+      reason: "The research MSc in Artificial Intelligence requires a 3.0 GPA on a 4-point scale or equivalent. Confirm other scales with MBZUAI.",
+    })]]),
 };
 
 // Periods are half-open and include only full months the applicant has confirmed.

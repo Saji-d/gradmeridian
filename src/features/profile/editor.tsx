@@ -63,7 +63,7 @@ const temporaryFields = new Set<keyof Profile>([
   "nationality", "residenceCountry", "birthDate", "cgpa", "gradingScale", "plannedApplicationCountry",
   "allDegreesCompletedInBangladesh", "ugcRecognizedDegree", "englishProficiency",
   "relevantFullTimeExperienceMonths", "courseBuildsOnPriorStudy", "daadApplicationDate",
-  "cheveningReturnCommitment", "ethMastersEnrolledOrCompleted", "onsiteMastersStudy",
+  "cheveningReturnCommitment", "ethMastersEnrolledOrCompleted", "onsiteMastersStudy", "cambridgeInternationalFeeStatus",
 ]);
 
 export function ProfileForm({ profile: saved, defaults, onSave, temporary = false }: {

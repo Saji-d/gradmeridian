@@ -51,6 +51,7 @@ export const fieldGroups: { title: string; country?: string; fields: Field[] }[]
     { name: "fundingPreferences", label: "Funding preferences", kind: "list" },
     { name: "careerInterests", label: "Career interests", kind: "list" },
     { name: "plannedApplicationCountry", label: "Country you plan to apply from", kind: "country" },
+    { name: "cambridgeInternationalFeeStatus", label: "Has Cambridge classified you at the international tuition fee rate?", kind: "choice" },
     { name: "birthDate", label: "Date of birth (optional for age checks)", kind: "date" },
     { name: "ethMastersEnrolledOrCompleted", label: "For ETH ESOP, are you already enrolled in a master’s or do you hold one?", kind: "choice" },
     { name: "daadApplicationDate", label: "DAAD EPOS application date for your chosen course", kind: "date" },
