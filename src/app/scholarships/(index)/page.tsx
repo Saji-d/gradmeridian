@@ -91,6 +91,12 @@ export default async function ScholarshipList({ searchParams }: {
         {options.map((value) => <option key={value} value={value}>{display(value)}</option>)}
       </select>
     </label>;
+  const groups = [
+    ["Funding and study", ["coverage", "tuition", "degree", "field"]],
+    ["Dates and provider", ["provider", "type", "window", "month", "year", "intake"]],
+    ["Eligibility and family", ["work", "noappfee", "bangladesh", "spouse", "spousework"]],
+    ["Record quality", ["status", "verified"]],
+  ] as const;
 
   const filterControls = <>
     <form key={pageLink(1)} action="/scholarships" method="get" className="filters scholarship-filters" aria-label="Filter scholarships">
@@ -102,7 +108,13 @@ export default async function ScholarshipList({ searchParams }: {
       <Button type="submit"><Search size={16} aria-hidden="true" /> Search</Button>
       <details className="more-filters" open={facets.some(({ name }) => name !== "country" && name !== "funding" && params.has(name)) || undefined}>
         <summary>More filters</summary>
-        <div className="filters">{facets.filter(({ name, options }) => name !== "country" && name !== "funding" && options.length).map(facet)}</div>
+        <div className="filter-groups">{groups.map(([title, names]) => {
+          const groupNames: readonly string[] = names;
+          const entries = facets.filter(({ name, options }) => groupNames.includes(name) && options.length);
+          return entries.length ? <details key={title} className="filter-group" open={entries.some(({ name }) => params.has(name)) || undefined}>
+            <summary>{title}</summary><div className="filters">{entries.map(facet)}</div>
+          </details> : null;
+        })}</div>
         <p className="muted">Check the official sources for programme-specific requirements and dates.</p>
       </details>
     </form>
