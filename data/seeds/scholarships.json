@@ -2840,6 +2840,10 @@
         {
           "url": "https://www.dsu.toscana.it/borsa-di-studio/",
           "covers": "Regional authority’s 2026/27 call dates, monetary award, meals and housing."
+        },
+        {
+          "url": "https://didattica.di.unipi.it/wp-content/uploads/sites/2/2026/11/Bando2026_corsi_internazionali.pdf",
+          "covers": "University of Pisa data science and business informatics master’s and DSU eligibility context."
         }
       ],
       "status": "officially_sourced",
@@ -2937,7 +2941,7 @@
       ],
       "status": "officially_sourced",
       "missing": [
-        "No living or accommodation allowance. The degree application fee amount and any separate scholarship application fee are not stated. Family/dependant support is not stated."
+        "Living and accommodation costs are the student’s responsibility. A separate scholarship fee and family allowance remain unconfirmed."
       ],
       "verifiedOn": "2026-11-28",
       "applicationProcedure": null,
@@ -3113,11 +3117,15 @@
         {
           "url": "https://www.uni-bonn.de/en/studying/consultation-and-service/financing-and-support/the-deutschlandstipendium/new-applications",
           "covers": "18 May 2026 deadline for new applicants."
+        },
+        {
+          "url": "https://www.uni-bonn.de/en/studying/degree-programs/degree-programs-a-z/computer-science-msc?set_language=en",
+          "covers": "Computer Science MSc programme."
         }
       ],
       "status": "officially_sourced",
       "missing": [
-        "No tuition or application-fee waiver is stated. Call states no family allowance. The next funding call is unpublished."
+        "Tuition coverage, separate application fee and dependant support remain unconfirmed. The next funding call is unpublished."
       ],
       "verifiedOn": "2026-11-28",
       "applicationProcedure": "Apply via Bonn’s scholarship server; applicants need complete application documents by the call deadline.",
@@ -3197,6 +3205,10 @@
         {
           "url": "https://www.oph.fi/en/news/2025/joint-application-higher-education-degree-programmes-english-begins-8th-january",
           "covers": "Finnish national admissions fee for fee-liable degree applicants."
+        },
+        {
+          "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/admission-criteria-data-centric-engineering",
+          "covers": "Rolling admission criteria for Data-Centric Engineering."
         }
       ],
       "status": "officially_sourced",
@@ -3204,7 +3216,7 @@
         "No living stipend, travel support, insurance benefit or family allowance is stated. Finland national application fee is charged separately by the national application service."
       ],
       "verifiedOn": "2026-11-28",
-      "applicationProcedure": "Apply for an eligible regular master’s programme in the 2027 admission round; second-year scholarship is automatically awarded after required progress.",
+      "applicationProcedure": "Apply through rolling master’s admission. The second-year scholarship is awarded automatically when the published progress and payment requirements are met.",
       "applicationFee": "The Finnish national admissions application fee is €100 for fee-liable applicants. It applies at degree admission."
     },
     {
@@ -3275,6 +3287,10 @@
         {
           "url": "https://www.oph.fi/en/news/2025/joint-application-higher-education-degree-programmes-english-begins-8th-january",
           "covers": "Finnish national admissions fee for fee-liable degree applicants."
+        },
+        {
+          "url": "https://www.jyu.fi/en/study-with-us/information-systems-master-of-science-in-economics-and-business-administration-2-yrs-autumn-2027",
+          "covers": "2027 Information Systems master’s programme."
         }
       ],
       "status": "officially_sourced",
@@ -3449,6 +3465,10 @@
         {
           "url": "https://www.unipd.it/en/borse-studio-agevolazioni-studenti-internazionali",
           "covers": "International scholarship options and English-taught programme eligibility."
+        },
+        {
+          "url": "https://scienze.unipd.it/en/courses/english-language/master-degree/2627/",
+          "covers": "2026/27 English-taught Science master’s programmes."
         }
       ],
       "status": "officially_sourced",
@@ -3535,11 +3555,15 @@
         {
           "url": "https://www.unipd.it/en/isee",
           "covers": "Regional scholarship application deadline and foreign household means documentation."
+        },
+        {
+          "url": "https://www.unipd.it/en/corsi-di-laurea/computer-science",
+          "covers": "English-taught Computer Science master’s programme."
         }
       ],
       "status": "officially_sourced",
       "missing": [
-        "2027/28 call not published on checked page. Benefit amounts vary by household income and student status. No family/dependant allowance statement is published."
+        "The next call and fixed cash amount are unconfirmed. The award amount varies with household income and student status. Family allowance remains unconfirmed."
       ],
       "verifiedOn": "2026-11-28",
       "applicationProcedure": "Submit online request for fee reduction/ISEE Parificato and enrol by the annual call deadline.",
@@ -3612,6 +3636,10 @@
         {
           "url": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
           "covers": "Admission application fee and payment conditions."
+        },
+        {
+          "url": "https://albatross.it.su.se/api/education/educationplan/pdf/SCSSO/HT2024/en",
+          "covers": "Stockholm University computer and systems sciences master’s syllabus."
         }
       ],
       "status": "officially_sourced",
@@ -3705,6 +3733,10 @@
         {
           "url": "https://www.edisu.pv.it/en/download/4769/",
           "covers": "2026/27 call rules for foreign students, income documentation, spouse/household composition, merit, cash/services and tuition fee exemption."
+        },
+        {
+          "url": "https://mpce.unipv.eu/study-ce/",
+          "covers": "University of Pavia Computer Engineering master’s."
         }
       ],
       "status": "officially_sourced",
@@ -3778,11 +3810,15 @@
         {
           "url": "https://www.oph.fi/en/news/2025/joint-application-higher-education-degree-programmes-english-begins-8th-january",
           "covers": "Finnish national admissions fee for fee-liable degree applicants."
+        },
+        {
+          "url": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-information-and-communication-technology-data-analytics",
+          "covers": "Turku ICT master’s programme, Data Analytics specialisation."
         }
       ],
       "status": "officially_sourced",
       "missing": [
-        "2027/28 specific progress thresholds, dates, application fee, and family/dependant conditions were not stated on the checked pages."
+        "Exact spring application dates, separate scholarship fee and family allowance remain unconfirmed."
       ],
       "verifiedOn": "2026-11-28",
       "applicationProcedure": "Follow University of Turku continuing-student scholarship procedures and meet the predetermined study progress criteria.",
@@ -4412,7 +4448,7 @@
         "closesTime": "12:00",
         "timeZone": "Europe/Rome"
       },
-      "summary": "EDISU Piemonte Scholarship 2026/27 supports eligible students through the published consortium or annual regional scholarship conditions.",
+      "summary": "Regional award for eligible Piedmont students based on household means and academic progress.",
       "officialUrl": "https://www.edisu.piemonte.it/en/scholarships-and-grants/financial-benefits/scholarship-and-grants",
       "applicationUrl": "https://www.edisu.piemonte.it/en/scholarships-and-grants/financial-benefits/scholarship-and-grants",
       "sources": [
@@ -4431,6 +4467,10 @@
         {
           "url": "https://edisu.piemonte.it/sites/default/files/documentazione/bandi-di-concorso/Notice_of_competition_scholarship_accomodation_degree_award_and_contribution_for_students_with_a_disability_of_46_p._or_more_registered_for_targeted_employment_a.y_2026_27_1.pdf",
           "covers": "Full 2026/27 competition rules, overseas households and regional degree eligibility."
+        },
+        {
+          "url": "https://www.polito.it/en/education/master-s-degree-programmes/computer-engineering",
+          "covers": "Computer Engineering master’s at Politecnico di Torino."
         }
       ],
       "status": "officially_sourced",
@@ -4438,7 +4478,7 @@
         "No dependent/family allowance is stated. Application fee is unknown unless the provider explicitly publishes otherwise."
       ],
       "verifiedOn": "2026-11-28",
-      "applicationProcedure": "Apply through the official consortium application or regional benefits portal by the published deadline.",
+      "applicationProcedure": "Apply through EDISU Piemonte’s online student portal during the regional call.",
       "applicationFee": "Unknown; no application fee statement found on the checked pages."
     }
   ]
