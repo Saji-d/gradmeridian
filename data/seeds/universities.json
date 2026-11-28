@@ -1,5 +1,5 @@
 {
-  "verifiedOn": "2026-11-25",
+  "verifiedOn": "2026-11-28",
   "items": [
     {
       "slug": "university-of-bonn",
@@ -682,6 +682,205 @@
           "url": "https://www.studyinfinland.fi/universities",
           "covers": "Institution identity, country and official website"
         }
+      ]
+    },
+    {
+      "slug": "chalmers-university-of-technology",
+      "name": "Chalmers University of Technology",
+      "countryCode": "SE",
+      "city": "Gothenburg",
+      "website": "https://www.chalmers.se",
+      "admissionsUrl": "https://www.chalmers.se/en/education/application-and-admission/apply-for-masters-programmes/",
+      "fundingUrl": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.chalmers.se/en/education/application-and-admission/apply-for-masters-programmes/",
+          "covers": "Institution, location and admissions"
+        },
+        {
+          "url": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+          "covers": "Institution scholarship"
+        },
+        {
+          "url": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+          "covers": "Institution scholarship"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "chalmers-ipoet-scholarship-2027",
+        "chalmers-avancez-scholarship-2027"
+      ]
+    },
+    {
+      "slug": "uppsala-university",
+      "name": "Uppsala University",
+      "countryCode": "SE",
+      "city": "Uppsala",
+      "website": "https://www.uu.se",
+      "admissionsUrl": "https://www.uu.se/en/study/masters-studies",
+      "fundingUrl": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.uu.se/en/study/masters-studies",
+          "covers": "Institution, location and admissions"
+        },
+        {
+          "url": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships",
+          "covers": "Institution scholarship"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "uppsala-global-scholarship-2027"
+      ]
+    },
+    {
+      "slug": "umea-university",
+      "name": "Umeå University",
+      "countryCode": "SE",
+      "city": "Umeå",
+      "website": "https://www.umu.se",
+      "admissionsUrl": "https://www.umu.se/en/education/application-and-admission/",
+      "fundingUrl": "https://www.umu.se/en/education/application-and-admission/scholarships/",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.umu.se/en/education/application-and-admission/",
+          "covers": "Institution, location and admissions"
+        },
+        {
+          "url": "https://www.umu.se/en/education/application-and-admission/scholarships/",
+          "covers": "Institution scholarship"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "umea-international-scholarship-2027"
+      ]
+    },
+    {
+      "slug": "university-of-skovde",
+      "name": "University of Skövde",
+      "countryCode": "SE",
+      "city": "Skövde",
+      "website": "https://www.his.se",
+      "admissionsUrl": "https://www.his.se/en/education/admission/",
+      "fundingUrl": "https://www.his.se/en/education/admission/bachelor-master-programme-students/scholarships/masters-scholarships/",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.his.se/en/education/admission/",
+          "covers": "Institution, location and admissions"
+        },
+        {
+          "url": "https://www.his.se/en/education/admission/bachelor-master-programme-students/scholarships/masters-scholarships/",
+          "covers": "Institution scholarship"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "skovde-masters-scholarship"
+      ]
+    },
+    {
+      "slug": "jonkoping-university",
+      "name": "Jönköping University",
+      "countryCode": "SE",
+      "city": "Jönköping",
+      "website": "https://ju.se",
+      "admissionsUrl": "https://ju.se/en/education/how-to-apply",
+      "fundingUrl": "https://ju.se/en/study-at-ju/application-and-admission/scholarships-and-funding/scholarships-from-jonkoping-university.html",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://ju.se/en/education/how-to-apply",
+          "covers": "Institution, location and admissions"
+        },
+        {
+          "url": "https://ju.se/en/study-at-ju/application-and-admission/scholarships-and-funding/scholarships-from-jonkoping-university.html",
+          "covers": "Institution scholarship"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "jonkoping-university-scholarship"
+      ]
+    },
+    {
+      "slug": "dalarna-university",
+      "name": "Dalarna University",
+      "countryCode": "SE",
+      "city": "Borlänge",
+      "website": "https://www.du.se",
+      "admissionsUrl": "https://www.du.se/en/study-at-du/",
+      "fundingUrl": "https://www.du.se/scholarships",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.du.se/en/study-at-du/",
+          "covers": "Institution, location and admissions"
+        },
+        {
+          "url": "https://www.du.se/scholarships",
+          "covers": "Institution scholarship"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "dalarna-first-scholarship"
+      ]
+    },
+    {
+      "slug": "orebro-university",
+      "name": "Örebro University",
+      "countryCode": "SE",
+      "city": "Örebro",
+      "website": "https://www.oru.se",
+      "admissionsUrl": "https://www.oru.se/english/study/master-students/how-to-apply/",
+      "fundingUrl": null,
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.oru.se/english/study/master-students/how-to-apply/",
+          "covers": "Institution, location and admissions"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": []
+    },
+    {
+      "slug": "halmstad-university",
+      "name": "Halmstad University",
+      "countryCode": "SE",
+      "city": "Halmstad",
+      "website": "https://www.hh.se",
+      "admissionsUrl": "https://www.hh.se/english/education/apply-to-halmstad-university.html",
+      "fundingUrl": "https://www.hh.se/english/education/apply-to-halmstad-university/scholarships.html",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.hh.se/english/education/apply-to-halmstad-university.html",
+          "covers": "Institution, location and admissions"
+        },
+        {
+          "url": "https://www.hh.se/english/education/apply-to-halmstad-university/scholarships.html",
+          "covers": "Institution scholarship"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "halmstad-university-scholarship"
       ]
     }
   ]
