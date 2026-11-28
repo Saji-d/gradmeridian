@@ -47,8 +47,8 @@ export const guides: Guide[] = [
       },
       {
         title: "Plan for separate decisions and check work rights",
-        detail: "Your spouse can apply on family ties. Their decision can come later than the student's. Budget for staggered travel. A granted family-ties permit gives unrestricted work rights. A study permit allows work in any field averaging up to 30 hours a week, with separate rules for work that is part of the degree.",
-        sources: [["Student's family members", "https://migri.fi/en/students-family-members"], ["Student work rules", "https://migri.fi/en/studies"]],
+        detail: "Married partners can apply on family ties and generally both must be at least 21 when the spouse permit takes effect. Check Migri’s separate guardian route if you share custody of a child. The spouse decision can come later than the student's. Budget for staggered travel. A granted family-ties permit gives unrestricted work rights. A study permit allows work in any field averaging up to 30 hours a week, with separate rules for work that is part of the degree.",
+        sources: [["Student's family members", "https://migri.fi/en/students-family-members"], ["Spouse permit eligibility", "https://migri.fi/en/spouse-in-finland-with-a-residence-permit"], ["Student work rules", "https://migri.fi/en/studies"]],
       },
       {
         title: "Plan for work after graduation and check the degree route",
