@@ -6695,6 +6695,36 @@
         "status": "unknown",
         "detail": "The reviewed source does not establish spouse or dependant financial support."
       }
+    },
+    "quebec-pbeee-research-masters": {
+      "sourceUrl": "https://frq.gouv.qc.ca/programme/bourses-dexcellence-pour-etudiantes-etrangeres-et-etudiants-etrangers-pbeee-2027-2028/",
+      "checkedOn": "2026-11-28",
+      "tuitionCoverage": {
+        "status": "partial",
+        "detail": "The 2027–28 award exempted recipients from the international tuition surcharge. Regular tuition and other charges depend on the institution.",
+        "sourceUrl": "https://frq.gouv.qc.ca/programme/bourses-dexcellence-pour-etudiantes-etrangeres-et-etudiants-etrangers-pbeee-2027-2028/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": 20000,
+        "currency": "CAD",
+        "period": "year",
+        "duration": "Up to six eligible terms, CAD 40,000 maximum",
+        "detail": "2027–28 VM competition terms.",
+        "sourceUrl": "https://frq.gouv.qc.ca/programme/bourses-dexcellence-pour-etudiantes-etrangeres-et-etudiants-etrangers-pbeee-2027-2028/",
+        "verifiedOn": "2026-11-28"
+      },
+      "insurance": {
+        "status": "provided",
+        "detail": "Québec public health insurance for the award recipient during funding.",
+        "sourceUrl": "https://frq.gouv.qc.ca/programme/bourses-dexcellence-pour-etudiantes-etrangeres-et-etudiants-etrangers-pbeee-2027-2028/",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Spouse and dependant support is unconfirmed."
+      }
     }
   }
 }
