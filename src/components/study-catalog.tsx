@@ -72,7 +72,8 @@ export async function StudyCatalog({ section, slug, query }: { section: Section;
     ? catalogue.universities.find((entry) => entry.slug === item.universitySlug) : undefined;
   const country = "countryCode" in item ? countryItems.find((entry) => entry.code === item.countryCode) : undefined;
 
-  const associated = ("scholarshipSlugs" in item ? item : university)?.scholarshipSlugs ?? [];
+  const programmeAwards = "degree" in item ? item.scholarshipSlugs : undefined;
+  const associated = "city" in item ? item.scholarshipSlugs : programmeAwards ?? university?.scholarshipSlugs ?? [];
   const linkedAwards = awards.filter((award) => associated.includes(award.slug));
 
   return <div className="detail catalogue-record">
@@ -119,6 +120,9 @@ export async function StudyCatalog({ section, slug, query }: { section: Section;
       ["Duration", item.durationMonths === null ? null : `${item.durationMonths} months`], ["Credits (institution’s scale)", item.credits],
       ["Teaching language", item.language], ["English requirements", item.englishRequirement],
       ["Tuition", item.tuitionNote], ["Deadline", item.deadlineNote],
+      ["Academic requirements", item.academicRequirement], ["Application fee", item.applicationFeeNote],
+      ["Application documents", item.documentsNote], ["Research opportunities", item.researchNote],
+      ["Application", item.applicationUrl && <a key="apply" href={item.applicationUrl}>Official application route</a>],
       ["Program page", <a key="program" href={item.url}>Official program page</a>],
     ]} />}
     {"rankings" in item && <>
@@ -138,8 +142,10 @@ export async function StudyCatalog({ section, slug, query }: { section: Section;
       </section>
     </>}
     {section !== "countries" && <section className="detail-section">
-      <h2>University scholarships</h2>
-      {"universitySlug" in item && linkedAwards.length > 0 && <p>These awards are linked to the university. Check the award page for eligible programmes.</p>}
+      <h2>{programmeAwards ? "Programme scholarships" : "University scholarships"}</h2>
+      {"universitySlug" in item && linkedAwards.length > 0 && <p>{programmeAwards
+        ? "Check the award page for the applicable cycle and applicant requirements."
+        : "These awards are linked to the university. Check the award page for eligible programmes."}</p>}
       {linkedAwards.length ? <ul>{linkedAwards.map((award) =>
         <li key={award.slug}><Link href={`/scholarships/${award.slug}`}>{award.name}</Link></li>)}</ul>
         : <p>No linked awards in the catalogue.</p>}

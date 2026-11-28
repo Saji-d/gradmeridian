@@ -44,8 +44,9 @@ if (!payload.items.length || !academics.universities.length || !academics.progra
   throw new Error("The curated seeds must be non-empty.");
 }
 const awardSlugs = new Set(payload.items.map(({ slug }) => slug));
-if (academics.universities.some((item) => item.scholarshipSlugs.some((slug) => !awardSlugs.has(slug)))) {
-  throw new Error("Unknown university scholarship link.");
+if ([...academics.universities, ...academics.programs].some((item) =>
+  item.scholarshipSlugs?.some((slug) => !awardSlugs.has(slug)))) {
+  throw new Error("Unknown academic scholarship link.");
 }
 const searchDocuments = Object.fromEntries(payload.items.map((item) =>
   [item.slug, scholarshipSearchText(item, countries.items).join(" ")]));
