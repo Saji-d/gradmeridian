@@ -69,3 +69,44 @@ test("shows three study levels for each skill and reveals language exercise feed
   await page.getByText("Review exercise 1", { exact: true }).click();
   await expect(page.getByText("Use ‘by £5’", { exact: false })).toBeVisible();
 });
+
+test("times an unofficial Writing mock and saves both drafts", async ({ page }) => {
+  await page.clock.install();
+  await page.goto("/ielts/mock-tests");
+  await page.getByText("Academic Writing mock · 60 minutes", { exact: true }).click();
+  await expect(page.getByLabel("Task 1 · Student travel response")).toBeHidden();
+  await page.getByRole("button", { name: "Start 60-minute timer" }).click();
+  await page.getByLabel("Task 1 · Student travel response").fill("Bus overtook the car.");
+  await page.getByLabel("Task 2 · Public study spaces response").fill("Local demand should guide the budget.");
+  await page.clock.fastForward(60 * 60 * 1000);
+  await expect(page.getByRole("timer")).toHaveText("0:00");
+  await page.getByRole("button", { name: "Save mock drafts" }).click();
+  await page.getByRole("button", { name: "Log Writing mock" }).click();
+  await expect(page.getByText("Writing mock added to progress.")).toBeVisible();
+  await page.reload();
+  await page.getByText("Academic Writing mock · 60 minutes", { exact: true }).click();
+  await page.getByRole("button", { name: "Start 60-minute timer" }).click();
+  await expect(page.getByLabel("Task 1 · Student travel response")).toHaveValue("Bus overtook the car.");
+  await expect(page.getByLabel("Task 2 · Public study spaces response")).toHaveValue("Local demand should guide the budget.");
+});
+
+test("runs a three-part Speaking mock and logs a review without a band", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.clock.install();
+  await page.goto("/ielts/mock-tests");
+  await page.getByText("Speaking mock · 11–14 minutes", { exact: true }).click();
+  await page.getByRole("button", { name: "Start 14-minute timer" }).click();
+  await expect(page.getByRole("heading", { name: /^Part 1/ })).toBeVisible();
+  await expect(page.getByRole("heading", { name: /^Part 2/ })).toBeVisible();
+  await expect(page.getByRole("heading", { name: /^Part 3/ })).toBeVisible();
+  await page.clock.fastForward(11 * 60 * 1000);
+  await expect(page.getByRole("timer")).toHaveText("3:00");
+  await page.getByRole("button", { name: "Log Speaking mock" }).click();
+  await expect(page.getByText("Speaking mock added to progress.")).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
+  await page.goto("/ielts/progress");
+  await expect(page.getByText("Unofficial Speaking mock")).toBeVisible();
+  const [session] = await page.evaluate(() => JSON.parse(localStorage.getItem("gradmeridian-ielts-v1")!).sessions);
+  expect(session).toMatchObject({ skill: "speaking", minutes: 11, kind: "self-assessment" });
+  expect(session).not.toHaveProperty("band");
+});

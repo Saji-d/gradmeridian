@@ -50,7 +50,11 @@ function ObjectiveAttempt({ skill, drill }: { skill: keyof typeof drills; drill:
           <p role="status">{correct} out of {drill.questions.length} correct</p>
           <p>Raw result for this practice set.</p>
           <progress aria-label="Correct answers" value={correct} max={drill.questions.length} />
-          <ol>{drill.questions.map((question) => <li key={question.prompt}>{question.correct}. {question.explanation}</li>)}</ol>
+          <ol>{drill.questions.map((question, index) => <li key={question.prompt}>
+            <strong>{question.prompt}</strong>
+            <p>Your answer: {answers[index]}. Correct answer: {question.correct}.</p>
+            <p>{question.explanation}</p>
+          </li>)}</ol>
         </div>
         <Button type="button" variant="outline" disabled={!record || saved} onClick={() => {
           const minutes = Math.max(1, Math.min(600, Math.ceil((Date.now() - (start || Date.now())) / 60_000)));
