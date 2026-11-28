@@ -26,7 +26,7 @@ export function Matches({ awards, now: instant, spouseStatuses }: {
       compare awards, or <Link href="/scholarships">browse all scholarships</Link>.</p>;
   }
   const now = new Date(instant);
-  const items = sortMatches(awards, profile, preferences, ordering, now);
+  const items = sortMatches(awards, profile, preferences, ordering, now, storage.account);
   return <>
     <div className="workspace-notice">
       <p>Open possibilities are listed first. Programme admission, funding suitability and spouse immigration each require a separate review.</p>

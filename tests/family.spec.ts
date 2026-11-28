@@ -39,3 +39,22 @@ test("compares spouse rules, filters strictly and links them from scholarships",
   await expect(page.getByRole("heading", { name: "Spouse, visa and costs" })).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
 });
+
+test("shows Canada work permit conditions and the correct proof of funds in a Canada planner", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/family#CA");
+  const canada = page.locator("#CA");
+  await canada.getByText("Rules, money, statistics and sources").click();
+  await expect(canada.getByText(/lower end of a stated duration range/)).toBeVisible();
+  await expect(canada.locator(".visa-money").getByText(/CAD 29,192/)).toBeVisible();
+  await expect(canada.locator(".visa-money").getByText(/CAD 34,814/)).toBeVisible();
+  await page.goto("/planner");
+  await page.getByLabel("Plan 1 scholarship").selectOption("mccall-macbain-scholars");
+  await page.getByLabel("Plan 1 university", { exact: true }).selectOption("mcgill-university");
+  const proof = page.locator(".planner-proof");
+  await expect(proof.getByText(/CAD 34,814/)).toBeVisible();
+  await expect(proof.getByText(/CAD 29,192/)).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: "Estimated funding gap" }).first()).toBeVisible();
+  await expect(page.getByText("Incomplete estimate").first()).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
+});

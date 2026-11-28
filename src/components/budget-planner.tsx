@@ -3,7 +3,8 @@
 import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import { Heading } from "@/components/editorial";
 import { destination, scholarships, universities } from "@/lib/catalog";
-import { familyFor, money } from "@/lib/family";
+import { money } from "@/lib/family";
+import { studyFunds } from "@/lib/canada-study";
 import { calculateBudget, lineBdt, type BudgetLine, type BudgetPeriod } from "@/lib/budget-planner";
 import { convertToBdt, dailySourceUrl, type CurrencyRatePayload } from "@/lib/currency-rates";
 import { livingCategories } from "@/lib/living-costs";
@@ -81,10 +82,6 @@ function clearPlannerSnapshot() {
   notifyPlanner();
 }
 
-function proofAmounts(code: string) {
-  return familyFor(code)?.funds ?? [];
-}
-
 function RateEstimate({ line: budgetLine, months, rates }: {
   line: BudgetLine; months: number | null; rates: CurrencyRatePayload;
 }) {
@@ -121,7 +118,7 @@ function Scenario({
   const livingBdt = monthlyLiving.length && monthlyLiving.every(value => value !== null)
     ? monthlyLiving.reduce<number>((sum, value) => sum + (value ?? 0), 0) : null;
   const metric = (value: number | null) => value === null ? "Unverified or incomplete" : `BDT ${displayNumber(value)}`;
-  const proofs = proofAmounts(award?.countryCode ?? "");
+  const proofs = studyFunds(award?.countryCode ?? "", universitySlug);
 
   const replace = (id: string, key: keyof DraftValue, value: string | boolean) => {
     setDraft((previous) => {
@@ -261,7 +258,7 @@ function Scenario({
             {item.applies}: {money(item.amount, item.currency)} {item.period}
             {bdt === null ? "" : ` (≈ BDT ${displayNumber(bdt)})`}
             {item.note && ` — ${item.note}`}{" "}
-            <a href={item.sourceUrl}>Official source</a> · checked {formatDate(familyFor(award.countryCode)!.reviewedOn)}
+            <a href={item.sourceUrl}>Official source</a> · checked {formatDate(item.reviewedOn)}
           </li>;
         })}</ul> : <p>Not confirmed for this destination.</p>}
       </section>

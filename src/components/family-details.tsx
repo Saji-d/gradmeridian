@@ -1,3 +1,4 @@
+import { canadaPermitEvidence, canadaWorkPermit, studyFunds } from "@/lib/canada-study";
 import { money, spouseLabels, togetherLabels, tone, workLabels } from "@/lib/family";
 import type { FamilyRecord } from "@/lib/family-schema";
 import { formatDate } from "@/lib/format-date";
@@ -38,11 +39,13 @@ export function FamilyRestrictions({ record, heading: Heading = "h4" }: { record
 }
 
 export function FamilyDetails({ record, heading: Heading = "h4" }: { record: FamilyRecord; heading?: "h3" | "h4" }) {
+  const funds = record.code === "CA" ? studyFunds("CA") : record.funds;
   return <div className="family">
     <dl className="visa-answers">
       {([[ "Spouse visa", record.spouseVisa], ["Applying together", record.together], ["Spouse work rights", record.workRights]] as const)
         .map(([label, claim]) => <div key={label}><dt>{label}</dt><dd>{claim.summary}<Source href={claim.sourceUrl} /></dd></div>)}
     </dl>
+    {record.code === "CA" && <p>For a new spousal open work permit under the master’s route, IRCC requires a full-time master’s lasting at least 16 months. The lower end of a stated duration range must meet that threshold. The student also needs the required study authorization and full-time enrolment in an eligible programme at a designated institution. IRCC lists separate doctoral, professional degree and designated programme routes, including the Francophone Minority Communities Student Pilot. <a href={canadaWorkPermit}>IRCC work permit routes</a> · <a href={canadaPermitEvidence}>IRCC evidence and conditions</a>.</p>}
     <details className="visa-method">
       <summary>How these answers were checked</summary>
       <p>{record.secondCheck
@@ -52,7 +55,7 @@ export function FamilyDetails({ record, heading: Heading = "h4" }: { record: Fam
 
     <div className="visa-money"><section>
     <Heading>Proof of funds (money to show, not money spent)</Heading>
-    {record.funds.length ? <ul>{record.funds.map((item) => <li key={`${item.applies}-${item.amount}-${item.period}`}>
+    {funds.length ? <ul>{funds.map((item) => <li key={`${item.applies}-${item.amount}-${item.period}`}>
       {who[item.applies]}: {money(item.amount, item.currency)} {period[item.period]}. {item.note}<Source href={item.sourceUrl} /></li>)}</ul>
       : <p>Not confirmed.</p>}
 
