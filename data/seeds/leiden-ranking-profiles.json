@@ -1,0 +1,431 @@
+{
+  "verifiedOn": "2026-11-28",
+  "items": {
+    "aalto-university": {
+      "catalogName": "Aalto University",
+      "countryCode": "FI",
+      "rorId": "020hwjq30",
+      "profileId": 1400
+    },
+    "abo-akademi-university": {
+      "catalogName": "Åbo Akademi University",
+      "countryCode": "FI",
+      "rorId": "029pk6x14",
+      "profileId": 118
+    },
+    "australian-national-university": {
+      "catalogName": "Australian National University",
+      "countryCode": "AU",
+      "rorId": "019wvm592",
+      "profileId": 1056
+    },
+    "ca-foscari-university-of-venice": {
+      "catalogName": "Ca’ Foscari University of Venice",
+      "countryCode": "IT",
+      "rorId": "04yzxz566",
+      "profileId": 459
+    },
+    "chalmers-university-of-technology": {
+      "catalogName": "Chalmers University of Technology",
+      "countryCode": "SE",
+      "rorId": "040wg7k59",
+      "profileId": 672
+    },
+    "delft-university-of-technology": {
+      "catalogName": "Delft University of Technology",
+      "countryCode": "NL",
+      "rorId": "02e2c7k09",
+      "profileId": 482
+    },
+    "epfl": {
+      "catalogName": "EPFL",
+      "countryCode": "CH",
+      "rorId": "02s376052",
+      "profileId": 697
+    },
+    "eth-zurich": {
+      "catalogName": "ETH Zurich",
+      "countryCode": "CH",
+      "rorId": "05a28rw58",
+      "profileId": 703
+    },
+    "jonkoping-university": {
+      "catalogName": "Jönköping University",
+      "countryCode": "SE",
+      "rorId": "03t54am93",
+      "profileId": 674
+    },
+    "kaist": {
+      "catalogName": "Korea Advanced Institute of Science and Technology (KAIST)",
+      "countryCode": "KR",
+      "rorId": "05apxxy63",
+      "profileId": 2406
+    },
+    "karlstad-university": {
+      "catalogName": "Karlstad University",
+      "countryCode": "SE",
+      "rorId": "05s754026",
+      "profileId": 676
+    },
+    "kaust": {
+      "catalogName": "King Abdullah University of Science and Technology",
+      "countryCode": "SA",
+      "rorId": "01q3tbs38",
+      "profileId": 9696
+    },
+    "kth-royal-institute-of-technology": {
+      "catalogName": "KTH Royal Institute of Technology",
+      "countryCode": "SE",
+      "rorId": "026vcq606",
+      "profileId": 685
+    },
+    "ku-leuven": {
+      "catalogName": "KU Leuven",
+      "countryCode": "BE",
+      "rorId": "05f950310",
+      "profileId": 43
+    },
+    "linkoping-university": {
+      "catalogName": "Linköping University",
+      "countryCode": "SE",
+      "rorId": "05ynxx418",
+      "profileId": 677
+    },
+    "linnaeus-university": {
+      "catalogName": "Linnaeus University",
+      "countryCode": "SE",
+      "rorId": "00j9qag85",
+      "profileId": 1478
+    },
+    "lulea-university-of-technology": {
+      "catalogName": "Luleå University of Technology",
+      "countryCode": "SE",
+      "rorId": "016st3p78",
+      "profileId": 678
+    },
+    "lund-university": {
+      "catalogName": "Lund University",
+      "countryCode": "SE",
+      "rorId": "012a77v79",
+      "profileId": 679
+    },
+    "lut-university": {
+      "catalogName": "LUT University",
+      "countryCode": "FI",
+      "rorId": "0208vgz68",
+      "profileId": 127
+    },
+    "maastricht-university": {
+      "catalogName": "Maastricht University",
+      "countryCode": "NL",
+      "rorId": "02jz4aj89",
+      "profileId": 488
+    },
+    "mcgill-university": {
+      "catalogName": "McGill University",
+      "countryCode": "CA",
+      "rorId": "01pxwe438",
+      "profileId": 1076
+    },
+    "monash-university": {
+      "catalogName": "Monash University",
+      "countryCode": "AU",
+      "rorId": "02bfwt286",
+      "profileId": 1057
+    },
+    "orebro-university": {
+      "catalogName": "Örebro University",
+      "countryCode": "SE",
+      "rorId": "05kytsw45",
+      "profileId": 682
+    },
+    "politecnico-di-milano": {
+      "catalogName": "Politecnico di Milano",
+      "countryCode": "IT",
+      "rorId": "01nffqt88",
+      "profileId": 426
+    },
+    "politecnico-di-torino": {
+      "catalogName": "Politecnico di Torino",
+      "countryCode": "IT",
+      "rorId": "00bgk9508",
+      "profileId": 453
+    },
+    "radboud-university": {
+      "catalogName": "Radboud University",
+      "countryCode": "NL",
+      "rorId": "016xsfp80",
+      "profileId": 489
+    },
+    "rwth-aachen-university": {
+      "catalogName": "RWTH Aachen University",
+      "countryCode": "DE",
+      "rorId": "04xfq0f34",
+      "profileId": 210
+    },
+    "saarland-university": {
+      "catalogName": "Saarland University",
+      "countryCode": "DE",
+      "rorId": "01jdpyv68",
+      "profileId": 267
+    },
+    "sapienza-university-of-rome": {
+      "catalogName": "Sapienza University of Rome",
+      "countryCode": "IT",
+      "rorId": "02be6w209",
+      "profileId": 446
+    },
+    "simon-fraser-university": {
+      "catalogName": "Simon Fraser University",
+      "countryCode": "CA",
+      "rorId": "0213rcc28",
+      "profileId": 1068
+    },
+    "tampere-university": {
+      "catalogName": "Tampere University",
+      "countryCode": "FI",
+      "rorId": "033003e23",
+      "profileId": 34448
+    },
+    "tu-graz": {
+      "catalogName": "Graz University of Technology",
+      "countryCode": "AT",
+      "rorId": "00d7xrm67",
+      "profileId": 8
+    },
+    "umea-university": {
+      "catalogName": "Umeå University",
+      "countryCode": "SE",
+      "rorId": "05kb8h459",
+      "profileId": 688
+    },
+    "universite-paris-saclay": {
+      "catalogName": "Université Paris-Saclay",
+      "countryCode": "FR",
+      "rorId": "03xjwb503",
+      "profileId": 10553
+    },
+    "university-of-alberta": {
+      "catalogName": "University of Alberta",
+      "countryCode": "CA",
+      "rorId": "0160cpw27",
+      "profileId": 1070
+    },
+    "university-of-amsterdam": {
+      "catalogName": "University of Amsterdam",
+      "countryCode": "NL",
+      "rorId": "04dkp9463",
+      "profileId": 479
+    },
+    "university-of-bologna": {
+      "catalogName": "University of Bologna",
+      "countryCode": "IT",
+      "rorId": "01111rn36",
+      "profileId": 409
+    },
+    "university-of-bonn": {
+      "catalogName": "University of Bonn",
+      "countryCode": "DE",
+      "rorId": "041nas322",
+      "profileId": 220
+    },
+    "university-of-british-columbia": {
+      "catalogName": "The University of British Columbia",
+      "countryCode": "CA",
+      "rorId": "03rmrcq20",
+      "profileId": 1084
+    },
+    "university-of-cambridge": {
+      "catalogName": "University of Cambridge",
+      "countryCode": "GB",
+      "rorId": "013meh722",
+      "profileId": 282
+    },
+    "university-of-eastern-finland": {
+      "catalogName": "University of Eastern Finland",
+      "countryCode": "FI",
+      "rorId": "00cyydd11",
+      "profileId": 1477
+    },
+    "university-of-edinburgh": {
+      "catalogName": "The University of Edinburgh",
+      "countryCode": "GB",
+      "rorId": "01nrxwf90",
+      "profileId": 296
+    },
+    "university-of-freiburg": {
+      "catalogName": "University of Freiburg",
+      "countryCode": "DE",
+      "rorId": "0245cg223",
+      "profileId": 236
+    },
+    "university-of-genoa": {
+      "catalogName": "University of Genoa",
+      "countryCode": "IT",
+      "rorId": "0107c5v14",
+      "profileId": 421
+    },
+    "university-of-groningen": {
+      "catalogName": "University of Groningen",
+      "countryCode": "NL",
+      "rorId": "012p63287",
+      "profileId": 485
+    },
+    "university-of-hamburg": {
+      "catalogName": "University of Hamburg",
+      "countryCode": "DE",
+      "rorId": "00g30e956",
+      "profileId": 243
+    },
+    "university-of-helsinki": {
+      "catalogName": "University of Helsinki",
+      "countryCode": "FI",
+      "rorId": "040af2s02",
+      "profileId": 123
+    },
+    "university-of-jyvaskyla": {
+      "catalogName": "University of Jyväskylä",
+      "countryCode": "FI",
+      "rorId": "05n3dz165",
+      "profileId": 125
+    },
+    "university-of-manitoba": {
+      "catalogName": "University of Manitoba",
+      "countryCode": "CA",
+      "rorId": "02gfys938",
+      "profileId": 1087
+    },
+    "university-of-melbourne": {
+      "catalogName": "The University of Melbourne",
+      "countryCode": "AU",
+      "rorId": "01ej9dk98",
+      "profileId": 1058
+    },
+    "university-of-milan": {
+      "catalogName": "University of Milan",
+      "countryCode": "IT",
+      "rorId": "00wjc7c48",
+      "profileId": 429
+    },
+    "university-of-milan-bicocca": {
+      "catalogName": "University of Milano-Bicocca",
+      "countryCode": "IT",
+      "rorId": "01ynf4891",
+      "profileId": 430
+    },
+    "university-of-oulu": {
+      "catalogName": "University of Oulu",
+      "countryCode": "FI",
+      "rorId": "03yj89h83",
+      "profileId": 128
+    },
+    "university-of-oxford": {
+      "catalogName": "University of Oxford",
+      "countryCode": "GB",
+      "rorId": "052gg0110",
+      "profileId": 339
+    },
+    "university-of-padua": {
+      "catalogName": "University of Padua",
+      "countryCode": "IT",
+      "rorId": "00240q980",
+      "profileId": 436
+    },
+    "university-of-passau": {
+      "catalogName": "University of Passau",
+      "countryCode": "DE",
+      "rorId": "05ydjnb78",
+      "profileId": 264
+    },
+    "university-of-pavia": {
+      "catalogName": "University of Pavia",
+      "countryCode": "IT",
+      "rorId": "00s6t1f81",
+      "profileId": 439
+    },
+    "university-of-pisa": {
+      "catalogName": "University of Pisa",
+      "countryCode": "IT",
+      "rorId": "03ad39j10",
+      "profileId": 441
+    },
+    "university-of-potsdam": {
+      "catalogName": "University of Potsdam",
+      "countryCode": "DE",
+      "rorId": "03bnmw459",
+      "profileId": 265
+    },
+    "university-of-queensland": {
+      "catalogName": "The University of Queensland",
+      "countryCode": "AU",
+      "rorId": "00rqy9422",
+      "profileId": 1055
+    },
+    "university-of-toronto": {
+      "catalogName": "University of Toronto",
+      "countryCode": "CA",
+      "rorId": "03dbr7087",
+      "profileId": 1083
+    },
+    "university-of-trento": {
+      "catalogName": "University of Trento",
+      "countryCode": "IT",
+      "rorId": "05trd4x28",
+      "profileId": 455
+    },
+    "university-of-tsukuba": {
+      "catalogName": "University of Tsukuba",
+      "countryCode": "JP",
+      "rorId": "02956yf07",
+      "profileId": 1118
+    },
+    "university-of-turin": {
+      "catalogName": "University of Turin",
+      "countryCode": "IT",
+      "rorId": "048tbm396",
+      "profileId": 454
+    },
+    "university-of-turku": {
+      "catalogName": "University of Turku",
+      "countryCode": "FI",
+      "rorId": "05vghhr25",
+      "profileId": 133
+    },
+    "university-of-twente": {
+      "catalogName": "University of Twente",
+      "countryCode": "NL",
+      "rorId": "006hf6230",
+      "profileId": 484
+    },
+    "university-of-vaasa": {
+      "catalogName": "University of Vaasa",
+      "countryCode": "FI",
+      "rorId": "03769b225",
+      "profileId": 135
+    },
+    "university-of-waterloo": {
+      "catalogName": "University of Waterloo",
+      "countryCode": "CA",
+      "rorId": "01aff2v68",
+      "profileId": 1086
+    },
+    "unsw-sydney": {
+      "catalogName": "UNSW Sydney",
+      "countryCode": "AU",
+      "rorId": "03r8z3t63",
+      "profileId": 1061
+    },
+    "uppsala-university": {
+      "catalogName": "Uppsala University",
+      "countryCode": "SE",
+      "rorId": "048a87296",
+      "profileId": 689
+    },
+    "vrije-universiteit-amsterdam": {
+      "catalogName": "Vrije Universiteit Amsterdam",
+      "countryCode": "NL",
+      "rorId": "008xxew50",
+      "profileId": 480
+    }
+  }
+}
