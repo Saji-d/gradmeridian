@@ -46,8 +46,8 @@ test("shows Canada work permit conditions and the correct proof of funds in a Ca
   const canada = page.locator("#CA");
   await canada.getByText("Rules, money, statistics and sources").click();
   await expect(canada.getByText(/lower end of a stated duration range/)).toBeVisible();
-  await expect(canada.getByText(/CAD 29,192/)).toBeVisible();
-  await expect(canada.getByText(/CAD 34,814/)).toBeVisible();
+  await expect(canada.locator(".visa-money").getByText(/CAD 29,192/)).toBeVisible();
+  await expect(canada.locator(".visa-money").getByText(/CAD 34,814/)).toBeVisible();
   await page.goto("/planner");
   await page.getByLabel("Plan 1 scholarship").selectOption("mccall-macbain-scholars");
   await page.getByLabel("Plan 1 university").selectOption("mcgill-university");
