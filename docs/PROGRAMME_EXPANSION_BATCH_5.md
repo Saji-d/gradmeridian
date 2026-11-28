@@ -1,0 +1,7 @@
+# Programme expansion batch 5
+
+Reviewed on 28 November 2026. The final batch adds 23 programmes and ten universities in Canada and Australia, reaching 150 programmes and 75 universities. Canadian entries favour programmes with published durations of at least 16 months. Verify spouse work permit eligibility for the actual admission and study permit under the [Canadian government rules](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/help-your-spouse-common-law-partner-work-canada.html). Australia’s [student visa family guidance](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-student-visa-application-rules-500-590/family-members) covers dependants.
+
+The records distinguish course-based and research funding. Waterloo’s research award is linked to eligible MMath routes. SFU thesis funding is attached to the thesis MSc. The UNSW, UQ and ANU research awards are linked to the applicable research degrees. Toronto’s Computer Science MSc is excluded from this batch because the department does not consider international applicants for that degree.
+
+UQ’s published funding deadlines cover specified commencements in 2028. Programme admissions and funding cycles are separate. Other published facts are marked by cycle or described as standing guidance. The [batch 1 ranking reuse decision](PROGRAMME_EXPANSION_BATCH_1.md) applies. This batch adds no automated discovery sources.
