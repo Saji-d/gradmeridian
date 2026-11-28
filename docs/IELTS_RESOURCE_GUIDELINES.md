@@ -7,3 +7,5 @@ Distinguish free access, free access with registration and freemium. A resource'
 Keep regional delivery changes separate from general format guidance. Treat third-party self-assessment as practice and preserve official assessment guidance. See [IELTS research](research/ielts.md) and the [seed guide](../data/README.md).
 
 Run `python3 -m workers.ielts_review` to list records whose shared verification date is at least 90 days old or lies in the future. Review the listed publisher pages and confirm access conditions, test type, scoring and explanations before updating the catalogue date. Online probes require exact URLs and reviewed publisher policy in the source approvals. The default report runs offline and leaves all catalogue data intact.
+
+The listening drills use original GradMeridian scripts. The bundled MP3s were rendered locally using eSpeak NG 1.52.0 with US and UK English voices at 150 words per minute, then encoded at 48 kbps with FFmpeg. The browser plays the files directly. Transcripts are available in each drill.
