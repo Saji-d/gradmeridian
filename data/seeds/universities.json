@@ -1430,6 +1430,116 @@
       ],
       "verifiedOn": "2026-11-28",
       "scholarshipSlugs": []
+    },
+    {
+      "slug": "university-of-twente",
+      "name": "University of Twente",
+      "countryCode": "NL",
+      "city": "Enschede",
+      "website": "https://www.utwente.nl",
+      "admissionsUrl": "https://www.utwente.nl/en/education/master/application-admission/",
+      "fundingUrl": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.utwente.nl/en/education/master/application-admission/",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+          "covers": "Institution funding scope"
+        },
+        {
+          "url": "https://www.utwente.nl/en/itc/education/study-costs/scholarships/scholarship-finder/kipaji-scholarship/",
+          "covers": "Institution funding scope"
+        },
+        {
+          "url": "https://www.utwente.nl/en/itc/education/study-costs/scholarships/scholarship-finder/itc-excellence-scholarship-programme/",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "university-twente-scholarship",
+        "kipaji-university-of-twente-scholarship",
+        "itc-excellence-scholarship"
+      ]
+    },
+    {
+      "slug": "vrije-universiteit-amsterdam",
+      "name": "Vrije Universiteit Amsterdam",
+      "countryCode": "NL",
+      "city": "Amsterdam",
+      "website": "https://vu.nl",
+      "admissionsUrl": "https://vu.nl/en/education/master/information-sciences/admissions",
+      "fundingUrl": "https://vu.nl/en/education/more-about/incoming-master-scholarships",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://vu.nl/en/education/master/information-sciences/admissions",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://vu.nl/en/education/more-about/incoming-master-scholarships",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "vu-fellowship-programme"
+      ]
+    },
+    {
+      "slug": "radboud-university",
+      "name": "Radboud University",
+      "countryCode": "NL",
+      "city": "Nijmegen",
+      "website": "https://www.ru.nl",
+      "admissionsUrl": "https://www.ru.nl/en/education/application-and-admission/application-procedure-masters",
+      "fundingUrl": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.ru.nl/en/education/application-and-admission/application-procedure-masters",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "radboud-scholarship-programme"
+      ]
+    },
+    {
+      "slug": "university-of-amsterdam",
+      "name": "University of Amsterdam",
+      "countryCode": "NL",
+      "city": "Amsterdam",
+      "website": "https://www.uva.nl",
+      "admissionsUrl": "https://www.uva.nl/en/masters/masters-programmes",
+      "fundingUrl": "https://www.uva.nl/en/education/fees-and-funding/masters-scholarships-and-loans/science",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.uva.nl/en/masters/masters-programmes",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://www.uva.nl/en/education/fees-and-funding/masters-scholarships-and-loans/science",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "uva-science-amsterdam-merit-scholarship"
+      ]
     }
   ]
 }

@@ -5214,6 +5214,11 @@
         "duration": "One year, possible second year",
         "sourceUrl": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
         "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {
+        "university-of-twente": {
+          "status": "unknown"
+        }
       }
     },
     "vu-fellowship-programme": {
@@ -5241,6 +5246,16 @@
         "detail": "VUFP pays tuition only. Separate living-cost awards have their own terms.",
         "sourceUrl": "https://vu.nl/en/education/more-about/incoming-master-scholarships",
         "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {
+        "vrije-universiteit-amsterdam": {
+          "status": "fee",
+          "amount": 100,
+          "currency": "EUR",
+          "refundability": "non-refundable",
+          "sourceUrl": "https://vu.nl/en/education/master/information-sciences/admissions",
+          "verifiedOn": "2026-11-28"
+        }
       }
     },
     "itc-excellence-scholarship": {
@@ -5262,6 +5277,11 @@
       "familyAllowance": {
         "status": "unknown",
         "detail": "The reviewed award terms do not establish spouse or dependant support."
+      },
+      "linkedUniversities": {
+        "university-of-twente": {
+          "status": "unknown"
+        }
       }
     },
     "kipaji-university-of-twente-scholarship": {
@@ -5290,6 +5310,11 @@
         "duration": null,
         "sourceUrl": "https://www.utwente.nl/en/itc/education/study-costs/scholarships/scholarship-finder/kipaji-scholarship/",
         "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {
+        "university-of-twente": {
+          "status": "unknown"
+        }
       }
     },
     "radboud-scholarship-programme": {
@@ -5313,6 +5338,16 @@
       "familyAllowance": {
         "status": "unknown",
         "detail": "The reviewed award terms do not establish spouse or dependant support."
+      },
+      "linkedUniversities": {
+        "radboud-university": {
+          "status": "fee",
+          "amount": 100,
+          "currency": "EUR",
+          "refundability": "non-refundable",
+          "sourceUrl": "https://www.ru.nl/en/education/application-and-admission/application-fee-for-non-dutch-prior-education",
+          "verifiedOn": "2026-11-28"
+        }
       }
     },
     "flanders-master-mind-kuleuven": {
@@ -6142,6 +6177,11 @@
       "familyAllowance": {
         "status": "unknown",
         "detail": "The reviewed source does not establish spouse or dependant financial support."
+      },
+      "linkedUniversities": {
+        "university-of-amsterdam": {
+          "status": "unknown"
+        }
       }
     },
     "groningen-eric-bleumink-fellowship": {
