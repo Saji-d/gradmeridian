@@ -2,6 +2,7 @@ const release = "https://www.timeshighereducation.com/sites/default/files/europe
 const globalRelease = "https://www.timeshighereducation.com/press-releases/asia-overtakes-continental-europe-world-university-rankings-2027";
 
 export const the2027 = {
+  provider: "Times Higher Education",
   credit: "Times Higher Education World University Rankings 2027",
   fullList: "https://www.timeshighereducation.com/world-university-rankings/latest/world-ranking",
   verifiedOn: "2026-11-28",
