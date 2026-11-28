@@ -22,6 +22,7 @@ export function withLeidenRankingProfiles(catalogue: AcademicCatalog): AcademicC
         || (university.rorId && university.rorId !== `https://ror.org/${profile.rorId}`)) return university;
       return {
         ...university,
+        rorId: university.rorId ?? `https://ror.org/${profile.rorId}`,
         rankings: [...university.rankings, {
           provider: "CWTS Leiden Ranking",
           edition: "Open Edition",

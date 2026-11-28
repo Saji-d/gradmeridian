@@ -46,3 +46,17 @@ test("university comparison remains usable on a narrow screen", async ({ page })
     await page.screenshot({ path: "docs/screenshots/phase3-programme-explorer-desktop.png" });
   }
 });
+
+test("filters verified Leiden profiles and keeps missing coverage explicit", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/universities?country=CA&provider=CWTS%20Leiden%20Ranking");
+  await expect(page.getByLabel("Ranking provider")).toHaveValue("CWTS Leiden Ranking");
+  await page.getByRole("link", { name: "University of Toronto", exact: true }).click();
+  await expect(page.getByRole("link", { name: "CWTS Leiden Ranking · Open Edition", exact: true }))
+    .toHaveAttribute("href", "https://open.leidenranking.com/ranking/2026/university/1083");
+  await expect(page.getByRole("link", { name: "ROR record", exact: true }))
+    .toHaveAttribute("href", "https://ror.org/03dbr7087");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
+  await page.goto("/universities/dalarna-university");
+  await expect(page.getByText("No reviewed ranking profiles are listed.")).toBeVisible();
+});
