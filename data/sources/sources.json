@@ -779,6 +779,32 @@
       "extraction": "manual",
       "crawlPermission": "unknown",
       "refreshDays": 30
+    },
+    {
+      "id": "eea-cybersecurity-programmes",
+      "name": "European Education Area: Cybersecurity, data and cloud computing",
+      "owner": "European Commission",
+      "countryCode": "EU",
+      "type": "scholarship_database",
+      "baseUrl": "https://education.ec.europa.eu/study-in-europe/programmes-and-fields/programmes-by-theme/cybersecurity-data-and-cloud-computing",
+      "trust": "official_government",
+      "accessRestrictions": "Reviewed 2026-11-28. The exact English theme and the Commission legal notice are allowed by their robots policies. Commission-owned content is reusable under CC BY 4.0. Collect programme names and links with attribution. Consortium links are review evidence only.",
+      "crawlPermission": "allowed",
+      "refreshDays": 14,
+      "extraction": "html"
+    },
+    {
+      "id": "eea-ai-programmes",
+      "name": "European Education Area: Artificial intelligence",
+      "owner": "European Commission",
+      "countryCode": "EU",
+      "type": "scholarship_database",
+      "baseUrl": "https://education.ec.europa.eu/study-in-europe/programmes-and-fields/programmes-by-theme/artificial-intelligence",
+      "trust": "official_government",
+      "accessRestrictions": "Reviewed 2026-11-28. The exact English theme and the Commission legal notice are allowed by their robots policies. Commission-owned content is reusable under CC BY 4.0. Collect programme names and links with attribution. Consortium links are review evidence only.",
+      "crawlPermission": "allowed",
+      "refreshDays": 14,
+      "extraction": "html"
     }
   ]
 }

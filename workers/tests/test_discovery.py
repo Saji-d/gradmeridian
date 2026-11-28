@@ -12,6 +12,20 @@ FIXTURES = Path(__file__).parent / "fixtures"
 
 
 class DiscoveryTests(unittest.TestCase):
+    def test_themes_require_one_labelled_https_link_per_programme(self):
+        approval = APPROVALS["eea-ai-programmes"]
+        page = (b'<h3>ABC - Applied Computing</h3>'
+                b'<eac-card-cta url="https://abc.example/" url-text="Discover ABC">')
+        lead, = extract_listing(approval, page)
+        self.assertEqual(lead["url"], "https://abc.example/")
+        self.assertEqual(lead["evidence_url"], approval.target)
+        self.assertEqual(lead["verification"], "needs_verification")
+        self.assertIsNone(lead["deadline"])
+        for invalid in (page.replace(b"https:", b"http:"), page + page,
+                        page + b"<h3>DEF - Another Programme</h3>"):
+            with self.subTest(page=invalid), self.assertRaises(ValueError):
+                extract_listing(approval, invalid)
+
     def test_extracts_only_qualified_listing_rows(self):
         approval = APPROVALS["eacea-catalogue"]
         first, second = extract_listing(approval, (FIXTURES / "eacea-catalogue.html").read_bytes())
