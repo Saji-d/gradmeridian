@@ -89,13 +89,16 @@ describe("scholarship funding evidence", () => {
   });
 
   it("filters only by tuition coverage explicitly recorded in the evidence file", () => {
-    const results = (status: string) => searchScholarships(scholarships.items,
-      new URLSearchParams(`coverage=${status}`), new Date("2026-11-27"));
-    expect(results("full").total).toBeGreaterThan(0);
-    expect(results("full").items.every(({ slug }) => confirmedTuitionStatus(fundingFor(slug)) === "full")).toBe(true);
-    expect(results("partial").items.map(({ slug }) => slug)).toContain("liu-international-scholarship-2027");
-    expect(results("variable").items.map(({ slug }) => slug)).toContain("helsinki-scholarship-programme-2027");
-    expect(results("unknown").total).toBe(0);
+    const results = (status: string) => {
+      const search = (page: number) => searchScholarships(scholarships.items,
+        new URLSearchParams({ coverage: status, page: String(page) }), new Date("2026-11-27"));
+      return Array.from({ length: search(1).pages }, (_, index) => search(index + 1).items).flat();
+    };
+    expect(results("full").length).toBeGreaterThan(0);
+    expect(results("full").every(({ slug }) => confirmedTuitionStatus(fundingFor(slug)) === "full")).toBe(true);
+    expect(results("partial").map(({ slug }) => slug)).toContain("liu-international-scholarship-2027");
+    expect(results("variable").map(({ slug }) => slug)).toContain("helsinki-scholarship-programme-2027");
+    expect(results("unknown")).toHaveLength(0);
   });
 
   it("preserves previously verified catalogue tuition values without admitting them to the new evidence filter", () => {

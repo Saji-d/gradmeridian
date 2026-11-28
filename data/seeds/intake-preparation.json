@@ -1188,5 +1188,360 @@
       }
     ],
     "guidance": "Check the current provider call and programme documents before applying."
+  },
+  {
+    "slug": "jonkoping-university-scholarship",
+    "cycles": [
+      {
+        "id": "intake-2027",
+        "intake": "2027 intake",
+        "opens": "2026-10-16",
+        "closes": "2027-05-02",
+        "source": "https://ju.se/en/study-at-ju/application-and-admission/scholarships-and-funding/scholarships-from-jonkoping-university.html",
+        "reviewedOn": "2026-11-28",
+        "notes": "Dates and terms apply to the referenced intake. Check the next official call for changes."
+      }
+    ],
+    "guidance": "Submit the degree application and use the scholarship form linked by Jönköping University.",
+    "estimate": {
+      "window": "Tentatively October 2027 to May 2028",
+      "basis": "Planning estimate based on the provider’s 2027 intake. Check the next official call.",
+      "source": "https://ju.se/en/study-at-ju/application-and-admission/scholarships-and-funding/scholarships-from-jonkoping-university.html"
+    }
+  },
+  {
+    "slug": "skovde-masters-scholarship",
+    "cycles": [
+      {
+        "id": "intake-2027",
+        "intake": "2027 intake",
+        "opens": "2026-10-16",
+        "closes": "2027-02-15",
+        "source": "https://www.his.se/en/education/admission/bachelor-master-programme-students/scholarships/masters-scholarships/",
+        "reviewedOn": "2026-11-28",
+        "notes": "Dates and terms apply to the referenced intake. Check the next official call for changes."
+      }
+    ],
+    "guidance": "Apply for admission first and then submit the university scholarship form with the motivation video.",
+    "estimate": {
+      "window": "Tentatively October 2027 to February 2028",
+      "basis": "Planning estimate based on the provider’s 2027 intake. Check the next official call.",
+      "source": "https://www.his.se/en/education/admission/bachelor-master-programme-students/scholarships/masters-scholarships/"
+    }
+  },
+  {
+    "slug": "orebro-university-scholarship",
+    "cycles": [
+      {
+        "id": "intake-2027",
+        "intake": "2027 intake",
+        "opens": "2027-04-01",
+        "closes": "2027-04-13",
+        "source": "https://www.oru.se/english/study/master-students/scholarships/oruscholarship/",
+        "reviewedOn": "2026-11-28",
+        "notes": "Dates and terms apply to the referenced intake. Check the next official call for changes."
+      }
+    ],
+    "guidance": "Pay the admission fee by the applicable deadline and use the scholarship form sent to eligible admitted applicants.",
+    "estimate": {
+      "window": "Tentatively April 2028 after first-round admissions",
+      "basis": "Planning estimate based on the provider’s 2027 intake. Check the next official call.",
+      "source": "https://www.oru.se/english/study/master-students/scholarships/oruscholarship/"
+    }
+  },
+  {
+    "slug": "halmstad-university-scholarship",
+    "cycles": [
+      {
+        "id": "intake-2026",
+        "intake": "2026 intake",
+        "opens": "2026-02-09",
+        "closes": "2026-02-25",
+        "source": "https://www.hh.se/english/education/apply-to-halmstad-university/scholarships.html",
+        "reviewedOn": "2026-11-28",
+        "notes": "Dates and terms apply to the referenced intake. Check the next official call for changes."
+      }
+    ],
+    "guidance": "Apply through University Admissions by the first-round deadline and use the email invitation to submit the scholarship form.",
+    "estimate": {
+      "window": "Tentatively February 2028",
+      "basis": "Planning estimate based on the provider’s 2026 intake. Check the next official call.",
+      "source": "https://www.hh.se/english/education/apply-to-halmstad-university/scholarships.html"
+    }
+  },
+  {
+    "slug": "dalarna-first-scholarship",
+    "cycles": [
+      {
+        "id": "intake-2027",
+        "intake": "2027 intake",
+        "opens": null,
+        "closes": "2027-02-15",
+        "source": "https://www.du.se/scholarships",
+        "reviewedOn": "2026-11-28",
+        "notes": "The provider gives January as the opening month for autumn 2027."
+      }
+    ],
+    "guidance": "Submit the admission application and the university’s separate scholarship application.",
+    "estimate": {
+      "window": "Tentatively January to February 2028",
+      "basis": "Planning estimate based on the provider’s 2027 intake. Check the next official call.",
+      "source": "https://www.du.se/scholarships"
+    }
+  },
+  {
+    "slug": "abo-akademi-early-commitment",
+    "cycles": [
+      {
+        "id": "intake-2027",
+        "intake": "2027 intake",
+        "opens": null,
+        "closes": null,
+        "source": "https://www.abo.fi/en/study/apply/international-master-programmes/scholarship-programme-for-master-students/",
+        "reviewedOn": "2026-11-28",
+        "notes": "Payment cutoff varies by offer. The policy applies to studies starting in autumn 2026 or later."
+      }
+    ],
+    "guidance": "Use the offer-specific payment and study-place acceptance instructions."
+  },
+  {
+    "slug": "abo-akademi-second-year-waiver",
+    "cycles": [
+      {
+        "id": "intake-2027",
+        "intake": "2027 intake",
+        "opens": null,
+        "closes": null,
+        "source": "https://www.abo.fi/en/study/apply/international-master-programmes/scholarship-programme-for-master-students/",
+        "reviewedOn": "2026-11-28",
+        "notes": "The provider lists an automatic second-year reduction."
+      }
+    ],
+    "guidance": "The second-year reduction requires no separate application."
+  },
+  {
+    "slug": "vaasa-international-excellence",
+    "cycles": [
+      {
+        "id": "intake-2027",
+        "intake": "2027 intake",
+        "opens": "2026-10-30",
+        "closes": "2027-03-31",
+        "source": "https://www.uwasa.fi/en/education/apply/general-information-about-applying/financing-your-studies",
+        "reviewedOn": "2026-11-28",
+        "notes": "Dates shown are for rolling admission. The 2027 joint admission round is 7–21 January 2027."
+      }
+    ],
+    "guidance": "Select the scholarship option in the degree application and meet the payment deadline after admission.",
+    "estimate": {
+      "window": "Tentatively autumn 2027 to spring 2028 if rolling admission repeats",
+      "basis": "Planning estimate based on the provider’s 2027 intake. Check the next official call.",
+      "source": "https://www.uwasa.fi/en/education/apply/general-information-about-applying/financing-your-studies"
+    }
+  },
+  {
+    "slug": "vaasa-academic-achievement",
+    "cycles": [
+      {
+        "id": "intake-2027",
+        "intake": "2027 intake",
+        "opens": null,
+        "closes": null,
+        "source": "https://www.uwasa.fi/en/education/apply/general-information-about-applying/financing-your-studies",
+        "reviewedOn": "2026-11-28",
+        "notes": "The 31 July threshold concerns academic progress; the award source does not list a separate application window."
+      }
+    ],
+    "guidance": "Plan the first-year credits with the university and confirm how the waiver is applied to year-two tuition."
+  },
+  {
+    "slug": "uef-first-year-early-bird",
+    "cycles": [
+      {
+        "id": "intake-2027",
+        "intake": "2027 intake",
+        "opens": null,
+        "closes": null,
+        "source": "https://www.uef.fi/en/tuition-fees-waivers-and-scholarships?s=09",
+        "reviewedOn": "2026-11-28",
+        "notes": "The standard 2027 degree round is 7–21 January 2027. Payment terms and eligibility are programme-specific."
+      }
+    ],
+    "guidance": "Apply for the degree on Studyinfo and follow your offer’s early-bird acceptance and payment instructions."
+  },
+  {
+    "slug": "uef-second-year-progress-waiver",
+    "cycles": [
+      {
+        "id": "intake-2027",
+        "intake": "2027 intake",
+        "opens": null,
+        "closes": null,
+        "source": "https://www.uef.fi/en/tuition-fees-waivers-and-scholarships?s=09",
+        "reviewedOn": "2026-11-28",
+        "notes": "The provider confirms the progress threshold but dates for the application depend on the applicable cohort."
+      }
+    ],
+    "guidance": "Apply in the separate waiver window after the first study year."
+  },
+  {
+    "slug": "intermaths-erasmus-mundus",
+    "cycles": [
+      {
+        "id": "intake-2027",
+        "intake": "2027 intake",
+        "opens": "2026-11-06",
+        "closes": "2027-02-17",
+        "source": "https://www.intermaths.eu/apply",
+        "reviewedOn": "2026-11-28",
+        "notes": "The referee deadline is 3 March 2027 at 13:00 CET."
+      }
+    ],
+    "guidance": "Apply to InterMaths through the consortium and have references submitted by the separate referee deadline.",
+    "estimate": {
+      "window": "Tentatively November 2027 to February 2028",
+      "basis": "Planning estimate based on the provider’s 2027 intake. Check the next official call.",
+      "source": "https://www.intermaths.eu/apply"
+    }
+  },
+  {
+    "slug": "maths-disc-erasmus-mundus",
+    "cycles": [
+      {
+        "id": "intake-2027",
+        "intake": "2027 intake",
+        "opens": null,
+        "closes": null,
+        "source": "https://www.mathsdisc.eu/wp-content/uploads/Admissions-for-Academic-Year-2027-2028-Timeline.pdf",
+        "reviewedOn": "2026-11-28",
+        "notes": "The first round runs from early December 2026 to the first week of March 2027. Exact first-round dates are unconfirmed."
+      }
+    ],
+    "guidance": "Apply via UniCandidate and submit academic documentation. Apply in the first round for the larger scholarship allocation."
+  },
+  {
+    "slug": "cybermacs-erasmus-mundus",
+    "cycles": [
+      {
+        "id": "intake-2027",
+        "intake": "2027 intake",
+        "opens": null,
+        "closes": null,
+        "source": "https://cybermacs.eu/scholarships/",
+        "reviewedOn": "2026-11-28",
+        "notes": "The consortium homepage says details are due at the end of November 2026. Exact 2027 dates remain unconfirmed."
+      }
+    ],
+    "guidance": "Review the new call and submit an application through the consortium’s student application route."
+  },
+  {
+    "slug": "imaging-erasmus-mundus",
+    "cycles": [
+      {
+        "id": "intake-2027",
+        "intake": "2027 intake",
+        "opens": "2026-11-23",
+        "closes": "2027-01-12",
+        "source": "https://www.emjm-imaging.eu/application-and-admission/",
+        "reviewedOn": "2026-11-28",
+        "notes": "First round for the 2027 intake. The second round has citizenship or residence restrictions."
+      }
+    ],
+    "guidance": "Submit the integrated consortium application in the first round. Shortlisted applicants must also apply to Politecnico di Milano by 25 February 2027.",
+    "estimate": {
+      "window": "Tentatively November 2027 to January 2028",
+      "basis": "Planning estimate based on the provider’s 2027 intake. Check the next official call.",
+      "source": "https://www.emjm-imaging.eu/application-and-admission/"
+    }
+  },
+  {
+    "slug": "emlds-erasmus-mundus",
+    "cycles": [
+      {
+        "id": "intake-2027",
+        "intake": "2027 intake",
+        "opens": "2026-11-24",
+        "closes": "2027-01-29",
+        "source": "https://emlds.fcsh.unl.pt/whentoapply/",
+        "reviewedOn": "2026-11-28",
+        "notes": "Dates and terms apply to the referenced intake. Check the next official call for changes."
+      }
+    ],
+    "guidance": "Apply through the consortium form used for both scholarship and self-funded admissions.",
+    "estimate": {
+      "window": "Tentatively November 2027 to January 2028",
+      "basis": "Planning estimate based on the provider’s 2027 intake. Check the next official call.",
+      "source": "https://emlds.fcsh.unl.pt/whentoapply/"
+    }
+  },
+  {
+    "slug": "geotech-erasmus-mundus",
+    "cycles": [
+      {
+        "id": "intake-2027",
+        "intake": "2027 intake",
+        "opens": null,
+        "closes": "2027-01-07",
+        "source": "https://mastergeotech.uji.es/how-to-apply/dates-and-deadlines/",
+        "reviewedOn": "2026-11-28",
+        "notes": "Dates and terms apply to the referenced intake. Check the next official call for changes."
+      }
+    ],
+    "guidance": "Submit the scholarship application through the consortium portal before the scholarship deadline.",
+    "estimate": {
+      "window": "Tentatively late 2027 to January 2028",
+      "basis": "Planning estimate based on the provider’s 2027 intake. Check the next official call.",
+      "source": "https://mastergeotech.uji.es/how-to-apply/dates-and-deadlines/"
+    }
+  },
+  {
+    "slug": "grenfin-erasmus-mundus",
+    "cycles": [
+      {
+        "id": "intake-2027",
+        "intake": "2027 intake",
+        "opens": "2026-10-14",
+        "closes": "2027-01-07",
+        "source": "https://greening-energy-market-finance-emjm.eu/application",
+        "reviewedOn": "2026-11-28",
+        "notes": "Dates and terms apply to the referenced intake. Check the next official call for changes."
+      }
+    ],
+    "guidance": "Submit the application through Studenti Online and request Erasmus Mundus funding under the call’s instructions.",
+    "estimate": {
+      "window": "Tentatively October 2027 to January 2028",
+      "basis": "Planning estimate based on the provider’s 2027 intake. Check the next official call.",
+      "source": "https://greening-energy-market-finance-emjm.eu/application"
+    }
+  },
+  {
+    "slug": "unitrento-disi-international-scholarship",
+    "cycles": [
+      {
+        "id": "intake-2026",
+        "intake": "2026 intake",
+        "opens": null,
+        "closes": "2026-03-04",
+        "source": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-disi-26-27.pdf",
+        "reviewedOn": "2026-11-28",
+        "notes": "Closed 2026/27 call. The EUR 100 seat confirmation charge applied after admission, separately from the application fee."
+      }
+    ],
+    "guidance": "Apply for the degree through UniTrento’s non-European route. The university considers eligible candidates from their admission scores."
+  },
+  {
+    "slug": "bologna-international-talents",
+    "cycles": [
+      {
+        "id": "intake-2025",
+        "intake": "2025 intake",
+        "opens": "2025-01-17",
+        "closes": "2025-05-30",
+        "source": "https://bandi.unibo.it/s/diri/bando-international-talents-unibo-borse-di-studio-per-studenti-internazionali-che-si-immatricolano-ai-corsi-di-laurea-magistrale-dell-universita-di-bologna-per-l-a-a-2025-26/view",
+        "reviewedOn": "2026-11-28",
+        "notes": "The 2026/27 official notice covers renewals of existing awards. A new application round and 2028 availability are unconfirmed."
+      }
+    ],
+    "guidance": "If a new call is issued, check separate degree and award instructions. The previous call used Studenti Online and required official GRE and financial evidence."
   }
 ]

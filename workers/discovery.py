@@ -8,7 +8,7 @@ from urllib.parse import urljoin
 from workers.extract import identity, normalize
 from workers.registry import https_url
 
-ADAPTERS = {"eacea-catalogue", "educanada-listing"}
+ADAPTERS = {"eacea-catalogue", "educanada-listing", "eea-programmes"}
 PROJECT = re.compile(r"https://erasmus-plus\.ec\.europa\.eu/projects/search/details/[0-9]{9}")
 MAX_IDENTITIES = 2000
 
@@ -85,7 +85,78 @@ def labeled_date(text, labels):
         return None
 
 
+class ThemeListing(HTMLParser):
+    """Pair programme headings with the Commission's labelled outbound links."""
+
+    def __init__(self):
+        super().__init__()
+        self.headings = {}
+        self.links = []
+        self.heading = None
+        self.link = None
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "h3":
+            self.heading = []
+        elif tag == "eac-card-cta":
+            self.links.append((attrs.get("url") or "", attrs.get("url-text") or ""))
+        elif tag == "a" and "eac-stripe-basic-link" in (attrs.get("class") or "").split():
+            self.link = (attrs.get("href") or "", [])
+
+    def handle_endtag(self, tag):
+        if tag == "h3" and self.heading is not None:
+            title = normalize("".join(self.heading))
+            self.heading = None
+            if match := re.fullmatch(r"([A-Za-z][A-Za-z0-9]{2,23})\s*[-–]\s+.{4,250}", title):
+                alias = match[1].casefold()
+                if alias in self.headings:
+                    raise ValueError("duplicate programme heading")
+                self.headings[alias] = title
+        elif tag == "a" and self.link:
+            url, label = self.link
+            self.links.append((url, " ".join(label)))
+            self.link = None
+
+    def handle_data(self, data):
+        if self.heading is not None:
+            self.heading.append(data)
+        if self.link:
+            self.link[1].append(data)
+
+
+def extract_theme(approval, body):
+    listing = ThemeListing()
+    listing.feed(body.decode("utf-8"))
+    listing.close()
+    candidates = []
+    resolved = set()
+    for url, label in listing.links:
+        matches = set(identity(label).split()) & listing.headings.keys()
+        if not matches:
+            continue
+        if len(matches) != 1:
+            raise ValueError("ambiguous programme link")
+        alias = matches.pop()
+        key = key_url(url)
+        if not key or len(url) > 300 or alias in resolved or any(key_url(item["url"]) == key for item in candidates):
+            raise ValueError("invalid or duplicate programme link")
+        resolved.add(alias)
+        candidates.append({"url": url, "partner_url": url, "name": listing.headings[alias], "alias": alias,
+                           "provider": "European Commission (European Education Area)",
+                           "scope": "Themed programme listing. Confirm scholarship availability with the consortium.",
+                           "cycle": None, "opens": None, "deadline": None,
+                           "missing": ["funding coverage", "Bangladesh eligibility", "application status",
+                                       "application cycle", "opening date", "deadline"],
+                           "verification": "needs_verification", "evidence_url": approval.target})
+    if not 1 <= len(candidates) <= 20 or resolved != listing.headings.keys():
+        raise ValueError("incomplete programme listing")
+    return candidates
+
+
 def extract_listing(approval, body):
+    if approval.adapter == "eea-programmes":
+        return extract_theme(approval, body)
     listing = Listing(approval.adapter)
     listing.feed(body.decode("utf-8"))
     listing.close()

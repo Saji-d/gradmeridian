@@ -1,4 +1,6 @@
 import { expect, test } from "@playwright/test";
+import scholarshipSeed from "../data/seeds/scholarships.json";
+import { pageSize } from "../src/lib/scholarship-search";
 
 test("browses verified data, filters, theme and IELTS from the production build", async ({ page }) => {
   const errors: string[] = [];
@@ -91,10 +93,11 @@ test("shows and clears an empty scholarship search", async ({ page }) => {
 test("shares filter and pagination state and connects country profiles", async ({ page }) => {
   await page.goto("/scholarships?sort=country&page=2");
   await expect(page.getByLabel("Sort by")).toHaveValue("country");
-  await expect(page.getByText("Page 2 of 10")).toBeVisible();
+  const pageCount = Math.ceil(scholarshipSeed.items.length / pageSize);
+  await expect(page.getByText(`Page 2 of ${pageCount}`, { exact: true })).toBeVisible();
   await page.getByRole("link", { name: "Next page" }).click();
   await expect(page).toHaveURL(/sort=country&page=3/);
-  await expect(page.getByText("Page 3 of 10")).toBeVisible();
+  await expect(page.getByText(`Page 3 of ${pageCount}`, { exact: true })).toBeVisible();
   await page.getByText("Provider and verification").click();
   await page.getByLabel("Provider type").selectOption("university");
   await page.getByRole("button", { name: "Apply filters" }).click();
