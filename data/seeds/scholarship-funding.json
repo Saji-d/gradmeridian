@@ -4050,6 +4050,15 @@
         "detail": "No spouse/dependant support is stated on the award page.",
         "sourceUrl": "https://uwaterloo.ca/current-graduate-students/awards-and-funding/international-student-funding",
         "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {
+        "university-of-waterloo": {
+          "status": "fee",
+          "amount": 150,
+          "currency": "CAD",
+          "sourceUrl": "https://uwaterloo.ca/future-graduate-students/admissions/how-to-apply",
+          "verifiedOn": "2026-11-28"
+        }
       }
     },
     "postech-ruth-satter-international-graduate-scholarship": {
@@ -5465,6 +5474,11 @@
       "familyAllowance": {
         "status": "unknown",
         "detail": "Spouse and dependant funding is unconfirmed."
+      },
+      "linkedUniversities": {
+        "mcgill-university": {
+          "status": "unknown"
+        }
       }
     },
     "ubc-affiliated-fellowships-masters": {
@@ -5559,6 +5573,15 @@
       "familyAllowance": {
         "status": "unknown",
         "detail": "Spouse and dependant funding is unconfirmed."
+      },
+      "linkedUniversities": {
+        "university-of-alberta": {
+          "status": "fee",
+          "amount": 135,
+          "currency": "CAD",
+          "sourceUrl": "https://www.ualberta.ca/en/graduate-studies/admissions-programs/apply/graduate-studies-application-faqs.html",
+          "verifiedOn": "2026-11-28"
+        }
       }
     },
     "alberta-graduate-excellence-scholarship": {
@@ -5590,6 +5613,15 @@
       "familyAllowance": {
         "status": "unknown",
         "detail": "Spouse and dependant funding is unconfirmed."
+      },
+      "linkedUniversities": {
+        "university-of-alberta": {
+          "status": "fee",
+          "amount": 135,
+          "currency": "CAD",
+          "sourceUrl": "https://www.ualberta.ca/en/graduate-studies/admissions-programs/apply/graduate-studies-application-faqs.html",
+          "verifiedOn": "2026-11-28"
+        }
       }
     },
     "uq-graduate-research-school-scholarship": {
@@ -5629,6 +5661,11 @@
         "detail": "Single overseas student health cover in the published package.",
         "sourceUrl": "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp",
         "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {
+        "university-of-queensland": {
+          "status": "unknown"
+        }
       }
     },
     "melbourne-research-training-program-international": {
@@ -5701,6 +5738,11 @@
       "familyAllowance": {
         "status": "unknown",
         "detail": "Spouse and dependant funding is unconfirmed."
+      },
+      "linkedUniversities": {
+        "australian-national-university": {
+          "status": "unknown"
+        }
       }
     },
     "monash-rtp-research-stipend": {
@@ -5734,6 +5776,11 @@
       "familyAllowance": {
         "status": "unknown",
         "detail": "Spouse and dependant funding is unconfirmed."
+      },
+      "linkedUniversities": {
+        "monash-university": {
+          "status": "unknown"
+        }
       }
     },
     "monash-international-tuition-scholarship": {
@@ -5766,6 +5813,11 @@
         "detail": "Single overseas student health cover.",
         "sourceUrl": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/international-tuition-scholarship?domestic=true",
         "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {
+        "monash-university": {
+          "status": "unknown"
+        }
       }
     },
     "monash-international-study-grant": {
@@ -5792,6 +5844,11 @@
       "familyAllowance": {
         "status": "unknown",
         "detail": "Spouse and dependant funding is unconfirmed."
+      },
+      "linkedUniversities": {
+        "monash-university": {
+          "status": "unknown"
+        }
       }
     },
     "honjo-international-graduate-scholarship": {
@@ -6414,6 +6471,11 @@
       "familyAllowance": {
         "status": "unknown",
         "detail": "The reviewed source does not establish spouse or dependant financial support."
+      },
+      "linkedUniversities": {
+        "university-of-manitoba": {
+          "status": "unknown"
+        }
       }
     },
     "sfu-computing-science-thesis-masters-funding": {
@@ -6447,6 +6509,15 @@
       "familyAllowance": {
         "status": "unknown",
         "detail": "The reviewed source does not establish spouse or dependant financial support."
+      },
+      "linkedUniversities": {
+        "simon-fraser-university": {
+          "status": "fee",
+          "amount": 160,
+          "currency": "CAD",
+          "sourceUrl": "https://www.sfu.ca/gradstudies/apply/common-questions-answers-applicants.html",
+          "verifiedOn": "2026-11-28"
+        }
       }
     },
     "ontario-graduate-scholarship-toronto": {
@@ -6478,6 +6549,11 @@
       "familyAllowance": {
         "status": "unknown",
         "detail": "The reviewed source does not establish spouse or dependant financial support."
+      },
+      "linkedUniversities": {
+        "university-of-toronto": {
+          "status": "unknown"
+        }
       }
     },
     "unsw-rtp-international-scholarship": {
@@ -6515,6 +6591,11 @@
         "detail": "Single overseas student health cover.",
         "sourceUrl": "https://www.unsw.edu.au/research/hdr/scholarships",
         "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {
+        "unsw-sydney": {
+          "status": "unknown"
+        }
       }
     },
     "unsw-university-international-postgraduate-award": {
@@ -6546,6 +6627,11 @@
       "familyAllowance": {
         "status": "unknown",
         "detail": "The reviewed source does not establish spouse or dependant financial support."
+      },
+      "linkedUniversities": {
+        "unsw-sydney": {
+          "status": "unknown"
+        }
       }
     },
     "deakin-rtp-research-scholarship": {

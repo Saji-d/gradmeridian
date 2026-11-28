@@ -1690,6 +1690,276 @@
       "scholarshipSlugs": [
         "tu-graz-high-potentials-masters"
       ]
+    },
+    {
+      "slug": "university-of-waterloo",
+      "name": "University of Waterloo",
+      "countryCode": "CA",
+      "city": "Waterloo",
+      "website": "https://uwaterloo.ca",
+      "admissionsUrl": "https://uwaterloo.ca/future-graduate-students/admissions/how-to-apply",
+      "fundingUrl": "https://uwaterloo.ca/current-graduate-students/awards-and-funding/international-student-funding",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://uwaterloo.ca/future-graduate-students/admissions/how-to-apply",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://uwaterloo.ca/current-graduate-students/awards-and-funding/international-student-funding",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "waterloo-international-masters-award-excellence"
+      ]
+    },
+    {
+      "slug": "simon-fraser-university",
+      "name": "Simon Fraser University",
+      "countryCode": "CA",
+      "city": "Burnaby",
+      "website": "https://www.sfu.ca",
+      "admissionsUrl": "https://www.sfu.ca/fas/study/future-graduates/apply/computing-science.html",
+      "fundingUrl": "https://www.sfu.ca/fas/computing/current-students/graduates/financial-support-scholarships.html",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.sfu.ca/fas/study/future-graduates/apply/computing-science.html",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://www.sfu.ca/fas/computing/current-students/graduates/financial-support-scholarships.html",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "sfu-computing-science-thesis-masters-funding"
+      ]
+    },
+    {
+      "slug": "university-of-alberta",
+      "name": "University of Alberta",
+      "countryCode": "CA",
+      "city": "Edmonton",
+      "website": "https://www.ualberta.ca",
+      "admissionsUrl": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/applications-and-admissions/index.html",
+      "fundingUrl": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/entrance-scholarship.html",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/applications-and-admissions/index.html",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/entrance-scholarship.html",
+          "covers": "Institution funding scope"
+        },
+        {
+          "url": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/alberta-graduate-excellence-scholarship.html",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "alberta-graduate-entrance-scholarship",
+        "alberta-graduate-excellence-scholarship"
+      ]
+    },
+    {
+      "slug": "university-of-toronto",
+      "name": "University of Toronto",
+      "countryCode": "CA",
+      "city": "Toronto",
+      "website": "https://www.utoronto.ca",
+      "admissionsUrl": "https://www.sgs.utoronto.ca/future-students/admission-application-requirements/",
+      "fundingUrl": "https://www.sgs.utoronto.ca/awards/ontario-graduate-scholarship/",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.sgs.utoronto.ca/future-students/admission-application-requirements/",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://www.sgs.utoronto.ca/awards/ontario-graduate-scholarship/",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "ontario-graduate-scholarship-toronto"
+      ]
+    },
+    {
+      "slug": "university-of-manitoba",
+      "name": "University of Manitoba",
+      "countryCode": "CA",
+      "city": "Winnipeg",
+      "website": "https://umanitoba.ca",
+      "admissionsUrl": "https://umanitoba.ca/graduate-studies/admissions/apply",
+      "fundingUrl": "https://www.umanitoba.ca/graduate-studies/funding-awards/university-manitoba-graduate-fellowship-umgf",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://umanitoba.ca/graduate-studies/admissions/apply",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://www.umanitoba.ca/graduate-studies/funding-awards/university-manitoba-graduate-fellowship-umgf",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "manitoba-graduate-fellowship"
+      ]
+    },
+    {
+      "slug": "mcgill-university",
+      "name": "McGill University",
+      "countryCode": "CA",
+      "city": "Montreal",
+      "website": "https://www.mcgill.ca",
+      "admissionsUrl": "https://www.mcgill.ca/gradapplicants/how-apply",
+      "fundingUrl": "https://mccallmacbainscholars.org/apply/",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.mcgill.ca/gradapplicants/how-apply",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://mccallmacbainscholars.org/apply/",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "mccall-macbain-scholars"
+      ]
+    },
+    {
+      "slug": "university-of-queensland",
+      "name": "The University of Queensland",
+      "countryCode": "AU",
+      "city": "Brisbane",
+      "website": "https://www.uq.edu.au",
+      "admissionsUrl": "https://study.uq.edu.au/admissions/postgraduate-coursework/submit-your-application",
+      "fundingUrl": "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://study.uq.edu.au/admissions/postgraduate-coursework/submit-your-application",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "uq-graduate-research-school-scholarship"
+      ]
+    },
+    {
+      "slug": "monash-university",
+      "name": "Monash University",
+      "countryCode": "AU",
+      "city": "Melbourne",
+      "website": "https://www.monash.edu",
+      "admissionsUrl": "https://www.monash.edu/admissions/apply/online",
+      "fundingUrl": "https://www.monash.edu/study/fees-scholarships/international-study-grants",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.monash.edu/admissions/apply/online",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://www.monash.edu/study/fees-scholarships/international-study-grants",
+          "covers": "Institution funding scope"
+        },
+        {
+          "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship?international=true",
+          "covers": "Institution funding scope"
+        },
+        {
+          "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/international-tuition-scholarship?domestic=true",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "monash-international-study-grant",
+        "monash-rtp-research-stipend",
+        "monash-international-tuition-scholarship"
+      ]
+    },
+    {
+      "slug": "unsw-sydney",
+      "name": "UNSW Sydney",
+      "countryCode": "AU",
+      "city": "Sydney",
+      "website": "https://www.unsw.edu.au",
+      "admissionsUrl": "https://www.unsw.edu.au/engineering/study-with-us/postgraduate-research/application-guide",
+      "fundingUrl": "https://www.unsw.edu.au/research/hdr/scholarships",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.unsw.edu.au/engineering/study-with-us/postgraduate-research/application-guide",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://www.unsw.edu.au/research/hdr/scholarships",
+          "covers": "Institution funding scope"
+        },
+        {
+          "url": "https://www.unsw.edu.au/research/hdr/scholarships",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "unsw-rtp-international-scholarship",
+        "unsw-university-international-postgraduate-award"
+      ]
+    },
+    {
+      "slug": "australian-national-university",
+      "name": "Australian National University",
+      "countryCode": "AU",
+      "city": "Canberra",
+      "website": "https://www.anu.edu.au",
+      "admissionsUrl": "https://study.anu.edu.au/apply/international-applications",
+      "fundingUrl": "https://study.anu.edu.au/scholarships/find-scholarship/anu-university-research-scholarships",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://study.anu.edu.au/apply/international-applications",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://study.anu.edu.au/scholarships/find-scholarship/anu-university-research-scholarships",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "anu-university-research-scholarship"
+      ]
     }
   ]
 }
