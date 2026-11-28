@@ -1540,6 +1540,156 @@
       "scholarshipSlugs": [
         "uva-science-amsterdam-merit-scholarship"
       ]
+    },
+    {
+      "slug": "university-of-groningen",
+      "name": "University of Groningen",
+      "countryCode": "NL",
+      "city": "Groningen",
+      "website": "https://www.rug.nl",
+      "admissionsUrl": "https://www.rug.nl/fse/education/admission-and-application/apply-msc/?lang=en",
+      "fundingUrl": "https://www.rug.nl/education/scholarships/eric-bleumink-fellowship?lang=en",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.rug.nl/fse/education/admission-and-application/apply-msc/?lang=en",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://www.rug.nl/education/scholarships/eric-bleumink-fellowship?lang=en",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "groningen-eric-bleumink-fellowship"
+      ]
+    },
+    {
+      "slug": "maastricht-university",
+      "name": "Maastricht University",
+      "countryCode": "NL",
+      "city": "Maastricht",
+      "website": "https://www.maastrichtuniversity.nl",
+      "admissionsUrl": "https://www.maastrichtuniversity.nl/education/master/programmes/artificial-intelligence/admission-requirements",
+      "fundingUrl": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.maastrichtuniversity.nl/education/master/programmes/artificial-intelligence/admission-requirements",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "maastricht-nl-high-potential"
+      ]
+    },
+    {
+      "slug": "ku-leuven",
+      "name": "KU Leuven",
+      "countryCode": "BE",
+      "city": "Leuven",
+      "website": "https://www.kuleuven.be",
+      "admissionsUrl": "https://www.kuleuven.be/english/apply/application-instructions/apply-to-kuleuven",
+      "fundingUrl": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.kuleuven.be/english/apply/application-instructions/apply-to-kuleuven",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "flanders-master-mind-kuleuven"
+      ]
+    },
+    {
+      "slug": "universite-paris-saclay",
+      "name": "Université Paris-Saclay",
+      "countryCode": "FR",
+      "city": "Orsay",
+      "website": "https://www.universite-paris-saclay.fr",
+      "admissionsUrl": "https://www.universite-paris-saclay.fr/en/admission/etudiants-internationaux/international-students-applying-masters-degree",
+      "fundingUrl": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.universite-paris-saclay.fr/en/admission/etudiants-internationaux/international-students-applying-masters-degree",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "paris-saclay-international-masters-scholarship"
+      ]
+    },
+    {
+      "slug": "epfl",
+      "name": "EPFL",
+      "countryCode": "CH",
+      "city": "Lausanne",
+      "website": "https://www.epfl.ch",
+      "admissionsUrl": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/",
+      "fundingUrl": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "epfl-master-excellence-fellowship"
+      ]
+    },
+    {
+      "slug": "tu-graz",
+      "name": "Graz University of Technology",
+      "countryCode": "AT",
+      "city": "Graz",
+      "website": "https://www.tugraz.at",
+      "admissionsUrl": "https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/admission/masters-programme-with-admission-procedure",
+      "fundingUrl": "https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/financial-matters/scholarships-for-students/scholarships-tu-graz-high-potentials",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/admission/masters-programme-with-admission-procedure",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/financial-matters/scholarships-for-students/scholarships-tu-graz-high-potentials",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "tu-graz-high-potentials-masters"
+      ]
     }
   ]
 }

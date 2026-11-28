@@ -770,6 +770,11 @@
         "detail": "The page says the allocated room is not suitable for partners or children; it does not confirm a family allowance.",
         "sourceUrl": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
         "verifiedOn": "2026-11-27"
+      },
+      "linkedUniversities": {
+        "maastricht-university": {
+          "status": "unknown"
+        }
       }
     },
     "ireland-international-education-scholarship": {
@@ -5186,6 +5191,11 @@
         "duration": "Up to two years",
         "sourceUrl": "https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/financial-matters/scholarships-for-students/scholarships-tu-graz-high-potentials",
         "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {
+        "tu-graz": {
+          "status": "unknown"
+        }
       }
     },
     "university-twente-scholarship": {
@@ -5379,6 +5389,15 @@
         "period": "year",
         "sourceUrl": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
         "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {
+        "ku-leuven": {
+          "status": "fee",
+          "amount": 120,
+          "currency": "EUR",
+          "sourceUrl": "https://www.kuleuven.be/english/study/apply/requested-documents/application-fee",
+          "verifiedOn": "2026-11-28"
+        }
       }
     },
     "paris-saclay-international-masters-scholarship": {
@@ -5410,6 +5429,11 @@
         "period": "year",
         "sourceUrl": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
         "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {
+        "universite-paris-saclay": {
+          "status": "unknown"
+        }
       }
     },
     "mccall-macbain-scholars": {
@@ -6115,6 +6139,15 @@
       "familyAllowance": {
         "status": "unknown",
         "detail": "The reviewed source does not establish spouse or dependant financial support."
+      },
+      "linkedUniversities": {
+        "epfl": {
+          "status": "fee",
+          "amount": 150,
+          "currency": "CHF",
+          "sourceUrl": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/online-application/",
+          "verifiedOn": "2026-11-28"
+        }
       }
     },
     "smaccs-erasmus-mundus": {
@@ -6218,6 +6251,11 @@
         "detail": "Health insurance is covered.",
         "sourceUrl": "https://www.rug.nl/education/scholarships/eric-bleumink-fellowship?lang=en",
         "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {
+        "university-of-groningen": {
+          "status": "unknown"
+        }
       }
     },
     "snu-graduate-scholarship-foreign-students": {
