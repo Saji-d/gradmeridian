@@ -3275,7 +3275,7 @@
         "verifiedOn": "2026-11-28",
         "status": "partial",
         "percentage": 50,
-        "detail": "50% tuition waiver. Amount-based awards are spread across tuition instalments."
+        "detail": "50% tuition waiver for the eligible programme, subject to satisfactory progress."
       },
       "stipend": {
         "status": "unknown",
@@ -3310,7 +3310,7 @@
         "verifiedOn": "2026-11-28",
         "status": "partial",
         "percentage": 50,
-        "detail": "50% tuition waiver. Amount-based awards are spread across tuition instalments."
+        "detail": "50% tuition waiver for the eligible programme, subject to satisfactory progress."
       },
       "stipend": {
         "status": "unknown",
@@ -3693,7 +3693,7 @@
       },
       "insurance": {
         "status": "provided",
-        "detail": "Health-insurance support is listed; current amount/percentage not stated on the FAQ.",
+        "detail": "GIST lists 60% support for National Health Insurance.",
         "sourceUrl": "https://www.gist.ac.kr/iadm/html/sub05/0503.html",
         "verifiedOn": "2026-11-28"
       },
@@ -3761,7 +3761,7 @@
       "tuitionCoverage": {
         "status": "full",
         "percentage": 100,
-        "detail": "Official source states full tuition support, subject to award/degree conditions.",
+        "detail": "Full first-year tuition. Second-year support requires at least 48 first-year ECTS.",
         "sourceUrl": "https://www.tudelft.nl/onderwijs/studievoorlichting/praktische-zaken/scholarships",
         "verifiedOn": "2026-11-28"
       },
@@ -3834,15 +3834,15 @@
         "detail": "The published 2027 rate is AUD 44,293 annually. 2028 rate unconfirmed."
       },
       "insurance": {
-        "sourceUrl": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+        "sourceUrl": "https://www.sydney.edu.au/content/dam/corporate/documents/scholarships/rtp-acceptances/tcs-rtp-international-tuition-fee-2027-final.pdf",
         "verifiedOn": "2026-11-28",
         "status": "provided",
         "detail": "Single overseas student health cover under the international fee offset."
       },
       "familyAllowance": {
         "status": "unknown",
-        "detail": "Only single OSHC is specified; spouse OSHC or family allowance is not included in the verified statement.",
-        "sourceUrl": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+        "detail": "The published 2027 stipend terms exclude dependants from relocation reimbursement. Family allowance and 2028 terms remain unconfirmed.",
+        "sourceUrl": "https://www.sydney.edu.au/content/dam/corporate/documents/scholarships/rtp-acceptances/tcs-rtp-international-stipend-2027-final.pdf",
         "verifiedOn": "2026-11-28"
       }
     },

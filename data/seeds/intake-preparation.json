@@ -1147,7 +1147,9 @@
         "closes": "2027-09-10",
         "source": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
         "reviewedOn": "2026-11-28",
-        "notes": "Official 2028 deadline: 10 September 2027; outcomes start 16 November and finalise 20 December 2027. 2028 research periods 3–4 timing is explicitly estimated by the university."
+        "notes": "Official 2028 deadline: 10 September 2027; outcomes start 16 November and finalise 20 December 2027. 2028 research periods 3–4 timing is explicitly estimated by the university.",
+        "intakeYear": 2028,
+        "announcement": true
       }
     ],
     "guidance": "Apply for a research degree and submit the university’s linked RTP scholarship form by the applicable deadline.",

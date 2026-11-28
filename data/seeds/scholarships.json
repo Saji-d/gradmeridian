@@ -5272,7 +5272,7 @@
       "officialUrl": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship/",
       "applicationUrl": "https://admission.kaist.ac.kr/intl-graduate/Admission/Apply",
       "applicationProcedure": "Select KAIST Scholarship as your funding source in the graduate admission application.",
-      "applicationFee": "Unknown; no scholarship fee statement found on the checked official page.",
+      "applicationFee": "No separate scholarship application. Graduate admission fee unconfirmed.",
       "status": "officially_sourced",
       "missing": [
         "Exact scholarship application fee and spouse/dependant support are not stated. Verify student/dependant immigration separately."
@@ -5344,7 +5344,7 @@
       "officialUrl": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship/",
       "applicationUrl": "https://admission.kaist.ac.kr/intl-graduate/Admission/Apply",
       "applicationProcedure": "Select KAIST Scholarship as your funding source in the graduate admission application.",
-      "applicationFee": "Unknown; no scholarship fee statement found on the checked official page.",
+      "applicationFee": "No separate scholarship application. Graduate admission fee unconfirmed.",
       "status": "officially_sourced",
       "missing": [
         "Exact scholarship application fee and spouse/dependant support are not stated. Verify student/dependant immigration separately."
@@ -5408,11 +5408,11 @@
         "closesTime": "17:00",
         "timeZone": "Asia/Seoul"
       },
-      "summary": "GIST Scholarship for International Graduate Students. International graduate students receive full tuition waiver without separate scholarship application. One-time KRW 680,000 matriculation fee is charged to newly admitted students unless exempt. Monthly allowances and other support have differing conditions.",
+      "summary": "Full tuition waiver, conditional monthly allowances, 60% support for National Health Insurance and one-time inbound flight reimbursement. A matriculation fee of KRW 680,000 generally applies. GIST lists apartments for married students subject to availability and fees.",
       "officialUrl": "https://www.gist.ac.kr/iadm/html/sub04/0401.html",
       "applicationUrl": "https://www.gist.ac.kr/iadm/html/sub02/020101.html",
       "applicationProcedure": "Use the graduate admissions procedure linked from the schedule. Scholarship consideration is automatic.",
-      "applicationFee": "Unknown; no scholarship fee statement found on the checked official page.",
+      "applicationFee": "No separate scholarship application. Graduate admission fee unconfirmed.",
       "status": "officially_sourced",
       "missing": [
         "Exact scholarship application fee and spouse/dependant support are not stated. Verify student/dependant immigration separately."
@@ -5462,7 +5462,7 @@
         },
         {
           "label": "Additional exclusions",
-          "detail": "Applicant must be in good health and ordinarily live and work in the home country. ADB staff and specified relatives are excluded. Check the provider and partner rules.",
+          "detail": "Applicants must live and work in their home country and be in good health. ADB executives, staff, consultants and specified relatives, and employees of designated institutions, are excluded.",
           "mandatory": true
         }
       ],
@@ -5522,6 +5522,11 @@
           "label": "Eligibility",
           "detail": "Excellent international applicant conditionally admitted to a regular 2-year MSc; very strong academic record (top 10% indication); complete application before scholarship deadline; English language certificate included unless exempt.",
           "mandatory": true
+        },
+        {
+          "label": "Other funding",
+          "detail": "The award cannot be combined with other partial or full scholarships.",
+          "mandatory": true
         }
       ],
       "english": "TU Delft admission English requirements; English test result must be in the scholarship file by deadline unless exempt.",
@@ -5539,7 +5544,7 @@
         "closesTime": "23:59",
         "timeZone": "Europe/Amsterdam"
       },
-      "summary": "Justus & Louise van Effen Excellence Scholarship 2027. Full tuition for the MSc and living-cost contribution. For 2026–27 the official living-cost amount is €14,200; the provider updates it annually. At least 48/60 ECTS required after year one for year-two support.",
+      "summary": "Full first-year tuition and an annually updated living-cost contribution. The 2026/27 living-cost figure was EUR 14,200. Year-two support requires at least 48 of 60 first-year credits.",
       "officialUrl": "https://www.tudelft.nl/onderwijs/studievoorlichting/praktische-zaken/scholarships",
       "applicationUrl": "https://www.tudelft.nl/onderwijs/studievoorlichting/praktische-zaken/scholarships",
       "applicationProcedure": "Submit the MSc application with the scholarship form, references and English evidence or exemption by the scholarship deadline.",
@@ -5638,7 +5643,7 @@
       "benefits": [
         {
           "label": "Award support",
-          "detail": "AU$44,293 yearly stipend at 2027 rate; relocation/thesis allowance; full research-master’s tuition fee offset; single OSHC. No spouse OSHC is included."
+          "detail": "The 2027 terms list AUD 44,293 annually, relocation and thesis allowances, 100% eligible tuition and single OSHC. The relocation allowance excludes dependants."
         }
       ],
       "bangladeshEligibility": "eligible",
@@ -5662,7 +5667,7 @@
         "intake": "Research Periods 1–2 2028",
         "confirmedClosed": false
       },
-      "summary": "University of Sydney RTP International Scholarship Package (Research Master’s). RTP stipend is AU$44,293/year at the 2027 rate; RTP fee offset covers 100% tuition for up to 33 months for a research master’s and includes single OSHC. Scholarship award is competitive.",
+      "summary": "Competitive research award pairing a stipend with a fee offset. The 2027 terms specify AUD 44,293 per year and single OSHC for up to 33 months for a research master’s. Check the 2028 award terms for updated rates and conditions.",
       "officialUrl": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
       "applicationUrl": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
       "applicationProcedure": "Apply for a research degree and submit the university’s linked RTP scholarship form by the applicable deadline.",
@@ -5675,6 +5680,14 @@
         {
           "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
           "covers": "Official award eligibility, award terms, application route and cycle information."
+        },
+        {
+          "url": "https://www.sydney.edu.au/content/dam/corporate/documents/scholarships/rtp-acceptances/tcs-rtp-international-tuition-fee-2027-final.pdf",
+          "covers": "2027 fee-offset terms and single health cover for the award holder."
+        },
+        {
+          "url": "https://www.sydney.edu.au/content/dam/corporate/documents/scholarships/rtp-acceptances/tcs-rtp-international-stipend-2027-final.pdf",
+          "covers": "2027 stipend, relocation and thesis terms."
         }
       ],
       "verifiedOn": "2026-11-28"
