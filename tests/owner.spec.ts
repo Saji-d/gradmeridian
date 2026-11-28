@@ -181,6 +181,9 @@ test.describe("with the local stack", () => {
       await page.reload();
       await expect(page.getByLabel("University", { exact: true })).toHaveValue(secret);
       await page.goto("/my-matches");
+      await expect(page.getByRole("heading", { name: "2028 programme shortlist" })).toBeVisible();
+      await page.getByText(/Eligibility and preparation/).first().click();
+      await expect(page.getByText("2028 admissions · unknown").first()).toBeVisible();
       await expect(page.getByRole("article").first()).toBeVisible();
       await page.goto("/settings");
       await page.getByLabel("Prioritize these countries").fill("FI");

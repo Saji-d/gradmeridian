@@ -1,0 +1,60 @@
+import type { AcademicCatalog } from "@/lib/academic-schema";
+import type { Preferences, Profile } from "./profile";
+
+export type Programme = AcademicCatalog["programs"][number];
+
+const priority = new Set([
+  "Artificial Intelligence", "AI Engineering", "Data Science", "Machine Learning",
+  "Software Engineering", "Information Systems",
+]);
+const related = new Set([
+  "Computer Science", "Data Engineering", "Information Technology", "Cloud Computing", "Cybersecurity",
+]);
+
+// These programmes have a more precise personal relevance label than the public catalogue filter.
+const reviewed: Record<string, string | null> = {
+  "eth-zurich-electrical-engineering-and-information-technology": null,
+  "aalto-university-information-networks": "Information Systems",
+  "chalmers-university-of-technology-computing-systems": "Cloud Computing",
+};
+
+export function programmeDiscipline(programme: Programme) {
+  if (Object.hasOwn(reviewed, programme.slug)) return reviewed[programme.slug];
+  if (/^computer science and engineering$/i.test(programme.name)) return "Computer Science";
+  if (/artificial intelligence engineering|ai-native software/i.test(programme.name)) return "AI Engineering";
+  if (programme.discipline === "Computer Vision" || programme.discipline === "Natural Language Processing") return "Artificial Intelligence";
+  if (priority.has(programme.discipline) || related.has(programme.discipline)) return programme.discipline;
+  return null;
+}
+
+export function rankedProgrammes(catalogue: AcademicCatalog, profile: Profile, preferences: Preferences) {
+  const universities = new Map(catalogue.universities.map((university) => [university.slug, university]));
+  const interests = new Set([profile.academicDiscipline, profile.preferredSpecialisation, ...(profile.preferredDisciplines ?? [])]
+    .filter((field): field is string => Boolean(field)).map((field) => field.trim().toLowerCase()
+      .replace(/^(cse|computer science (?:and|&) engineering)$/, "computer science")
+      .replace(/^information system$/, "information systems")));
+  return catalogue.programs.flatMap((programme) => {
+    const discipline = programmeDiscipline(programme);
+    const university = universities.get(programme.universitySlug);
+    if (!discipline || !university || preferences.excludedCountries.includes(university.countryCode) ||
+      (preferences.includedCountries.length && !preferences.includedCountries.includes(university.countryCode))) return [];
+    const preferred = interests.has(discipline.toLowerCase());
+    const country = preferences.prioritizedCountries.indexOf(university.countryCode);
+    return [{ programme, discipline, university, preferred, priority: priority.has(discipline),
+      country: country < 0 ? preferences.prioritizedCountries.length : country }];
+  }).sort((a, b) => Number(b.priority) - Number(a.priority) || Number(b.preferred) - Number(a.preferred) ||
+    a.country - b.country || a.programme.name.localeCompare(b.programme.name) ||
+    a.programme.slug.localeCompare(b.programme.slug));
+}
+
+export function compareIelts(requirement: string | null, profile: Profile) {
+  // Only compare a published 0–9 overall and common per-component threshold in this format.
+  const bands = requirement?.match(/IELTS Academic ([5-9](?:\.\d)?) overall with at least ([5-9](?:\.\d)?) in each (?:section|component)/i);
+  if (!bands) return null;
+  const scores = [profile.ieltsOverall, profile.ieltsListening, profile.ieltsReading, profile.ieltsWriting, profile.ieltsSpeaking];
+  if (scores.some((score) => score == null)) return { state: "missing", reason: "Add your overall and four section scores." };
+  const meets = scores.every((score, index) => score! >= Number(bands[index === 0 ? 1 : 2]));
+  return meets
+    ? { state: "satisfied for reference", reason: "Your recorded bands meet this reference threshold. Verify test type, validity and 2028 acceptance." }
+    : { state: "missing", reason: "At least one recorded band falls below this reference threshold. Prepare for a retake or check alternative evidence." };
+}
