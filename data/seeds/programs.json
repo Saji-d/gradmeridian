@@ -2838,7 +2838,7 @@
       "language": "English",
       "englishRequirement": "Published requirement: English B2.",
       "tuitionNote": "2026/27 reference: maximum base contribution EUR 2,900. The university applies country coefficients for some households with income or assets abroad, plus regional tax and the first-enrolment stamp duty.",
-      "deadlineNote": "2027/28 departmental non-EU application deadline: 1 February 2027. Autumn 2028 dates and requirements are pending.",
+      "deadlineNote": "2027/28 non-EU call: opened 9 November 2026 and closes 1 February 2027. Autumn 2028 dates and requirements are pending.",
       "url": "https://www.unipi.it/en/education/courses/master-degree/computer-science-wif-lm-en/",
       "academicRequirement": "A relevant first degree with adequate computing fundamentals; the programme evaluates transcript and preparation and may use a subject assessment.",
       "applicationFeeNote": null,
@@ -2864,6 +2864,10 @@
         {
           "url": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/dsu-scholarship-university-of-pisa/",
           "covers": "Award scope and applicable cycle"
+        },
+        {
+          "url": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/masters-degree-held-in-english/",
+          "covers": "Published 2027/28 application opening and closing dates"
         }
       ],
       "verifiedOn": "2026-11-28"
@@ -2879,7 +2883,7 @@
       "language": "English",
       "englishRequirement": "2027/28 reference: B2 certificate from an internationally recognised provider or accepted alternative.",
       "tuitionNote": "2026/27 reference: maximum base contribution EUR 2,900. The university applies country coefficients for some households with income or assets abroad, plus regional tax and the first-enrolment stamp duty.",
-      "deadlineNote": "2027/28 call: applications close 1 February 2027 at 23:59 GMT. Autumn 2028 dates and requirements are pending.",
+      "deadlineNote": "2027/28 non-EU call: opened 10 November 2026 and closes 1 February 2027. Autumn 2028 dates and requirements are pending.",
       "url": "https://www.unipi.it/en/education/courses/master-degree/artificial-intelligence-and-data-engineering-wai-lm-en/",
       "academicRequirement": "2027/28 reference: suitable university-level engineering or computing degree and preparation in foundational and engineering subjects. The call excludes certain professional qualification types.",
       "applicationFeeNote": "2027/28 call: EUR 30 via the university’s application portal.",
@@ -2909,6 +2913,10 @@
         {
           "url": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/dsu-scholarship-university-of-pisa/",
           "covers": "Award scope and applicable cycle"
+        },
+        {
+          "url": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/masters-degree-held-in-english/",
+          "covers": "Published 2027/28 application opening and closing dates"
         }
       ],
       "verifiedOn": "2026-11-28"
@@ -2924,7 +2932,7 @@
       "language": "English",
       "englishRequirement": "Published requirement: English B2.",
       "tuitionNote": "2026/27 reference: maximum base contribution EUR 2,900. The university applies country coefficients for some households with income or assets abroad, plus regional tax and the first-enrolment stamp duty.",
-      "deadlineNote": "2027/28 departmental non-EU application deadline: 1 February 2027. Autumn 2028 dates and requirements are pending.",
+      "deadlineNote": "2027/28 non-EU call: opened 9 November 2026 and closes 1 February 2027. Autumn 2028 dates and requirements are pending.",
       "url": "https://www.unipi.it/en/education/courses/master-degree/data-science-and-business-informatics-wdb-lm-en/",
       "academicRequirement": "A relevant bachelor’s degree. Other degree classes may be considered if they include at least 40 recognised credits in listed computing, mathematics, physics, statistics, economics or management subject areas.",
       "applicationFeeNote": "2027/28 non-EU call: EUR 30.",
@@ -2954,6 +2962,10 @@
         {
           "url": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/dsu-scholarship-university-of-pisa/",
           "covers": "Award scope and applicable cycle"
+        },
+        {
+          "url": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/masters-degree-held-in-english/",
+          "covers": "Published 2027/28 application opening and closing dates"
         }
       ],
       "verifiedOn": "2026-11-28"
@@ -2968,7 +2980,7 @@
       "credits": 120,
       "language": "English",
       "englishRequirement": "Published requirement: English CEFR B2.",
-      "tuitionNote": "2026/27 reference: fixed fee categories depend on degree group, nationality and household residence. Consult the published table and country list.",
+      "tuitionNote": "2026/27 reference: fixed annual extra-EU fee categories range from EUR 930 to EUR 2,990 according to degree group and country classification. Check the published table and household-residence rules.",
       "deadlineNote": "2027/28 first institutional call opened 15 September 2026 for most programmes. Confirm the course-specific deadline in the portal. Autumn 2028 dates and requirements are pending.",
       "url": "https://informatica.math.unipd.it/en/master/",
       "academicRequirement": "A bachelor’s degree or equivalent, with subject preparation as specified in the application call.",
@@ -3014,7 +3026,7 @@
       "credits": 120,
       "language": "English",
       "englishRequirement": "2026/27 reference: English B2 for reading and listening.",
-      "tuitionNote": "2026/27 reference: fixed fee categories depend on degree group, nationality and household residence. Consult the published table and country list.",
+      "tuitionNote": "2026/27 reference: fixed annual extra-EU fee categories range from EUR 930 to EUR 2,990 according to degree group and country classification. Check the published table and household-residence rules.",
       "deadlineNote": "2027/28 first institutional call opened 15 September 2026 for most programmes. Confirm the course-specific deadline in the portal. Autumn 2028 dates and requirements are pending.",
       "url": "https://www.unipd.it/en/corsi-di-laurea/data-science",
       "academicRequirement": "2026/27 reference: relevant qualifying degree and, for the credit-based route, 30 ECTS across listed subjects with minima in mathematics/statistics and computing.",
@@ -3064,7 +3076,7 @@
       "credits": 120,
       "language": "English",
       "englishRequirement": null,
-      "tuitionNote": "2026/27 reference: fixed fee categories depend on degree group, nationality and household residence. Consult the published table and country list.",
+      "tuitionNote": "2026/27 reference: fixed annual extra-EU fee categories range from EUR 930 to EUR 2,990 according to degree group and country classification. Check the published table and household-residence rules.",
       "deadlineNote": "2027/28 first institutional call opened 15 September 2026 for most programmes. Confirm the course-specific deadline in the portal. Autumn 2028 dates and requirements are pending.",
       "url": "https://www.unipd.it/en/node/71427",
       "academicRequirement": "A recognised prior degree and programme-specific preparation. Check the international admission call for subject and language criteria.",
@@ -3677,7 +3689,7 @@
     },
     {
       "slug": "ca-foscari-university-of-venice-computer-science",
-      "name": "Computer Science",
+      "name": "Computer Science and Information Technology",
       "universitySlug": "ca-foscari-university-of-venice",
       "degree": "Laurea Magistrale",
       "discipline": "Computer Science",
@@ -3690,7 +3702,7 @@
       "url": "https://www.unive.it/web/en/7048/presentation",
       "academicRequirement": "Recognised first degree and computing preparation meeting the published curricular requirements.",
       "applicationFeeNote": null,
-      "documentsNote": "Apply through the international qualification evaluation portal with the required academic and English evidence.",
+      "documentsNote": "Apply through the international qualification evaluation portal with the required academic and English evidence. The programme also describes the Italian language credits required for graduation and applicable exemptions.",
       "researchNote": "The degree includes curricula in software development, cybersecurity or AI, with a thesis.",
       "applicationUrl": "https://apply.unive.it/",
       "scholarshipSlugs": [],
@@ -3759,7 +3771,7 @@
       "deadlineNote": "The 2026/27 visa-applicant deadline was 30 April 2026. Autumn 2028 dates and requirements are pending.",
       "url": "https://www.unimi.it/en/education/master-programme/data-science-economics-and-health",
       "academicRequirement": "Recognised first degree and at least 30 ECTS in the areas specified by the admission call.",
-      "applicationFeeNote": null,
+      "applicationFeeNote": "An application fee is required. Consult the relevant call for the amount.",
       "documentsNote": "Submit academic documents and any English certification through the admission procedure. The programme assesses prior coursework and preparation.",
       "researchNote": "Interdisciplinary research opportunities in data science applied to economics and health.",
       "applicationUrl": "https://www.unimi.it/en/study/bachelor-and-master-study/degree-programme-enrolment/enrolment-masters-programme/open-admission-master-programmes",
