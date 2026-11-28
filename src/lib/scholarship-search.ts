@@ -54,7 +54,7 @@ export function searchScholarships(items: Scholarship[], params: URLSearchParams
   type Compare = (a: Scholarship, b: Scholarship) => number;
   const compare: Record<keyof typeof sorts, Compare> = {
     name: (a, b) => a.name.localeCompare(b.name),
-    deadline: (a, b) => deadlineOrder(a.cycle, now) - deadlineOrder(b.cycle, now),
+    deadline: () => 0,
     funding: (a, b) => (b.tuitionCoveragePct ?? -1) - (a.tuitionCoveragePct ?? -1),
     recent: (a, b) => b.verifiedOn.localeCompare(a.verifiedOn),
     country: (a, b) => destination(a.countryCode).localeCompare(destination(b.countryCode)),
@@ -66,10 +66,15 @@ export function searchScholarships(items: Scholarship[], params: URLSearchParams
     if (!query.length) return true;
     const tokens = scholarshipSearchText(item, countries.items);
     return query.every((term) => tokens.some((token) => token.startsWith(term)));
-  }).sort((a, b) => Number(deadlinePassed(a.cycle, now)) - Number(deadlinePassed(b.cycle, now))
-    || order(a, b) || compare.name(a, b) || a.slug.localeCompare(b.slug));
+  }).map((item) => ({
+    item,
+    closed: Number(deadlinePassed(item.cycle, now)),
+    deadline: sort === "deadline" ? deadlineOrder(item.cycle, now) : 0,
+  })).sort((a, b) => a.closed - b.closed
+    || a.deadline - b.deadline || order(a.item, b.item)
+    || compare.name(a.item, b.item) || a.item.slug.localeCompare(b.item.slug));
   const pages = Math.max(1, Math.ceil(matches.length / pageSize));
   const requested = params.get("page") ?? "";
   const page = /^\d+$/.test(requested) ? Math.max(1, Math.min(pages, Number(requested))) : 1;
-  return { total: matches.length, pages, page, items: matches.slice((page - 1) * pageSize, page * pageSize) };
+  return { total: matches.length, pages, page, items: matches.slice((page - 1) * pageSize, page * pageSize).map(({ item }) => item) };
 }
