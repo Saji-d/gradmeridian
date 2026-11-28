@@ -3952,6 +3952,596 @@
         "sourceUrl": "https://www.kau.se/en/lofbergs-international-programme-scholarship",
         "verifiedOn": "2026-11-28"
       }
+    },
+    "jonkoping-university-scholarship": {
+      "sourceUrl": "https://ju.se/en/study-at-ju/application-and-admission/scholarships-and-funding/scholarships-from-jonkoping-university.html",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "fee",
+        "amount": 900,
+        "currency": "SEK",
+        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+        "verifiedOn": "2026-11-28"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "variable",
+        "percentage": null,
+        "detail": "The 2027 award reduces tuition by 10% to 30%, depending on selection.",
+        "sourceUrl": "https://ju.se/en/study-at-ju/application-and-admission/scholarships-and-funding/scholarships-from-jonkoping-university.html",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "unknown"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      }
+    },
+    "skovde-masters-scholarship": {
+      "sourceUrl": "https://www.his.se/en/education/admission/bachelor-master-programme-students/scholarships/masters-scholarships/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "fee",
+        "amount": 900,
+        "currency": "SEK",
+        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+        "verifiedOn": "2026-11-28"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "partial",
+        "percentage": 50,
+        "detail": "A 50% tuition waiver for one semester, extendable with satisfactory results. Students cover living costs.",
+        "sourceUrl": "https://www.his.se/en/education/admission/bachelor-master-programme-students/scholarships/masters-scholarships/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "unknown"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      }
+    },
+    "orebro-university-scholarship": {
+      "sourceUrl": "https://www.oru.se/english/study/master-students/scholarships/oruscholarship/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "fee",
+        "amount": 900,
+        "currency": "SEK",
+        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+        "verifiedOn": "2026-11-28"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Full tuition waiver for selected students. Recipients finance their living expenses.",
+        "sourceUrl": "https://www.oru.se/english/study/master-students/scholarships/oruscholarship/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "unknown"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      }
+    },
+    "halmstad-university-scholarship": {
+      "sourceUrl": "https://www.hh.se/english/education/apply-to-halmstad-university/scholarships.html",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "fee",
+        "amount": 900,
+        "currency": "SEK",
+        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+        "verifiedOn": "2026-11-28"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "variable",
+        "percentage": null,
+        "detail": "The reviewed award covers either 25% or 50% of tuition. Renewal requires satisfactory progression and 22.5 of 30 credits per semester.",
+        "sourceUrl": "https://www.hh.se/english/education/apply-to-halmstad-university/scholarships.html",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "unknown"
+      },
+      "familyAllowance": {
+        "status": "not-included",
+        "detail": "The provider explicitly excludes family grants.",
+        "sourceUrl": "https://www.hh.se/english/education/apply-to-halmstad-university/scholarships.html",
+        "verifiedOn": "2026-11-28"
+      }
+    },
+    "dalarna-first-scholarship": {
+      "sourceUrl": "https://www.du.se/scholarships",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "fee",
+        "amount": 900,
+        "currency": "SEK",
+        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+        "verifiedOn": "2026-11-28"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "partial",
+        "percentage": null,
+        "detail": "SEK 5,000 off first-semester tuition for eligible admitted master’s students.",
+        "sourceUrl": "https://www.du.se/scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "unknown"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      }
+    },
+    "abo-akademi-early-commitment": {
+      "sourceUrl": "https://www.abo.fi/en/study/apply/international-master-programmes/scholarship-programme-for-master-students/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "sourceUrl": "https://www.abo.fi/en/study/apply/international-master-programmes/scholarship-programme-for-master-students/",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "partial",
+        "percentage": null,
+        "detail": "The post-2025 policy gives EUR 4,000 off the first year, leaving EUR 8,000 payable.",
+        "sourceUrl": "https://www.abo.fi/en/study/apply/international-master-programmes/scholarship-programme-for-master-students/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "unknown"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      }
+    },
+    "abo-akademi-second-year-waiver": {
+      "sourceUrl": "https://www.abo.fi/en/study/apply/international-master-programmes/scholarship-programme-for-master-students/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "sourceUrl": "https://www.abo.fi/en/study/apply/international-master-programmes/scholarship-programme-for-master-students/",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "partial",
+        "percentage": null,
+        "detail": "The post-2025 policy lists a EUR 4,000 second-year reduction, leaving EUR 8,000 payable.",
+        "sourceUrl": "https://www.abo.fi/en/study/apply/international-master-programmes/scholarship-programme-for-master-students/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "unknown"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      }
+    },
+    "vaasa-international-excellence": {
+      "sourceUrl": "https://www.uwasa.fi/en/education/apply/general-information-about-applying/financing-your-studies",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "fee",
+        "amount": 100,
+        "currency": "EUR",
+        "sourceUrl": "https://www.uwasa.fi/en/education/masters-programmes/how-apply-masters-programmes",
+        "verifiedOn": "2026-11-28"
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "sourceUrl": "https://www.uwasa.fi/en/education/apply/general-information-about-applying/financing-your-studies",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "partial",
+        "percentage": null,
+        "detail": "EUR 4,000 first-year waiver under the 2027 terms. The early-bird discount and Excellence award cannot be combined.",
+        "sourceUrl": "https://www.uwasa.fi/en/education/apply/general-information-about-applying/financing-your-studies",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "unknown"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      }
+    },
+    "vaasa-academic-achievement": {
+      "sourceUrl": "https://www.uwasa.fi/en/education/apply/general-information-about-applying/financing-your-studies",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "fee",
+        "amount": 100,
+        "currency": "EUR",
+        "sourceUrl": "https://www.uwasa.fi/en/education/masters-programmes/how-apply-masters-programmes",
+        "verifiedOn": "2026-11-28"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "partial",
+        "percentage": null,
+        "detail": "EUR 4,000 off year-two tuition for the 2027 cohort.",
+        "sourceUrl": "https://www.uwasa.fi/en/education/apply/general-information-about-applying/financing-your-studies",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "unknown"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      }
+    },
+    "uef-first-year-early-bird": {
+      "sourceUrl": "https://www.uef.fi/en/tuition-fees-waivers-and-scholarships?s=09",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "sourceUrl": "https://www.uef.fi/en/tuition-fees-waivers-and-scholarships?s=09",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "partial",
+        "percentage": 30,
+        "detail": "The 2027 policy lists a 30% first-year tuition discount for eligible admission offers.",
+        "sourceUrl": "https://www.uef.fi/en/tuition-fees-waivers-and-scholarships?s=09",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "unknown"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      }
+    },
+    "uef-second-year-progress-waiver": {
+      "sourceUrl": "https://www.uef.fi/en/tuition-fees-waivers-and-scholarships?s=09",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "partial",
+        "percentage": 30,
+        "detail": "The 2027 policy provides a 30% second-year tuition waiver where the programme offers it.",
+        "sourceUrl": "https://www.uef.fi/en/tuition-fees-waivers-and-scholarships?s=09",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "unknown"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      }
+    },
+    "intermaths-erasmus-mundus": {
+      "sourceUrl": "https://www.intermaths.eu/apply",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "sourceUrl": "https://www.intermaths.eu/apply",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "The 2027 edition offers 18 awards with tuition and mandatory participation charges waived, insurance and EUR 1,400 monthly.",
+        "sourceUrl": "https://www.intermaths.eu/apply",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": 1400,
+        "currency": "EUR",
+        "period": "month",
+        "duration": null,
+        "detail": "The 2027 edition offers 18 awards with tuition and mandatory participation charges waived, insurance and EUR 1,400 monthly.",
+        "sourceUrl": "https://www.intermaths.eu/apply",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      }
+    },
+    "maths-disc-erasmus-mundus": {
+      "sourceUrl": "https://www.mathsdisc.eu/wp-content/uploads/Admissions-for-Academic-Year-2027-2028-Timeline.pdf",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "The 2027 first-round main list receives a full tuition exemption and EUR 1,400 per month for 24 months.",
+        "sourceUrl": "https://www.mathsdisc.eu/wp-content/uploads/Admissions-for-Academic-Year-2027-2028-Timeline.pdf",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": 1400,
+        "currency": "EUR",
+        "period": "month",
+        "duration": "24 months",
+        "detail": "The 2027 first-round main list receives a full tuition exemption and EUR 1,400 per month for 24 months.",
+        "sourceUrl": "https://www.mathsdisc.eu/wp-content/uploads/Admissions-for-Academic-Year-2027-2028-Timeline.pdf",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      }
+    },
+    "cybermacs-erasmus-mundus": {
+      "sourceUrl": "https://cybermacs.eu/scholarships/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "The scholarship pathway waives programme tuition and provides EUR 1,400 monthly toward the student’s costs.",
+        "sourceUrl": "https://cybermacs.eu/scholarships/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": 1400,
+        "currency": "EUR",
+        "period": "month",
+        "duration": null,
+        "detail": "The scholarship pathway waives programme tuition and provides EUR 1,400 monthly toward the student’s costs.",
+        "sourceUrl": "https://cybermacs.eu/scholarships/",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      }
+    },
+    "imaging-erasmus-mundus": {
+      "sourceUrl": "https://www.emjm-imaging.eu/costs-and-scholarship/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown",
+        "detail": "Consortium application is free. Shortlisted applicants also apply to Politecnico di Milano, which may charge a separate fee."
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "sourceUrl": "https://www.emjm-imaging.eu/costs-and-scholarship/",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Tuition waiver, medical insurance and EUR 1,400 monthly for up to 24 months.",
+        "sourceUrl": "https://www.emjm-imaging.eu/costs-and-scholarship/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": 1400,
+        "currency": "EUR",
+        "period": "month",
+        "duration": "Up to 24 months",
+        "detail": "Tuition waiver, medical insurance and EUR 1,400 monthly for up to 24 months.",
+        "sourceUrl": "https://www.emjm-imaging.eu/costs-and-scholarship/",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      }
+    },
+    "emlds-erasmus-mundus": {
+      "sourceUrl": "https://emlds.fcsh.unl.pt/for-students/emjm-scholarships/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "sourceUrl": "https://emlds.fcsh.unl.pt/for-students/emjm-scholarships/",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "The 2027 cohort earmarks Erasmus Mundus scholarships for the 15 highest-ranked applicants.",
+        "sourceUrl": "https://emlds.fcsh.unl.pt/for-students/emjm-scholarships/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": 1400,
+        "currency": "EUR",
+        "period": "month",
+        "duration": "Up to 24 months",
+        "detail": "The 2027 cohort earmarks Erasmus Mundus scholarships for the 15 highest-ranked applicants.",
+        "sourceUrl": "https://emlds.fcsh.unl.pt/for-students/emjm-scholarships/",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      }
+    },
+    "geotech-erasmus-mundus": {
+      "sourceUrl": "https://mastergeotech.info/fees-fundings/erasmus-mundus-scholarships/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Erasmus Mundus funding covers participation costs and supports student mobility and subsistence.",
+        "sourceUrl": "https://mastergeotech.info/fees-fundings/erasmus-mundus-scholarships/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": 1400,
+        "currency": "EUR",
+        "period": "month",
+        "duration": "18 months",
+        "detail": "Erasmus Mundus funding covers participation costs and supports student mobility and subsistence.",
+        "sourceUrl": "https://mastergeotech.info/fees-fundings/erasmus-mundus-scholarships/",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      }
+    },
+    "grenfin-erasmus-mundus": {
+      "sourceUrl": "https://greening-energy-market-finance-emjm.eu/application",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "The 2027 call offers Erasmus Mundus funding for ranked applicants. Programme funding includes tuition exemption for award holders and a student allowance.",
+        "sourceUrl": "https://greening-energy-market-finance-emjm.eu/application",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": 1400,
+        "currency": "EUR",
+        "period": "month",
+        "duration": "Up to 24 months",
+        "detail": "The 2027 call offers Erasmus Mundus funding for ranked applicants. Programme funding includes tuition exemption for award holders and a student allowance.",
+        "sourceUrl": "https://greening-energy-market-finance-emjm.eu/scholarship",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      }
+    },
+    "unitrento-disi-international-scholarship": {
+      "sourceUrl": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-disi-26-27.pdf",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "fee",
+        "amount": 30,
+        "currency": "EUR",
+        "sourceUrl": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-disi-26-27.pdf",
+        "verifiedOn": "2026-11-28"
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "sourceUrl": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-disi-26-27.pdf",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "The 2026/27 call waives tuition and provides a contribution toward mobility expenses after arrival. Second-year renewal depends on merit.",
+        "sourceUrl": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-disi-26-27.pdf",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "Mobility contribution after arrival. The department call does not specify the amount.",
+        "sourceUrl": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-disi-26-27.pdf",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      }
+    },
+    "bologna-international-talents": {
+      "sourceUrl": "https://corsi.unibo.it/2cycle/PreciseSustainableAgriculture/notice-board/international-talents-unibo-scholarships-for-international-students-a-y-2025-26",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "The closed 2025/26 call provided EUR 6,500 gross per year for two years and waived tuition. Regional tax, stamp duty and insurance remained payable.",
+        "sourceUrl": "https://corsi.unibo.it/2cycle/PreciseSustainableAgriculture/notice-board/international-talents-unibo-scholarships-for-international-students-a-y-2025-26",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": 6500,
+        "currency": "EUR",
+        "period": "year",
+        "duration": "Two academic years",
+        "detail": "The closed 2025/26 call provided EUR 6,500 gross per year for two years and waived tuition. Regional tax, stamp duty and insurance remained payable.",
+        "sourceUrl": "https://corsi.unibo.it/2cycle/PreciseSustainableAgriculture/notice-board/international-talents-unibo-scholarships-for-international-students-a-y-2025-26",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      }
     }
   }
 }

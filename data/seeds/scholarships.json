@@ -5807,6 +5807,1337 @@
         }
       ],
       "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "jonkoping-university-scholarship",
+      "name": "Jönköping University Scholarship",
+      "provider": "Jönköping University",
+      "providerType": "university",
+      "countryCode": "SE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "AI Engineering",
+        "Cybersecurity",
+        "Software Engineering for AI"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The 2027 award reduces tuition by 10% to 30%, depending on selection."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award eligibility",
+          "detail": "Tuition-paying applicant to an on-site programme at Jönköping University. The university assesses academic merit.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": "2026-10-16",
+        "closes": "2027-05-02",
+        "notes": "Dates and terms apply to the referenced intake. Check the next official call for changes.",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "confirmedClosed": false
+      },
+      "summary": "The 2027 award reduces tuition by 10% to 30%, depending on selection.",
+      "officialUrl": "https://ju.se/en/study-at-ju/application-and-admission/scholarships-and-funding/scholarships-from-jonkoping-university.html",
+      "applicationUrl": "https://ju.se/en/study-at-ju/application-and-admission/scholarships-and-funding/",
+      "applicationProcedure": "Submit the degree application and use the scholarship form linked by Jönköping University.",
+      "applicationFee": "SEK 900 degree application fee where liable.",
+      "status": "officially_sourced",
+      "missing": [
+        "2028 intake dates and award terms are unconfirmed.",
+        "Spouse or dependant funding is unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://ju.se/en/study-at-ju/application-and-admission/scholarships-and-funding/scholarships-from-jonkoping-university.html",
+          "covers": "Published award terms and applicant eligibility."
+        },
+        {
+          "url": "https://ju.se/en/study-at-ju/application-and-admission/scholarships-and-funding/",
+          "covers": "Applicant routes and computing master’s examples."
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+          "covers": "Central admissions application fee."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "skovde-masters-scholarship",
+      "name": "University of Skövde Master’s Scholarship",
+      "provider": "University of Skövde",
+      "providerType": "university",
+      "countryCode": "SE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Master’s programmes at the University of Skövde"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 50,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "A 50% tuition waiver for one semester, extendable with satisfactory results. Students cover living costs."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award eligibility",
+          "detail": "New tuition-paying master’s applicant from outside the EU/EEA. Selection is based on academic merit.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [
+        "Two-minute motivation video",
+        "Motivation text in the scholarship form",
+        "Admission documents"
+      ],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": "2026-10-16",
+        "closes": "2027-02-15",
+        "notes": "Dates and terms apply to the referenced intake. Check the next official call for changes.",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "confirmedClosed": false,
+        "closesTime": "23:59",
+        "timeZone": "Europe/Stockholm"
+      },
+      "summary": "A 50% tuition waiver for one semester, extendable with satisfactory results. Students cover living costs.",
+      "officialUrl": "https://www.his.se/en/education/admission/bachelor-master-programme-students/scholarships/masters-scholarships/",
+      "applicationUrl": "https://www.universityadmissions.se/intl/start",
+      "applicationProcedure": "Apply for admission first and then submit the university scholarship form with the motivation video.",
+      "applicationFee": "SEK 900 degree application fee where liable.",
+      "status": "officially_sourced",
+      "missing": [
+        "2028 intake dates and award terms are unconfirmed.",
+        "Spouse or dependant funding is unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.his.se/en/education/admission/bachelor-master-programme-students/scholarships/masters-scholarships/",
+          "covers": "Published award terms and applicant eligibility."
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+          "covers": "Central admissions application fee."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "orebro-university-scholarship",
+      "name": "Örebro University Scholarship",
+      "provider": "Örebro University",
+      "providerType": "university",
+      "countryCode": "SE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "All international master’s programmes at Örebro University"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "Full tuition waiver for selected students. Recipients finance their living expenses."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award eligibility",
+          "detail": "Non-EU/EEA/Swiss tuition-paying applicant, admitted with Örebro as first priority. Swedish Institute award recipients are excluded.",
+          "mandatory": true
+        }
+      ],
+      "english": "The university lists English 6 or English B equivalence for master’s admission.",
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": "2027-04-01",
+        "closes": "2027-04-13",
+        "notes": "Dates and terms apply to the referenced intake. Check the next official call for changes.",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "confirmedClosed": false,
+        "closesTime": "12:00",
+        "timeZone": "Europe/Stockholm"
+      },
+      "summary": "Full tuition waiver for selected students. Recipients finance their living expenses.",
+      "officialUrl": "https://www.oru.se/english/study/master-students/scholarships/oruscholarship/",
+      "applicationUrl": "https://www.universityadmissions.se/intl/start",
+      "applicationProcedure": "Pay the admission fee by the applicable deadline and use the scholarship form sent to eligible admitted applicants.",
+      "applicationFee": "SEK 900 degree application fee where liable.",
+      "status": "officially_sourced",
+      "missing": [
+        "2028 intake dates and award terms are unconfirmed.",
+        "Spouse or dependant funding is unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.oru.se/english/study/master-students/scholarships/oruscholarship/",
+          "covers": "Published award terms and applicant eligibility."
+        },
+        {
+          "url": "https://www.oru.se/english/study/master-students/how-to-apply/",
+          "covers": "Degree admission and English requirements."
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+          "covers": "Central admissions application fee."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "halmstad-university-scholarship",
+      "name": "Halmstad University Scholarship",
+      "provider": "Halmstad University",
+      "providerType": "university",
+      "countryCode": "SE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "All eligible Halmstad University master’s programmes"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The reviewed award covers either 25% or 50% of tuition. Renewal requires satisfactory progression and 22.5 of 30 credits per semester."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award eligibility",
+          "detail": "Non-EU/EEA/Swiss tuition-paying applicant who ranks Halmstad first and pays the application fee. The selection uses academic merit.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [
+        "University Admissions application number"
+      ],
+      "cycle": {
+        "label": "2026 intake",
+        "opens": "2026-02-09",
+        "closes": "2026-02-25",
+        "notes": "Dates and terms apply to the referenced intake. Check the next official call for changes.",
+        "academicYear": "2026",
+        "intake": "2026 intake",
+        "confirmedClosed": true
+      },
+      "summary": "The reviewed award covers either 25% or 50% of tuition. Renewal requires satisfactory progression and 22.5 of 30 credits per semester.",
+      "officialUrl": "https://www.hh.se/english/education/apply-to-halmstad-university/scholarships.html",
+      "applicationUrl": "https://www.universityadmissions.se/intl/start",
+      "applicationProcedure": "Apply through University Admissions by the first-round deadline and use the email invitation to submit the scholarship form.",
+      "applicationFee": "SEK 900 degree application fee where liable.",
+      "status": "officially_sourced",
+      "missing": [
+        "2028 intake dates and award terms are unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.hh.se/english/education/apply-to-halmstad-university/scholarships.html",
+          "covers": "Published award terms and applicant eligibility."
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+          "covers": "Central admissions application fee."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "dalarna-first-scholarship",
+      "name": "Choose Dalarna First Scholarship",
+      "provider": "Dalarna University",
+      "providerType": "university",
+      "countryCode": "SE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Master’s programmes at Dalarna University"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "SEK 5,000 off first-semester tuition for eligible admitted master’s students."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award eligibility",
+          "detail": "Fee-paying applicant who ranks a Dalarna master’s programme first, applies on time and is admitted to a Dalarna master’s programme.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": null,
+        "closes": "2027-02-15",
+        "notes": "The provider gives January as the opening month for autumn 2027.",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "confirmedClosed": false
+      },
+      "summary": "SEK 5,000 off first-semester tuition for eligible admitted master’s students.",
+      "officialUrl": "https://www.du.se/scholarships",
+      "applicationUrl": "https://www.universityadmissions.se/intl/start",
+      "applicationProcedure": "Submit the admission application and the university’s separate scholarship application.",
+      "applicationFee": "SEK 900 degree application fee where liable.",
+      "status": "officially_sourced",
+      "missing": [
+        "2028 intake dates and award terms are unconfirmed.",
+        "Spouse or dependant funding is unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.du.se/scholarships",
+          "covers": "Published award terms and applicant eligibility."
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+          "covers": "Central admissions application fee."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "abo-akademi-early-commitment",
+      "name": "Åbo Akademi Early Commitment Tuition Discount",
+      "provider": "Åbo Akademi University",
+      "providerType": "university",
+      "countryCode": "FI",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Information Technology",
+        "Governance of Digitalization"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The post-2025 policy gives EUR 4,000 off the first year, leaving EUR 8,000 payable."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award eligibility",
+          "detail": "Fee-paying master’s admit who accepts the offer and pays within the deadline in the admission letter.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": null,
+        "closes": null,
+        "notes": "Payment cutoff varies by offer. The policy applies to studies starting in autumn 2026 or later.",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "confirmedClosed": false
+      },
+      "summary": "The post-2025 policy gives EUR 4,000 off the first year, leaving EUR 8,000 payable.",
+      "officialUrl": "https://www.abo.fi/en/study/apply/international-master-programmes/scholarship-programme-for-master-students/",
+      "applicationUrl": null,
+      "applicationProcedure": "Use the offer-specific payment and study-place acceptance instructions.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 intake dates and award terms are unconfirmed.",
+        "Spouse or dependant funding is unconfirmed.",
+        "Admission application fee is unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.abo.fi/en/study/apply/international-master-programmes/scholarship-programme-for-master-students/",
+          "covers": "Published award terms and applicant eligibility."
+        },
+        {
+          "url": "https://www.abo.fi/en/study/tuition-fees/",
+          "covers": "Computing-related programmes, standard tuition and liability."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "abo-akademi-second-year-waiver",
+      "name": "Åbo Akademi Second-Year Tuition Reduction",
+      "provider": "Åbo Akademi University",
+      "providerType": "university",
+      "countryCode": "FI",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Information Technology",
+        "Governance of Digitalization"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The post-2025 policy lists a EUR 4,000 second-year reduction, leaving EUR 8,000 payable."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award eligibility",
+          "detail": "Fee-paying master’s student admitted under the policy for studies starting in autumn 2026 or later.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": null,
+        "closes": null,
+        "notes": "The provider lists an automatic second-year reduction.",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "confirmedClosed": false
+      },
+      "summary": "The post-2025 policy lists a EUR 4,000 second-year reduction, leaving EUR 8,000 payable.",
+      "officialUrl": "https://www.abo.fi/en/study/apply/international-master-programmes/scholarship-programme-for-master-students/",
+      "applicationUrl": null,
+      "applicationProcedure": "The second-year reduction requires no separate application.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 intake dates and award terms are unconfirmed.",
+        "Spouse or dependant funding is unconfirmed.",
+        "Admission application fee is unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.abo.fi/en/study/apply/international-master-programmes/scholarship-programme-for-master-students/",
+          "covers": "Published award terms and applicant eligibility."
+        },
+        {
+          "url": "https://www.abo.fi/en/study/tuition-fees/",
+          "covers": "Computing-related programmes, standard tuition and liability."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "vaasa-international-excellence",
+      "name": "University of Vaasa International Excellence Scholarship",
+      "provider": "University of Vaasa",
+      "providerType": "university",
+      "countryCode": "FI",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Computing and Digital Systems",
+        "Artificial Intelligence and Data Engineering"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "EUR 4,000 first-year waiver under the 2027 terms. The early-bird discount and Excellence award cannot be combined."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award eligibility",
+          "detail": "Fee-paying master’s applicant with GPA at least 4/5 or equivalent who pays by 60 days after acceptance.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": "2026-10-30",
+        "closes": "2027-03-31",
+        "notes": "Dates shown are for rolling admission. The 2027 joint admission round is 7–21 January 2027.",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "confirmedClosed": false,
+        "closesTime": "23:59",
+        "timeZone": "Europe/Helsinki"
+      },
+      "summary": "EUR 4,000 first-year waiver under the 2027 terms. The early-bird discount and Excellence award cannot be combined.",
+      "officialUrl": "https://www.uwasa.fi/en/education/apply/general-information-about-applying/financing-your-studies",
+      "applicationUrl": "https://www.uwasa.fi/en/education/masters-programmes/how-apply-masters-programmes",
+      "applicationProcedure": "Select the scholarship option in the degree application and meet the payment deadline after admission.",
+      "applicationFee": "EUR 100 degree application fee where liable.",
+      "status": "officially_sourced",
+      "missing": [
+        "2028 intake dates and award terms are unconfirmed.",
+        "Spouse or dependant funding is unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.uwasa.fi/en/education/apply/general-information-about-applying/financing-your-studies",
+          "covers": "Published award terms and applicant eligibility."
+        },
+        {
+          "url": "https://www.uwasa.fi/en/education/masters-programmes/computing-and-digital-systems",
+          "covers": "Computing degree and rolling admission."
+        },
+        {
+          "url": "https://www.uwasa.fi/en/education/masters-programmes/how-apply-masters-programmes",
+          "covers": "Degree or consortium application fee."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "vaasa-academic-achievement",
+      "name": "University of Vaasa Academic Achievement Scholarship",
+      "provider": "University of Vaasa",
+      "providerType": "university",
+      "countryCode": "FI",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Computing and Digital Systems",
+        "Artificial Intelligence and Data Engineering"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "EUR 4,000 off year-two tuition for the 2027 cohort."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award eligibility",
+          "detail": "Fee-paying master’s student who completes 60 ECTS by 31 July of the first study year.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": null,
+        "closes": null,
+        "notes": "The 31 July threshold concerns academic progress; the award source does not list a separate application window.",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "confirmedClosed": false
+      },
+      "summary": "EUR 4,000 off year-two tuition for the 2027 cohort.",
+      "officialUrl": "https://www.uwasa.fi/en/education/apply/general-information-about-applying/financing-your-studies",
+      "applicationUrl": "https://www.uwasa.fi/en/education/masters-programmes/how-apply-masters-programmes",
+      "applicationProcedure": "Plan the first-year credits with the university and confirm how the waiver is applied to year-two tuition.",
+      "applicationFee": "EUR 100 degree application fee where liable.",
+      "status": "officially_sourced",
+      "missing": [
+        "2028 intake dates and award terms are unconfirmed.",
+        "Spouse or dependant funding is unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.uwasa.fi/en/education/apply/general-information-about-applying/financing-your-studies",
+          "covers": "Published award terms and applicant eligibility."
+        },
+        {
+          "url": "https://www.uwasa.fi/en/education/masters-programmes/computing-and-digital-systems",
+          "covers": "Computing degree and rolling admission."
+        },
+        {
+          "url": "https://www.uwasa.fi/en/education/masters-programmes/how-apply-masters-programmes",
+          "covers": "Degree or consortium application fee."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "uef-first-year-early-bird",
+      "name": "University of Eastern Finland Early Bird Tuition Discount",
+      "provider": "University of Eastern Finland",
+      "providerType": "university",
+      "countryCode": "FI",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible international master’s programmes",
+        "Linguistic Data Sciences"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 30,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The 2027 policy lists a 30% first-year tuition discount for eligible admission offers."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award eligibility",
+          "detail": "Fee-paying admit to an eligible programme who meets the provider’s early commitment conditions.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": null,
+        "closes": null,
+        "notes": "The standard 2027 degree round is 7–21 January 2027. Payment terms and eligibility are programme-specific.",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "confirmedClosed": false
+      },
+      "summary": "The 2027 policy lists a 30% first-year tuition discount for eligible admission offers.",
+      "officialUrl": "https://www.uef.fi/en/tuition-fees-waivers-and-scholarships?s=09",
+      "applicationUrl": "https://www.uef.fi/en/how-to-apply",
+      "applicationProcedure": "Apply for the degree on Studyinfo and follow your offer’s early-bird acceptance and payment instructions.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 intake dates and award terms are unconfirmed.",
+        "Spouse or dependant funding is unconfirmed.",
+        "Admission application fee is unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.uef.fi/en/tuition-fees-waivers-and-scholarships?s=09",
+          "covers": "Published award terms and applicant eligibility."
+        },
+        {
+          "url": "https://www.uef.fi/en/how-to-apply",
+          "covers": "Standard admission dates and application instructions."
+        },
+        {
+          "url": "https://oembed.uef.fi/en/degree-programme/masters-degree-programme-in-linguistic-data-sciences",
+          "covers": "Linguistic Data Sciences award terms."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "uef-second-year-progress-waiver",
+      "name": "University of Eastern Finland Second-Year Progress Waiver",
+      "provider": "University of Eastern Finland",
+      "providerType": "university",
+      "countryCode": "FI",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible international master’s programmes",
+        "Linguistic Data Sciences"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 30,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The 2027 policy provides a 30% second-year tuition waiver where the programme offers it."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award eligibility",
+          "detail": "First-year student with at least 55 ECTS completed by 31 July that count toward the degree and are approved in the Personal Study Plan.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": null,
+        "closes": null,
+        "notes": "The provider confirms the progress threshold but dates for the application depend on the applicable cohort.",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "confirmedClosed": false
+      },
+      "summary": "The 2027 policy provides a 30% second-year tuition waiver where the programme offers it.",
+      "officialUrl": "https://www.uef.fi/en/tuition-fees-waivers-and-scholarships?s=09",
+      "applicationUrl": null,
+      "applicationProcedure": "Apply in the separate waiver window after the first study year.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 intake dates and award terms are unconfirmed.",
+        "Spouse or dependant funding is unconfirmed.",
+        "Admission application fee is unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.uef.fi/en/tuition-fees-waivers-and-scholarships?s=09",
+          "covers": "Published award terms and applicant eligibility."
+        },
+        {
+          "url": "https://oembed.uef.fi/en/degree-programme/masters-degree-programme-in-linguistic-data-sciences",
+          "covers": "Confirms eligibility of Linguistic Data Sciences students."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "intermaths-erasmus-mundus",
+      "name": "InterMaths Erasmus Mundus Scholarship",
+      "provider": "InterMaths consortium / University of L’Aquila",
+      "providerType": "intergovernmental",
+      "countryCode": "EU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Interdisciplinary Mathematics",
+        "Mathematical Modelling"
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The 2027 edition offers 18 awards with tuition and mandatory participation charges waived, insurance and EUR 1,400 monthly."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award eligibility",
+          "detail": "Candidates of all nationalities in the full-time InterMaths programme. Check the consortium’s degree and mathematical prerequisites.",
+          "mandatory": true
+        }
+      ],
+      "english": "Submit accepted proof of English, including approved test certificates where applicable.",
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": "2026-11-06",
+        "closes": "2027-02-17",
+        "notes": "The referee deadline is 3 March 2027 at 13:00 CET.",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "confirmedClosed": false,
+        "closesTime": "13:00",
+        "timeZone": "Europe/Rome"
+      },
+      "summary": "The 2027 edition offers 18 awards with tuition and mandatory participation charges waived, insurance and EUR 1,400 monthly.",
+      "officialUrl": "https://www.intermaths.eu/apply",
+      "applicationUrl": "https://www.intermaths.eu/apply",
+      "applicationProcedure": "Apply to InterMaths through the consortium and have references submitted by the separate referee deadline.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 intake dates and award terms are unconfirmed.",
+        "Spouse or dependant funding is unconfirmed.",
+        "Admission application fee is unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.intermaths.eu/apply",
+          "covers": "Published award terms and applicant eligibility."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "maths-disc-erasmus-mundus",
+      "name": "MATHS DISC Erasmus Mundus Scholarship",
+      "provider": "MATHS DISC consortium / University of Verona",
+      "providerType": "intergovernmental",
+      "countryCode": "EU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Applied Mathematics",
+        "Data Science",
+        "Simulation"
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The 2027 first-round main list receives a full tuition exemption and EUR 1,400 per month for 24 months."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award eligibility",
+          "detail": "Applicants typically need a qualifying bachelor’s degree in mathematics or a related subject and a strong mathematical background. Shortlisted applicants interview.",
+          "mandatory": true
+        }
+      ],
+      "english": "IELTS 6.5 overall or another accepted English proof.",
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": null,
+        "closes": null,
+        "notes": "The first scholarship round is scheduled for early December 2026 to the first week of March 2027. The later round may have very few awards.",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "confirmedClosed": false
+      },
+      "summary": "The 2027 first-round main list receives a full tuition exemption and EUR 1,400 per month for 24 months.",
+      "officialUrl": "https://www.mathsdisc.eu/wp-content/uploads/Admissions-for-Academic-Year-2027-2028-Timeline.pdf",
+      "applicationUrl": "https://www.mathsdisc.eu/",
+      "applicationProcedure": "Apply via UniCandidate and submit academic documentation. Apply in the first round for the larger scholarship allocation.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 intake dates and award terms are unconfirmed.",
+        "Spouse or dependant funding is unconfirmed.",
+        "Admission application fee is unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.mathsdisc.eu/wp-content/uploads/Admissions-for-Academic-Year-2027-2028-Timeline.pdf",
+          "covers": "Published award terms and applicant eligibility."
+        },
+        {
+          "url": "https://docs.univr.it/documenti/Concorso/bando/bando847622.pdf",
+          "covers": "Prior call identifying computer science and other mathematics-intensive degrees."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "cybermacs-erasmus-mundus",
+      "name": "CyberMACS Erasmus Mundus Scholarship",
+      "provider": "CyberMACS consortium / Kadir Has University",
+      "providerType": "intergovernmental",
+      "countryCode": "EU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Applied Cybersecurity",
+        "Computer Science"
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The scholarship pathway waives programme tuition and provides EUR 1,400 monthly toward the student’s costs."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award eligibility",
+          "detail": "A recognised relevant bachelor’s degree, such as computer science or computer engineering, and the programme’s scholarship selection requirements.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": null,
+        "closes": null,
+        "notes": "The consortium homepage says details are due at the end of November 2026. Exact 2027 dates remain unconfirmed.",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "confirmedClosed": false
+      },
+      "summary": "The scholarship pathway waives programme tuition and provides EUR 1,400 monthly toward the student’s costs.",
+      "officialUrl": "https://cybermacs.eu/scholarships/",
+      "applicationUrl": "https://cybermacs.eu/",
+      "applicationProcedure": "Review the new call and submit an application through the consortium’s student application route.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 intake dates and award terms are unconfirmed.",
+        "Spouse or dependant funding is unconfirmed.",
+        "Admission application fee is unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://cybermacs.eu/scholarships/",
+          "covers": "Published award terms and applicant eligibility."
+        },
+        {
+          "url": "https://cybermacs.eu/wp-content/uploads/2024/12/CyberMACSHandbook_2024_2025_edition.pdf",
+          "covers": "Prior degree prerequisites."
+        },
+        {
+          "url": "https://cybermacs.eu/",
+          "covers": "Next call announcement status."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "imaging-erasmus-mundus",
+      "name": "EMJM in Imaging Erasmus Mundus Scholarship",
+      "provider": "EMJM in Imaging consortium",
+      "providerType": "intergovernmental",
+      "countryCode": "EU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Visual AI",
+        "Image Processing",
+        "Computer Engineering"
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "Tuition waiver, medical insurance and EUR 1,400 monthly for up to 24 months."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award eligibility",
+          "detail": "Relevant bachelor’s degree with at least 30 ECTS in mathematics and 60 ECTS in computer engineering or equivalent. Check track-specific coursework requirements.",
+          "mandatory": true
+        }
+      ],
+      "english": "IELTS Academic 6.0 or one of the listed alternatives. A Bangladesh-taught English-medium degree alone does not establish an exemption.",
+      "documents": [
+        "Passport or ID",
+        "CV",
+        "Motivation letter",
+        "Degree documents and translations where needed",
+        "English evidence"
+      ],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": "2026-11-23",
+        "closes": "2027-01-12",
+        "notes": "First round for the 2027 intake. The second round has citizenship or residence restrictions.",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "confirmedClosed": false
+      },
+      "summary": "Tuition waiver, medical insurance and EUR 1,400 monthly for up to 24 months.",
+      "officialUrl": "https://www.emjm-imaging.eu/costs-and-scholarship/",
+      "applicationUrl": "https://www.emjm-imaging.eu/application-and-admission/",
+      "applicationProcedure": "Submit the integrated consortium application in the first round. Shortlisted applicants must also apply to Politecnico di Milano by 25 February 2027.",
+      "applicationFee": "No consortium application fee. Partner institutions may charge separate fees.",
+      "status": "officially_sourced",
+      "missing": [
+        "2028 intake dates and award terms are unconfirmed.",
+        "Spouse or dependant funding is unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.emjm-imaging.eu/costs-and-scholarship/",
+          "covers": "Published award terms and applicant eligibility."
+        },
+        {
+          "url": "https://www.emjm-imaging.eu/application-and-admission/",
+          "covers": "2027 dates, admission requirements, supporting documents and application fee."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "emlds-erasmus-mundus",
+      "name": "European Master in Linguistic Data Science Erasmus Mundus Scholarship",
+      "provider": "EMLDS consortium / NOVA University Lisbon",
+      "providerType": "intergovernmental",
+      "countryCode": "EU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Linguistic Data Science",
+        "Natural Language Processing"
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The 2027 cohort earmarks Erasmus Mundus scholarships for the 15 highest-ranked applicants."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award eligibility",
+          "detail": "A recognised bachelor’s degree equivalent to at least 180 ECTS and B2 English. Selection weighs academic and professional experience, motivation and references.",
+          "mandatory": true
+        }
+      ],
+      "english": "IELTS 6.5 or listed equivalent. The consortium accepts official proof of a degree taught entirely in English.",
+      "documents": [
+        "Degree certificate and transcript with grading scale",
+        "English evidence",
+        "Motivation letter",
+        "Recommendations"
+      ],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": "2026-11-24",
+        "closes": "2027-01-29",
+        "notes": "Dates and terms apply to the referenced intake. Check the next official call for changes.",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "confirmedClosed": false,
+        "closesTime": "23:59",
+        "timeZone": "Europe/Lisbon"
+      },
+      "summary": "The 2027 cohort earmarks Erasmus Mundus scholarships for the 15 highest-ranked applicants. The scholarship covers programme tuition and provides a student allowance.",
+      "officialUrl": "https://emlds.fcsh.unl.pt/for-students/emjm-scholarships/",
+      "applicationUrl": "https://emlds.fcsh.unl.pt/for-applicants/application-submission/",
+      "applicationProcedure": "Apply through the consortium form used for both scholarship and self-funded admissions.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 intake dates and award terms are unconfirmed.",
+        "Spouse or dependant funding is unconfirmed.",
+        "Admission application fee is unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://emlds.fcsh.unl.pt/for-students/emjm-scholarships/",
+          "covers": "Published award terms and applicant eligibility."
+        },
+        {
+          "url": "https://emlds.fcsh.unl.pt/for-applicants/application-submission/",
+          "covers": "Application, English and documents."
+        },
+        {
+          "url": "https://emlds.fcsh.unl.pt/whentoapply/",
+          "covers": "2027 dates and award count."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "geotech-erasmus-mundus",
+      "name": "Geospatial Technologies Erasmus Mundus Scholarship",
+      "provider": "GeoTech consortium / University of Münster",
+      "providerType": "intergovernmental",
+      "countryCode": "EU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Geoinformatics",
+        "Geospatial Data Science",
+        "Geospatial AI"
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "Erasmus Mundus funding covers participation costs and supports student mobility and subsistence."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award eligibility",
+          "detail": "Bangladeshi applicants use the partner-country route, which requires a completed first degree by the scholarship deadline. Check English and programme prerequisites.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": null,
+        "closes": "2027-01-07",
+        "notes": "Dates and terms apply to the referenced intake. Check the next official call for changes.",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "confirmedClosed": false,
+        "closesTime": "18:00",
+        "timeZone": "Europe/Berlin"
+      },
+      "summary": "Erasmus Mundus funding covers participation costs and supports student mobility and subsistence.",
+      "officialUrl": "https://mastergeotech.info/fees-fundings/erasmus-mundus-scholarships/",
+      "applicationUrl": "https://mastergeotech.info/how-to-apply/on-line-application/",
+      "applicationProcedure": "Submit the scholarship application through the consortium portal before the scholarship deadline.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 intake dates and award terms are unconfirmed.",
+        "Spouse or dependant funding is unconfirmed.",
+        "Admission application fee is unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://mastergeotech.info/fees-fundings/erasmus-mundus-scholarships/",
+          "covers": "Published award terms and applicant eligibility."
+        },
+        {
+          "url": "https://mastergeotech.uji.es/how-to-apply/dates-and-deadlines/",
+          "covers": "2027 scholarship deadline."
+        },
+        {
+          "url": "https://mastergeotech.info/how-to-apply/formal-requirements/",
+          "covers": "Formal degree and English requirements."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "grenfin-erasmus-mundus",
+      "name": "GrEnFIn Erasmus Mundus Scholarship",
+      "provider": "GrEnFIn consortium / University of Bologna",
+      "providerType": "intergovernmental",
+      "countryCode": "EU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Energy Markets",
+        "Environmental Finance",
+        "Information Technology entry pathway"
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The 2027 call offers Erasmus Mundus funding for ranked applicants. Programme funding includes tuition exemption for award holders and a student allowance."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award eligibility",
+          "detail": "Open to EU and non-EU applicants with a degree in a listed subject (including IT or engineering), required coursework and B2 English.",
+          "mandatory": true
+        }
+      ],
+      "english": "At least CEFR B2 English.",
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": "2026-10-14",
+        "closes": "2027-01-07",
+        "notes": "Dates and terms apply to the referenced intake. Check the next official call for changes.",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "confirmedClosed": false,
+        "closesTime": "11:00",
+        "timeZone": "Europe/Rome"
+      },
+      "summary": "The 2027 call offers Erasmus Mundus funding for ranked applicants. Programme funding includes tuition exemption for award holders and a student allowance.",
+      "officialUrl": "https://greening-energy-market-finance-emjm.eu/application",
+      "applicationUrl": "https://studenti.unibo.it/",
+      "applicationProcedure": "Submit the application through Studenti Online and request Erasmus Mundus funding under the call’s instructions.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 intake dates and award terms are unconfirmed.",
+        "Spouse or dependant funding is unconfirmed.",
+        "Admission application fee is unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://greening-energy-market-finance-emjm.eu/application",
+          "covers": "Published award terms and applicant eligibility."
+        },
+        {
+          "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus",
+          "covers": "Erasmus Mundus standard tuition and allowance rules."
+        },
+        {
+          "url": "https://greening-energy-market-finance-emjm.eu/scholarship",
+          "covers": "Programme funding amount, duration and eligibility."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "unitrento-disi-international-scholarship",
+      "name": "UniTrento DISI Scholarship for Non-European Students",
+      "provider": "University of Trento",
+      "providerType": "university",
+      "countryCode": "IT",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Computer Science",
+        "Information Engineering",
+        "Artificial Intelligence Systems"
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The 2026/27 call waives tuition and provides a contribution toward mobility expenses after arrival. Second-year renewal depends on merit."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award eligibility",
+          "detail": "Top-ranked non-European applicants in the applicable degree with an admission score of at least 70/100. The award is limited and has award-stacking restrictions.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [
+        "Passport",
+        "Degree certificate",
+        "Transcript and grading information",
+        "Degree-specific English evidence"
+      ],
+      "cycle": {
+        "label": "2026 intake",
+        "opens": null,
+        "closes": "2026-03-04",
+        "notes": "Closed 2026/27 call. The EUR 100 seat confirmation charge applied after admission, separately from the application fee.",
+        "academicYear": "2026",
+        "intake": "2026 intake",
+        "confirmedClosed": true,
+        "closesTime": "12:00",
+        "timeZone": "Europe/Rome"
+      },
+      "summary": "The 2026/27 call waives tuition and provides a contribution toward mobility expenses after arrival. Second-year renewal depends on merit.",
+      "officialUrl": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-disi-26-27.pdf",
+      "applicationUrl": "https://corsi.unitn.it/en/computer-science/enrollment/admission-non-europeans",
+      "applicationProcedure": "Apply for the degree through UniTrento’s non-European route. The university considers eligible candidates from their admission scores.",
+      "applicationFee": "EUR 30 degree application fee where liable.",
+      "status": "officially_sourced",
+      "missing": [
+        "2028 intake dates and award terms are unconfirmed.",
+        "Spouse or dependant funding is unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-disi-26-27.pdf",
+          "covers": "Published award terms and applicant eligibility."
+        },
+        {
+          "url": "https://corsi.unitn.it/en/computer-science/enrollment/admission-non-europeans",
+          "covers": "Non-European degree application route."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "bologna-international-talents",
+      "name": "International Talents @Unibo",
+      "provider": "University of Bologna",
+      "providerType": "university",
+      "countryCode": "IT",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Second-cycle degree programmes at the University of Bologna"
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The closed 2025/26 call provided EUR 6,500 gross per year for two years and waived tuition. Regional tax, stamp duty and insurance remained payable."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award eligibility",
+          "detail": "The historical call required an eligible foreign qualification, a GRE score and evidence of the applicant’s financial circumstances.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [
+        "Passport",
+        "GRE score report",
+        "Financial documents required by the call"
+      ],
+      "cycle": {
+        "label": "2025 intake",
+        "opens": "2025-01-17",
+        "closes": "2025-05-30",
+        "notes": "The 2026/27 official notice covers renewals of existing awards. A new application round and 2028 availability are unconfirmed.",
+        "academicYear": "2025",
+        "intake": "2025 intake",
+        "confirmedClosed": true,
+        "closesTime": "12:00",
+        "timeZone": "Europe/Rome"
+      },
+      "summary": "The closed 2025/26 call provided EUR 6,500 gross per year for two years and waived tuition. Regional tax, stamp duty and insurance remained payable.",
+      "officialUrl": "https://corsi.unibo.it/2cycle/PreciseSustainableAgriculture/notice-board/international-talents-unibo-scholarships-for-international-students-a-y-2025-26",
+      "applicationUrl": "https://studenti.unibo.it/",
+      "applicationProcedure": "If a new call is issued, check separate degree and award instructions. The previous call used Studenti Online and required official GRE and financial evidence.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 intake dates and award terms are unconfirmed.",
+        "Spouse or dependant funding is unconfirmed.",
+        "Admission application fee is unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://corsi.unibo.it/2cycle/PreciseSustainableAgriculture/notice-board/international-talents-unibo-scholarships-for-international-students-a-y-2025-26",
+          "covers": "Published award terms and applicant eligibility."
+        },
+        {
+          "url": "https://bandi.unibo.it/s/diri/bando-international-talents-unibo-borse-di-studio-per-studenti-internazionali-che-si-immatricolano-ai-corsi-di-laurea-magistrale-dell-universita-di-bologna-per-l-a-a-2025-26/view",
+          "covers": "Official historical call and application requirements."
+        },
+        {
+          "url": "https://www.unibo.it/it/ateneo/amministrazione-trasparente/archivio-amministrazione-trasparente/archivio-sovvenzioni-contributi-sussidi-vantaggi-economici/archivio-atti-di-concessione/archivio-atti-di-concessione-2026/borse-international-talents-unibo-a-a-2026-2027",
+          "covers": "2026/27 renewal notice."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
     }
   ]
 }
