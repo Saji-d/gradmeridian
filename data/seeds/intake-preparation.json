@@ -1543,5 +1543,355 @@
       }
     ],
     "guidance": "If a new call is issued, check separate degree and award instructions. The previous call used Studenti Online and required official GRE and financial evidence."
+  },
+  {
+    "slug": "heinrich-boell-international-masters",
+    "guidance": "Read the graduate applicant information sheet and submit supporting documents through the foundation’s portal.",
+    "cycles": [
+      {
+        "id": "intake-2027",
+        "intake": "2027 intake",
+        "opens": "2027-01-15",
+        "closes": "2027-03-01",
+        "source": "https://www.boell.de/en/scholarships",
+        "reviewedOn": "2026-11-28",
+        "notes": "Spring application round. The foundation separately lists 15 July–1 September 2027 for the fall round."
+      }
+    ],
+    "estimate": {
+      "window": "Around January–March or July–September 2028",
+      "basis": "Tentative planning window based on the provider’s published round.",
+      "source": "https://www.boell.de/en/scholarships"
+    }
+  },
+  {
+    "slug": "konrad-adenauer-international-masters",
+    "guidance": "Check regional overseas selection. Applicants who already live in Germany use the foundation’s domestic selection process.",
+    "cycles": [
+      {
+        "id": "recurring",
+        "intake": "Recurring scholarship",
+        "opens": null,
+        "closes": null,
+        "source": "https://www.kas.de/en/web/begabtenfoerderung-und%20kultur/international-talent-development",
+        "reviewedOn": "2026-11-28",
+        "notes": "The domestic selection closes each 15 July at noon as published. A Bangladesh-based selection date is unconfirmed."
+      }
+    ]
+  },
+  {
+    "slug": "rosa-luxemburg-international-masters",
+    "guidance": "Apply to the international-student route and check the rules for beginning or continuing master’s students.",
+    "cycles": [
+      {
+        "id": "recurring",
+        "intake": "Recurring scholarship",
+        "opens": null,
+        "closes": null,
+        "source": "https://www.rosalux.de/en/foundation/studienwerk/scholarships/study-scholarship",
+        "reviewedOn": "2026-11-28",
+        "notes": "The foundation lists 1 October for a scholarship beginning the following April."
+      }
+    ]
+  },
+  {
+    "slug": "friedrich-naumann-international-masters",
+    "guidance": "Use the foreign-student route and prepare documentation of academic performance and engagement.",
+    "cycles": [
+      {
+        "id": "recurring",
+        "intake": "Recurring scholarship",
+        "opens": null,
+        "closes": null,
+        "source": "https://www.freiheit.org/scholarships-foreign-students-non-eu-countries-1",
+        "reviewedOn": "2026-11-28",
+        "notes": "The published dates relate to the referenced round. Later terms are unconfirmed."
+      }
+    ]
+  },
+  {
+    "slug": "hamburg-international-merit",
+    "guidance": "Use the university’s merit scholarship form for the relevant round and arrange the required evaluations.",
+    "cycles": [
+      {
+        "id": "recurring",
+        "intake": "Recurring scholarship",
+        "opens": null,
+        "closes": null,
+        "source": "https://www.uni-hamburg.de/en/internationales/studierende/incoming/studium-mit-abschluss/waehrend-des-studiums/finanzierung/leistungsstipendien/",
+        "reviewedOn": "2026-11-28",
+        "notes": "The April deadline is 15 April for funding starting on 1 October. The university publishes two recurring rounds."
+      }
+    ]
+  },
+  {
+    "slug": "bicocca-international-scholarship",
+    "guidance": "Follow the international admission instructions and the Bicocca International Scholarship call for the chosen degree.",
+    "cycles": [
+      {
+        "id": "intake-2026",
+        "intake": "2026 intake",
+        "opens": null,
+        "closes": null,
+        "source": "https://en.unimib.it/study/information-international-students/bicocca-international-scholarship",
+        "reviewedOn": "2026-11-28",
+        "notes": "The published dates relate to the referenced round. Later terms are unconfirmed."
+      }
+    ]
+  },
+  {
+    "slug": "ergo-emilia-romagna-scholarship",
+    "guidance": "Submit the scholarship application through ER.GO and provide the documentation specified for household assets or income outside Italy.",
+    "cycles": [
+      {
+        "id": "intake-2026",
+        "intake": "2026 intake",
+        "opens": "2026-06-23",
+        "closes": "2026-08-24",
+        "source": "https://www.er-go.it/cosa-fare-per/bandi-di-concorso/leggi-il-bando/scadenze/%40%40display-file/file/scadenze.pdf",
+        "reviewedOn": "2026-11-28",
+        "notes": "Dates refer to the 2026/27 ordinary scholarship round. ER.GO publishes other benefit and housing deadlines separately."
+      }
+    ],
+    "estimate": {
+      "window": "Tentatively June–August 2028",
+      "basis": "Tentative planning window based on the provider’s published round.",
+      "source": "https://www.er-go.it/cosa-fare-per/bandi-di-concorso/leggi-il-bando/scadenze/%40%40display-file/file/scadenze.pdf"
+    }
+  },
+  {
+    "slug": "opera-universitaria-trento-scholarship",
+    "guidance": "Apply through Opera Universitaria’s online procedure and check the call for foreign household documentation.",
+    "cycles": [
+      {
+        "id": "intake-2026",
+        "intake": "2026 intake",
+        "opens": "2026-07-13",
+        "closes": "2026-09-07",
+        "source": "https://www.operauni.tn.it/en/news/call-for-application-2026-2027-applications-now-open/",
+        "reviewedOn": "2026-11-28",
+        "notes": "The published dates relate to the referenced round. Later terms are unconfirmed."
+      }
+    ],
+    "estimate": {
+      "window": "Tentatively July–September 2028",
+      "basis": "Tentative planning window based on the provider’s published round.",
+      "source": "https://www.operauni.tn.it/en/news/call-for-application-2026-2027-applications-now-open/"
+    }
+  },
+  {
+    "slug": "lazio-disco-right-to-study",
+    "guidance": "Submit the first-phase application through the DiSCo portal and follow the call’s instructions on foreign household documentation.",
+    "cycles": [
+      {
+        "id": "intake-2026",
+        "intake": "2026 intake",
+        "opens": null,
+        "closes": "2026-07-22",
+        "source": "https://laziodisco.it/on-line-il-bando-diritto-allo-studio-2026-2027/",
+        "reviewedOn": "2026-11-28",
+        "notes": "The published dates relate to the referenced round. Later terms are unconfirmed."
+      }
+    ],
+    "estimate": {
+      "window": "Tentatively June–July 2028",
+      "basis": "Tentative planning window based on the provider’s published round.",
+      "source": "https://laziodisco.it/on-line-il-bando-diritto-allo-studio-2026-2027/"
+    }
+  },
+  {
+    "slug": "talents-4-unito",
+    "guidance": "Apply for admission and follow the steps in the Talents 4 UniTo call before the applicable deadline.",
+    "cycles": [
+      {
+        "id": "intake-2026",
+        "intake": "2026 intake",
+        "opens": null,
+        "closes": null,
+        "source": "https://en.unito.it/studying-unito/scholarships-international-students",
+        "reviewedOn": "2026-11-28",
+        "notes": "The published dates relate to the referenced round. Later terms are unconfirmed."
+      }
+    ]
+  },
+  {
+    "slug": "polito-mathematical-engineering-international",
+    "guidance": "Submit the degree application and follow the separate scholarship instructions on the university’s awards page.",
+    "cycles": [
+      {
+        "id": "intake-2027",
+        "intake": "2027 intake",
+        "opens": "2026-10-14",
+        "closes": "2027-01-29",
+        "source": "https://www.polito.it/en/education/services-and-life-at-politecnico/right-to-education-and-tuition-fees/scholarships-and-awards?tipo_borsa=S&tipo_iscriz=P&tipo_laurea=M",
+        "reviewedOn": "2026-11-28",
+        "notes": "The published dates relate to the referenced round. Later terms are unconfirmed."
+      }
+    ]
+  },
+  {
+    "slug": "padua-computational-finance-department-award",
+    "guidance": "Review the department call and apply under the instructions for enrolment in Computational Finance.",
+    "cycles": [
+      {
+        "id": "intake-2026",
+        "intake": "2026 intake",
+        "opens": null,
+        "closes": null,
+        "source": "https://www.math.unipd.it/files/20260824-premio-4-2026-announcement.pdf",
+        "reviewedOn": "2026-11-28",
+        "notes": "The published dates relate to the referenced round. Later terms are unconfirmed."
+      }
+    ]
+  },
+  {
+    "slug": "tu-graz-high-potentials-masters",
+    "guidance": "Identify a covered degree and scholarship, then submit the TU Graz scholarship application.",
+    "cycles": [
+      {
+        "id": "intake-2027",
+        "intake": "2027 intake",
+        "opens": "2026-10-15",
+        "closes": "2027-02-15",
+        "source": "https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/financial-matters/scholarships-for-students/scholarships-tu-graz-high-potentials",
+        "reviewedOn": "2026-11-28",
+        "notes": "The published dates relate to the referenced round. Later terms are unconfirmed."
+      }
+    ],
+    "estimate": {
+      "window": "Tentatively October 2027–February 2028",
+      "basis": "Tentative planning window based on the provider’s published round.",
+      "source": "https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/financial-matters/scholarships-for-students/scholarships-tu-graz-high-potentials"
+    }
+  },
+  {
+    "slug": "university-twente-scholarship",
+    "guidance": "Apply for the degree, obtain admission and then use the UTS form. Check the listed programmes and eligibility conditions.",
+    "cycles": [
+      {
+        "id": "intake-2027",
+        "intake": "2027 intake",
+        "opens": null,
+        "closes": "2027-04-01",
+        "source": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+        "reviewedOn": "2026-11-28",
+        "notes": "University lists 16:00 CET as the 2027 closing time. Confirm the local clock convention with the university."
+      }
+    ],
+    "estimate": {
+      "window": "Tentatively by April 2028",
+      "basis": "Tentative planning window based on the provider’s published round.",
+      "source": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/"
+    }
+  },
+  {
+    "slug": "vu-fellowship-programme",
+    "guidance": "Apply early for admission, then use the VU scholarship form once conditionally admitted. The university advises applying to the degree by 1 December.",
+    "cycles": [
+      {
+        "id": "intake-2027",
+        "intake": "2027 intake",
+        "opens": "2026-11-01",
+        "closes": "2027-02-01",
+        "source": "https://vu.nl/en/education/more-about/incoming-master-scholarships",
+        "reviewedOn": "2026-11-28",
+        "notes": "The published dates relate to the referenced round. Later terms are unconfirmed."
+      }
+    ],
+    "estimate": {
+      "window": "Tentatively November 2027–February 2028",
+      "basis": "Tentative planning window based on the provider’s published round.",
+      "source": "https://vu.nl/en/education/more-about/incoming-master-scholarships"
+    }
+  },
+  {
+    "slug": "itc-excellence-scholarship",
+    "guidance": "Apply for the eligible degree and complete the scholarship process. The 2027 page identifies 1 May as the separate payment deadline.",
+    "cycles": [
+      {
+        "id": "intake-2027",
+        "intake": "2027 intake",
+        "opens": null,
+        "closes": null,
+        "source": "https://www.utwente.nl/en/itc/education/study-costs/scholarships/scholarship-finder/itc-excellence-scholarship-programme/",
+        "reviewedOn": "2026-11-28",
+        "notes": "The published dates relate to the referenced round. Later terms are unconfirmed."
+      }
+    ]
+  },
+  {
+    "slug": "kipaji-university-of-twente-scholarship",
+    "guidance": "Apply for UTS and indicate eligibility in the application as advised by the university.",
+    "cycles": [
+      {
+        "id": "intake-2027",
+        "intake": "2027 intake",
+        "opens": null,
+        "closes": "2027-04-01",
+        "source": "https://www.utwente.nl/en/itc/education/study-costs/scholarships/scholarship-finder/kipaji-scholarship/",
+        "reviewedOn": "2026-11-28",
+        "notes": "The published dates relate to the referenced round. Later terms are unconfirmed."
+      }
+    ],
+    "estimate": {
+      "window": "Tentatively by April 2028 if the UTS calendar repeats",
+      "basis": "Tentative planning window based on the provider’s published round.",
+      "source": "https://www.utwente.nl/en/itc/education/study-costs/scholarships/scholarship-finder/kipaji-scholarship/"
+    }
+  },
+  {
+    "slug": "radboud-scholarship-programme",
+    "guidance": "Request the award during the OSIRIS degree application, pay the handling fee if applicable and resubmit a complete file by the follow-up deadline.",
+    "cycles": [
+      {
+        "id": "intake-2027",
+        "intake": "2027 intake",
+        "opens": null,
+        "closes": "2027-01-31",
+        "source": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+        "reviewedOn": "2026-11-28",
+        "notes": "Initial submission deadline. Complete and resubmit by 14 February 2027 at 23:59 CET."
+      }
+    ],
+    "estimate": {
+      "window": "Tentatively by late January 2028",
+      "basis": "Tentative planning window based on the provider’s published round.",
+      "source": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme"
+    }
+  },
+  {
+    "slug": "flanders-master-mind-kuleuven",
+    "guidance": "Apply for a qualifying master’s and follow the host’s nomination procedure. KU Leuven uses a candidacy form and registration.",
+    "cycles": [
+      {
+        "id": "intake-2026",
+        "intake": "2026 intake",
+        "opens": null,
+        "closes": null,
+        "source": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+        "reviewedOn": "2026-11-28",
+        "notes": "The 2026/27 government call is closed. KU Leuven flags its 2027/28 dates and terms as preliminary pending confirmation."
+      }
+    ]
+  },
+  {
+    "slug": "paris-saclay-international-masters-scholarship",
+    "guidance": "Apply for the master’s early enough for nomination. If invited, submit the scholarship form and arrange up to two references as instructed.",
+    "cycles": [
+      {
+        "id": "intake-2026",
+        "intake": "2026 intake",
+        "opens": null,
+        "closes": "2026-03-31",
+        "source": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+        "reviewedOn": "2026-11-28",
+        "notes": "Scholarship and referee deadline after nomination. Programme coordinator selection closed 25 March 2026."
+      }
+    ],
+    "estimate": {
+      "window": "Tentatively by March 2028 if nomination timing repeats",
+      "basis": "Tentative planning window based on the provider’s published round.",
+      "source": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program"
+    }
   }
 ]
