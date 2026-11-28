@@ -41,3 +41,15 @@ test("automatically checks a saved browser profile with no personal result in th
   await expect(page.getByText("Personal eligibility · Mandatory requirement unmet")).toBeVisible();
   await expect(page.getByText("Temporary eligibility check")).toHaveCount(0);
 });
+
+test("keeps the programme shortlist owner-only", async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem("gradmeridian-profile", JSON.stringify({
+      version: 2, profile: { nationality: "BD", academicDiscipline: "Computing" },
+    }));
+  });
+  await page.goto("/my-matches");
+  await expect(page.getByRole("heading", { name: "My Matches" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "2028 programme shortlist" })).toHaveCount(0);
+  await expect(page.getByRole("article").first()).toBeVisible();
+});
