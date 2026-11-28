@@ -8374,6 +8374,1230 @@
         }
       ],
       "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "mccall-macbain-scholars",
+      "name": "McCall MacBain Scholarship at McGill",
+      "provider": "McCall MacBain Scholarships",
+      "providerType": "foundation",
+      "countryCode": "CA",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible McGill master’s programmes"
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "The 2027 route assessed first degree timing or age, leadership and community engagement. Applicants also had to qualify for admission to a compatible McGill master’s.",
+          "mandatory": true
+        }
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "Covers tuition and fees for the eligible programme and CAD 2,300 per month in academic terms, with a relocation grant and summer funding options."
+        }
+      ],
+      "english": null,
+      "documents": [
+        "Two references",
+        "Degree and scholarship application materials"
+      ],
+      "cycle": {
+        "label": "2027 intake",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "opens": null,
+        "closes": "2026-08-19",
+        "notes": "The cycle shown is for students and graduates of universities outside Canada and the United States. The application opened in June 2026.",
+        "confirmedClosed": true
+      },
+      "summary": "Covers tuition and fees for the eligible programme and CAD 2,300 per month in academic terms, with a relocation grant and summer funding options.",
+      "officialUrl": "https://mccallmacbainscholars.org/apply/",
+      "applicationUrl": "https://mccallmacbainscholars.org/apply/",
+      "applicationProcedure": "Apply to the scholarship first with two references. Submit the separate McGill application in the applicable admissions window.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Spouse and dependant funding is unconfirmed.",
+        "Check the next call for updates to requirements and award rates.",
+        "Admission application fee unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://mccallmacbainscholars.org/apply/",
+          "covers": "Official programme or scholarship terms."
+        },
+        {
+          "url": "https://mccallmacbainscholars.org/faq/",
+          "covers": "Full funding, stipend and separate admissions requirements."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "ubc-affiliated-fellowships-masters",
+      "name": "UBC Affiliated Fellowships Master’s Program",
+      "provider": "University of British Columbia",
+      "providerType": "university",
+      "countryCode": "CA",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Full-time eligible graduate programmes at UBC Vancouver"
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "Prospective or current full-time students at UBC Vancouver can apply. Confirm the master’s research component, study months and any criteria-based award requirements.",
+          "mandatory": true
+        }
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "UBC offers multiple graduate fellowships. Award values and thresholds vary by affiliated fund."
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "opens": null,
+        "closes": "2026-12-01",
+        "notes": "Master’s funding applications go to the UBC graduate programme before 17:00 Pacific on 1 December 2026. The next competition is listed as likely December 2027.",
+        "confirmedClosed": false,
+        "closesTime": "17:00",
+        "timeZone": "America/Vancouver"
+      },
+      "summary": "UBC offers multiple graduate fellowships. Award values and thresholds vary by affiliated fund.",
+      "officialUrl": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+      "applicationUrl": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+      "applicationProcedure": "Submit the Affiliated Fellowship application to the graduate programme by its deadline. Check the separate deadline and criteria guidance.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Spouse and dependant funding is unconfirmed.",
+        "Check the next call for updates to requirements and award rates.",
+        "Admission application fee unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+          "covers": "Official programme or scholarship terms."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "vector-ontario-artificial-intelligence-scholarship",
+      "name": "Vector Scholarship in AI",
+      "provider": "Vector Institute",
+      "providerType": "foundation",
+      "countryCode": "CA",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Artificial Intelligence",
+        "AI-related Ontario master’s programmes"
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "Applicant to a qualifying full-time Ontario master’s with an AI-focused course of study and an institutional nomination.",
+          "mandatory": true
+        }
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The latest reported award value is CAD 17,500 for the entrance scholarship."
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "opens": "2027-01-04",
+        "closes": "2027-03-17",
+        "notes": "Institutional nomination window. Internal applicant deadlines may be earlier.",
+        "confirmedClosed": false
+      },
+      "summary": "The latest reported award value is CAD 17,500 for the entrance scholarship.",
+      "officialUrl": "https://vectorinstitute.ai/research-talent/students/scholarships/information-for-prospective-students/",
+      "applicationUrl": "https://vectorinstitute.ai/research-talent/students/scholarships/information-for-prospective-students/",
+      "applicationProcedure": "Ask the programme about its internal deadline and submit its required documents. The institution nominates candidates to Vector.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Spouse and dependant funding is unconfirmed.",
+        "Check the next call for updates to requirements and award rates.",
+        "Admission application fee unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://vectorinstitute.ai/research-talent/students/scholarships/information-for-prospective-students/",
+          "covers": "Official programme or scholarship terms."
+        },
+        {
+          "url": "https://vectorinstitute.ai/vector-institute-awards-100-scholarships-to-ontarios-top-ai-graduate-students/",
+          "covers": "Award amount and international participation in the prior round."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "alberta-graduate-entrance-scholarship",
+      "name": "University of Alberta Graduate Entrance Scholarship",
+      "provider": "University of Alberta",
+      "providerType": "university",
+      "countryCode": "CA",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible University of Alberta master’s programmes"
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "New graduate student in an eligible 2026 admission term, nominated by their department. Other awards may reduce the value received.",
+          "mandatory": true
+        }
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The master’s stipend was CAD 17,500. International recipients also received CAD 10,000 credited toward tuition and fees, subject to the award’s stacking rules."
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2026 intake",
+        "academicYear": "2026",
+        "intake": "2026 intake",
+        "opens": null,
+        "closes": "2026-04-14",
+        "notes": "Departmental nomination deadline, not an admission deadline. Tenure ran September 2026–August 2027.",
+        "confirmedClosed": true
+      },
+      "summary": "The master’s stipend was CAD 17,500. International recipients also received CAD 10,000 credited toward tuition and fees, subject to the award’s stacking rules.",
+      "officialUrl": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/entrance-scholarship.html",
+      "applicationUrl": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/entrance-scholarship.html",
+      "applicationProcedure": "Apply to the degree and ask the department about its internal selection for the entrance award.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Spouse and dependant funding is unconfirmed.",
+        "Check the next call for updates to requirements and award rates.",
+        "Admission application fee unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/entrance-scholarship.html",
+          "covers": "Official programme or scholarship terms."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "alberta-graduate-excellence-scholarship",
+      "name": "Alberta Graduate Excellence Scholarship (University of Alberta route)",
+      "provider": "Government of Alberta / University of Alberta",
+      "providerType": "government",
+      "countryCode": "CA",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Qualifying University of Alberta master’s programmes"
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "Eligible international students registered in a qualifying graduate programme may be considered. GPA and faculty allocation rules apply.",
+          "mandatory": true
+        }
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The University of Alberta lists CAD 12,000 as a one-time payment."
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2026 intake",
+        "academicYear": "2026",
+        "intake": "2026 intake",
+        "opens": null,
+        "closes": null,
+        "notes": "For the 2026/27 award, internal nomination timing is set by the university or department.",
+        "confirmedClosed": false
+      },
+      "summary": "The University of Alberta lists CAD 12,000 as a one-time payment.",
+      "officialUrl": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/alberta-graduate-excellence-scholarship.html",
+      "applicationUrl": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/alberta-graduate-excellence-scholarship.html",
+      "applicationProcedure": "Check your department’s procedures for the Alberta Graduate Excellence Scholarship and provide internal nomination material.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Spouse and dependant funding is unconfirmed.",
+        "Check the next call for updates to requirements and award rates.",
+        "Admission application fee unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/alberta-graduate-excellence-scholarship.html",
+          "covers": "Official programme or scholarship terms."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "uq-graduate-research-school-scholarship",
+      "name": "University of Queensland Graduate Research School Scholarship",
+      "provider": "University of Queensland",
+      "providerType": "university",
+      "countryCode": "AU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible master’s by research programmes"
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "Competitive admission and supervisor support are required. Eligible international applicants must meet the research degree requirements and the scholarship process.",
+          "mandatory": true
+        }
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The package includes tuition support, an AUD 40,600 annual living stipend at the 2027 rate, and single overseas student health cover."
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2028 intake",
+        "academicYear": "2028",
+        "intake": "2028 intake",
+        "opens": null,
+        "closes": "2027-10-04",
+        "notes": "Round 3 publishes this deadline for research quarters 1–3 of 2028. Rounds 1 and 2 can also cover specified 2028 start quarters.",
+        "confirmedClosed": false
+      },
+      "summary": "The package includes tuition support, an AUD 40,600 annual living stipend at the 2027 rate, and single overseas student health cover.",
+      "officialUrl": "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp",
+      "applicationUrl": "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp",
+      "applicationProcedure": "Secure project and advisory support, submit an expression of interest and complete the requested steps by the round deadline.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Spouse and dependant funding is unconfirmed.",
+        "Check the next call for updates to requirements and award rates.",
+        "Admission application fee unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp",
+          "covers": "Official programme or scholarship terms."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "melbourne-research-training-program-international",
+      "name": "University of Melbourne Research Training Program Scholarship",
+      "provider": "University of Melbourne / Australian Government",
+      "providerType": "university",
+      "countryCode": "AU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible master’s by research programmes"
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "International research master’s applicants may be ranked for the stipend and fee-offset award on prior academic results and research potential.",
+          "mandatory": true
+        }
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The stipend and fee-offset package covers full tuition for up to two years for research master’s, plus AUD 41,100 annually at the 2027 rate, specified relocation support and single OSHC."
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "opens": null,
+        "closes": null,
+        "notes": "Dates and requirements apply to the referenced round.",
+        "confirmedClosed": false
+      },
+      "summary": "The stipend and fee-offset package covers full tuition for up to two years for research master’s, plus AUD 41,100 annually at the 2027 rate, specified relocation support and single OSHC.",
+      "officialUrl": "https://scholarships.unimelb.edu.au/awards/research-training-program-scholarship",
+      "applicationUrl": "https://scholarships.unimelb.edu.au/awards/research-training-program-scholarship",
+      "applicationProcedure": "Apply for the eligible graduate research course by its deadline. New applicants who apply by their course closing date are automatically considered.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Spouse and dependant funding is unconfirmed.",
+        "Check the next call for updates to requirements and award rates.",
+        "Admission application fee unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://scholarships.unimelb.edu.au/awards/research-training-program-scholarship",
+          "covers": "Official programme or scholarship terms."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "anu-university-research-scholarship",
+      "name": "ANU University Research Scholarship",
+      "provider": "Australian National University",
+      "providerType": "university",
+      "countryCode": "AU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible master’s by research programmes"
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "Eligible international research applicants can be ranked in the central scholarship round. Academic and research merit and strategic fit matter.",
+          "mandatory": true
+        }
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The university lists a full-time base stipend of AUD 40,475 annually at the 2027 rate. Check separate tuition funding."
+        }
+      ],
+      "english": null,
+      "documents": [
+        "Academic and research documents",
+        "Referee reports"
+      ],
+      "cycle": {
+        "label": "Recurring award",
+        "academicYear": null,
+        "intake": null,
+        "opens": null,
+        "closes": null,
+        "notes": "The recurring first-round international deadline is 31 August for research commencement the following year.",
+        "confirmedClosed": false
+      },
+      "summary": "The university lists a full-time base stipend of AUD 40,475 annually at the 2027 rate. Check separate tuition funding.",
+      "officialUrl": "https://study.anu.edu.au/scholarships/find-scholarship/anu-university-research-scholarships",
+      "applicationUrl": "https://study.anu.edu.au/scholarships/find-scholarship/anu-university-research-scholarships",
+      "applicationProcedure": "Select scholarship consideration in the research degree application and allow time for referee reports to reach ANU before the round deadline.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Spouse and dependant funding is unconfirmed.",
+        "Check the next call for updates to requirements and award rates.",
+        "Admission application fee unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://study.anu.edu.au/scholarships/find-scholarship/anu-university-research-scholarships",
+          "covers": "Official programme or scholarship terms."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "monash-rtp-research-stipend",
+      "name": "Monash Research Training Program Stipend",
+      "provider": "Monash University / Australian Government",
+      "providerType": "university",
+      "countryCode": "AU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible master’s by research programmes"
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "International research degree applicants meeting Monash’s academic and English requirements can be considered on merit.",
+          "mandatory": true
+        }
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "AUD 41,100 per year at the 2027 rate. A tuition scholarship may be packaged separately."
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "opens": "2026-09-01",
+        "closes": "2027-02-28",
+        "notes": "International Round 1 for July–December 2027. Monash brought the 2027 deadline forward from 31 March.",
+        "confirmedClosed": false
+      },
+      "summary": "AUD 41,100 per year at the 2027 rate. A tuition scholarship may be packaged separately.",
+      "officialUrl": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship?international=true",
+      "applicationUrl": "https://www.monash.edu/graduate-research/study/apply",
+      "applicationProcedure": "Submit the graduate research admission and scholarship application under the international round.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Spouse and dependant funding is unconfirmed.",
+        "Check the next call for updates to requirements and award rates.",
+        "Admission application fee unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship?international=true",
+          "covers": "Official programme or scholarship terms."
+        },
+        {
+          "url": "https://www.monash.edu/graduate-research/study/apply",
+          "covers": "International round dates and graduate research application requirements."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "monash-international-tuition-scholarship",
+      "name": "Monash International Tuition Scholarship",
+      "provider": "Monash University",
+      "providerType": "university",
+      "countryCode": "AU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible master’s by research programmes"
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "International students undertaking an eligible research master’s at a Monash campus in Australia. Competitive selection applies.",
+          "mandatory": true
+        }
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "Covers the course tuition and a single overseas student health cover policy. Stipend funding is decided separately."
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "opens": "2026-09-01",
+        "closes": "2027-02-28",
+        "notes": "International Round 1 for July–December 2027. The international Round 3 closes 31 July under the published schedule.",
+        "confirmedClosed": false
+      },
+      "summary": "Covers the course tuition and a single overseas student health cover policy. Stipend funding is decided separately.",
+      "officialUrl": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/international-tuition-scholarship?domestic=true",
+      "applicationUrl": "https://www.monash.edu/graduate-research/study/apply",
+      "applicationProcedure": "Submit the combined graduate research admission and scholarship application and confirm the applicable international round.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Spouse and dependant funding is unconfirmed.",
+        "Check the next call for updates to requirements and award rates.",
+        "Admission application fee unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/international-tuition-scholarship?domestic=true",
+          "covers": "Official programme or scholarship terms."
+        },
+        {
+          "url": "https://www.monash.edu/graduate-research/study/apply",
+          "covers": "International research scholarship application stages and dates."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "monash-international-study-grant",
+      "name": "Monash International Study Grant",
+      "provider": "Monash University",
+      "providerType": "university",
+      "countryCode": "AU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible taught postgraduate degrees at Monash Australia"
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "New applicants from listed countries, including Bangladesh, need a full offer and must meet the assessment criteria. Other scholarship or sponsorship support can disqualify the applicant.",
+          "mandatory": true
+        }
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "Monash lists AUD 5,000, 10,000 or 15,000, depending on its assessment."
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "opens": null,
+        "closes": null,
+        "notes": "The 2027 grant follows course admission and has no separate award deadline on the reviewed page.",
+        "confirmedClosed": false
+      },
+      "summary": "Monash lists AUD 5,000, 10,000 or 15,000, depending on its assessment.",
+      "officialUrl": "https://www.monash.edu/study/fees-scholarships/international-study-grants",
+      "applicationUrl": "https://www.monash.edu/study/fees-scholarships/international-study-grants",
+      "applicationProcedure": "Apply for admission to an eligible Monash Australia programme. Eligible candidates are assessed automatically.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Spouse and dependant funding is unconfirmed.",
+        "Check the next call for updates to requirements and award rates.",
+        "Admission application fee unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.monash.edu/study/fees-scholarships/international-study-grants",
+          "covers": "Official programme or scholarship terms."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "honjo-international-graduate-scholarship",
+      "name": "Honjo International Scholarship for Foreign Graduate Students",
+      "provider": "Honjo International Scholarship Foundation",
+      "providerType": "foundation",
+      "countryCode": "JP",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible graduate degree programmes in Japan"
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "Foreign graduate students entering or attending an eligible degree in Japan. Age and research-plan conditions apply; verify the call’s restrictions.",
+          "mandatory": true
+        }
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "JPY 230,000 monthly for a one- or two-year degree under the 2027 schedule."
+        }
+      ],
+      "english": "The award interview requires Japanese conversation. The degree programme sets its own English requirements.",
+      "documents": [
+        "Academic records",
+        "Research plan",
+        "Two-minute research video"
+      ],
+      "cycle": {
+        "label": "2027 intake",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "opens": "2026-09-01",
+        "closes": "2026-10-31",
+        "notes": "Dates and requirements apply to the referenced round.",
+        "confirmedClosed": true
+      },
+      "summary": "JPY 230,000 monthly for a one- or two-year degree under the 2027 schedule.",
+      "officialUrl": "https://www.hisf.or.jp/en/scholarship/foreigner/",
+      "applicationUrl": "https://www.hisf.or.jp/en/scholarship/foreigner/",
+      "applicationProcedure": "Submit the foundation application, academic and research documents and the short research video. The interview is in Japanese.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Spouse and dependant funding is unconfirmed.",
+        "Check the next call for updates to requirements and award rates.",
+        "Admission application fee unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.hisf.or.jp/en/scholarship/foreigner/",
+          "covers": "Official programme or scholarship terms."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "jasso-monbukagakusho-honors-scholarship",
+      "name": "JASSO Monbukagakusho Honors Scholarship",
+      "provider": "Japan Student Services Organization (JASSO)",
+      "providerType": "government",
+      "countryCode": "JP",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible full-time graduate programmes in Japan"
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "Privately funded international students at participating institutions. Academic, language and other support limits apply. The student’s institution recommends candidates.",
+          "mandatory": true
+        }
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "JPY 48,000 per month at graduate level under the published terms."
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "Recurring award",
+        "academicYear": null,
+        "intake": null,
+        "opens": null,
+        "closes": null,
+        "notes": "The school sets the nomination window. The published stipend is generally for six or twelve months.",
+        "confirmedClosed": false
+      },
+      "summary": "JPY 48,000 per month at graduate level under the published terms.",
+      "officialUrl": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html",
+      "applicationUrl": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html",
+      "applicationProcedure": "Ask the school about its nomination allocation and deadline and submit the documents it requires.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Spouse and dependant funding is unconfirmed.",
+        "Check the next call for updates to requirements and award rates.",
+        "Admission application fee unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html",
+          "covers": "Official programme or scholarship terms."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "rotary-yoneyama-overseas-masters",
+      "name": "Rotary Yoneyama Memorial Scholarship for Overseas Candidates",
+      "provider": "Rotary Yoneyama Memorial Foundation",
+      "providerType": "foundation",
+      "countryCode": "JP",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Master’s programmes at eligible Japanese graduate schools"
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "Overseas applicants planning enrolment in a Japanese graduate school in the specified intake, with JLPT N3 or above and a recommendation by the target graduate school’s supervisor or professor.",
+          "mandatory": true
+        }
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "JPY 140,000 monthly for master’s students and eligible travel reimbursement up to JPY 250,000."
+        }
+      ],
+      "english": "JLPT N3 or above is required for the scholarship. Degree language requirements vary.",
+      "documents": [
+        "JLPT result",
+        "Copy of degree application",
+        "Target supervisor recommendation",
+        "Research plan"
+      ],
+      "cycle": {
+        "label": "2027 intake",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "opens": "2026-10-01",
+        "closes": "2026-10-31",
+        "notes": "Dates and requirements apply to the referenced round.",
+        "confirmedClosed": true,
+        "closesTime": "13:00",
+        "timeZone": "Asia/Tokyo"
+      },
+      "summary": "JPY 140,000 monthly for master’s students and eligible travel reimbursement up to JPY 250,000.",
+      "officialUrl": "https://www.rotary-yoneyama.or.jp/english/overseas",
+      "applicationUrl": "https://www.rotary-yoneyama.or.jp/english/overseas",
+      "applicationProcedure": "Apply for the Japanese degree before submitting the Rotary application. Include the admission application copy and the target supervisor’s recommendation.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Spouse and dependant funding is unconfirmed.",
+        "Check the next call for updates to requirements and award rates.",
+        "Admission application fee unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.rotary-yoneyama.or.jp/english/overseas",
+          "covers": "Official programme or scholarship terms."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "utokyo-fellowship-frontier-sciences",
+      "name": "University of Tokyo Fellowship (Frontier Sciences route)",
+      "provider": "University of Tokyo",
+      "providerType": "university",
+      "countryCode": "JP",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible Graduate School of Frontier Sciences master’s degrees"
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "International applicants must follow the eligible Graduate School of Frontier Sciences category and application requirements.",
+          "mandatory": true
+        }
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The university lists a monthly grant of JPY 200,000, normally for the standard graduate programme period."
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "opens": null,
+        "closes": null,
+        "notes": "Dates and requirements apply to the referenced round.",
+        "confirmedClosed": false
+      },
+      "summary": "The university lists a monthly grant of JPY 200,000, normally for the standard graduate programme period.",
+      "officialUrl": "https://www.k.u-tokyo.ac.jp/en/exam/master/foreign_research_students/tokyo_fellowship/index.html",
+      "applicationUrl": "https://www.k.u-tokyo.ac.jp/en/exam/master/foreign_research_students/tokyo_fellowship/index.html",
+      "applicationProcedure": "Use the school’s AY2027 fellowship instructions and check the relevant degree selection schedule.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Spouse and dependant funding is unconfirmed.",
+        "Check the next call for updates to requirements and award rates.",
+        "Admission application fee unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.k.u-tokyo.ac.jp/en/exam/master/foreign_research_students/tokyo_fellowship/index.html",
+          "covers": "Official programme or scholarship terms."
+        },
+        {
+          "url": "https://www.u-tokyo.ac.jp/en/prospective-students/fellowship.html",
+          "covers": "University fellowship amount and scope."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "sato-yo-self-supporting-graduate-scholarship",
+      "name": "Sato Yo Scholarship for Self-Supporting Graduate Students",
+      "provider": "Sato Yo International Scholarship Foundation",
+      "providerType": "foundation",
+      "countryCode": "JP",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Qualifying full-time graduate programmes in Japan"
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "Self-supporting international student enrolled in or admitted to an eligible programme. Bangladesh is among the listed nationalities. The institution submits the application.",
+          "mandatory": true
+        }
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "JPY 200,000 monthly for graduate students plus support for tuition and conference attendance. The foundation’s overview gives no amount for the additional support."
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "Recurring award",
+        "academicYear": null,
+        "intake": null,
+        "opens": null,
+        "closes": null,
+        "notes": "Institutional deadlines vary. The foundation lists spring and autumn rounds.",
+        "confirmedClosed": false
+      },
+      "summary": "JPY 200,000 monthly for graduate students plus support for tuition and conference attendance. The foundation’s overview gives no amount for the additional support.",
+      "officialUrl": "https://sisf.or.jp/en/scholarship-2/foreign-studies-2/self-supporting/",
+      "applicationUrl": "https://sisf.or.jp/en/scholarship-2/foreign-studies-2/self-supporting/",
+      "applicationProcedure": "Confirm the institution’s nomination cycle with student affairs. Follow the university’s submission route and local deadline.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Spouse and dependant funding is unconfirmed.",
+        "Check the next call for updates to requirements and award rates.",
+        "Admission application fee unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://sisf.or.jp/en/scholarship-2/foreign-studies-2/self-supporting/",
+          "covers": "Official programme or scholarship terms."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "unist-government-graduate-scholarship",
+      "name": "UNIST Government Graduate Scholarship",
+      "provider": "UNIST",
+      "providerType": "university",
+      "countryCode": "KR",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible research master’s programmes at UNIST",
+        "Computer Science and Engineering"
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "International research master’s applicants eligible for the relevant funding category. Professional or specialist programmes can follow different rules.",
+          "mandatory": true
+        }
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The 2027 first spring guide lists a full tuition waiver for the government-funded category. Graduate stipend terms vary by award and programme."
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "opens": "2026-10-06",
+        "closes": "2026-10-15",
+        "notes": "The dates refer to the second spring admission round. Check the call for current category-specific terms and supporting documentation.",
+        "confirmedClosed": true,
+        "closesTime": "18:00",
+        "timeZone": "Asia/Seoul"
+      },
+      "summary": "The 2027 first spring guide lists a full tuition waiver for the government-funded category. Graduate stipend terms vary by award and programme.",
+      "officialUrl": "https://adm-g.unist.ac.kr/admg/admission/electricity-1st.do?articleNo=254637&attachNo=584784&mode=download",
+      "applicationUrl": "https://admg-intl.unist.ac.kr/admg-eng/community/graduate_admissions.do?article.offset=0&articleLimit=10&articleNo=307609&mode=view",
+      "applicationProcedure": "Check which funding category the chosen programme offers and apply through the international graduate admissions route.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Spouse and dependant funding is unconfirmed.",
+        "Check the next call for updates to requirements and award rates.",
+        "Admission application fee unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://adm-g.unist.ac.kr/admg/admission/electricity-1st.do?articleNo=254637&attachNo=584784&mode=download",
+          "covers": "Official programme or scholarship terms."
+        },
+        {
+          "url": "https://admg-intl.unist.ac.kr/admg-eng/community/graduate_admissions.do?article.offset=0&articleLimit=10&articleNo=307609&mode=view",
+          "covers": "International spring 2027 second-round dates and application guide."
+        },
+        {
+          "url": "https://admg-intl.unist.ac.kr/wp-content/uploads/2024/07/Guidelines-for-the-2025-Graduate-AdmissionsEng..pdf",
+          "covers": "Historical English-language scholarship category and payment method."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "unist-university-graduate-scholarship",
+      "name": "UNIST University Graduate Scholarship",
+      "provider": "UNIST",
+      "providerType": "university",
+      "countryCode": "KR",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible research master’s programmes at UNIST",
+        "Computer Science and Engineering"
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "International research master’s applicants eligible for the relevant funding category. Professional or specialist programmes can follow different rules.",
+          "mandatory": true
+        }
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The 2027 first spring guide lists tuition support for the university-funded category. Under the earlier international guide, tuition support is paid through the stipend and students pay tuition themselves."
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "opens": "2026-10-06",
+        "closes": "2026-10-15",
+        "notes": "The dates refer to the second spring admission round. Check the call for current category-specific terms and supporting documentation.",
+        "confirmedClosed": true,
+        "closesTime": "18:00",
+        "timeZone": "Asia/Seoul"
+      },
+      "summary": "The 2027 first spring guide lists tuition support for the university-funded category. Under the earlier international guide, tuition support is paid through the stipend and students pay tuition themselves.",
+      "officialUrl": "https://adm-g.unist.ac.kr/admg/admission/electricity-1st.do?articleNo=254637&attachNo=584784&mode=download",
+      "applicationUrl": "https://admg-intl.unist.ac.kr/admg-eng/community/graduate_admissions.do?article.offset=0&articleLimit=10&articleNo=307609&mode=view",
+      "applicationProcedure": "Check which funding category the chosen programme offers and apply through the international graduate admissions route.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Spouse and dependant funding is unconfirmed.",
+        "Check the next call for updates to requirements and award rates.",
+        "Admission application fee unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://adm-g.unist.ac.kr/admg/admission/electricity-1st.do?articleNo=254637&attachNo=584784&mode=download",
+          "covers": "Official programme or scholarship terms."
+        },
+        {
+          "url": "https://admg-intl.unist.ac.kr/admg-eng/community/graduate_admissions.do?article.offset=0&articleLimit=10&articleNo=307609&mode=view",
+          "covers": "International spring 2027 second-round dates and application guide."
+        },
+        {
+          "url": "https://admg-intl.unist.ac.kr/wp-content/uploads/2024/07/Guidelines-for-the-2025-Graduate-AdmissionsEng..pdf",
+          "covers": "Historical English-language scholarship category and payment method."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "postech-graduate-research-assistantship",
+      "name": "POSTECH Teaching or Research Assistantship",
+      "provider": "POSTECH",
+      "providerType": "university",
+      "countryCode": "KR",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible POSTECH master’s programmes",
+        "Computing and engineering research"
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "Eligibility and appointment depend on the graduate programme and the teaching or research duties. Lab-specific arrangements may vary.",
+          "mandatory": true
+        }
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "POSTECH’s 2026 regular master’s TA/RA table lists KRW 884,000 per month toward tuition and KRW 966,000 as living allowance."
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2026 intake",
+        "academicYear": "2026",
+        "intake": "2026 intake",
+        "opens": null,
+        "closes": null,
+        "notes": "Rates shown are from the published 2026 table. Current application and stipend dates vary by programme.",
+        "confirmedClosed": false
+      },
+      "summary": "POSTECH’s 2026 regular master’s TA/RA table lists KRW 884,000 per month toward tuition and KRW 966,000 as living allowance.",
+      "officialUrl": "https://adm-g.postech.ac.kr/ENG/graduate-info/support-policy/",
+      "applicationUrl": "https://adm-g.postech.ac.kr/ENG/graduate-info/support-policy/",
+      "applicationProcedure": "Apply to the graduate programme and ask about assistantship assignment and current lab funding terms.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Spouse and dependant funding is unconfirmed.",
+        "Check the next call for updates to requirements and award rates.",
+        "Admission application fee unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://adm-g.postech.ac.kr/ENG/graduate-info/support-policy/",
+          "covers": "Official programme or scholarship terms."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "dgist-intelligent-imaging-research-assistantship",
+      "name": "DGIST Intelligent Imaging and Vision Systems Lab Assistantship",
+      "provider": "DGIST Intelligent Imaging and Vision Systems Lab",
+      "providerType": "university",
+      "countryCode": "KR",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Artificial Intelligence",
+        "Robotics and Mechatronics Engineering"
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "The spring 2027 call requires a bachelor’s or master’s degree by 1 March 2027 and the listed English result for international applicants.",
+          "mandatory": true
+        }
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The spring 2027 lab call includes tuition for the study period and at least KRW 1,500,000 monthly for master’s students."
+        }
+      ],
+      "english": "The lab’s call asks for TOEFL above 80 or IELTS 6.0 as specified.",
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "opens": null,
+        "closes": "2026-10-31",
+        "notes": "This was the preliminary international applicant deadline. A later opening has not been confirmed.",
+        "confirmedClosed": true
+      },
+      "summary": "The spring 2027 lab call includes tuition for the study period and at least KRW 1,500,000 monthly for master’s students.",
+      "officialUrl": "https://iivs.dgist.ac.kr/wordpress/index.php/announcements/",
+      "applicationUrl": "https://www.dgist.ac.kr/iadm/",
+      "applicationProcedure": "Follow the lab’s preliminary process and then the formal DGIST admission requirements. Confirm that a new lab call has opened.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Spouse and dependant funding is unconfirmed.",
+        "Check the next call for updates to requirements and award rates.",
+        "Admission application fee unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://iivs.dgist.ac.kr/wordpress/index.php/announcements/",
+          "covers": "Official programme or scholarship terms."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
     }
   ]
 }

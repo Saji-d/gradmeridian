@@ -1893,5 +1893,361 @@
       "basis": "Tentative planning window based on the provider’s published round.",
       "source": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program"
     }
+  },
+  {
+    "slug": "mccall-macbain-scholars",
+    "guidance": "Apply to the scholarship first with two references. Submit the separate McGill application in the applicable admissions window.",
+    "cycles": [
+      {
+        "id": "cycle-2027",
+        "intake": "2027 intake",
+        "opens": null,
+        "closes": "2026-08-19",
+        "source": "https://mccallmacbainscholars.org/apply/",
+        "reviewedOn": "2026-11-28",
+        "notes": "The cycle shown is for students and graduates of universities outside Canada and the United States. The application opened in June 2026."
+      }
+    ],
+    "estimate": {
+      "window": "Tentatively June–August 2027 for the 2028 cohort",
+      "basis": "Tentative planning window based on the provider’s published cycle.",
+      "source": "https://mccallmacbainscholars.org/apply/"
+    }
+  },
+  {
+    "slug": "ubc-affiliated-fellowships-masters",
+    "guidance": "Submit the Affiliated Fellowship application to the graduate programme by its deadline. Check the separate deadline and criteria guidance.",
+    "cycles": [
+      {
+        "id": "cycle-2027",
+        "intake": "2027 intake",
+        "opens": null,
+        "closes": "2026-12-01",
+        "source": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+        "reviewedOn": "2026-11-28",
+        "notes": "Master’s funding applications go to the UBC graduate programme before 17:00 Pacific on 1 December 2026. The next competition is listed as likely December 2027."
+      }
+    ],
+    "estimate": {
+      "window": "Likely December 2027, pending UBC confirmation",
+      "basis": "Tentative planning window based on the provider’s published cycle.",
+      "source": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program"
+    }
+  },
+  {
+    "slug": "vector-ontario-artificial-intelligence-scholarship",
+    "guidance": "Ask the programme about its internal deadline and submit its required documents. The institution nominates candidates to Vector.",
+    "cycles": [
+      {
+        "id": "cycle-2027",
+        "intake": "2027 intake",
+        "opens": "2027-01-04",
+        "closes": "2027-03-17",
+        "source": "https://vectorinstitute.ai/research-talent/students/scholarships/information-for-prospective-students/",
+        "reviewedOn": "2026-11-28",
+        "notes": "Institutional nomination window. Internal applicant deadlines may be earlier."
+      }
+    ],
+    "estimate": {
+      "window": "Tentatively January–March 2028 for institutional nominations",
+      "basis": "Tentative planning window based on the provider’s published cycle.",
+      "source": "https://vectorinstitute.ai/research-talent/students/scholarships/information-for-prospective-students/"
+    }
+  },
+  {
+    "slug": "alberta-graduate-entrance-scholarship",
+    "guidance": "Apply to the degree and ask the department about its internal selection for the entrance award.",
+    "cycles": [
+      {
+        "id": "cycle-2026",
+        "intake": "2026 intake",
+        "opens": null,
+        "closes": "2026-04-14",
+        "source": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/entrance-scholarship.html",
+        "reviewedOn": "2026-11-28",
+        "notes": "Departmental nomination deadline, not an admission deadline. Tenure ran September 2026–August 2027."
+      }
+    ],
+    "estimate": {
+      "window": "Tentatively spring 2028 for departmental nominations",
+      "basis": "Tentative planning window based on the provider’s published cycle.",
+      "source": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/entrance-scholarship.html"
+    }
+  },
+  {
+    "slug": "alberta-graduate-excellence-scholarship",
+    "guidance": "Check your department’s procedures for the Alberta Graduate Excellence Scholarship and provide internal nomination material.",
+    "cycles": [
+      {
+        "id": "cycle-2026",
+        "intake": "2026 intake",
+        "opens": null,
+        "closes": null,
+        "source": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/alberta-graduate-excellence-scholarship.html",
+        "reviewedOn": "2026-11-28",
+        "notes": "For the 2026/27 award, internal nomination timing is set by the university or department."
+      }
+    ]
+  },
+  {
+    "slug": "uq-graduate-research-school-scholarship",
+    "guidance": "Secure project and advisory support, submit an expression of interest and complete the requested steps by the round deadline.",
+    "cycles": [
+      {
+        "id": "uq-2026-round",
+        "intake": "Research quarters 1–2, 2027",
+        "opens": null,
+        "closes": "2026-08-31",
+        "source": "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp",
+        "reviewedOn": "2026-11-28",
+        "notes": "Earlier deadline for international applicants who were outside Australia."
+      },
+      {
+        "id": "uq-r3-2028",
+        "intake": "Research quarters 1–3, 2028",
+        "intakeYear": 2028,
+        "announcement": true,
+        "opens": null,
+        "closes": "2027-10-04",
+        "source": "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp",
+        "reviewedOn": "2026-11-28",
+        "notes": "University’s published Round 3 application deadline. Confirm the advisory support schedule."
+      }
+    ]
+  },
+  {
+    "slug": "melbourne-research-training-program-international",
+    "guidance": "Apply for the eligible graduate research course by its deadline. New applicants who apply by their course closing date are automatically considered.",
+    "cycles": [
+      {
+        "id": "cycle-2027",
+        "intake": "2027 intake",
+        "opens": null,
+        "closes": null,
+        "source": "https://scholarships.unimelb.edu.au/awards/research-training-program-scholarship",
+        "reviewedOn": "2026-11-28",
+        "notes": "Dates and requirements apply to the referenced round."
+      }
+    ]
+  },
+  {
+    "slug": "anu-university-research-scholarship",
+    "guidance": "Select scholarship consideration in the research degree application and allow time for referee reports to reach ANU before the round deadline.",
+    "cycles": [
+      {
+        "id": "recurring",
+        "intake": "Recurring award",
+        "opens": null,
+        "closes": null,
+        "source": "https://study.anu.edu.au/scholarships/find-scholarship/anu-university-research-scholarships",
+        "reviewedOn": "2026-11-28",
+        "notes": "The recurring first-round international deadline is 31 August for research commencement the following year."
+      }
+    ],
+    "estimate": {
+      "window": "Tentatively by 31 August 2027 for 2028 commencement",
+      "basis": "Tentative planning window based on the provider’s published cycle.",
+      "source": "https://study.anu.edu.au/scholarships/find-scholarship/anu-university-research-scholarships"
+    }
+  },
+  {
+    "slug": "monash-rtp-research-stipend",
+    "guidance": "Submit the graduate research admission and scholarship application under the international round.",
+    "cycles": [
+      {
+        "id": "cycle-2027",
+        "intake": "2027 intake",
+        "opens": "2026-09-01",
+        "closes": "2027-02-28",
+        "source": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship?international=true",
+        "reviewedOn": "2026-11-28",
+        "notes": "International Round 1 for July–December 2027. Monash brought the 2027 deadline forward from 31 March."
+      }
+    ]
+  },
+  {
+    "slug": "monash-international-tuition-scholarship",
+    "guidance": "Submit the combined graduate research admission and scholarship application and confirm the applicable international round.",
+    "cycles": [
+      {
+        "id": "cycle-2027",
+        "intake": "2027 intake",
+        "opens": "2026-09-01",
+        "closes": "2027-02-28",
+        "source": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/international-tuition-scholarship?domestic=true",
+        "reviewedOn": "2026-11-28",
+        "notes": "International Round 1 for July–December 2027. The international Round 3 closes 31 July under the published schedule."
+      }
+    ]
+  },
+  {
+    "slug": "monash-international-study-grant",
+    "guidance": "Apply for admission to an eligible Monash Australia programme. Eligible candidates are assessed automatically.",
+    "cycles": [
+      {
+        "id": "cycle-2027",
+        "intake": "2027 intake",
+        "opens": null,
+        "closes": null,
+        "source": "https://www.monash.edu/study/fees-scholarships/international-study-grants",
+        "reviewedOn": "2026-11-28",
+        "notes": "The 2027 grant follows course admission and has no separate award deadline on the reviewed page."
+      }
+    ]
+  },
+  {
+    "slug": "honjo-international-graduate-scholarship",
+    "guidance": "Submit the foundation application, academic and research documents and the short research video. The interview is in Japanese.",
+    "cycles": [
+      {
+        "id": "cycle-2027",
+        "intake": "2027 intake",
+        "opens": "2026-09-01",
+        "closes": "2026-10-31",
+        "source": "https://www.hisf.or.jp/en/scholarship/foreigner/",
+        "reviewedOn": "2026-11-28",
+        "notes": "Dates and requirements apply to the referenced round."
+      }
+    ],
+    "estimate": {
+      "window": "Tentatively September–October 2027",
+      "basis": "Tentative planning window based on the provider’s published cycle.",
+      "source": "https://www.hisf.or.jp/en/scholarship/foreigner/"
+    }
+  },
+  {
+    "slug": "jasso-monbukagakusho-honors-scholarship",
+    "guidance": "Ask the school about its nomination allocation and deadline and submit the documents it requires.",
+    "cycles": [
+      {
+        "id": "recurring",
+        "intake": "Recurring award",
+        "opens": null,
+        "closes": null,
+        "source": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html",
+        "reviewedOn": "2026-11-28",
+        "notes": "The school sets the nomination window. The published stipend is generally for six or twelve months."
+      }
+    ]
+  },
+  {
+    "slug": "rotary-yoneyama-overseas-masters",
+    "guidance": "Apply for the Japanese degree before submitting the Rotary application. Include the admission application copy and the target supervisor’s recommendation.",
+    "cycles": [
+      {
+        "id": "cycle-2027",
+        "intake": "2027 intake",
+        "opens": "2026-10-01",
+        "closes": "2026-10-31",
+        "source": "https://www.rotary-yoneyama.or.jp/english/overseas",
+        "reviewedOn": "2026-11-28",
+        "notes": "Dates and requirements apply to the referenced round."
+      }
+    ],
+    "estimate": {
+      "window": "Tentatively October 2027",
+      "basis": "Tentative planning window based on the provider’s published cycle.",
+      "source": "https://www.rotary-yoneyama.or.jp/english/overseas"
+    }
+  },
+  {
+    "slug": "utokyo-fellowship-frontier-sciences",
+    "guidance": "Use the school’s AY2027 fellowship instructions and check the relevant degree selection schedule.",
+    "cycles": [
+      {
+        "id": "cycle-2027",
+        "intake": "2027 intake",
+        "opens": null,
+        "closes": null,
+        "source": "https://www.k.u-tokyo.ac.jp/en/exam/master/foreign_research_students/tokyo_fellowship/index.html",
+        "reviewedOn": "2026-11-28",
+        "notes": "Dates and requirements apply to the referenced round."
+      }
+    ]
+  },
+  {
+    "slug": "sato-yo-self-supporting-graduate-scholarship",
+    "guidance": "Confirm the institution’s nomination cycle with student affairs. Follow the university’s submission route and local deadline.",
+    "cycles": [
+      {
+        "id": "recurring",
+        "intake": "Recurring award",
+        "opens": null,
+        "closes": null,
+        "source": "https://sisf.or.jp/en/scholarship-2/foreign-studies-2/self-supporting/",
+        "reviewedOn": "2026-11-28",
+        "notes": "Institutional deadlines vary. The foundation lists spring and autumn rounds."
+      }
+    ]
+  },
+  {
+    "slug": "unist-government-graduate-scholarship",
+    "guidance": "Check which funding category the chosen programme offers and apply through the international graduate admissions route.",
+    "cycles": [
+      {
+        "id": "cycle-2027",
+        "intake": "2027 intake",
+        "opens": "2026-10-06",
+        "closes": "2026-10-15",
+        "source": "https://adm-g.unist.ac.kr/admg/admission/electricity-1st.do?articleNo=254637&attachNo=584784&mode=download",
+        "reviewedOn": "2026-11-28",
+        "notes": "The dates refer to the second spring admission round. Check the call for current category-specific terms and supporting documentation."
+      }
+    ],
+    "estimate": {
+      "window": "Tentatively October 2027 for a 2028 spring round",
+      "basis": "Tentative planning window based on the provider’s published cycle.",
+      "source": "https://adm-g.unist.ac.kr/admg/admission/electricity-1st.do?articleNo=254637&attachNo=584784&mode=download"
+    }
+  },
+  {
+    "slug": "unist-university-graduate-scholarship",
+    "guidance": "Check which funding category the chosen programme offers and apply through the international graduate admissions route.",
+    "cycles": [
+      {
+        "id": "cycle-2027",
+        "intake": "2027 intake",
+        "opens": "2026-10-06",
+        "closes": "2026-10-15",
+        "source": "https://adm-g.unist.ac.kr/admg/admission/electricity-1st.do?articleNo=254637&attachNo=584784&mode=download",
+        "reviewedOn": "2026-11-28",
+        "notes": "The dates refer to the second spring admission round. Check the call for current category-specific terms and supporting documentation."
+      }
+    ],
+    "estimate": {
+      "window": "Tentatively October 2027 for a 2028 spring round",
+      "basis": "Tentative planning window based on the provider’s published cycle.",
+      "source": "https://adm-g.unist.ac.kr/admg/admission/electricity-1st.do?articleNo=254637&attachNo=584784&mode=download"
+    }
+  },
+  {
+    "slug": "postech-graduate-research-assistantship",
+    "guidance": "Apply to the graduate programme and ask about assistantship assignment and current lab funding terms.",
+    "cycles": [
+      {
+        "id": "cycle-2026",
+        "intake": "2026 intake",
+        "opens": null,
+        "closes": null,
+        "source": "https://adm-g.postech.ac.kr/ENG/graduate-info/support-policy/",
+        "reviewedOn": "2026-11-28",
+        "notes": "Rates shown are from the published 2026 table. Current application and stipend dates vary by programme."
+      }
+    ]
+  },
+  {
+    "slug": "dgist-intelligent-imaging-research-assistantship",
+    "guidance": "Follow the lab’s preliminary process and then the formal DGIST admission requirements. Confirm that a new lab call has opened.",
+    "cycles": [
+      {
+        "id": "cycle-2027",
+        "intake": "2027 intake",
+        "opens": null,
+        "closes": "2026-10-31",
+        "source": "https://iivs.dgist.ac.kr/wordpress/index.php/announcements/",
+        "reviewedOn": "2026-11-28",
+        "notes": "This was the preliminary international applicant deadline. A later opening has not been confirmed."
+      }
+    ]
   }
 ]
