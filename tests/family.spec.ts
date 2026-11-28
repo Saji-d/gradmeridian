@@ -50,7 +50,7 @@ test("shows Canada work permit conditions and the correct proof of funds in a Ca
   await expect(canada.locator(".visa-money").getByText(/CAD 34,814/)).toBeVisible();
   await page.goto("/planner");
   await page.getByLabel("Plan 1 scholarship").selectOption("mccall-macbain-scholars");
-  await page.getByLabel("Plan 1 university").selectOption("mcgill-university");
+  await page.getByLabel("Plan 1 university", { exact: true }).selectOption("mcgill-university");
   const proof = page.locator(".planner-proof");
   await expect(proof.getByText(/CAD 34,814/)).toBeVisible();
   await expect(proof.getByText(/CAD 29,192/)).toHaveCount(0);
