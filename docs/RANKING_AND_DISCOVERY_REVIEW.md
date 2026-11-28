@@ -1,0 +1,23 @@
+# University ranking coverage and discovery review
+
+Reviewed 2026-11-28.
+
+## CWTS Leiden Ranking
+
+The [2026 Open Edition results](https://zenodo.org/records/23598718) and [underlying dataset](https://zenodo.org/records/23598555) are dedicated to the public domain under CC0. The publisher's [resources page](https://open.leidenranking.com/resources) confirms the reuse terms. The edition covers research publications and related indicators. Teaching quality, individual programmes and admission prospects require separate evidence.
+
+The public profiles cover 71 of the 75 existing universities. Each match appears in the published Universities workbook and the underlying university table. The workbook matched the publisher's MD5. The archive member supplied the publisher's profile ID and ROR ID. Matching required country and a verified ROR ID or an unambiguous institution name. Manual name variants were LUT, Hamburg, Padua, KU Leuven, Paris-Saclay, EPFL and UNSW. For those seven, the provider table's full institution or ROR name and country confirmed identity. Fifty-nine matches also fill a missing displayed ROR link.
+
+MBZUAI, Skövde, Dalarna and Halmstad had no verified match. The app leaves their coverage unknown. The existing QS, THE and ShanghaiRanking profile links are retained. QS imposes attribution and notice conditions. THE and ShanghaiRanking numerical reuse has no verified permission in the existing review. This release publishes profiles. Numerical CWTS positions depend on the selected period, domain, indicator and counting method. A consistent numeric extract remains open.
+
+The rank profile crosswalk is bundled and validated at build time, following the existing public evidence pattern. It supplements both hosted and fallback catalogue reads. The hosted academic payload and its link-only constraint remain in place. There is no external request at page render time and no scheduled CWTS probe.
+
+## Discovery routes
+
+The English European Education Area themes for [Engineering and industrial innovation](https://education.ec.europa.eu/study-in-europe/programmes-and-fields/programmes-by-theme/engineering-and-industrial-innovation) and [Economics and global markets](https://education.ec.europa.eu/study-in-europe/programmes-and-fields/programmes-by-theme/economics-and-global-markets) are approved for the existing review queue. These topics surface adjacent computing opportunities such as embedded intelligence and quantitative models. Both exact URLs and the [Commission legal notice](https://commission.europa.eu/legal-notice_en) permitted the worker probe through their robots policies. Commission-owned content is reusable under CC BY 4.0 with attribution. The worker keeps programme names, provider attribution and evidence URLs. It leaves funding, dates and Bangladesh eligibility for consortium review.
+
+A live probe observed six engineering rows and four economics rows. The smart-cities theme stays in manual review because the extractor found an unlabelled programme link and a link with a fragment. No consortium pages are requested by these sources. No scholarships or programmes were added.
+
+## Open gaps
+
+Current 2028 intake requirements remain pending until providers publish them. Application and fee evidence still varies by programme. Numeric positions and research indicators need a verified, reproducible extraction before display. The profile links and review routes do not change recommendation order.

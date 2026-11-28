@@ -805,6 +805,32 @@
       "crawlPermission": "allowed",
       "refreshDays": 14,
       "extraction": "html"
+    },
+    {
+      "id": "eea-engineering-programmes",
+      "name": "European Education Area: Engineering and industrial innovation",
+      "owner": "European Commission",
+      "countryCode": "EU",
+      "type": "scholarship_database",
+      "baseUrl": "https://education.ec.europa.eu/study-in-europe/programmes-and-fields/programmes-by-theme/engineering-and-industrial-innovation",
+      "trust": "official_government",
+      "accessRestrictions": "Reviewed 2026-11-28. The exact English theme and the Commission legal notice are allowed by their robots policies. Commission-owned content is reusable under CC BY 4.0. Collect programme names and links with attribution. Consortium links are review evidence only.",
+      "crawlPermission": "allowed",
+      "refreshDays": 14,
+      "extraction": "html"
+    },
+    {
+      "id": "eea-economics-programmes",
+      "name": "European Education Area: Economics and global markets",
+      "owner": "European Commission",
+      "countryCode": "EU",
+      "type": "scholarship_database",
+      "baseUrl": "https://education.ec.europa.eu/study-in-europe/programmes-and-fields/programmes-by-theme/economics-and-global-markets",
+      "trust": "official_government",
+      "accessRestrictions": "Reviewed 2026-11-28. The exact English theme and the Commission legal notice are allowed by their robots policies. Commission-owned content is reusable under CC BY 4.0. Collect programme names and links with attribution. Consortium links are review evidence only.",
+      "crawlPermission": "allowed",
+      "refreshDays": 14,
+      "extraction": "html"
     }
   ]
 }

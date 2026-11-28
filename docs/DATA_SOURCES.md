@@ -17,3 +17,5 @@ Treat registry permissions as a documented snapshot requiring review before any 
 When sources disagree or a date is unavailable, record the conflict or unknown with its source scope. Preserve null/unknown values rather than filling them from prior cycles or typical requirements. The current scholarship records have record-level sources and verification dates, but not structured per-field provenance and checked dates. Prefer recording provider, edition/year, ranking category, official profile URL and verification date for rankings only after permission for the intended use is established. QS terms are conditional; no redistribution permission for THE or ARWU/ShanghaiRanking numeric data was verified in the audit. ROR/OpenAlex metadata must not be presented as rankings.
 
 See the [Product Audit](PRODUCT_AUDIT.md) for the audited data gaps and the [research notes](audit/data-audit.md) for the Nordic candidate evidence and ranking limitations.
+
+The [2026 ranking and discovery review](RANKING_AND_DISCOVERY_REVIEW.md) records the CC0 Leiden profile coverage, institution matching, and approvals for the engineering and economics themed routes.
