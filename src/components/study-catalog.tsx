@@ -11,6 +11,7 @@ import { SnapshotNotice } from "./snapshot-notice";
 import { BookmarkButton } from "./scholarship-bookmarks";
 import type { DiscoveryQuery } from "@/lib/academic-discovery";
 import { scholarshipRegion } from "@/lib/scholarship-text";
+import { the2027, theWorldRanking } from "@/lib/the-world-rankings";
 
 export const studyTitles = { countries: "Countries", universities: "Universities", programs: "Programs" };
 type Section = keyof typeof studyTitles;
@@ -72,6 +73,7 @@ export async function StudyCatalog({ section, slug, query }: { section: Section;
     ? catalogue.universities.find((entry) => entry.slug === item.universitySlug) : undefined;
   const country = "countryCode" in item ? countryItems.find((entry) => entry.code === item.countryCode) : undefined;
 
+  const worldRank = "rankings" in item ? theWorldRanking(item.slug) : undefined;
   const programmeAwards = "degree" in item ? item.scholarshipSlugs : undefined;
   const associated = "city" in item ? item.scholarshipSlugs : programmeAwards ?? university?.scholarshipSlugs ?? [];
   const linkedAwards = awards.filter((award) => associated.includes(award.slug));
@@ -127,12 +129,16 @@ export async function StudyCatalog({ section, slug, query }: { section: Section;
     ]} />}
     {"rankings" in item && <>
       <section className="detail-section">
-        <h2>Ranking profiles</h2>
+        <h2>Rankings and profiles</h2>
+        {worldRank && <p>
+          <strong>{worldRank.position} worldwide</strong> · <a href={the2027.fullList}>{the2027.credit}</a>
+          <br /><a href={worldRank.source}>Publisher’s source table</a> · Reviewed {the2027.verifiedOn}
+        </p>}
         {item.rankings.length ? <ul>{item.rankings.map((ranking) =>
           <li key={ranking.url}><a href={ranking.url}>{ranking.provider} · {ranking.edition}</a>
             {ranking.year && ` · ${ranking.year}`}{ranking.category && ` · ${ranking.category}`}
             <p>{ranking.basis} <a href={ranking.licenseUrl}>Reuse terms</a> · Reviewed {ranking.verifiedOn}</p>
-          </li>)}</ul> : <p>No reviewed ranking profiles are listed.</p>}
+          </li>)}</ul> : !worldRank && <p>No reviewed ranking profiles are listed.</p>}
       </section>
       <section className="detail-section">
         <h2>Master’s programmes</h2>
