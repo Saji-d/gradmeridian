@@ -5091,6 +5091,641 @@
         "sourceUrl": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
         "verifiedOn": "2026-11-28"
       }
+    },
+    "mccall-macbain-scholars": {
+      "sourceUrl": "https://mccallmacbainscholars.org/apply/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Covers tuition and fees for the eligible programme and CAD 2,300 per month in academic terms, with a relocation grant and summer funding options.",
+        "sourceUrl": "https://mccallmacbainscholars.org/faq/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "Covers tuition and fees for the eligible programme and CAD 2,300 per month in academic terms, with a relocation grant and summer funding options.",
+        "duration": "Academic terms",
+        "sourceUrl": "https://mccallmacbainscholars.org/faq/",
+        "verifiedOn": "2026-11-28",
+        "amount": 2300,
+        "currency": "CAD",
+        "period": "month"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Spouse and dependant funding is unconfirmed."
+      }
+    },
+    "ubc-affiliated-fellowships-masters": {
+      "sourceUrl": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "UBC offers multiple graduate fellowships. Award values and thresholds vary by affiliated fund.",
+        "sourceUrl": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "UBC offers multiple graduate fellowships. Award values and thresholds vary by affiliated fund.",
+        "duration": null,
+        "sourceUrl": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Spouse and dependant funding is unconfirmed."
+      }
+    },
+    "vector-ontario-artificial-intelligence-scholarship": {
+      "sourceUrl": "https://vectorinstitute.ai/research-talent/students/scholarships/information-for-prospective-students/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "sourceUrl": "https://vectorinstitute.ai/research-talent/students/scholarships/information-for-prospective-students/",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "The latest reported award value is CAD 17,500 for the entrance scholarship.",
+        "sourceUrl": "https://vectorinstitute.ai/research-talent/students/scholarships/information-for-prospective-students/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The latest reported award value is CAD 17,500 for the entrance scholarship.",
+        "duration": null,
+        "sourceUrl": "https://vectorinstitute.ai/vector-institute-awards-100-scholarships-to-ontarios-top-ai-graduate-students/",
+        "verifiedOn": "2026-11-28",
+        "amount": 17500,
+        "currency": "CAD",
+        "period": "one-time"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Spouse and dependant funding is unconfirmed."
+      }
+    },
+    "alberta-graduate-entrance-scholarship": {
+      "sourceUrl": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/entrance-scholarship.html",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "sourceUrl": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/entrance-scholarship.html",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "partial",
+        "percentage": null,
+        "detail": "The master’s stipend was CAD 17,500. International recipients also received CAD 10,000 credited toward tuition and fees, subject to the award’s stacking rules.",
+        "sourceUrl": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/entrance-scholarship.html",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The master’s stipend was CAD 17,500. International recipients also received CAD 10,000 credited toward tuition and fees, subject to the award’s stacking rules.",
+        "duration": null,
+        "sourceUrl": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/entrance-scholarship.html",
+        "verifiedOn": "2026-11-28",
+        "amount": 17500,
+        "currency": "CAD",
+        "period": "year"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Spouse and dependant funding is unconfirmed."
+      }
+    },
+    "alberta-graduate-excellence-scholarship": {
+      "sourceUrl": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/alberta-graduate-excellence-scholarship.html",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "The University of Alberta lists CAD 12,000 as a one-time payment.",
+        "sourceUrl": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/alberta-graduate-excellence-scholarship.html",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The University of Alberta lists CAD 12,000 as a one-time payment.",
+        "duration": null,
+        "sourceUrl": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/alberta-graduate-excellence-scholarship.html",
+        "verifiedOn": "2026-11-28",
+        "amount": 12000,
+        "currency": "CAD",
+        "period": "one-time"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Spouse and dependant funding is unconfirmed."
+      }
+    },
+    "uq-graduate-research-school-scholarship": {
+      "sourceUrl": "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "sourceUrl": "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "The package includes tuition support, an AUD 40,600 annual living stipend at the 2027 rate, and single overseas student health cover.",
+        "sourceUrl": "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The package includes tuition support, an AUD 40,600 annual living stipend at the 2027 rate, and single overseas student health cover.",
+        "duration": null,
+        "sourceUrl": "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp",
+        "verifiedOn": "2026-11-28",
+        "amount": 40600,
+        "currency": "AUD",
+        "period": "year"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Spouse and dependant funding is unconfirmed."
+      },
+      "insurance": {
+        "status": "provided",
+        "detail": "Single overseas student health cover in the published package.",
+        "sourceUrl": "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp",
+        "verifiedOn": "2026-11-28"
+      }
+    },
+    "melbourne-research-training-program-international": {
+      "sourceUrl": "https://scholarships.unimelb.edu.au/awards/research-training-program-scholarship",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "sourceUrl": "https://scholarships.unimelb.edu.au/awards/research-training-program-scholarship",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "The stipend and fee-offset package covers full tuition for up to two years for research master’s, plus AUD 41,100 annually at the 2027 rate, specified relocation support and single OSHC.",
+        "sourceUrl": "https://scholarships.unimelb.edu.au/awards/research-training-program-scholarship",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The stipend and fee-offset package covers full tuition for up to two years for research master’s, plus AUD 41,100 annually at the 2027 rate, specified relocation support and single OSHC.",
+        "duration": "Up to two years for research master’s",
+        "sourceUrl": "https://scholarships.unimelb.edu.au/awards/research-training-program-scholarship",
+        "verifiedOn": "2026-11-28",
+        "amount": 41100,
+        "currency": "AUD",
+        "period": "year"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Spouse and dependant funding is unconfirmed."
+      },
+      "insurance": {
+        "status": "provided",
+        "detail": "Single overseas student health cover for eligible international recipients.",
+        "sourceUrl": "https://scholarships.unimelb.edu.au/awards/research-training-program-scholarship",
+        "verifiedOn": "2026-11-28"
+      }
+    },
+    "anu-university-research-scholarship": {
+      "sourceUrl": "https://study.anu.edu.au/scholarships/find-scholarship/anu-university-research-scholarships",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "sourceUrl": "https://study.anu.edu.au/scholarships/find-scholarship/anu-university-research-scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "The university lists a full-time base stipend of AUD 40,475 annually at the 2027 rate. Check separate tuition funding.",
+        "sourceUrl": "https://study.anu.edu.au/scholarships/find-scholarship/anu-university-research-scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The university lists a full-time base stipend of AUD 40,475 annually at the 2027 rate. Check separate tuition funding.",
+        "duration": null,
+        "sourceUrl": "https://study.anu.edu.au/scholarships/find-scholarship/anu-university-research-scholarships",
+        "verifiedOn": "2026-11-28",
+        "amount": 40475,
+        "currency": "AUD",
+        "period": "year"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Spouse and dependant funding is unconfirmed."
+      }
+    },
+    "monash-rtp-research-stipend": {
+      "sourceUrl": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship?international=true",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "sourceUrl": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship?international=true",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "AUD 41,100 per year at the 2027 rate. A tuition scholarship may be packaged separately.",
+        "sourceUrl": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship?international=true",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "AUD 41,100 per year at the 2027 rate. A tuition scholarship may be packaged separately.",
+        "duration": null,
+        "sourceUrl": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship?international=true",
+        "verifiedOn": "2026-11-28",
+        "amount": 41100,
+        "currency": "AUD",
+        "period": "year"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Spouse and dependant funding is unconfirmed."
+      }
+    },
+    "monash-international-tuition-scholarship": {
+      "sourceUrl": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/international-tuition-scholarship?domestic=true",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "sourceUrl": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/international-tuition-scholarship?domestic=true",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Covers the course tuition and a single overseas student health cover policy. Stipend funding is decided separately.",
+        "sourceUrl": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/international-tuition-scholarship?domestic=true",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "unknown"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Spouse and dependant funding is unconfirmed."
+      },
+      "insurance": {
+        "status": "provided",
+        "detail": "Single overseas student health cover.",
+        "sourceUrl": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/international-tuition-scholarship?domestic=true",
+        "verifiedOn": "2026-11-28"
+      }
+    },
+    "monash-international-study-grant": {
+      "sourceUrl": "https://www.monash.edu/study/fees-scholarships/international-study-grants",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "sourceUrl": "https://www.monash.edu/study/fees-scholarships/international-study-grants",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "partial",
+        "percentage": null,
+        "detail": "Monash lists AUD 5,000, 10,000 or 15,000, depending on its assessment.",
+        "sourceUrl": "https://www.monash.edu/study/fees-scholarships/international-study-grants",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "unknown"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Spouse and dependant funding is unconfirmed."
+      }
+    },
+    "honjo-international-graduate-scholarship": {
+      "sourceUrl": "https://www.hisf.or.jp/en/scholarship/foreigner/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "JPY 230,000 monthly for a one- or two-year degree under the 2027 schedule.",
+        "sourceUrl": "https://www.hisf.or.jp/en/scholarship/foreigner/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "JPY 230,000 monthly for a one- or two-year degree under the 2027 schedule.",
+        "duration": "One or two years for the listed rate",
+        "sourceUrl": "https://www.hisf.or.jp/en/scholarship/foreigner/",
+        "verifiedOn": "2026-11-28",
+        "amount": 230000,
+        "currency": "JPY",
+        "period": "month"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Spouse and dependant funding is unconfirmed."
+      }
+    },
+    "jasso-monbukagakusho-honors-scholarship": {
+      "sourceUrl": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "JPY 48,000 per month at graduate level under the published terms.",
+        "sourceUrl": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "JPY 48,000 per month at graduate level under the published terms.",
+        "duration": "Six or twelve months",
+        "sourceUrl": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html",
+        "verifiedOn": "2026-11-28",
+        "amount": 48000,
+        "currency": "JPY",
+        "period": "month"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Spouse and dependant funding is unconfirmed."
+      }
+    },
+    "rotary-yoneyama-overseas-masters": {
+      "sourceUrl": "https://www.rotary-yoneyama.or.jp/english/overseas",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "JPY 140,000 monthly for master’s students and eligible travel reimbursement up to JPY 250,000.",
+        "sourceUrl": "https://www.rotary-yoneyama.or.jp/english/overseas",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "JPY 140,000 monthly for master’s students and eligible travel reimbursement up to JPY 250,000.",
+        "duration": null,
+        "sourceUrl": "https://www.rotary-yoneyama.or.jp/english/overseas",
+        "verifiedOn": "2026-11-28",
+        "amount": 140000,
+        "currency": "JPY",
+        "period": "month"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Spouse and dependant funding is unconfirmed."
+      }
+    },
+    "utokyo-fellowship-frontier-sciences": {
+      "sourceUrl": "https://www.k.u-tokyo.ac.jp/en/exam/master/foreign_research_students/tokyo_fellowship/index.html",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "The university lists a monthly grant of JPY 200,000, normally for the standard graduate programme period.",
+        "sourceUrl": "https://www.k.u-tokyo.ac.jp/en/exam/master/foreign_research_students/tokyo_fellowship/index.html",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The university lists a monthly grant of JPY 200,000, normally for the standard graduate programme period.",
+        "duration": null,
+        "sourceUrl": "https://www.u-tokyo.ac.jp/en/prospective-students/fellowship.html",
+        "verifiedOn": "2026-11-28",
+        "amount": 200000,
+        "currency": "JPY",
+        "period": "month"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Spouse and dependant funding is unconfirmed."
+      }
+    },
+    "sato-yo-self-supporting-graduate-scholarship": {
+      "sourceUrl": "https://sisf.or.jp/en/scholarship-2/foreign-studies-2/self-supporting/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "partial",
+        "percentage": null,
+        "detail": "JPY 200,000 monthly for graduate students plus support for tuition and conference attendance. The foundation’s overview gives no amount for the additional support.",
+        "sourceUrl": "https://sisf.or.jp/en/scholarship-2/foreign-studies-2/self-supporting/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "JPY 200,000 monthly for graduate students plus support for tuition and conference attendance. The foundation’s overview gives no amount for the additional support.",
+        "duration": null,
+        "sourceUrl": "https://sisf.or.jp/en/scholarship-2/foreign-studies-2/self-supporting/",
+        "verifiedOn": "2026-11-28",
+        "amount": 200000,
+        "currency": "JPY",
+        "period": "month"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Spouse and dependant funding is unconfirmed."
+      }
+    },
+    "unist-government-graduate-scholarship": {
+      "sourceUrl": "https://adm-g.unist.ac.kr/admg/admission/electricity-1st.do?articleNo=254637&attachNo=584784&mode=download",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "sourceUrl": "https://adm-g.unist.ac.kr/admg/admission/electricity-1st.do?articleNo=254637&attachNo=584784&mode=download",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "The 2027 first spring guide lists a full tuition waiver for the government-funded category. Graduate stipend terms vary by award and programme.",
+        "sourceUrl": "https://adm-g.unist.ac.kr/admg/admission/electricity-1st.do?articleNo=254637&attachNo=584784&mode=download",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The 2027 first spring guide lists a full tuition waiver for the government-funded category. Graduate stipend terms vary by award and programme.",
+        "duration": null,
+        "sourceUrl": "https://adm-g.unist.ac.kr/admg/admission/electricity-1st.do?articleNo=254637&attachNo=584784&mode=download",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Spouse and dependant funding is unconfirmed."
+      }
+    },
+    "unist-university-graduate-scholarship": {
+      "sourceUrl": "https://adm-g.unist.ac.kr/admg/admission/electricity-1st.do?articleNo=254637&attachNo=584784&mode=download",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "sourceUrl": "https://adm-g.unist.ac.kr/admg/admission/electricity-1st.do?articleNo=254637&attachNo=584784&mode=download",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "The 2027 first spring guide lists tuition support for the university-funded category. Under the earlier international guide, tuition support is paid through the stipend and students pay tuition themselves.",
+        "sourceUrl": "https://adm-g.unist.ac.kr/admg/admission/electricity-1st.do?articleNo=254637&attachNo=584784&mode=download",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The 2027 first spring guide lists tuition support for the university-funded category. Under the earlier international guide, tuition support is paid through the stipend and students pay tuition themselves.",
+        "duration": null,
+        "sourceUrl": "https://adm-g.unist.ac.kr/admg/admission/electricity-1st.do?articleNo=254637&attachNo=584784&mode=download",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Spouse and dependant funding is unconfirmed."
+      }
+    },
+    "postech-graduate-research-assistantship": {
+      "sourceUrl": "https://adm-g.postech.ac.kr/ENG/graduate-info/support-policy/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "POSTECH’s 2026 regular master’s TA/RA table lists KRW 884,000 per month toward tuition and KRW 966,000 as living allowance.",
+        "sourceUrl": "https://adm-g.postech.ac.kr/ENG/graduate-info/support-policy/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "POSTECH’s 2026 regular master’s TA/RA table lists KRW 884,000 per month toward tuition and KRW 966,000 as living allowance.",
+        "duration": null,
+        "sourceUrl": "https://adm-g.postech.ac.kr/ENG/graduate-info/support-policy/",
+        "verifiedOn": "2026-11-28",
+        "amount": 966000,
+        "currency": "KRW",
+        "period": "month"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Spouse and dependant funding is unconfirmed."
+      }
+    },
+    "dgist-intelligent-imaging-research-assistantship": {
+      "sourceUrl": "https://iivs.dgist.ac.kr/wordpress/index.php/announcements/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "The spring 2027 lab call includes tuition for the study period and at least KRW 1,500,000 monthly for master’s students.",
+        "sourceUrl": "https://iivs.dgist.ac.kr/wordpress/index.php/announcements/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The spring 2027 lab call includes tuition for the study period and at least KRW 1,500,000 monthly for master’s students.",
+        "duration": null,
+        "sourceUrl": "https://iivs.dgist.ac.kr/wordpress/index.php/announcements/",
+        "verifiedOn": "2026-11-28",
+        "amount": 1500000,
+        "currency": "KRW",
+        "period": "month"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Spouse and dependant funding is unconfirmed."
+      }
     }
   }
 }
