@@ -11,11 +11,14 @@ describe("academic rows", () => {
     for (const { facts } of rows) for (const [, value] of facts) expect(value).not.toBe("0");
   });
 
-  it("names ranking profiles by provider and edition only where recorded", () => {
+  it("names recorded ranking profiles and attributed THE coverage", () => {
     const rows = academicRows(academics, "universities", academics);
+    const credit = "Times Higher Education World University Rankings 2027";
     academics.universities.forEach((item, index) => {
-      expect(rows[index].rankings).toEqual(item.rankings.map(({ provider, edition }) => `${provider}, ${edition}`));
+      expect(rows[index].rankings.filter((label) => label !== credit)).toEqual(item.rankings.map(({ provider, edition }) => `${provider}, ${edition}`));
     });
-    expect(rows.some(({ rankings }) => rankings.length === 0)).toBe(true);
+    expect(rows.filter(({ rankings }) => rankings.includes(credit))).toHaveLength(22);
+    expect(rows.find(({ slug }) => slug === "university-of-toronto")?.rankings).toContain(credit);
+    expect(rows.find(({ slug }) => slug === "dalarna-university")?.rankings).toEqual([]);
   });
 });

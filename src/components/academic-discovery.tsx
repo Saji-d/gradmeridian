@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { destination } from "@/lib/catalog";
-import { academicSelection, type DiscoveryQuery } from "@/lib/academic-discovery";
+import { academicSelection, rankingProviders, type DiscoveryQuery } from "@/lib/academic-discovery";
 import { disciplines, type AcademicCatalog } from "@/lib/academic-schema";
 import { academicRows } from "@/lib/academic-rows";
 import { ExplorerFilters } from "./explorer-filters";
@@ -13,7 +13,7 @@ export function AcademicDiscovery({ catalogue, kind, query = {}, savedOnly = fal
 }) {
   const selection = savedOnly ? catalogue : academicSelection(catalogue, kind, query);
   const rows = academicRows(catalogue, kind, selection);
-  const providers = [...new Set(catalogue.universities.flatMap((item) => item.rankings.map((ranking) => ranking.provider)))].sort();
+  const providers = [...new Set(catalogue.universities.flatMap(rankingProviders))].sort();
   const languages = [...new Set(catalogue.programs.flatMap((item) => item.language ?? []))].sort();
   const field = (name: string) => typeof query[name] === "string" ? query[name] : "";
   const select = (name: string, label: string, options: readonly string[], display: (value: string) => string = (value) => value) =>

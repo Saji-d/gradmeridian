@@ -8,9 +8,15 @@ The [2026 Open Edition results](https://zenodo.org/records/23598718) and [underl
 
 The public profiles cover 71 of the 75 existing universities. Each match appears in the published Universities workbook and the underlying university table. The workbook matched the publisher's MD5. The archive member supplied the publisher's profile ID and ROR ID. Matching required country and a verified ROR ID or an unambiguous institution name. Manual name variants were LUT, Hamburg, Padua, KU Leuven, Paris-Saclay, EPFL and UNSW. For those seven, the provider table's full institution or ROR name and country confirmed identity. Fifty-nine matches also fill a missing displayed ROR link.
 
-MBZUAI, Skövde, Dalarna and Halmstad had no verified match. The app leaves their coverage unknown. The existing QS, THE and ShanghaiRanking profile links are retained. QS imposes attribution and notice conditions. THE and ShanghaiRanking numerical reuse has no verified permission in the existing review. This release publishes profiles. Numerical CWTS positions depend on the selected period, domain, indicator and counting method. A consistent numeric extract remains open.
+MBZUAI, Skövde, Dalarna and Halmstad had no verified match. The app leaves their coverage unknown. The existing QS, THE and ShanghaiRanking profile links are retained. QS imposes attribution and notice conditions. The scoped THE exception below permits 22 positions from two press tables. No permission was established for the complete THE table or ShanghaiRanking numbers. Numerical CWTS positions depend on the selected period, domain, indicator and counting method. A consistent numeric extract remains open.
 
 The rank profile crosswalk is bundled and validated at build time, following the existing public evidence pattern. It supplements both hosted and fallback catalogue reads. The hosted academic payload and its link-only constraint remain in place. There is no external request at page render time and no scheduled CWTS probe.
+
+## Times Higher Education World University Rankings 2027
+
+Both publisher releases expressly allow reuse of their included ranking tables with the specified source credit and a link to the full list. We checked the 2027 column of the [global top 100 table in the Europe press release](https://www.timeshighereducation.com/sites/default/files/europe_-_wur27_pr_v3.pdf) and used 21 exact institution matches. The [global press release](https://www.timeshighereducation.com/press-releases/asia-overtakes-continental-europe-world-university-rankings-2027) adds the University of Bologna from its country table. Joint positions retain their tie label and each display carries the required publisher credit, the full-list link and source table.
+
+These permissions apply to the tables in the releases. Other positions remain unpublished in GradMeridian. The records are used for institutional reference only and do not affect programme matching. No other content from the releases is copied.
 
 ## Discovery routes
 
@@ -20,4 +26,4 @@ A live probe observed six engineering rows and four economics rows. The smart-ci
 
 ## Open gaps
 
-Current 2028 intake requirements remain pending until providers publish them. Application and fee evidence still varies by programme. Numeric positions and research indicators need a verified, reproducible extraction before display. The profile links and review routes do not change recommendation order.
+Current 2028 intake requirements remain pending until providers publish them. Application and fee evidence still varies by programme. Detailed CWTS indicators still need a verified, reproducible extraction. In the existing 150-programme snapshot, 75 have no structured application fee note, 46 have no tuition note, 39 have no application URL and 31 have no English-requirement note. These are missing fields rather than evidence of free applications or unrestricted entry. The profile links and review routes do not change recommendation order.

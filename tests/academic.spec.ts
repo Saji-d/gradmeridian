@@ -60,3 +60,18 @@ test("filters verified Leiden profiles and keeps missing coverage explicit", asy
   await page.goto("/universities/dalarna-university");
   await expect(page.getByText("No reviewed ranking profiles are listed.")).toBeVisible();
 });
+
+test("shows permitted THE world positions with the publisher credit and full-list link", async ({ page }) => {
+  await page.goto("/universities?country=CA&provider=Times%20Higher%20Education");
+  await expect(page.getByRole("heading", { name: "3 universities", exact: true })).toBeVisible();
+  const toronto = page.getByRole("link", { name: "University of Toronto", exact: true });
+  await expect(page.getByRole("article").filter({ has: toronto }).getByText("Times Higher Education World University Rankings 2027", { exact: false })).toBeVisible();
+  await toronto.click();
+  await expect(page.getByText("#22 worldwide", { exact: true })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Times Higher Education World University Rankings 2027", exact: true }))
+    .toHaveAttribute("href", "https://www.timeshighereducation.com/world-university-rankings/latest/world-ranking");
+  await page.goto("/universities/university-of-melbourne");
+  await expect(page.getByText("Joint #34 worldwide", { exact: true })).toBeVisible();
+  await page.goto("/universities/dalarna-university");
+  await expect(page.getByRole("link", { name: "Times Higher Education World University Rankings 2027", exact: true })).toHaveCount(0);
+});

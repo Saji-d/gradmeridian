@@ -1,5 +1,6 @@
 import type { AcademicCatalog } from "./academic-schema.ts";
 import { destination } from "./catalog";
+import { the2027, theWorldRanking } from "./the-world-rankings";
 import { formatDate } from "./format-date.ts";
 
 export type AcademicRow = {
@@ -34,7 +35,10 @@ export function academicRows(catalogue: AcademicCatalog, kind: "universities" | 
         ["Disciplines", [...new Set(programs.map(({ discipline }) => discipline))].sort().join(", ") || "None listed here"],
       ],
       notes: [],
-      rankings: item.rankings.map(({ provider, edition }) => `${provider}, ${edition}`),
+      rankings: [
+        ...item.rankings.map(({ provider, edition }) => `${provider}, ${edition}`),
+        ...(theWorldRanking(item.slug) ? [the2027.credit] : []),
+      ],
       verifiedOn: formatDate(item.verifiedOn),
     };
   });
