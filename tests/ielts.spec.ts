@@ -50,3 +50,22 @@ test("completes pathway steps and opens free official practice", async ({ page }
   await expect(page.getByRole("link", { name: "British Council IELTS Academic practice tests" })).toBeVisible();
   await expect(page.getByRole("link", { name: "IELTS Academic official sample tasks" })).toBeVisible();
 });
+
+test("shows three study levels for each skill and reveals language exercise feedback", async ({ page }) => {
+  await page.goto("/ielts/pathway");
+  for (const skill of ["Listening", "Academic Reading", "Academic Writing", "Speaking"]) {
+    const course = page.locator("article").filter({ has: page.getByRole("heading", { name: `${skill} course`, exact: true }) });
+    await course.getByText("Beginner to advanced").click();
+    for (const level of ["Beginner", "Intermediate", "Advanced"]) {
+      await expect(course.getByText(level, { exact: true })).toBeVisible();
+    }
+  }
+  await page.getByRole("link", { name: "Watch official IELTS preparation videos" }).click();
+  await expect(page.getByRole("link", { name: "IELTS Prepare by IDP video lessons" }))
+    .toHaveAttribute("href", "https://ielts.idp.com/page/vodcast-ielts-prepare-by-idp");
+
+  await page.goto("/ielts/vocabulary");
+  await expect(page.getByText("Use ‘by £5’", { exact: false })).toBeHidden();
+  await page.getByText("Review exercise 1", { exact: true }).click();
+  await expect(page.getByText("Use ‘by £5’", { exact: false })).toBeVisible();
+});
