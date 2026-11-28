@@ -962,6 +962,17 @@
         "detail": "The scholarship covers tuition but not living expenses.",
         "sourceUrl": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships",
         "verifiedOn": "2026-11-27"
+      },
+      "linkedUniversities": {
+        "uppsala-university": {
+          "status": "fee",
+          "amount": 900,
+          "currency": "SEK",
+          "refundability": "non-refundable",
+          "waiver": "unknown",
+          "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+          "verifiedOn": "2026-11-27"
+        }
       }
     },
     "lund-global-scholarship-2027": {
@@ -3253,6 +3264,16 @@
         "detail": "No spouse/dependant financial support is stated on the checked award page.",
         "sourceUrl": "https://www.umu.se/en/education/application-and-admission/scholarships/",
         "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {
+        "umea-university": {
+          "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+          "verifiedOn": "2026-11-28",
+          "status": "fee",
+          "amount": 900,
+          "currency": "SEK",
+          "detail": "One admissions application fee per semester when liable."
+        }
       }
     },
     "karlstad-global-scholarship-2027": {
@@ -3463,6 +3484,16 @@
         "detail": "No spouse/dependant financial support is stated on the checked award page.",
         "sourceUrl": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
         "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {
+        "chalmers-university-of-technology": {
+          "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+          "verifiedOn": "2026-11-28",
+          "status": "fee",
+          "amount": 900,
+          "currency": "SEK",
+          "detail": "One admissions application fee per semester when liable."
+        }
       }
     },
     "chalmers-avancez-scholarship-2027": {
@@ -3498,6 +3529,16 @@
         "detail": "No spouse/dependant financial support is stated on the checked award page.",
         "sourceUrl": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
         "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {
+        "chalmers-university-of-technology": {
+          "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+          "verifiedOn": "2026-11-28",
+          "status": "fee",
+          "amount": 900,
+          "currency": "SEK",
+          "detail": "One admissions application fee per semester when liable."
+        }
       }
     },
     "tampere-early-bird-discount-2027": {
@@ -3979,6 +4020,15 @@
       "familyAllowance": {
         "status": "unknown",
         "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      },
+      "linkedUniversities": {
+        "jonkoping-university": {
+          "status": "fee",
+          "amount": 900,
+          "currency": "SEK",
+          "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+          "verifiedOn": "2026-11-28"
+        }
       }
     },
     "skovde-masters-scholarship": {
@@ -4007,6 +4057,15 @@
       "familyAllowance": {
         "status": "unknown",
         "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      },
+      "linkedUniversities": {
+        "university-of-skovde": {
+          "status": "fee",
+          "amount": 900,
+          "currency": "SEK",
+          "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+          "verifiedOn": "2026-11-28"
+        }
       }
     },
     "orebro-university-scholarship": {
@@ -4065,6 +4124,15 @@
         "detail": "The provider explicitly excludes family grants.",
         "sourceUrl": "https://www.hh.se/english/education/apply-to-halmstad-university/scholarships.html",
         "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {
+        "halmstad-university": {
+          "status": "fee",
+          "amount": 900,
+          "currency": "SEK",
+          "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+          "verifiedOn": "2026-11-28"
+        }
       }
     },
     "dalarna-first-scholarship": {
@@ -4093,6 +4161,15 @@
       "familyAllowance": {
         "status": "unknown",
         "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      },
+      "linkedUniversities": {
+        "dalarna-university": {
+          "status": "fee",
+          "amount": 900,
+          "currency": "SEK",
+          "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+          "verifiedOn": "2026-11-28"
+        }
       }
     },
     "abo-akademi-early-commitment": {
