@@ -2338,6 +2338,522 @@
         }
       ],
       "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "tampere-university-ai-native-software",
+      "name": "AI-native Software",
+      "universitySlug": "tampere-university",
+      "degree": "MSc",
+      "discipline": "Software Engineering",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: IELTS Academic 6.5 overall and at least 6.0 in each section.",
+      "tuitionNote": "Autumn 2027: EUR 12,000 per academic year for fee-paying students.",
+      "deadlineNote": "Autumn 2027: 14 December 2026 to 7 January 2027 at 23:59 (UTC+2). Electronic attachments due 14 January 2027 at 23:59 (UTC+2). Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.tuni.fi/en/tau/masters-programmes/ai-native-software-computing-sciences-and-electrical-engineering",
+      "academicRequirement": "Autumn 2027 reference: an eligible first-cycle degree, with the applicability of prior studies assessed against the criteria for this study option.",
+      "applicationFeeNote": "EUR 100 for fee-paying applicants through Studyinfo.",
+      "documentsNote": "Degree certificate, transcript, translations as applicable and English proof. Check the Studyinfo option for its attachments.",
+      "researchNote": "The programme covers AI-enabled software development and includes a master’s thesis.",
+      "applicationUrl": "https://studyinfo.fi/konfo/en/",
+      "scholarshipSlugs": [
+        "tampere-tuition-scholarship-2027",
+        "tampere-early-bird-discount-2027"
+      ],
+      "sources": [
+        {
+          "url": "https://www.tuni.fi/en/tau/masters-programmes/ai-native-software-computing-sciences-and-electrical-engineering",
+          "covers": "Official programme and requirements"
+        },
+        {
+          "url": "https://www.tuni.fi/en/tau/masters-programmes/applying",
+          "covers": "Application fee, dates and attachments"
+        },
+        {
+          "url": "https://www.tuni.fi/en/tau/masters-programmes/language-requirements",
+          "covers": "Language requirements"
+        },
+        {
+          "url": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
+          "covers": "Award availability and conditions"
+        },
+        {
+          "url": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
+          "covers": "Award availability and conditions"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "tampere-university-data-science",
+      "name": "Data Science",
+      "universitySlug": "tampere-university",
+      "degree": "MSc",
+      "discipline": "Data Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: IELTS Academic 6.5 overall and at least 6.0 in each section.",
+      "tuitionNote": "Autumn 2027: EUR 12,000 per academic year for fee-paying students.",
+      "deadlineNote": "Autumn 2027: 14 December 2026 to 7 January 2027 at 23:59 (UTC+2). Electronic attachments due 14 January 2027 at 23:59 (UTC+2). Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.tuni.fi/en/tau/masters-programmes/data-science-computing-sciences-and-electrical-engineering",
+      "academicRequirement": "Autumn 2027 reference: an eligible first-cycle degree, with the applicability of prior studies assessed against the criteria for this study option.",
+      "applicationFeeNote": "EUR 100 for fee-paying applicants through Studyinfo.",
+      "documentsNote": "Degree certificate, transcript, translations as applicable and English proof. Check the Studyinfo option for its attachments.",
+      "researchNote": "Students can apply data science in several fields, including medical and biological applications.",
+      "applicationUrl": "https://studyinfo.fi/konfo/en/",
+      "scholarshipSlugs": [
+        "tampere-tuition-scholarship-2027",
+        "tampere-early-bird-discount-2027"
+      ],
+      "sources": [
+        {
+          "url": "https://www.tuni.fi/en/tau/masters-programmes/data-science-computing-sciences-and-electrical-engineering",
+          "covers": "Official programme and requirements"
+        },
+        {
+          "url": "https://www.tuni.fi/en/tau/masters-programmes/applying",
+          "covers": "Application fee, dates and attachments"
+        },
+        {
+          "url": "https://www.tuni.fi/en/tau/masters-programmes/language-requirements",
+          "covers": "Language requirements"
+        },
+        {
+          "url": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
+          "covers": "Award availability and conditions"
+        },
+        {
+          "url": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
+          "covers": "Award availability and conditions"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "tampere-university-information-security",
+      "name": "Information Security",
+      "universitySlug": "tampere-university",
+      "degree": "MSc (Technology)",
+      "discipline": "Cybersecurity",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: IELTS Academic 6.5 overall and at least 6.0 in each section.",
+      "tuitionNote": "Autumn 2027: EUR 12,000 per academic year for fee-paying students.",
+      "deadlineNote": "Autumn 2027: 14 December 2026 to 7 January 2027 at 23:59 (UTC+2). Electronic attachments due 14 January 2027 at 23:59 (UTC+2). Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.tuni.fi/en/tau/masters-programmes/information-security-computing-sciences-and-electrical-engineering",
+      "academicRequirement": "Autumn 2027 reference: an eligible first-cycle degree, with the applicability of prior studies assessed against the criteria for this study option.",
+      "applicationFeeNote": "EUR 100 for fee-paying applicants through Studyinfo.",
+      "documentsNote": "Degree certificate, transcript, translations as applicable and English proof. Check the Studyinfo option for its attachments.",
+      "researchNote": "A research-oriented option incorporating coursework and a master’s thesis.",
+      "applicationUrl": "https://studyinfo.fi/konfo/en/",
+      "scholarshipSlugs": [
+        "tampere-tuition-scholarship-2027",
+        "tampere-early-bird-discount-2027"
+      ],
+      "sources": [
+        {
+          "url": "https://www.tuni.fi/en/tau/masters-programmes/information-security-computing-sciences-and-electrical-engineering",
+          "covers": "Official programme and requirements"
+        },
+        {
+          "url": "https://www.tuni.fi/en/tau/masters-programmes/applying",
+          "covers": "Application fee, dates and attachments"
+        },
+        {
+          "url": "https://www.tuni.fi/en/tau/masters-programmes/language-requirements",
+          "covers": "Language requirements"
+        },
+        {
+          "url": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
+          "covers": "Award availability and conditions"
+        },
+        {
+          "url": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
+          "covers": "Award availability and conditions"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-passau-computer-science",
+      "name": "Computer Science",
+      "universitySlug": "university-of-passau",
+      "degree": "MSc",
+      "discipline": "Computer Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English or German pathway",
+      "englishRequirement": "Published requirement: B2 English, evidenced by IELTS 6.0 or another approved route. German A1 is required by the end of the first year if unavailable on application.",
+      "tuitionNote": "Published guidance lists no standard tuition. Semester contribution is payable.",
+      "deadlineNote": "Published recurring winter application window: 1 April–31 May via uni-assist, or 15 April–31 May for direct applications. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.uni-passau.de/en/msc-computer-science/",
+      "academicRequirement": "First degree in computer science or related field, including 110 ECTS in CS or roughly two-thirds CS credits for a four-year non-ECTS degree. The applicant needs the top 70% of their graduating cohort or a converted German grade of 2.7 or better.",
+      "applicationFeeNote": "For the uni-assist route, EUR 75 for the first application and EUR 30 per additional choice in the same semester.",
+      "documentsNote": "Submit degree and transcript evidence, English proof, and a summary of the thesis or final project with a link to the full work. Review the approved research-paper alternative and Bangladesh documents guidance.",
+      "researchNote": "The programme includes research-focused study and a master’s thesis.",
+      "applicationUrl": "https://www.uni-passau.de/en/apply/apply-with-intl-qualifications/",
+      "scholarshipSlugs": [],
+      "sources": [
+        {
+          "url": "https://www.uni-passau.de/en/msc-computer-science/",
+          "covers": "Official programme and requirements"
+        },
+        {
+          "url": "https://www.uni-passau.de/en/apply/apply-with-intl-qualifications/",
+          "covers": "International application process"
+        },
+        {
+          "url": "https://www.uni-passau.de/en/apply/requirements-for-study/english",
+          "covers": "Accepted language evidence"
+        },
+        {
+          "url": "https://www.uni-passau.de/en/study/faqs",
+          "covers": "Tuition policy"
+        },
+        {
+          "url": "https://www.uni-assist.de/en/how-to-apply/apply-online/pay-submit/",
+          "covers": "Uni-assist handling fees"
+        },
+        {
+          "url": "https://www.uni-assist.de/en/tools/info-country-by-country/details-country/country/bd/",
+          "covers": "Bangladesh document guidance"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-passau-artificial-intelligence-engineering",
+      "name": "Artificial Intelligence Engineering",
+      "universitySlug": "university-of-passau",
+      "degree": "MSc",
+      "discipline": "Artificial Intelligence",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Published requirement: B2 English, evidenced by IELTS 6.0 or another approved route. German A1 is required by the end of the first year if unavailable on application.",
+      "tuitionNote": "Published guidance lists no standard tuition. Semester contribution is payable.",
+      "deadlineNote": "Published recurring winter application window: 1 April–31 May via uni-assist, or 15 April–31 May for direct applications. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.uni-passau.de/en/msc-ai-eng",
+      "academicRequirement": "First degree in computer science, mathematics or related field, including 120 ECTS in computing or mathematics. The applicant needs the top 70% of their graduating cohort or a converted German grade of 2.7 or better.",
+      "applicationFeeNote": "For the uni-assist route, EUR 75 for the first application and EUR 30 per additional choice in the same semester.",
+      "documentsNote": "Submit degree and transcript evidence, English proof, and a summary of the thesis or final project with a link to the full work. Review the approved research-paper alternative and Bangladesh documents guidance.",
+      "researchNote": "Research seminar and master’s thesis in AI engineering.",
+      "applicationUrl": "https://www.uni-passau.de/en/apply/apply-with-intl-qualifications/",
+      "scholarshipSlugs": [],
+      "sources": [
+        {
+          "url": "https://www.uni-passau.de/en/msc-ai-eng",
+          "covers": "Official programme and requirements"
+        },
+        {
+          "url": "https://www.uni-passau.de/en/apply/apply-with-intl-qualifications/",
+          "covers": "International application process"
+        },
+        {
+          "url": "https://www.uni-passau.de/en/apply/requirements-for-study/english",
+          "covers": "Accepted language evidence"
+        },
+        {
+          "url": "https://www.uni-passau.de/en/study/faqs",
+          "covers": "Tuition policy"
+        },
+        {
+          "url": "https://www.uni-assist.de/en/how-to-apply/apply-online/pay-submit/",
+          "covers": "Uni-assist handling fees"
+        },
+        {
+          "url": "https://www.uni-assist.de/en/tools/info-country-by-country/details-country/country/bd/",
+          "covers": "Bangladesh document guidance"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "saarland-university-data-science-and-artificial-intelligence",
+      "name": "Data Science and Artificial Intelligence",
+      "universitySlug": "saarland-university",
+      "degree": "MSc",
+      "discipline": "Data Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Published requirement: CEFR C1, including IELTS Academic 7.0 as an accepted option.",
+      "tuitionNote": "No tuition for consecutive master’s programmes. A semester contribution is payable.",
+      "deadlineNote": "Published recurring deadlines: 15 May for winter start and 15 November for summer start. Autumn 2028 dates and requirements are pending.",
+      "url": "https://saarland-informatics-campus.de/en/studium-studies/data-science-and-artificial-intelligence-master/",
+      "academicRequirement": "An equivalent computing or related bachelor’s and competencies comparable to the university’s DSAI bachelor’s in mathematics, computing and data science.",
+      "applicationFeeNote": null,
+      "documentsNote": "Degree and transcript evidence, English proof, and references. Follow the faculty application guide for the complete list.",
+      "researchNote": "Research-led electives and 30 ECTS master’s thesis.",
+      "applicationUrl": "https://saarland-informatics-campus.de/en/studium-studies/master-english/application-guide/",
+      "scholarshipSlugs": [],
+      "sources": [
+        {
+          "url": "https://saarland-informatics-campus.de/en/studium-studies/data-science-and-artificial-intelligence-master/",
+          "covers": "Official programme and requirements"
+        },
+        {
+          "url": "https://saarland-informatics-campus.de/en/studium-studies/master-english/application-guide/",
+          "covers": "Requirements, documents and recurring admissions deadlines"
+        },
+        {
+          "url": "https://saarland-informatics-campus.de/en/computerscience-course/faq/",
+          "covers": "Tuition policy for consecutive degrees"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "saarland-university-cybersecurity",
+      "name": "Cybersecurity",
+      "universitySlug": "saarland-university",
+      "degree": "MSc",
+      "discipline": "Cybersecurity",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Published requirement: CEFR C1, including IELTS Academic 7.0 as an accepted option.",
+      "tuitionNote": "No tuition for consecutive master’s programmes. A semester contribution is payable.",
+      "deadlineNote": "Published recurring deadlines: 15 May for winter start and 15 November for summer start. Autumn 2028 dates and requirements are pending.",
+      "url": "https://cysec.uni-saarland.de/master/cybersecurity/",
+      "academicRequirement": "A relevant bachelor’s with academic preparation equivalent to the programme’s published cybersecurity prerequisites.",
+      "applicationFeeNote": null,
+      "documentsNote": "Degree and transcript evidence, English proof, and references. Follow the faculty application guide for the complete list.",
+      "researchNote": "Opportunity to study research specialisations supported by CISPA and complete a master’s thesis.",
+      "applicationUrl": "https://saarland-informatics-campus.de/en/studium-studies/master-english/application-guide/",
+      "scholarshipSlugs": [],
+      "sources": [
+        {
+          "url": "https://cysec.uni-saarland.de/master/cybersecurity/",
+          "covers": "Official programme and requirements"
+        },
+        {
+          "url": "https://saarland-informatics-campus.de/en/studium-studies/master-english/application-guide/",
+          "covers": "Requirements, documents and recurring admissions deadlines"
+        },
+        {
+          "url": "https://saarland-informatics-campus.de/en/computerscience-course/faq/",
+          "covers": "Tuition policy for consecutive degrees"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-potsdam-data-science",
+      "name": "Data Science",
+      "universitySlug": "university-of-potsdam",
+      "degree": "MSc",
+      "discipline": "Data Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Published English requirement: C1. German A1 proof is also required.",
+      "tuitionNote": "University lists no tuition. Semester fees and charges apply.",
+      "deadlineNote": "Winter 2026/27 reference: applications 1 April–1 June 2026. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.uni-potsdam.de/en/studium/what-to-study/master/data-science",
+      "academicRequirement": "Qualifying bachelor’s in a field relevant to data science and the subject-specific prerequisites in the admissions regulations.",
+      "applicationFeeNote": null,
+      "documentsNote": "Consult the application instructions for degree and language evidence and documentation of subject-specific admissions requirements.",
+      "researchNote": "Curriculum includes supervised research modules and a thesis.",
+      "applicationUrl": "https://www.uni-potsdam.de/en/studium/application-enrollment/application-master/consecutive.html",
+      "scholarshipSlugs": [],
+      "sources": [
+        {
+          "url": "https://www.uni-potsdam.de/en/studium/what-to-study/master/data-science",
+          "covers": "Official programme and requirements"
+        },
+        {
+          "url": "https://www.uni-potsdam.de/en/cs/education/for-students/master-program-data-science.html",
+          "covers": "Previous intake and research modules"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-freiburg-computer-science",
+      "name": "Computer Science",
+      "universitySlug": "university-of-freiburg",
+      "degree": "MSc",
+      "discipline": "Computer Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Published English route: IELTS Academic 7.0. A medium-of-instruction statement alone is insufficient.",
+      "tuitionNote": "EUR 1,500 per semester for affected non-EU students, plus semester charges. Check the university’s fee liability and exemptions.",
+      "deadlineNote": "Published non-EU application windows: 15 April–31 May for winter and 1 November–15 December for summer. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.tf.uni-freiburg.de/en/study-programs/computer-science/m-sc-computer-science",
+      "academicRequirement": "Bachelor’s in computer science, mathematics or a closely related field and strong mathematics and theoretical computer science preparation.",
+      "applicationFeeNote": null,
+      "documentsNote": "Submit degree and transcript, English proof, and the requested description of mathematics and theoretical computer science courses. See additional requirements for applicants awaiting graduation.",
+      "researchNote": "An 18 ECTS study project and 30 ECTS thesis, with AI and cyber-physical systems options.",
+      "applicationUrl": "https://campus.uni-freiburg.de/",
+      "scholarshipSlugs": [],
+      "sources": [
+        {
+          "url": "https://www.tf.uni-freiburg.de/en/study-programs/computer-science/m-sc-computer-science",
+          "covers": "Official programme and requirements"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-hamburg-data-science-and-artificial-intelligence",
+      "name": "Data Science and Artificial Intelligence",
+      "universitySlug": "university-of-hamburg",
+      "degree": "MSc",
+      "discipline": "Data Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "C1 English with IELTS Academic 7.0 among the recognised proofs.",
+      "tuitionNote": "The university charges a mandatory semester contribution and lists no general tuition.",
+      "deadlineNote": "Consult the published application window for each intake. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.inf.uni-hamburg.de/en/studies/master/dsai.html",
+      "academicRequirement": "Qualifying bachelor’s under the programme rules. Applicants relying on subject equivalence need 24 maths ECTS, including 6 in stochastics, and 60 computer science ECTS matching the listed curriculum.",
+      "applicationFeeNote": null,
+      "documentsNote": "Submit the degree and transcript, English proof and programme-specific course or qualification evidence.",
+      "researchNote": "Research-oriented modules and a master’s thesis.",
+      "applicationUrl": "https://www.uni-hamburg.de/en/campuscenter/bewerbung/master/zugangsvoraussetzungen/weitere.html",
+      "scholarshipSlugs": [
+        "hamburg-international-merit"
+      ],
+      "sources": [
+        {
+          "url": "https://www.inf.uni-hamburg.de/en/studies/master/dsai.html",
+          "covers": "Official programme and requirements"
+        },
+        {
+          "url": "https://www.uni-hamburg.de/en/campuscenter/bewerbung/master/zugangsvoraussetzungen/weitere.html",
+          "covers": "Applications and programme requirements"
+        },
+        {
+          "url": "https://www.uni-hamburg.de/en/studium/campus-leben/finanzen",
+          "covers": "University tuition policy"
+        },
+        {
+          "url": "https://www.uni-hamburg.de/en/internationales/studierende/incoming/studium-mit-abschluss/waehrend-des-studiums/finanzierung/leistungsstipendien/",
+          "covers": "Award availability and conditions"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-hamburg-intelligent-adaptive-systems",
+      "name": "Intelligent Adaptive Systems",
+      "universitySlug": "university-of-hamburg",
+      "degree": "MSc",
+      "discipline": "Artificial Intelligence",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "IELTS overall 6.5 is an accepted route, with section requirements specified in the application guide.",
+      "tuitionNote": "The university charges a mandatory semester contribution and lists no general tuition.",
+      "deadlineNote": "Consult the published application window for each intake. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.inf.uni-hamburg.de/en/studies/master/ias/",
+      "academicRequirement": "Bachelor’s in computing or a qualifying related area, with subject preparation demonstrated in the application.",
+      "applicationFeeNote": null,
+      "documentsNote": "Submit the degree and transcript, English proof and programme-specific course or qualification evidence.",
+      "researchNote": "Study and research opportunities in intelligent and adaptive computing systems.",
+      "applicationUrl": "https://www.uni-hamburg.de/en/campuscenter/bewerbung/master/zugangsvoraussetzungen/weitere.html",
+      "scholarshipSlugs": [
+        "hamburg-international-merit"
+      ],
+      "sources": [
+        {
+          "url": "https://www.inf.uni-hamburg.de/en/studies/master/ias/",
+          "covers": "Official programme and requirements"
+        },
+        {
+          "url": "https://www.uni-hamburg.de/en/campuscenter/bewerbung/master/zugangsvoraussetzungen/weitere.html",
+          "covers": "Applications and programme requirements"
+        },
+        {
+          "url": "https://www.uni-hamburg.de/en/studium/campus-leben/finanzen",
+          "covers": "University tuition policy"
+        },
+        {
+          "url": "https://www.uni-hamburg.de/onTEAM/studiengaenge/intelligent-adaptive-systems.pdf",
+          "covers": "Programme-specific application and English requirements"
+        },
+        {
+          "url": "https://www.uni-hamburg.de/en/internationales/studierende/incoming/studium-mit-abschluss/waehrend-des-studiums/finanzierung/leistungsstipendien/",
+          "covers": "Award availability and conditions"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "rwth-aachen-university-data-science",
+      "name": "Data Science",
+      "universitySlug": "rwth-aachen-university",
+      "degree": "MSc",
+      "discipline": "Data Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Academic IELTS 6.0 is an accepted English route. Proof can be supplied at enrolment under published programme guidance.",
+      "tuitionNote": "No standard tuition. A semester social contribution is payable.",
+      "deadlineNote": "Published winter deadline for non-EU/EEA applicants: 1 March. The Data Science summer deadline is 1 September. Autumn 2028 dates and requirements are pending.",
+      "url": "https://sc.informatik.rwth-aachen.de/en/studium/master/master-data-science/application-for-admission/",
+      "academicRequirement": "First degree in computer science, mathematics, physics or a closely related field. Courses are assessed for equivalence to programme prerequisites.",
+      "applicationFeeNote": "The university’s Data Science FAQ reports no application fee as of October 2026.",
+      "documentsNote": "Submit degree and transcript, module descriptions and a GRE General Test result if no published exemption applies. GRE proof must meet the application deadline.",
+      "researchNote": "The 120-credit degree includes specialised data science study and a master’s thesis.",
+      "applicationUrl": "https://online.rwth-aachen.de/",
+      "scholarshipSlugs": [],
+      "sources": [
+        {
+          "url": "https://sc.informatik.rwth-aachen.de/en/studium/master/master-data-science/application-for-admission/",
+          "covers": "Official programme and requirements"
+        },
+        {
+          "url": "https://sc.informatik.rwth-aachen.de/de/studium/master/master-data-science/faq/",
+          "covers": "RWTH fees"
+        },
+        {
+          "url": "https://www.rwth-aachen.de/global/show_document.asp?id=aaaaaaaaabpixuo",
+          "covers": "Accepted English proficiency"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "rwth-aachen-university-software-systems-engineering",
+      "name": "Software Systems Engineering",
+      "universitySlug": "rwth-aachen-university",
+      "degree": "MSc",
+      "discipline": "Software Engineering",
+      "durationMonths": 24,
+      "credits": null,
+      "language": "English",
+      "englishRequirement": "Academic IELTS 6.0 is an accepted English route. Proof can be supplied at enrolment under published programme guidance.",
+      "tuitionNote": "No standard tuition. A semester social contribution is payable.",
+      "deadlineNote": "Published winter deadline for non-EU/EEA applicants: 1 March. Autumn 2028 dates and requirements are pending.",
+      "url": "https://sc.informatik.rwth-aachen.de/en/studium/master/sse/application-for-admission/",
+      "academicRequirement": "First degree in computer science, computer engineering, informatics or closely related field. Courses are assessed for equivalence to programme prerequisites.",
+      "applicationFeeNote": null,
+      "documentsNote": "Submit degree and transcript, module descriptions and a GRE General Test result if no published exemption applies. GRE proof must meet the application deadline.",
+      "researchNote": "Advanced research-oriented software engineering study and master’s thesis.",
+      "applicationUrl": "https://online.rwth-aachen.de/",
+      "scholarshipSlugs": [],
+      "sources": [
+        {
+          "url": "https://sc.informatik.rwth-aachen.de/en/studium/master/sse/application-for-admission/",
+          "covers": "Official programme and requirements"
+        },
+        {
+          "url": "https://sc.informatik.rwth-aachen.de/de/studium/master/master-data-science/faq/",
+          "covers": "RWTH fees"
+        },
+        {
+          "url": "https://www.rwth-aachen.de/global/show_document.asp?id=aaaaaaaaabpixuo",
+          "covers": "Accepted English proficiency"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
     }
   ]
 }

@@ -1175,6 +1175,15 @@
         "detail": "Applicants request the scholarship on the same Studyinfo admission application.",
         "sourceUrl": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
         "verifiedOn": "2026-11-27"
+      },
+      "linkedUniversities": {
+        "tampere-university": {
+          "status": "fee",
+          "amount": 100,
+          "currency": "EUR",
+          "sourceUrl": "https://www.tuni.fi/en/tau/masters-programmes/applying",
+          "verifiedOn": "2026-11-28"
+        }
       }
     },
     "ediss-erasmus-mundus-scholarship-2027": {
@@ -3594,6 +3603,15 @@
         "detail": "No spouse/dependant financial support is stated on the checked award page.",
         "sourceUrl": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
         "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {
+        "tampere-university": {
+          "status": "fee",
+          "amount": 100,
+          "currency": "EUR",
+          "sourceUrl": "https://www.tuni.fi/en/tau/masters-programmes/applying",
+          "verifiedOn": "2026-11-28"
+        }
       }
     },
     "friedrich-ebert-international-students-masters": {
@@ -4794,6 +4812,11 @@
         "duration": null,
         "sourceUrl": "https://www.uni-hamburg.de/en/internationales/studierende/incoming/studium-mit-abschluss/waehrend-des-studiums/finanzierung/leistungsstipendien/",
         "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {
+        "university-of-hamburg": {
+          "status": "unknown"
+        }
       }
     },
     "bicocca-international-scholarship": {
