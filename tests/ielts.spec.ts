@@ -69,3 +69,23 @@ test("shows three study levels for each skill and reveals language exercise feed
   await page.getByText("Review exercise 1", { exact: true }).click();
   await expect(page.getByText("Use ‘by £5’", { exact: false })).toBeVisible();
 });
+
+test("times an unofficial Writing mock and saves both drafts", async ({ page }) => {
+  await page.clock.install();
+  await page.goto("/ielts/mock-tests");
+  await page.getByText("Academic Writing mock · 60 minutes", { exact: true }).click();
+  await expect(page.getByLabel("Task 1 · Student travel response")).toBeHidden();
+  await page.getByRole("button", { name: "Start 60-minute timer" }).click();
+  await page.getByLabel("Task 1 · Student travel response").fill("Bus overtook the car.");
+  await page.getByLabel("Task 2 · Public study spaces response").fill("Local demand should guide the budget.");
+  await page.clock.fastForward(60 * 60 * 1000);
+  await expect(page.getByRole("timer")).toHaveText("0:00");
+  await page.getByRole("button", { name: "Save mock drafts" }).click();
+  await page.getByRole("button", { name: "Log Writing mock" }).click();
+  await expect(page.getByText("Writing mock added to progress.")).toBeVisible();
+  await page.reload();
+  await page.getByText("Academic Writing mock · 60 minutes", { exact: true }).click();
+  await page.getByRole("button", { name: "Start 60-minute timer" }).click();
+  await expect(page.getByLabel("Task 1 · Student travel response")).toHaveValue("Bus overtook the car.");
+  await expect(page.getByLabel("Task 2 · Public study spaces response")).toHaveValue("Local demand should guide the budget.");
+});

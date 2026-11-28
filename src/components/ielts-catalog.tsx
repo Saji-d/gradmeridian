@@ -5,6 +5,7 @@ import { Facts, Heading, Row, Sources, TextList } from "@/components/editorial";
 import { format, humanize, mocks, resources } from "@/lib/catalog";
 import { ObjectivePractice } from "@/features/ielts/objective";
 import { PathwayCourse } from "@/features/ielts/pathway-course";
+import { TimedMocks } from "@/features/ielts/timed-mock";
 import { NextPractice } from "@/features/ielts/next-practice";
 import { languageExercises } from "@/features/ielts/study-levels";
 import { lessons } from "@/features/ielts/lessons";
@@ -188,6 +189,7 @@ export function IeltsLibrary({ section, query = {} }: { section: keyof typeof li
           <p>{item.scoring}</p><p>{item.explanations ?? "Answer explanations unverified."}</p>
         </details>
       </Row>} />
+    <TimedMocks />
   </>;
 
   const ai = section === "ai-tools";

@@ -37,6 +37,8 @@ export const studySchema = z.object({
     task1: z.string().max(16000), task2: z.string().max(16000),
     "task1-energy": z.string().max(16000).optional(),
     "task2-transport": z.string().max(16000).optional(),
+    "mock-writing-report": z.string().max(16000).optional(),
+    "mock-writing-essay": z.string().max(16000).optional(),
   }),
   recording: z.string().max(1_500_000).regex(/^data:audio\/(?:webm|ogg|mp4|wav|mpeg)(?:;codecs=[\w.,-]+)?;base64,[A-Za-z0-9+/]+=*$/).optional(),
 });
