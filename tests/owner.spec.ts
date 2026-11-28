@@ -289,6 +289,16 @@ test.describe("with the local stack", () => {
     await name.press("Enter");
     await expect.poll(() => sql("select count(*) from public.owner_record where key = 'applications'")).toBe("1");
 
+    await page.goto("/ielts/pathway");
+    await page.getByRole("checkbox", { name: "Mark listening course complete" }).check();
+    await expect.poll(() => sql("select record->'pathway'->>'listening' from public.owner_record where key = 'ielts'")).toBe("true");
+    const draft = `FictionalWritingDraft${suffix}`;
+    await page.goto("/ielts/writing");
+    await page.getByLabel("Practice task").selectOption("task1-energy");
+    await page.getByLabel("Your draft").fill(draft);
+    await page.getByRole("button", { name: "Save draft" }).click();
+    await expect.poll(() => sql("select record->'drafts'->>'task1-energy' from public.owner_record where key = 'ielts'")).toBe(draft);
+
     // A second device loads everything on sign-in and writes nothing to browser storage.
     const { viewport, userAgent, isMobile, hasTouch } = devices["Pixel 7"];
     const second = await browser.newContext({ baseURL, viewport, userAgent, isMobile, hasTouch });
@@ -297,6 +307,15 @@ test.describe("with the local stack", () => {
     await expect(phone).toHaveURL(/\/profile$/);
     await phone.goto("/applications");
     await expect(phone.getByText(note).first()).toBeVisible();
+    await phone.goto("/ielts/pathway");
+    await expect(phone.getByRole("checkbox", { name: "Mark listening course complete" })).toBeChecked();
+    await phone.goto("/ielts/writing");
+    await phone.getByLabel("Practice task").selectOption("task1-energy");
+    await expect(phone.getByLabel("Your draft")).toHaveValue(draft);
+    expect(await phone.evaluate(() => localStorage.getItem("gradmeridian-ielts-v1"))).toBeNull();
+    for (const headers of [{}, { RSC: "1" }] as Record<string, string>[]) {
+      expect(await (await request.get("/ielts/writing", { headers })).text()).not.toContain(draft);
+    }
     await phone.goto(search);
     await expect(bookmark(phone)).toHaveAttribute("aria-pressed", "true");
     expect(await phone.evaluate(() => JSON.stringify({ ...localStorage }))).not.toMatch(/FictionalApplication|daad/);
@@ -342,7 +361,7 @@ test.describe("with the local stack", () => {
     await phone.goto("/applications");
     await expect(phone.getByRole("textbox", { name: "Application name" })).toBeVisible();
     await expect(phone.getByText(note)).toHaveCount(0);
-    expect(sql("select count(*) from public.owner_record where key <> 'device-key'")).toBe("2");
+    expect(sql("select count(*) from public.owner_record where key <> 'device-key'")).toBe("3");
     await first.close();
     await second.close();
   });
