@@ -3791,6 +3791,1056 @@
         }
       ],
       "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-twente-computer-science",
+      "name": "Computer Science",
+      "universitySlug": "university-of-twente",
+      "degree": "MSc",
+      "discipline": "Computer Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Academic IELTS 6.5 overall and at least 6.0 in each section under the reviewed admissions guidance.",
+      "tuitionNote": "2027/28 institutional higher-rate tuition: EUR 22,320 per year.",
+      "deadlineNote": "September 2027 reference for non-EU/EEA applicants: submit Studielink and Osiris applications before 1 May 2027. Check the programme for intake exceptions. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.utwente.nl/en/education/master/programmes/computer-science/",
+      "academicRequirement": "Relevant research-university bachelor’s in computer science or equivalent with the specified prior computing and mathematics preparation.",
+      "applicationFeeNote": null,
+      "documentsNote": "Submit bachelor’s certificate or graduation statement, transcript, accepted English evidence and the programme’s requested supporting material.",
+      "researchNote": "The programme provides opportunities for research-oriented specialisations and a graduation project.",
+      "applicationUrl": "https://www.studielink.nl/",
+      "scholarshipSlugs": [
+        "university-twente-scholarship",
+        "kipaji-university-of-twente-scholarship"
+      ],
+      "sources": [
+        {
+          "url": "https://www.utwente.nl/en/education/master/programmes/computer-science/",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.utwente.nl/en/education/master/programmes/computer-science/admission/admission-international/",
+          "covers": "Degree and English requirements for international applicants"
+        },
+        {
+          "url": "https://www.utwente.nl/en/education/master/programmes/embedded-systems/tuition-fees/",
+          "covers": "2027/28 institutional tuition"
+        },
+        {
+          "url": "https://www.utwente.nl/en/education/master/application-admission/application/required-documents-example/",
+          "covers": "International document checklist"
+        },
+        {
+          "url": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+          "covers": "Award scope and applicable cycle"
+        },
+        {
+          "url": "https://www.utwente.nl/.utwente_brochures/html/?token=3Ri6gbTupdO9obeVBnKjsdimu38Iiml7Mdo-egeVapW84qEIcsxyEkO8uwYyEC5qOVARqZXQNPFoksU.lGeLSNzEReoGZlVM.D0d7PrQF7FUnzk7jpOkMPQ",
+          "covers": "September 2027 timeline reference"
+        },
+        {
+          "url": "https://www.utwente.nl/en/itc/education/study-costs/scholarships/scholarship-finder/kipaji-scholarship/",
+          "covers": "Eligible nationalities and requirement to receive the University of Twente Scholarship"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-twente-embedded-systems",
+      "name": "Embedded Systems",
+      "universitySlug": "university-of-twente",
+      "degree": "MSc",
+      "discipline": "Computer Engineering",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Academic IELTS 6.5 overall and at least 6.0 in each section under the reviewed admissions guidance.",
+      "tuitionNote": "2027/28 institutional higher-rate tuition: EUR 22,320 per year.",
+      "deadlineNote": "September 2027 reference for non-EU/EEA applicants: submit Studielink and Osiris applications before 1 May 2027. Check the programme for intake exceptions. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.utwente.nl/en/education/master/programmes/embedded-systems/",
+      "academicRequirement": "Relevant bachelor’s in electrical engineering, computer science or an equivalent discipline with preparation in hardware and software.",
+      "applicationFeeNote": null,
+      "documentsNote": "Submit bachelor’s certificate or graduation statement, transcript, accepted English evidence and the programme’s requested supporting material.",
+      "researchNote": "Thesis work applies methods for the design of embedded computing systems.",
+      "applicationUrl": "https://www.studielink.nl/",
+      "scholarshipSlugs": [
+        "university-twente-scholarship",
+        "kipaji-university-of-twente-scholarship"
+      ],
+      "sources": [
+        {
+          "url": "https://www.utwente.nl/en/education/master/programmes/embedded-systems/",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.utwente.nl/en/education/master/programmes/embedded-systems/admission/international-students/",
+          "covers": "Degree and English requirements for international applicants"
+        },
+        {
+          "url": "https://www.utwente.nl/en/education/master/programmes/embedded-systems/tuition-fees/",
+          "covers": "2027/28 institutional tuition"
+        },
+        {
+          "url": "https://www.utwente.nl/en/education/master/application-admission/application/required-documents-example/",
+          "covers": "International document checklist"
+        },
+        {
+          "url": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+          "covers": "Award scope and applicable cycle"
+        },
+        {
+          "url": "https://www.utwente.nl/.utwente_brochures/html/?token=3Ri6gbTupdO9obeVBnKjsdimu38Iiml7Mdo-egeVapW84qEIcsxyEkO8uwYyEC5qOVARqZXQNPFoksU.lGeLSNzEReoGZlVM.D0d7PrQF7FUnzk7jpOkMPQ",
+          "covers": "September 2027 timeline reference"
+        },
+        {
+          "url": "https://www.utwente.nl/en/itc/education/study-costs/scholarships/scholarship-finder/kipaji-scholarship/",
+          "covers": "Eligible nationalities and requirement to receive the University of Twente Scholarship"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-twente-interaction-technology",
+      "name": "Interaction Technology",
+      "universitySlug": "university-of-twente",
+      "degree": "MSc",
+      "discipline": "Human-Computer Interaction",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Academic IELTS 6.5 overall and at least 6.0 in each section under the reviewed admissions guidance.",
+      "tuitionNote": "2027/28 institutional higher-rate tuition: EUR 22,320 per year.",
+      "deadlineNote": "September 2027 reference for non-EU/EEA applicants: submit Studielink and Osiris applications before 1 May 2027. Check the programme for intake exceptions. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.utwente.nl/en/education/master/programmes/interaction-technology/",
+      "academicRequirement": "Relevant research-university bachelor’s with applicable programming, technical and human-technology preparation.",
+      "applicationFeeNote": null,
+      "documentsNote": "Submit bachelor’s certificate or graduation statement, transcript, accepted English evidence and the programme’s requested supporting material.",
+      "researchNote": "The degree combines interactive technology research and a graduation project.",
+      "applicationUrl": "https://www.studielink.nl/",
+      "scholarshipSlugs": [
+        "university-twente-scholarship",
+        "kipaji-university-of-twente-scholarship"
+      ],
+      "sources": [
+        {
+          "url": "https://www.utwente.nl/en/education/master/programmes/interaction-technology/",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.utwente.nl/en/education/master/programmes/interaction-technology/admission-application/admission-international/",
+          "covers": "Degree and English requirements for international applicants"
+        },
+        {
+          "url": "https://www.utwente.nl/en/education/master/programmes/embedded-systems/tuition-fees/",
+          "covers": "2027/28 institutional tuition"
+        },
+        {
+          "url": "https://www.utwente.nl/en/education/master/application-admission/application/required-documents-example/",
+          "covers": "International document checklist"
+        },
+        {
+          "url": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+          "covers": "Award scope and applicable cycle"
+        },
+        {
+          "url": "https://www.utwente.nl/.utwente_brochures/html/?token=3Ri6gbTupdO9obeVBnKjsdimu38Iiml7Mdo-egeVapW84qEIcsxyEkO8uwYyEC5qOVARqZXQNPFoksU.lGeLSNzEReoGZlVM.D0d7PrQF7FUnzk7jpOkMPQ",
+          "covers": "September 2027 timeline reference"
+        },
+        {
+          "url": "https://www.utwente.nl/en/itc/education/study-costs/scholarships/scholarship-finder/kipaji-scholarship/",
+          "covers": "Eligible nationalities and requirement to receive the University of Twente Scholarship"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "vrije-universiteit-amsterdam-artificial-intelligence",
+      "name": "Artificial Intelligence",
+      "universitySlug": "vrije-universiteit-amsterdam",
+      "degree": "MSc",
+      "discipline": "Artificial Intelligence",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Provide one of the approved English qualifications in VU’s published master’s language guidance.",
+      "tuitionNote": "The institutional rate depends on the programme and academic year. See the published fee table.",
+      "deadlineNote": "Review the international application dates for the intended intake. Autumn 2028 dates and requirements are pending.",
+      "url": "https://vu.nl/en/education/master/artificial-intelligence",
+      "academicRequirement": "Research-university bachelor’s in AI or comparable preparation; the university assesses computing, AI, mathematics and related subject coverage.",
+      "applicationFeeNote": "EUR 100 non-refundable for applicants with an international degree. Pay once for multiple VU applications.",
+      "documentsNote": "Submit the required academic records, proof of English and the programme’s supporting documents through the VU dashboard.",
+      "researchNote": "Work in AI methods and applications includes a research project and thesis.",
+      "applicationUrl": "https://www.studielink.nl/",
+      "scholarshipSlugs": [
+        "vu-fellowship-programme"
+      ],
+      "sources": [
+        {
+          "url": "https://vu.nl/en/education/master/artificial-intelligence",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://vu.nl/en/education/master/artificial-intelligence/admissions",
+          "covers": "Programme requirements and application process"
+        },
+        {
+          "url": "https://vu.nl/en/education/more-about/language-proficiency-requirements-master",
+          "covers": "Recognised English qualifications"
+        },
+        {
+          "url": "https://vu.nl/en/education/more-about/tuition-fee-rates-masters",
+          "covers": "Institutional tuition rates"
+        },
+        {
+          "url": "https://vu.nl/en/education/more-about/incoming-master-scholarships",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "vrije-universiteit-amsterdam-information-sciences",
+      "name": "Information Sciences",
+      "universitySlug": "vrije-universiteit-amsterdam",
+      "degree": "MSc",
+      "discipline": "Information Systems",
+      "durationMonths": 12,
+      "credits": 60,
+      "language": "English",
+      "englishRequirement": "Provide one of the approved English qualifications in VU’s published master’s language guidance.",
+      "tuitionNote": "The institutional rate depends on the programme and academic year. See the published fee table.",
+      "deadlineNote": "Review the international application dates for the intended intake. Autumn 2028 dates and requirements are pending.",
+      "url": "https://vu.nl/en/education/master/information-sciences",
+      "academicRequirement": "Research-university bachelor’s in information science, computer science or a closely related subject, with documented preparation for the proposed master’s.",
+      "applicationFeeNote": "EUR 100 non-refundable for applicants with an international degree. Pay once for multiple VU applications.",
+      "documentsNote": "Submit the required academic records, proof of English and the programme’s supporting documents through the VU dashboard.",
+      "researchNote": "The one-year degree culminates in research work and a master’s thesis.",
+      "applicationUrl": "https://www.studielink.nl/",
+      "scholarshipSlugs": [
+        "vu-fellowship-programme"
+      ],
+      "sources": [
+        {
+          "url": "https://vu.nl/en/education/master/information-sciences",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://vu.nl/en/education/master/information-sciences/admissions",
+          "covers": "Programme requirements and application process"
+        },
+        {
+          "url": "https://vu.nl/en/education/more-about/language-proficiency-requirements-master",
+          "covers": "Recognised English qualifications"
+        },
+        {
+          "url": "https://vu.nl/en/education/more-about/tuition-fee-rates-masters",
+          "covers": "Institutional tuition rates"
+        },
+        {
+          "url": "https://vu.nl/en/education/more-about/incoming-master-scholarships",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "radboud-university-computing-science",
+      "name": "Computing Science",
+      "universitySlug": "radboud-university",
+      "degree": "MSc",
+      "discipline": "Computer Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "2025/26 Computing Science regulations: IELTS Academic 6.5 overall, at least 6.0 for each section and 6.5 in writing.",
+      "tuitionNote": "2027/28 example for the Data Science and AI specialisation: EUR 19,555 institutional tuition for non-EEA students.",
+      "deadlineNote": "Review the start date and international deadline for the chosen Computing Science specialisation. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.ru.nl/en/education/masters/computing-science",
+      "academicRequirement": "Relevant research-university bachelor’s in computing or equivalent and subject knowledge for the chosen specialisation.",
+      "applicationFeeNote": "EUR 100 for applicants with international prior education under the current policy.",
+      "documentsNote": "Start in Studielink, then submit academic records, English proof and programme-specific evidence in the university’s application system.",
+      "researchNote": "Specialisations include Data Science and AI and Cyber Security and AI.",
+      "applicationUrl": "https://www.studielink.nl/",
+      "scholarshipSlugs": [
+        "radboud-scholarship-programme"
+      ],
+      "sources": [
+        {
+          "url": "https://www.ru.nl/en/education/masters/computing-science",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.ru.nl/en/education/masters/data-science-and-ai/admission-and-application",
+          "covers": "International degree and language criteria"
+        },
+        {
+          "url": "https://www.ru.nl/en/education/application-and-admission/application-fee-for-non-dutch-prior-education",
+          "covers": "Application fee"
+        },
+        {
+          "url": "https://www.ru.nl/en/education/masters/data-science-and-ai/tuition",
+          "covers": "2027/28 tuition"
+        },
+        {
+          "url": "https://www.ru.nl/sites/default/files/2025-08/20250806-oer-25-26-ma-computing-science_eng-gb.pdf",
+          "covers": "2025/26 language regulations"
+        },
+        {
+          "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "radboud-university-artificial-intelligence",
+      "name": "Artificial Intelligence",
+      "universitySlug": "radboud-university",
+      "degree": "MSc",
+      "discipline": "Artificial Intelligence",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Published Human Centered Intelligent Systems route: IELTS Academic 7.0 overall, at least 6.5 in each component. Review the language rules for your specialisation.",
+      "tuitionNote": null,
+      "deadlineNote": "Review the start date and international deadline for the chosen AI specialisation. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.ru.nl/en/education/masters/artificial-intelligence",
+      "academicRequirement": "Research-university bachelor’s in AI or suitable equivalent. Applicants from a related field need the subject preparation set out for the selected specialisation.",
+      "applicationFeeNote": "EUR 100 for applicants with international prior education under the current policy.",
+      "documentsNote": "Start in Studielink, then submit academic records, English proof and programme-specific evidence in the university’s application system.",
+      "researchNote": "Research-oriented coursework and a master’s thesis in the chosen AI specialisation.",
+      "applicationUrl": "https://www.studielink.nl/",
+      "scholarshipSlugs": [
+        "radboud-scholarship-programme"
+      ],
+      "sources": [
+        {
+          "url": "https://www.ru.nl/en/education/masters/artificial-intelligence",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.ru.nl/en/education/masters/human-centered-intelligent-systems/admission-and-application",
+          "covers": "International degree and language criteria"
+        },
+        {
+          "url": "https://www.ru.nl/en/education/application-and-admission/application-fee-for-non-dutch-prior-education",
+          "covers": "Application fee"
+        },
+        {
+          "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-amsterdam-artificial-intelligence",
+      "name": "Artificial Intelligence",
+      "universitySlug": "university-of-amsterdam",
+      "degree": "MSc",
+      "discipline": "Artificial Intelligence",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "The programme publishes an IELTS Academic route. Only approved in-centre versions are accepted.",
+      "tuitionNote": "The institutional rate depends on the faculty and academic year. See the UvA fee table.",
+      "deadlineNote": "Review the deadline for the specific degree or track and the applicant’s qualification route. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.uva.nl/en/masters/masters-programmes/artificial-intelligence",
+      "academicRequirement": "Research-university bachelor’s in a relevant discipline with the required AI, computing and mathematics coursework.",
+      "applicationFeeNote": null,
+      "documentsNote": "Start the enrolment request in Studielink and submit the academic, language and programme-specific evidence required in the application portal.",
+      "researchNote": "The two-year degree includes advanced AI electives and a research project.",
+      "applicationUrl": "https://www.studielink.nl/",
+      "scholarshipSlugs": [
+        "uva-science-amsterdam-merit-scholarship"
+      ],
+      "sources": [
+        {
+          "url": "https://www.uva.nl/en/masters/masters-programmes/artificial-intelligence",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.uva.nl/en/masters/masters-programmes/artificial-intelligence/application-and-admission",
+          "covers": "Academic admission, language evidence and application process"
+        },
+        {
+          "url": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees",
+          "covers": "Institutional tuition rates"
+        },
+        {
+          "url": "https://www.uva.nl/en/masters/masters-programmes/artificial-intelligence/application-and-admission/english-language-requirements",
+          "covers": "Accepted IELTS Academic tests and minimum scores"
+        },
+        {
+          "url": "https://www.uva.nl/en/education/fees-and-funding/masters-scholarships-and-loans/science",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-amsterdam-software-engineering",
+      "name": "Software Engineering",
+      "universitySlug": "university-of-amsterdam",
+      "degree": "MSc",
+      "discipline": "Software Engineering",
+      "durationMonths": 12,
+      "credits": 60,
+      "language": "English",
+      "englishRequirement": "Check the English language requirements for the chosen programme and track.",
+      "tuitionNote": "The institutional rate depends on the faculty and academic year. See the UvA fee table.",
+      "deadlineNote": "Review the deadline for the specific degree or track and the applicant’s qualification route. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.uva.nl/en/masters/masters-programmes/software-engineering",
+      "academicRequirement": "A relevant academic bachelor’s covering the required computing and software foundations. Check the foreign-prior-education assessment route.",
+      "applicationFeeNote": null,
+      "documentsNote": "Start the enrolment request in Studielink and submit the academic, language and programme-specific evidence required in the application portal.",
+      "researchNote": "A focused one-year degree with a software engineering thesis project.",
+      "applicationUrl": "https://www.studielink.nl/",
+      "scholarshipSlugs": [],
+      "sources": [
+        {
+          "url": "https://www.uva.nl/en/masters/masters-programmes/software-engineering",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.uva.nl/en/masters/masters-programmes/software-engineering/application-and-admission",
+          "covers": "Academic admission, language evidence and application process"
+        },
+        {
+          "url": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees",
+          "covers": "Institutional tuition rates"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-amsterdam-information-studies",
+      "name": "Information Studies",
+      "universitySlug": "university-of-amsterdam",
+      "degree": "MSc",
+      "discipline": "Information Systems",
+      "durationMonths": 12,
+      "credits": 60,
+      "language": "English",
+      "englishRequirement": "Check the English language requirements for the chosen programme and track.",
+      "tuitionNote": "The institutional rate depends on the faculty and academic year. See the UvA fee table.",
+      "deadlineNote": "Review the deadline for the specific degree or track and the applicant’s qualification route. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.uva.nl/en/masters/masters-programmes/information-studies",
+      "academicRequirement": "The university assesses the relevance of the bachelor’s, computing or methods preparation and the requirements for the chosen track.",
+      "applicationFeeNote": null,
+      "documentsNote": "Start the enrolment request in Studielink and submit the academic, language and programme-specific evidence required in the application portal.",
+      "researchNote": "Research and project work depend on the selected Information Studies track.",
+      "applicationUrl": "https://www.studielink.nl/",
+      "scholarshipSlugs": [],
+      "sources": [
+        {
+          "url": "https://www.uva.nl/en/masters/masters-programmes/information-studies",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.uva.nl/en/masters/masters-programmes/information-studies/application-and-admission",
+          "covers": "Academic admission, language evidence and application process"
+        },
+        {
+          "url": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees",
+          "covers": "Institutional tuition rates"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-groningen-artificial-intelligence",
+      "name": "Artificial Intelligence",
+      "universitySlug": "university-of-groningen",
+      "degree": "MSc",
+      "discipline": "Artificial Intelligence",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "The faculty’s approved English tests are listed in the language requirements.",
+      "tuitionNote": "2027/28 non-EU/EEA tuition: EUR 24,900 for the academic year.",
+      "deadlineNote": "September 2027 reference: apply by 1 May 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.rug.nl/masters/artificial-intelligence/?lang=en",
+      "academicRequirement": "An academic bachelor’s in AI or a related field with calculus, linear algebra, probability and statistics, programming, machine learning, logic, neural networks and research methods. Admission includes selection.",
+      "applicationFeeNote": "EUR 100 where the foreign-qualification fee policy applies.",
+      "documentsNote": "Degree or expected completion proof, transcripts, English evidence and programme-specific supporting material.",
+      "researchNote": "Project work covers several AI themes and leads to a research project.",
+      "applicationUrl": "https://www.studielink.nl/",
+      "scholarshipSlugs": [
+        "groningen-eric-bleumink-fellowship"
+      ],
+      "sources": [
+        {
+          "url": "https://www.rug.nl/masters/artificial-intelligence/?lang=en",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.rug.nl/fse/education/admission-and-application/apply-msc/?lang=en",
+          "covers": "International admissions"
+        },
+        {
+          "url": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/non-dutch-qualification/language-requirements",
+          "covers": "Language testing"
+        },
+        {
+          "url": "https://www.rug.nl/education/documents/international-guide.pdf",
+          "covers": "Application fee"
+        },
+        {
+          "url": "https://www.rug.nl/education/scholarships/eric-bleumink-fellowship?lang=en",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-groningen-computing-science",
+      "name": "Computing Science",
+      "universitySlug": "university-of-groningen",
+      "degree": "MSc",
+      "discipline": "Computer Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "The faculty’s approved English tests are listed in the language requirements.",
+      "tuitionNote": "2027/28 non-EU/EEA tuition: EUR 24,900 for the academic year.",
+      "deadlineNote": "September 2027 reference: apply by 1 May 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.rug.nl/masters/computing-science/?lang=en",
+      "academicRequirement": "A relevant academic bachelor’s. The Admissions Board assesses whether prior coursework meets the level and subject requirements.",
+      "applicationFeeNote": "EUR 100 where the foreign-qualification fee policy applies.",
+      "documentsNote": "Degree or expected completion proof, transcripts, English evidence and programme-specific supporting material.",
+      "researchNote": "Research and thesis work in a chosen computing specialisation.",
+      "applicationUrl": "https://www.studielink.nl/",
+      "scholarshipSlugs": [
+        "groningen-eric-bleumink-fellowship"
+      ],
+      "sources": [
+        {
+          "url": "https://www.rug.nl/masters/computing-science/?lang=en",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.rug.nl/fse/education/admission-and-application/apply-msc/?lang=en",
+          "covers": "International admissions"
+        },
+        {
+          "url": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/non-dutch-qualification/language-requirements",
+          "covers": "Language testing"
+        },
+        {
+          "url": "https://www.rug.nl/education/documents/international-guide.pdf",
+          "covers": "Application fee"
+        },
+        {
+          "url": "https://www.rug.nl/education/scholarships/eric-bleumink-fellowship?lang=en",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "maastricht-university-artificial-intelligence",
+      "name": "Artificial Intelligence",
+      "universitySlug": "maastricht-university",
+      "degree": "MSc",
+      "discipline": "Artificial Intelligence",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": null,
+      "tuitionNote": "2027/28 non-EU/EEA institutional tuition: EUR 25,500 per year.",
+      "deadlineNote": "September 2027 reference: Studielink opened 1 October 2026. Non-EU/EEA submissions close 1 May 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.maastrichtuniversity.nl/education/master/programmes/artificial-intelligence",
+      "academicRequirement": "Relevant bachelor’s or comparable prior preparation. Check the criteria for your previous course of study.",
+      "applicationFeeNote": null,
+      "documentsNote": "Provide academic records, identity evidence and any documentation applicable to your previous qualifications in MyApplication.",
+      "researchNote": "Applied and theoretical AI coursework and a thesis.",
+      "applicationUrl": "https://www.studielink.nl/",
+      "scholarshipSlugs": [],
+      "sources": [
+        {
+          "url": "https://www.maastrichtuniversity.nl/education/master/programmes/artificial-intelligence",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.maastrichtuniversity.nl/education/master/programmes/artificial-intelligence/admission-requirements",
+          "covers": "Published 2027 admissions"
+        },
+        {
+          "url": "https://www.maastrichtuniversity.nl/education/master/programmes/artificial-intelligence/tuition-fees",
+          "covers": "2027/28 fees"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "maastricht-university-data-science-decision-making",
+      "name": "Data Science for Decision Making",
+      "universitySlug": "maastricht-university",
+      "degree": "MSc",
+      "discipline": "Data Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": null,
+      "tuitionNote": "2027/28 non-EU/EEA institutional tuition: EUR 25,500 per year.",
+      "deadlineNote": "September 2027 reference: Studielink opened 1 October 2026. Non-EU/EEA submissions close 1 May 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.maastrichtuniversity.nl/education/master/programmes/data-science-decision-making",
+      "academicRequirement": "Relevant academic bachelor’s with mathematical and computing preparation, assessed by the Admissions Board.",
+      "applicationFeeNote": null,
+      "documentsNote": "Provide academic records, identity evidence and any documentation applicable to your previous qualifications in MyApplication.",
+      "researchNote": "Mathematical modelling and data science research leading to a thesis.",
+      "applicationUrl": "https://www.studielink.nl/",
+      "scholarshipSlugs": [],
+      "sources": [
+        {
+          "url": "https://www.maastrichtuniversity.nl/education/master/programmes/data-science-decision-making",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.maastrichtuniversity.nl/education/master/programmes/data-science-decision-making/admission-requirements",
+          "covers": "Published 2027 admissions"
+        },
+        {
+          "url": "https://www.maastrichtuniversity.nl/education/master/programmes/data-science-decision-making/tuition-fees",
+          "covers": "2027/28 fees"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "ku-leuven-engineering-computer-science",
+      "name": "Master of Engineering: Computer Science",
+      "universitySlug": "ku-leuven",
+      "degree": "Master of Engineering",
+      "discipline": "Computer Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Faculty guideline: IELTS 7.0 overall with at least 6.5 in each component.",
+      "tuitionNote": "Use the programme’s official tuition calculator to check the applicable rate.",
+      "deadlineNote": "Check the non-EEA due date in the programme’s admissions system. Autumn 2028 dates and requirements are pending.",
+      "url": "https://eng.kuleuven.be/en/study/masters/computer-science",
+      "academicRequirement": "Relevant engineering or academic computing bachelor’s with sufficient prior coursework. KU Leuven evaluates non-Flemish degrees.",
+      "applicationFeeNote": "EUR 120 per degree-seeking application.",
+      "documentsNote": "Supply prior degree certificates, transcripts and applicable programme and language evidence.",
+      "researchNote": "Includes advanced software projects and thesis work.",
+      "applicationUrl": "https://www.kuleuven.be/english/apply/application-instructions/apply-to-kuleuven",
+      "scholarshipSlugs": [
+        "flanders-master-mind-kuleuven"
+      ],
+      "sources": [
+        {
+          "url": "https://eng.kuleuven.be/en/study/masters/computer-science",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.kuleuven.be/english/apply/application-instructions/apply-to-kuleuven",
+          "covers": "Official application"
+        },
+        {
+          "url": "https://www.kuleuven.be/english/study/apply/requested-documents/application-fee",
+          "covers": "Application fee"
+        },
+        {
+          "url": "https://www.kuleuven.be/scholarships/year/2027-2028/eligible-programmes-2027-2028",
+          "covers": "2027/28 Master Mind eligible programmes"
+        },
+        {
+          "url": "https://eng.kuleuven.be/en/study/masters/computer-science/applications",
+          "covers": "Programme applications"
+        },
+        {
+          "url": "https://eng.kuleuven.be/en/study/prospective-students/degree-seeking-students",
+          "covers": "Faculty IELTS and non-EEA guidance"
+        },
+        {
+          "url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "ku-leuven-advanced-artificial-intelligence",
+      "name": "Master of Artificial Intelligence",
+      "universitySlug": "ku-leuven",
+      "degree": "Advanced MSc",
+      "discipline": "Artificial Intelligence",
+      "durationMonths": 12,
+      "credits": 60,
+      "language": "English",
+      "englishRequirement": "Submit the English evidence specified in the advanced master’s application guidance.",
+      "tuitionNote": "Use the programme’s official tuition calculator to check the applicable rate.",
+      "deadlineNote": "Check the non-EEA due date in the programme’s admissions system. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.kuleuven.be/programmes/master-artificial-intelligence/index.html",
+      "academicRequirement": "Advanced master’s. Normally requires an existing master’s or an accepted equivalent academic qualification, with appropriate preparation for the chosen option.",
+      "applicationFeeNote": "EUR 120 per degree-seeking application.",
+      "documentsNote": "Supply prior degree certificates, transcripts and applicable programme and language evidence.",
+      "researchNote": "Research and thesis work in the selected AI option.",
+      "applicationUrl": "https://www.kuleuven.be/english/apply/application-instructions/apply-to-kuleuven",
+      "scholarshipSlugs": [
+        "flanders-master-mind-kuleuven"
+      ],
+      "sources": [
+        {
+          "url": "https://www.kuleuven.be/programmes/master-artificial-intelligence/index.html",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.kuleuven.be/english/apply/application-instructions/apply-to-kuleuven",
+          "covers": "Official application"
+        },
+        {
+          "url": "https://www.kuleuven.be/english/study/apply/requested-documents/application-fee",
+          "covers": "Application fee"
+        },
+        {
+          "url": "https://www.kuleuven.be/scholarships/year/2027-2028/eligible-programmes-2027-2028",
+          "covers": "2027/28 Master Mind eligible programmes"
+        },
+        {
+          "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_51016880/toelatingsvoorwaarden",
+          "covers": "Programme entry criteria"
+        },
+        {
+          "url": "https://wms.cs.kuleuven.be/cs/studeren/master-artificial-intelligence/MAI_SIP/faq",
+          "covers": "Advanced degree prerequisites"
+        },
+        {
+          "url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "universite-paris-saclay-artificial-intelligence",
+      "name": "Computer Science – Artificial Intelligence",
+      "universitySlug": "universite-paris-saclay",
+      "degree": "MSc",
+      "discipline": "Artificial Intelligence",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "English-taught pathway. Consult the call for accepted language evidence.",
+      "tuitionNote": "Fees and exemptions depend on programme and cohort. Check the university’s published schedule.",
+      "deadlineNote": "2026 M1 reference: 17 February to 16 March 2026 for the published round. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.universite-paris-saclay.fr/en/education/masters-degree/computer-science/m1-artificial-intelligence",
+      "academicRequirement": "A relevant undergraduate degree and preparation in computing, mathematics and AI-related subjects for M1. M2 has its own application criteria.",
+      "applicationFeeNote": null,
+      "documentsNote": "Supply degree records and the required programme self-assessment. Verify the platform used for your residence and chosen course.",
+      "researchNote": "The pathway has M1 and M2 study. Research training continues through the M2 curriculum and internship.",
+      "applicationUrl": "https://www.universite-paris-saclay.fr/en/admission/etudiants-internationaux/international-students-applying-masters-degree",
+      "scholarshipSlugs": [
+        "paris-saclay-international-masters-scholarship"
+      ],
+      "sources": [
+        {
+          "url": "https://www.universite-paris-saclay.fr/en/education/masters-degree/computer-science/m1-artificial-intelligence",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.universite-paris-saclay.fr/en/education/masters-degree/computer-science/m2-artificial-intelligence",
+          "covers": "M2 study pathway"
+        },
+        {
+          "url": "https://www.universite-paris-saclay.fr/en/admission/etudiants-internationaux/international-students-applying-masters-degree",
+          "covers": "International applications"
+        },
+        {
+          "url": "https://www.universite-paris-saclay.fr/en/admission/tuition-fees",
+          "covers": "Tuition and exemptions"
+        },
+        {
+          "url": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "epfl-computer-science",
+      "name": "Computer Science",
+      "universitySlug": "epfl",
+      "degree": "MSc",
+      "discipline": "Computer Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "EPFL recommends English C1. The general application guidance treats language scores as supplementary material.",
+      "tuitionNote": "Published semester bill: CHF 2,240 for students subject to the higher foreign-student rate or CHF 780 at the standard rate.",
+      "deadlineNote": "Published recurring deadlines: 15 December and 31 March. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.epfl.ch/education/master/programs/computer-science/",
+      "academicRequirement": "Bachelor’s in computer science or a related field. EPFL assesses programme fit, grades and references.",
+      "applicationFeeNote": "CHF 150 for a foreign bachelor’s degree.",
+      "documentsNote": "Submit degree evidence, transcripts and supporting statement. External applicants normally supply contact details for three academic referees.",
+      "researchNote": "The 120-credit curriculum includes a 30-credit master’s project.",
+      "applicationUrl": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/online-application/",
+      "scholarshipSlugs": [
+        "epfl-master-excellence-fellowship"
+      ],
+      "sources": [
+        {
+          "url": "https://www.epfl.ch/education/master/programs/computer-science/",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/",
+          "covers": "General admission"
+        },
+        {
+          "url": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/online-application/",
+          "covers": "Fee, dates and documents"
+        },
+        {
+          "url": "https://www.epfl.ch/education/studies/en/rules-and-procedures/study-taxes/tuition-fee-other-fees/",
+          "covers": "Semester charges"
+        },
+        {
+          "url": "https://www.epfl.ch/campus/services/internal-trainings/language-centre/language-tests-and-questions/languages-taught-and-international-tests/",
+          "covers": "Recommended language level"
+        },
+        {
+          "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "epfl-data-science",
+      "name": "Data Science",
+      "universitySlug": "epfl",
+      "degree": "MSc",
+      "discipline": "Data Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "EPFL recommends English C1. The general application guidance treats language scores as supplementary material.",
+      "tuitionNote": "Published semester bill: CHF 2,240 for students subject to the higher foreign-student rate or CHF 780 at the standard rate.",
+      "deadlineNote": "Published recurring deadlines: 15 December and 31 March. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.epfl.ch/education/master/programs/data-science/",
+      "academicRequirement": "Relevant bachelor’s in computer science or communication systems with excellent academic records. EPFL assesses the external application dossier.",
+      "applicationFeeNote": "CHF 150 for a foreign bachelor’s degree.",
+      "documentsNote": "Submit degree evidence, transcripts and supporting statement. External applicants normally supply contact details for three academic referees.",
+      "researchNote": "Advanced project and thesis work in data science.",
+      "applicationUrl": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/online-application/",
+      "scholarshipSlugs": [
+        "epfl-master-excellence-fellowship"
+      ],
+      "sources": [
+        {
+          "url": "https://www.epfl.ch/education/master/programs/data-science/",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/",
+          "covers": "General admission"
+        },
+        {
+          "url": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/online-application/",
+          "covers": "Fee, dates and documents"
+        },
+        {
+          "url": "https://www.epfl.ch/education/studies/en/rules-and-procedures/study-taxes/tuition-fee-other-fees/",
+          "covers": "Semester charges"
+        },
+        {
+          "url": "https://www.epfl.ch/campus/services/internal-trainings/language-centre/language-tests-and-questions/languages-taught-and-international-tests/",
+          "covers": "Recommended language level"
+        },
+        {
+          "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "epfl-communication-systems",
+      "name": "Communication Systems",
+      "universitySlug": "epfl",
+      "degree": "MSc",
+      "discipline": "Computer Networks",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "EPFL recommends English C1. The general application guidance treats language scores as supplementary material.",
+      "tuitionNote": "Published semester bill: CHF 2,240 for students subject to the higher foreign-student rate or CHF 780 at the standard rate.",
+      "deadlineNote": "Published recurring deadlines: 15 December and 31 March. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.epfl.ch/schools/ic/communication-systems-msc/",
+      "academicRequirement": "A related bachelor’s in communications, computing, mathematics or electrical engineering, assessed by the university.",
+      "applicationFeeNote": "CHF 150 for a foreign bachelor’s degree.",
+      "documentsNote": "Submit degree evidence, transcripts and supporting statement. External applicants normally supply contact details for three academic referees.",
+      "researchNote": "Research project work and the possibility of an industry or lab placement.",
+      "applicationUrl": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/online-application/",
+      "scholarshipSlugs": [
+        "epfl-master-excellence-fellowship"
+      ],
+      "sources": [
+        {
+          "url": "https://www.epfl.ch/schools/ic/communication-systems-msc/",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/",
+          "covers": "General admission"
+        },
+        {
+          "url": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/online-application/",
+          "covers": "Fee, dates and documents"
+        },
+        {
+          "url": "https://www.epfl.ch/education/studies/en/rules-and-procedures/study-taxes/tuition-fee-other-fees/",
+          "covers": "Semester charges"
+        },
+        {
+          "url": "https://www.epfl.ch/campus/services/internal-trainings/language-centre/language-tests-and-questions/languages-taught-and-international-tests/",
+          "covers": "Recommended language level"
+        },
+        {
+          "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "tu-graz-computer-science",
+      "name": "Computer Science",
+      "universitySlug": "tu-graz",
+      "degree": "Dipl.-Ing. (MSc equivalent)",
+      "discipline": "Computer Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "TU Graz publishes IELTS Academic 7.0 for its C1 evidence route. Check the programme’s applicable language rule.",
+      "tuitionNote": "The published tuition exemption list includes Bangladeshi nationals. The Austrian Students’ Union fee remains payable.",
+      "deadlineNote": "2027/28 admissions registration: 15 October–15 December 2026. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.tugraz.at/en/studying-and-teaching/degree-and-certificate-programmes/masters-degree-programmes/computer-science",
+      "academicRequirement": "Relevant computing bachelor’s with programme-specific preparation. The Bangladesh bachelor’s-only route requires at least a four-year degree from an ENIC NARIC Section 1 institution and CGPA 3.75/4.0. There is a separate published route for a qualifying two-year master’s.",
+      "applicationFeeNote": null,
+      "documentsNote": "Submit degree evidence, transcript, curriculum and English evidence. Applicants with a Bangladesh bachelor’s must complete the required VFS Global competence check before applying.",
+      "researchNote": "Computer science research specialisations and thesis work.",
+      "applicationUrl": "https://online.tugraz.at/",
+      "scholarshipSlugs": [
+        "tu-graz-high-potentials-masters"
+      ],
+      "sources": [
+        {
+          "url": "https://www.tugraz.at/en/studying-and-teaching/degree-and-certificate-programmes/masters-degree-programmes/computer-science",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/admission/masters-programme-with-admission-procedure",
+          "covers": "Bangladesh eligibility, VFS check and admissions dates"
+        },
+        {
+          "url": "https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/admission/proof-of-english-language-competence",
+          "covers": "English evidence"
+        },
+        {
+          "url": "https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/financial-matters/tuition-fees-and-the-austrian-student-union-fee",
+          "covers": "Tuition exemption and student union fee"
+        },
+        {
+          "url": "https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/financial-matters/scholarships-for-students/scholarships-tu-graz-high-potentials",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "tu-graz-data-science",
+      "name": "Data Science",
+      "universitySlug": "tu-graz",
+      "degree": "Dipl.-Ing. (MSc equivalent)",
+      "discipline": "Data Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "TU Graz publishes IELTS Academic 7.0 for its C1 evidence route. Check the programme’s applicable language rule.",
+      "tuitionNote": "The published tuition exemption list includes Bangladeshi nationals. The Austrian Students’ Union fee remains payable.",
+      "deadlineNote": "2027/28 admissions registration: 15 October–15 December 2026. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.tugraz.at/en/studying-and-teaching/degree-and-certificate-programmes/masters-degree-programmes/data-science",
+      "academicRequirement": "Relevant mathematics, statistics and computing preparation assessed under the curriculum. The Bangladesh bachelor’s-only route requires at least a four-year degree from an ENIC NARIC Section 1 institution and CGPA 3.75/4.0. There is a separate published route for a qualifying two-year master’s.",
+      "applicationFeeNote": null,
+      "documentsNote": "Submit degree evidence, transcript, curriculum and English evidence. Applicants with a Bangladesh bachelor’s must complete the required VFS Global competence check before applying.",
+      "researchNote": "Thesis work in data science, statistics and machine learning.",
+      "applicationUrl": "https://online.tugraz.at/",
+      "scholarshipSlugs": [
+        "tu-graz-high-potentials-masters"
+      ],
+      "sources": [
+        {
+          "url": "https://www.tugraz.at/en/studying-and-teaching/degree-and-certificate-programmes/masters-degree-programmes/data-science",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/admission/masters-programme-with-admission-procedure",
+          "covers": "Bangladesh eligibility, VFS check and admissions dates"
+        },
+        {
+          "url": "https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/admission/proof-of-english-language-competence",
+          "covers": "English evidence"
+        },
+        {
+          "url": "https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/financial-matters/tuition-fees-and-the-austrian-student-union-fee",
+          "covers": "Tuition exemption and student union fee"
+        },
+        {
+          "url": "https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/financial-matters/scholarships-for-students/scholarships-tu-graz-high-potentials",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "tu-graz-software-engineering-and-management",
+      "name": "Software Engineering and Management",
+      "universitySlug": "tu-graz",
+      "degree": "Dipl.-Ing. (MSc equivalent)",
+      "discipline": "Software Engineering",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "TU Graz publishes IELTS Academic 7.0 for its C1 evidence route. Check the programme’s applicable language rule.",
+      "tuitionNote": "The published tuition exemption list includes Bangladeshi nationals. The Austrian Students’ Union fee remains payable.",
+      "deadlineNote": "2027/28 admissions registration: 15 October–15 December 2026. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.tugraz.at/en/studying-and-teaching/degree-and-certificate-programmes/masters-degree-programmes/software-engineering-and-management",
+      "academicRequirement": "Relevant computing or engineering first degree with the subject preparation in the curriculum. The Bangladesh bachelor’s-only route requires at least a four-year degree from an ENIC NARIC Section 1 institution and CGPA 3.75/4.0. There is a separate published route for a qualifying two-year master’s.",
+      "applicationFeeNote": null,
+      "documentsNote": "Submit degree evidence, transcript, curriculum and English evidence. Applicants with a Bangladesh bachelor’s must complete the required VFS Global competence check before applying.",
+      "researchNote": "Thesis work connecting software engineering and management.",
+      "applicationUrl": "https://online.tugraz.at/",
+      "scholarshipSlugs": [
+        "tu-graz-high-potentials-masters"
+      ],
+      "sources": [
+        {
+          "url": "https://www.tugraz.at/en/studying-and-teaching/degree-and-certificate-programmes/masters-degree-programmes/software-engineering-and-management",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/admission/masters-programme-with-admission-procedure",
+          "covers": "Bangladesh eligibility, VFS check and admissions dates"
+        },
+        {
+          "url": "https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/admission/proof-of-english-language-competence",
+          "covers": "English evidence"
+        },
+        {
+          "url": "https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/financial-matters/tuition-fees-and-the-austrian-student-union-fee",
+          "covers": "Tuition exemption and student union fee"
+        },
+        {
+          "url": "https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/financial-matters/scholarships-for-students/scholarships-tu-graz-high-potentials",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
     }
   ]
 }

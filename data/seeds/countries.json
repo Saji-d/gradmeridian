@@ -1,5 +1,5 @@
 {
-  "verifiedOn": "2026-11-25",
+  "verifiedOn": "2026-11-28",
   "items": [
     {
       "code": "DE",
@@ -253,6 +253,63 @@
         {
           "url": "https://moe.gov.sa/en/updates-and-media/updates/study-saudi-arabia",
           "covers": "Official study information"
+        }
+      ]
+    },
+    {
+      "code": "BE",
+      "slug": "belgium",
+      "name": "Belgium",
+      "region": "Europe",
+      "overview": "Belgium’s higher-education system is organised by its language communities. For Leuven, consult the official Study in Flanders guidance.",
+      "officialEducationUrl": "https://www.studyinflanders.be/",
+      "immigrationUrl": "https://diplomatie.belgium.be/en/travel-belgium/studying-belgium",
+      "sources": [
+        {
+          "url": "https://www.studyinflanders.be/",
+          "covers": "Official higher education guidance"
+        },
+        {
+          "url": "https://diplomatie.belgium.be/en/travel-belgium/studying-belgium",
+          "covers": "Official student immigration or residence guidance"
+        }
+      ]
+    },
+    {
+      "code": "FR",
+      "slug": "france",
+      "name": "France",
+      "region": "Europe",
+      "overview": "Campus France provides guidance on applying to French higher education and the Études en France procedure.",
+      "officialEducationUrl": "https://www.campusfrance.org/en/application-etudes-en-france-procedure",
+      "immigrationUrl": "https://www.france-visas.gouv.fr/etudiant",
+      "sources": [
+        {
+          "url": "https://www.campusfrance.org/en/application-etudes-en-france-procedure",
+          "covers": "Official higher education guidance"
+        },
+        {
+          "url": "https://www.france-visas.gouv.fr/etudiant",
+          "covers": "Official student immigration or residence guidance"
+        }
+      ]
+    },
+    {
+      "code": "AT",
+      "slug": "austria",
+      "name": "Austria",
+      "region": "Europe",
+      "overview": "Austria has universities and universities of applied sciences. The official study guide describes admissions and entry requirements.",
+      "officialEducationUrl": "https://www.migration.gv.at/en/living-and-working-in-austria/study-in-austria/index.html",
+      "immigrationUrl": "https://www.bmi.gv.at/312_en/33/start.html",
+      "sources": [
+        {
+          "url": "https://www.migration.gv.at/en/living-and-working-in-austria/study-in-austria/index.html",
+          "covers": "Official higher education guidance"
+        },
+        {
+          "url": "https://www.bmi.gv.at/312_en/33/start.html",
+          "covers": "Official student immigration or residence guidance"
         }
       ]
     }
