@@ -10,7 +10,9 @@ export const documentTypes = [
   "Passport", "Bachelor's degree certificate", "Academic transcripts", "School or college certificates",
   "English proficiency certificate", "Recommendation letters", "Statement of purpose", "Motivation letter",
   "Curriculum vitae", "Research proposal", "Employment certificates", "Professional portfolio",
-  "Programme-specific documents",
+  "Programme-specific documents", "Grading scale and course descriptions",
+  "Admission letter and tuition evidence", "Bank statements and funding letters",
+  "Marriage certificate and spouse passport", "Translations and legalisation", "Health insurance evidence",
 ] as const;
 
 const title = z.string().trim().min(1).max(180);

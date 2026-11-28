@@ -29,7 +29,7 @@ export default async function FamilyPage({ searchParams }: { searchParams: Promi
       date={family.verifiedOn} />
     <div className="visa-index">
       <div>
-    <p className="workspace-links"><Link href="/planner">Compare two-person study budgets</Link></p>
+    <p className="workspace-links"><Link href="/family/preparation">Country preparation guides</Link><Link href="/planner">Compare two-person study budgets</Link></p>
     <nav className="chips" aria-label="Spouse filters">{choices.map(([name, label]) =>
       <Link key={name} className="chip" prefetch={false} href={toggled(name)} aria-current={chosen.includes(name) ? "true" : undefined}>{label}</Link>)}</nav>
       </div>

@@ -87,3 +87,18 @@ test("preserves existing shortlists and clears them through the bookmark backup 
   await page.reload();
   await expect(page.getByRole("link", { name: /development-related postgraduate/i })).toHaveCount(0);
 });
+
+test("opens the preparation guides and retains a new checklist item", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/family");
+  await page.getByRole("link", { name: "Country preparation guides" }).click();
+  await expect(page.getByRole("heading", { name: "Country preparation guides" })).toBeVisible();
+  await page.getByRole("navigation", { name: "Preparation destinations" }).getByRole("link", { name: "Finland" }).click();
+  await expect(page).toHaveURL(/#FI$/);
+  await expect(page.getByRole("link", { name: "Bangladesh document legalisation" })).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
+  await page.getByRole("link", { name: "document checklist", exact: true }).click();
+  await page.getByRole("checkbox", { name: "Marriage certificate and spouse passport" }).check();
+  await page.reload();
+  await expect(page.getByRole("checkbox", { name: "Marriage certificate and spouse passport" })).toBeChecked();
+});
