@@ -85,7 +85,8 @@ export function ApplicationsWorkspace({ page, id: legacyId }: { page: Page; id?:
     </div>)}
     {page === "documents" && <section className="workspace-panel document-checklist">
       <h2>Reusable checklist</h2>
-      <p>Mark items you have prepared. Set each application’s requirements in its details.</p>
+      <p>Mark items you have prepared. Set each application’s requirements in its details. For permit and spouse documents, check the destination’s current instructions.</p>
+      <p className="workspace-links"><Link href="/family/preparation">Country preparation guides</Link></p>
       <ul className="workspace-event-list">{documentTypes.map((document) => <li key={document}>
         <label><input type="checkbox" checked={record.documents.includes(document)} onChange={(event) => {
           const checked = event.target.checked;

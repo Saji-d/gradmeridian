@@ -45,3 +45,8 @@ Spouse-friendly destination, spouse work rights, maximum application fee, person
 - This roadmap is not evidence that a phase is complete.
 
 See [data sources](DATA_SOURCES.md) and the [product audit](PRODUCT_AUDIT.md).
+
+## Bangladesh preparation and funding leads
+
+- Public Lattu reference review and reuse decision completed on 2026-11-28. Canada, Finland and Germany preparation guides cover application documents, household evidence, spouse routes, work during and after study, and separate permanent-residence pathways. The application checklist includes supporting documents for these steps. [Review and source decisions](LATTU_REVIEW.md)
+- Verify priority-country funding gaps against provider calls. Keep future cycles pending and publish any verified new award through the catalogue rehearsal and backup gates.

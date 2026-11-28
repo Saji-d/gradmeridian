@@ -9,6 +9,7 @@ const pages = [
   ["/", "Study Abroad workspace"],
   ["/scholarships?q=daad", "Development-Related Postgraduate Courses"],
   ["/scholarships/family-shortlist", "Spouse-friendly and fully funded shortlist"],
+  ["/family/preparation", "Country preparation guides"],
   ["/universities", "Universities"],
   ["/programs", "Programs"],
   ["/ielts", "IELTS Academy"],
