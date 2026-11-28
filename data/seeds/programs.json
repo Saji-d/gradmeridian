@@ -3803,7 +3803,7 @@
       "language": "English",
       "englishRequirement": "Academic IELTS 6.5 overall and at least 6.0 in each section under the reviewed admissions guidance.",
       "tuitionNote": "2027/28 institutional higher-rate tuition: EUR 22,320 per year.",
-      "deadlineNote": "Check the applicable start date and international deadline on the programme’s admissions page. Autumn 2028 dates and requirements are pending.",
+      "deadlineNote": "September 2027 reference for non-EU/EEA applicants: submit Studielink and Osiris applications before 1 May 2027. Check the programme for intake exceptions. Autumn 2028 dates and requirements are pending.",
       "url": "https://www.utwente.nl/en/education/master/programmes/computer-science/",
       "academicRequirement": "Relevant research-university bachelor’s in computer science or equivalent with the specified prior computing and mathematics preparation.",
       "applicationFeeNote": null,
@@ -3811,7 +3811,8 @@
       "researchNote": "The programme provides opportunities for research-oriented specialisations and a graduation project.",
       "applicationUrl": "https://www.studielink.nl/",
       "scholarshipSlugs": [
-        "university-twente-scholarship"
+        "university-twente-scholarship",
+        "kipaji-university-of-twente-scholarship"
       ],
       "sources": [
         {
@@ -3833,6 +3834,14 @@
         {
           "url": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
           "covers": "Award scope and applicable cycle"
+        },
+        {
+          "url": "https://www.utwente.nl/.utwente_brochures/html/?token=3Ri6gbTupdO9obeVBnKjsdimu38Iiml7Mdo-egeVapW84qEIcsxyEkO8uwYyEC5qOVARqZXQNPFoksU.lGeLSNzEReoGZlVM.D0d7PrQF7FUnzk7jpOkMPQ",
+          "covers": "September 2027 timeline reference"
+        },
+        {
+          "url": "https://www.utwente.nl/en/itc/education/study-costs/scholarships/scholarship-finder/kipaji-scholarship/",
+          "covers": "Eligible nationalities and requirement to receive the University of Twente Scholarship"
         }
       ],
       "verifiedOn": "2026-11-28"
@@ -3848,7 +3857,7 @@
       "language": "English",
       "englishRequirement": "Academic IELTS 6.5 overall and at least 6.0 in each section under the reviewed admissions guidance.",
       "tuitionNote": "2027/28 institutional higher-rate tuition: EUR 22,320 per year.",
-      "deadlineNote": "Check the applicable start date and international deadline on the programme’s admissions page. Autumn 2028 dates and requirements are pending.",
+      "deadlineNote": "September 2027 reference for non-EU/EEA applicants: submit Studielink and Osiris applications before 1 May 2027. Check the programme for intake exceptions. Autumn 2028 dates and requirements are pending.",
       "url": "https://www.utwente.nl/en/education/master/programmes/embedded-systems/",
       "academicRequirement": "Relevant bachelor’s in electrical engineering, computer science or an equivalent discipline with preparation in hardware and software.",
       "applicationFeeNote": null,
@@ -3856,7 +3865,8 @@
       "researchNote": "Thesis work applies methods for the design of embedded computing systems.",
       "applicationUrl": "https://www.studielink.nl/",
       "scholarshipSlugs": [
-        "university-twente-scholarship"
+        "university-twente-scholarship",
+        "kipaji-university-of-twente-scholarship"
       ],
       "sources": [
         {
@@ -3878,6 +3888,14 @@
         {
           "url": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
           "covers": "Award scope and applicable cycle"
+        },
+        {
+          "url": "https://www.utwente.nl/.utwente_brochures/html/?token=3Ri6gbTupdO9obeVBnKjsdimu38Iiml7Mdo-egeVapW84qEIcsxyEkO8uwYyEC5qOVARqZXQNPFoksU.lGeLSNzEReoGZlVM.D0d7PrQF7FUnzk7jpOkMPQ",
+          "covers": "September 2027 timeline reference"
+        },
+        {
+          "url": "https://www.utwente.nl/en/itc/education/study-costs/scholarships/scholarship-finder/kipaji-scholarship/",
+          "covers": "Eligible nationalities and requirement to receive the University of Twente Scholarship"
         }
       ],
       "verifiedOn": "2026-11-28"
@@ -3893,7 +3911,7 @@
       "language": "English",
       "englishRequirement": "Academic IELTS 6.5 overall and at least 6.0 in each section under the reviewed admissions guidance.",
       "tuitionNote": "2027/28 institutional higher-rate tuition: EUR 22,320 per year.",
-      "deadlineNote": "Check the applicable start date and international deadline on the programme’s admissions page. Autumn 2028 dates and requirements are pending.",
+      "deadlineNote": "September 2027 reference for non-EU/EEA applicants: submit Studielink and Osiris applications before 1 May 2027. Check the programme for intake exceptions. Autumn 2028 dates and requirements are pending.",
       "url": "https://www.utwente.nl/en/education/master/programmes/interaction-technology/",
       "academicRequirement": "Relevant research-university bachelor’s with applicable programming, technical and human-technology preparation.",
       "applicationFeeNote": null,
@@ -3901,7 +3919,8 @@
       "researchNote": "The degree combines interactive technology research and a graduation project.",
       "applicationUrl": "https://www.studielink.nl/",
       "scholarshipSlugs": [
-        "university-twente-scholarship"
+        "university-twente-scholarship",
+        "kipaji-university-of-twente-scholarship"
       ],
       "sources": [
         {
@@ -3923,6 +3942,14 @@
         {
           "url": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
           "covers": "Award scope and applicable cycle"
+        },
+        {
+          "url": "https://www.utwente.nl/.utwente_brochures/html/?token=3Ri6gbTupdO9obeVBnKjsdimu38Iiml7Mdo-egeVapW84qEIcsxyEkO8uwYyEC5qOVARqZXQNPFoksU.lGeLSNzEReoGZlVM.D0d7PrQF7FUnzk7jpOkMPQ",
+          "covers": "September 2027 timeline reference"
+        },
+        {
+          "url": "https://www.utwente.nl/en/itc/education/study-costs/scholarships/scholarship-finder/kipaji-scholarship/",
+          "covers": "Eligible nationalities and requirement to receive the University of Twente Scholarship"
         }
       ],
       "verifiedOn": "2026-11-28"
