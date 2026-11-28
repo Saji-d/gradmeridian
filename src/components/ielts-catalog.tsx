@@ -4,6 +4,7 @@ import { ArrowRight } from "lucide-react";
 import { Facts, Heading, Row, Sources, TextList } from "@/components/editorial";
 import { format, humanize, mocks, resources } from "@/lib/catalog";
 import { ObjectivePractice } from "@/features/ielts/objective";
+import { PathwayCourse } from "@/features/ielts/pathway-course";
 import { NextPractice } from "@/features/ielts/next-practice";
 import { lessons } from "@/features/ielts/lessons";
 import { WritingPractice } from "@/features/ielts/writing";
@@ -98,14 +99,10 @@ export function IeltsOverview() {
     </div>
       </section>
     <section className="learning-routine"><h2>Start studying</h2>
-      <ol className="learning-steps">
-        <li>Read the Academic test format, then try one Listening or Reading exercise.</li>
-        <li>Use a provider practice test to identify which skill needs more time.</li>
-        <li>Set a study plan and log the results you want to compare as you practise.</li>
-      </ol>
+      <p>Set a baseline, work through the four skill courses and finish with a timed rehearsal.</p>
       <div className="library-links">
-        <Link className="standalone" href="/ielts/mock-tests?access=free">Free mock exams</Link>
-        <Link className="standalone" href="/ielts/reading">Try a scored reading exercise</Link>
+        <Link className="standalone" href="/ielts/pathway">Open the learning pathway</Link>
+        <Link className="standalone" href="/ielts/mock-tests?access=free&type=official">Free official mock tests</Link>
       </div>
     </section>
     </div>
@@ -128,6 +125,18 @@ export function IeltsOverview() {
       </details>
     </section>
     <Sources items={format.sources} />
+  </>;
+}
+
+export function IeltsPathway() {
+  return <>
+    <Heading title="IELTS learning pathway" description="Prepare for IELTS Academic with a baseline check, four courses and a timed rehearsal." />
+    <PathwayCourse />
+    <section className="detail-section">
+      <h2>Free official short courses</h2>
+      <a className="standalone" href="https://takeielts.britishcouncil.org/prepare/ielts-ready">British Council IELTS Ready</a>
+      <p>The free membership includes short Listening and Speaking courses. A British Council account is required.</p>
+    </section>
   </>;
 }
 

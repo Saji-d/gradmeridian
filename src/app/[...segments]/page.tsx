@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ScholarshipIntakeUpdates } from "@/components/saved-scholarships";
 import { Heading } from "@/components/editorial";
-import { IeltsLanguage, IeltsLibrary, IeltsOverview, IeltsSkill, languageTitles, libraryTitles } from "@/components/ielts-catalog";
+import { IeltsLanguage, IeltsLibrary, IeltsOverview, IeltsPathway, IeltsSkill, languageTitles, libraryTitles } from "@/components/ielts-catalog";
 import { StudyCatalog, studyTitles } from "@/components/study-catalog";
 import { disciplines } from "@/lib/academic-schema";
 import type { DiscoveryQuery } from "@/lib/academic-discovery";
@@ -33,6 +33,7 @@ function route(segments: string[], query: DiscoveryQuery = {}) {
   const key = segments.join("/");
   if (key === "disciplines") return { title: "Academic disciplines", page: <Disciplines /> };
   if (key === "ielts") return { title: "IELTS Academy", page: <IeltsOverview /> };
+  if (key === "ielts/pathway") return { title: "IELTS learning pathway", page: <IeltsPathway /> };
   if (key === "ielts/study-plan" || key === "ielts/progress") {
     const page = child === "study-plan" ? "plan" : "progress";
     const title = page === "plan" ? "Study plan" : "IELTS progress";

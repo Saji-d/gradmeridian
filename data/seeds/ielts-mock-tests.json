@@ -2,6 +2,44 @@
   "verifiedOn": "2026-11-25",
   "items": [
     {
+      "id": "bc-academic-practice",
+      "name": "British Council IELTS Academic practice tests",
+      "provider": "British Council",
+      "official": true,
+      "url": "https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/academic",
+      "modules": [
+        "listening",
+        "reading",
+        "writing",
+        "speaking"
+      ],
+      "durationMinutes": null,
+      "variant": "academic",
+      "access": "free",
+      "registrationRequired": false,
+      "scoring": "Open section practice. Use the published keys where provided. Writing and Speaking tasks are for practice.",
+      "explanations": "The provider supplies answer keys and model material on selected sections."
+    },
+    {
+      "id": "ielts-academic-samples",
+      "name": "IELTS Academic official sample tasks",
+      "provider": "IELTS",
+      "official": true,
+      "url": "https://www.ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+      "modules": [
+        "listening",
+        "reading",
+        "writing",
+        "speaking"
+      ],
+      "durationMinutes": null,
+      "variant": "academic",
+      "access": "free",
+      "registrationRequired": false,
+      "scoring": "Samples and answer keys for self-review. Some Writing examples include examiner comments.",
+      "explanations": "Selected audio transcripts, answer keys and model material."
+    },
+    {
       "id": "ready-full",
       "name": "IELTS Ready full mocks",
       "provider": "British Council",
