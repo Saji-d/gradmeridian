@@ -31,3 +31,22 @@ test("saves a mobile study plan and completes a dated task", async ({ page }) =>
   await expect(page.getByRole("checkbox").first()).toBeChecked();
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
 });
+
+test("completes pathway steps and opens free official practice", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/ielts");
+  await page.getByRole("link", { name: "Open the learning pathway" }).click();
+  await expect(page.getByRole("heading", { name: "IELTS learning pathway" })).toBeVisible();
+  await expect(page.getByText("0 of 6 steps complete")).toBeVisible();
+  const baseline = page.getByRole("checkbox", { name: "Mark set a baseline complete" });
+  await baseline.check();
+  await expect(page.getByText("1 of 6 steps complete")).toBeVisible();
+  await page.reload();
+  await expect(baseline).toBeChecked();
+  await baseline.uncheck();
+  await expect(page.getByText("0 of 6 steps complete")).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
+  await page.getByRole("link", { name: "Choose a free official practice test" }).click();
+  await expect(page.getByRole("link", { name: "British Council IELTS Academic practice tests" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "IELTS Academic official sample tasks" })).toBeVisible();
+});

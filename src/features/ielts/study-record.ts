@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { pathwayIds } from "./pathway";
 
 export const skills = ["listening", "reading", "writing", "speaking"] as const;
 export const skillSchema = z.enum(skills);
@@ -29,6 +30,7 @@ export type StudyPlan = z.infer<typeof planSchema>;
 export const studySchema = z.object({
   version: z.literal(1),
   plan: planSchema.optional(),
+  pathway: z.partialRecord(z.enum(pathwayIds), z.boolean()).optional(),
   completed: z.array(z.string().regex(/^\d{4}-\d\d-\d\d$/)).max(168),
   sessions: z.array(session).max(400),
   drafts: z.object({ task1: z.string().max(16000), task2: z.string().max(16000) }),

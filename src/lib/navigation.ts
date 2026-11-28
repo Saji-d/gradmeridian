@@ -34,6 +34,7 @@ export const ieltsNav = [
 ];
 
 export const ieltsPractice = [
+  { href: "/ielts/pathway", label: "Learning pathway", icon: BookOpen },
   { href: "/ielts/study-plan", label: "Study plan", icon: CalendarDays },
   { href: "/ielts/progress", label: "Progress", icon: ChartNoAxesColumn },
   { href: "/ielts/resources", label: "Resources", icon: LibraryBig },
