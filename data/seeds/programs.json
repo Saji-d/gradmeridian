@@ -4841,6 +4841,485 @@
         }
       ],
       "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-waterloo-computer-science",
+      "name": "Computer Science",
+      "universitySlug": "university-of-waterloo",
+      "degree": "MMath",
+      "discipline": "Computer Science",
+      "durationMonths": 24,
+      "credits": null,
+      "language": "English",
+      "englishRequirement": "IELTS 6.5 overall, with 6.0 in writing and 6.5 in speaking.",
+      "tuitionNote": null,
+      "deadlineNote": "Published recurring deadline for September entry: 1 December of the preceding year. Autumn 2028 dates and requirements are pending.",
+      "url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/math/computer-science-master-math-mmath",
+      "academicRequirement": "Honours bachelor’s or equivalent in computer science or engineering with minimum 78% standing. Waterloo’s Bangladesh equivalency table lists a four-year bachelor’s or bachelor’s plus master’s and First Class standing.",
+      "applicationFeeNote": "CAD 150 non-refundable per programme.",
+      "documentsNote": "Degree and transcript evidence, English proof and academic references, plus the programme’s supporting documents.",
+      "researchNote": "The programme offers research pathways leading to a thesis or a major research paper.",
+      "applicationUrl": "https://uwaterloo.ca/future-graduate-students/admissions/how-to-apply",
+      "scholarshipSlugs": [
+        "waterloo-international-masters-award-excellence"
+      ],
+      "sources": [
+        {
+          "url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/math/computer-science-master-math-mmath",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://uwaterloo.ca/future-graduate-students/admissions/how-to-apply",
+          "covers": "Application steps, fee and documents"
+        },
+        {
+          "url": "https://uwaterloo.ca/future-graduate-students/admissions/information-international-students/international-admission-equivalencies",
+          "covers": "Bangladesh academic equivalencies"
+        },
+        {
+          "url": "https://uwaterloo.ca/current-graduate-students/awards-and-funding/international-student-funding",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-waterloo-data-science",
+      "name": "Data Science",
+      "universitySlug": "university-of-waterloo",
+      "degree": "MMath",
+      "discipline": "Data Science",
+      "durationMonths": 24,
+      "credits": null,
+      "language": "English",
+      "englishRequirement": "IELTS 7.5 overall, with 7.0 in writing and speaking.",
+      "tuitionNote": null,
+      "deadlineNote": "Published recurring deadline for September entry: 15 December of the preceding year. Autumn 2028 dates and requirements are pending.",
+      "url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/math/data-science-master-math-mmath",
+      "academicRequirement": "Honours bachelor’s or equivalent in data science, computing, statistics, mathematics or a related field with minimum 78% standing. Waterloo’s Bangladesh equivalency table lists a four-year bachelor’s or bachelor’s plus master’s and First Class standing.",
+      "applicationFeeNote": "CAD 150 non-refundable per programme.",
+      "documentsNote": "Degree and transcript evidence, English proof and academic references, plus the programme’s supporting documents.",
+      "researchNote": "Research-oriented degree with a thesis supported by computing and mathematics departments.",
+      "applicationUrl": "https://uwaterloo.ca/future-graduate-students/admissions/how-to-apply",
+      "scholarshipSlugs": [
+        "waterloo-international-masters-award-excellence"
+      ],
+      "sources": [
+        {
+          "url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/math/data-science-master-math-mmath",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://uwaterloo.ca/future-graduate-students/admissions/how-to-apply",
+          "covers": "Application steps, fee and documents"
+        },
+        {
+          "url": "https://uwaterloo.ca/future-graduate-students/admissions/information-international-students/international-admission-equivalencies",
+          "covers": "Bangladesh academic equivalencies"
+        },
+        {
+          "url": "https://uwaterloo.ca/current-graduate-students/awards-and-funding/international-student-funding",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-waterloo-data-science-and-artificial-intelligence-co-op",
+      "name": "Data Science and Artificial Intelligence (Co-op)",
+      "universitySlug": "university-of-waterloo",
+      "degree": "MDSAI",
+      "discipline": "Data Science",
+      "durationMonths": 16,
+      "credits": null,
+      "language": "English",
+      "englishRequirement": "IELTS 7.5 overall, with 7.0 in writing and speaking.",
+      "tuitionNote": null,
+      "deadlineNote": "Autumn 2028 dates and requirements are pending.",
+      "url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/math/data-science-and-artificial-intelligence-co-op-master-data",
+      "academicRequirement": "Honours bachelor’s or equivalent in data science, computing, statistics, mathematics or a related field with minimum 78% standing. Waterloo’s Bangladesh equivalency table lists a four-year bachelor’s or bachelor’s plus master’s and First Class standing.",
+      "applicationFeeNote": "CAD 150 non-refundable per programme.",
+      "documentsNote": "Degree and transcript evidence, English proof and academic references, plus the programme’s supporting documents.",
+      "researchNote": "The course-based programme includes a four-month co-op work term with the option of an approved longer placement.",
+      "applicationUrl": "https://uwaterloo.ca/future-graduate-students/admissions/how-to-apply",
+      "scholarshipSlugs": [],
+      "sources": [
+        {
+          "url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/math/data-science-and-artificial-intelligence-co-op-master-data",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://uwaterloo.ca/future-graduate-students/admissions/how-to-apply",
+          "covers": "Application steps, fee and documents"
+        },
+        {
+          "url": "https://uwaterloo.ca/future-graduate-students/admissions/information-international-students/international-admission-equivalencies",
+          "covers": "Bangladesh academic equivalencies"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "simon-fraser-university-computing-science-thesis",
+      "name": "Computing Science (Thesis)",
+      "universitySlug": "simon-fraser-university",
+      "degree": "MSc",
+      "discipline": "Computer Science",
+      "durationMonths": 24,
+      "credits": null,
+      "language": "English",
+      "englishRequirement": "Spring 2027 university calendar lists Academic IELTS 6.5 overall and 6.0 per section. Check for programme-specific requirements.",
+      "tuitionNote": "Tuition is charged per term. Check the graduate fee calendar for the applicable rate.",
+      "deadlineNote": "Fall 2027 reference: 1 October 2026 to 19 January 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.sfu.ca/fas/study/future-graduates/programs/master-science-thesis.html",
+      "academicRequirement": "Relevant computing bachelor’s or equivalent. The faculty assesses academic preparation and research fit.",
+      "applicationFeeNote": "CAD 160 for applicants with international transcripts.",
+      "documentsNote": "Submit academic records, programme statements and academic references, plus approved English evidence if required.",
+      "researchNote": "Research-intensive MSc with thesis and normally a two-year schedule. The school publishes a minimum funding package for thesis MSc students.",
+      "applicationUrl": "https://www.sfu.ca/fas/study/future-graduates/apply/computing-science.html",
+      "scholarshipSlugs": [
+        "sfu-computing-science-thesis-masters-funding"
+      ],
+      "sources": [
+        {
+          "url": "https://www.sfu.ca/fas/study/future-graduates/programs/master-science-thesis.html",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.sfu.ca/fas/study/future-graduates/apply/computing-science.html",
+          "covers": "Application dates and documents"
+        },
+        {
+          "url": "https://www.sfu.ca/students/calendar/2027/spring/fees-and-regulations/admission/graduate-admission.html",
+          "covers": "University graduate English threshold"
+        },
+        {
+          "url": "https://www.sfu.ca/gradstudies/apply/common-questions-answers-applicants.html",
+          "covers": "International application fee"
+        },
+        {
+          "url": "https://www.sfu.ca/fas/computing/current-students/graduates/financial-support-scholarships.html",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "simon-fraser-university-big-data",
+      "name": "Big Data",
+      "universitySlug": "simon-fraser-university",
+      "degree": "MSc",
+      "discipline": "Data Science",
+      "durationMonths": 16,
+      "credits": null,
+      "language": "English",
+      "englishRequirement": "Spring 2027 university calendar lists Academic IELTS 6.5 overall and 6.0 per section. Check for programme-specific requirements.",
+      "tuitionNote": "2026/27 international reference: CAD 13,856.16 per term and CAD 55,424.64 over four terms.",
+      "deadlineNote": "Fall 2027 reference: 1 October 2026 to 19 January 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.sfu.ca/fas/study/future-graduates/programs/master-big-data.html",
+      "academicRequirement": "Related bachelor’s and CGPA 3.00/4.33 or equivalent, or at least 3.33/4.33 over the final 60 undergraduate credits.",
+      "applicationFeeNote": "CAD 160 for applicants with international transcripts.",
+      "documentsNote": "Submit academic records, programme statements and academic references, plus approved English evidence if required.",
+      "researchNote": "The professional programme includes applied work and co-op experience.",
+      "applicationUrl": "https://www.sfu.ca/fas/study/future-graduates/apply/computing-science.html",
+      "scholarshipSlugs": [],
+      "sources": [
+        {
+          "url": "https://www.sfu.ca/fas/study/future-graduates/programs/master-big-data.html",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.sfu.ca/fas/study/future-graduates/apply/computing-science.html",
+          "covers": "Application dates and documents"
+        },
+        {
+          "url": "https://www.sfu.ca/students/calendar/2027/spring/fees-and-regulations/admission/graduate-admission.html",
+          "covers": "University graduate English threshold"
+        },
+        {
+          "url": "https://www.sfu.ca/gradstudies/apply/common-questions-answers-applicants.html",
+          "covers": "International application fee"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "simon-fraser-university-cybersecurity",
+      "name": "Cybersecurity",
+      "universitySlug": "simon-fraser-university",
+      "degree": "Master of Cybersecurity",
+      "discipline": "Cybersecurity",
+      "durationMonths": 16,
+      "credits": null,
+      "language": "English",
+      "englishRequirement": "Spring 2027 university calendar lists Academic IELTS 6.5 overall and 6.0 per section. Check for programme-specific requirements.",
+      "tuitionNote": "2026/27 international reference: CAD 13,856.16 per term and CAD 55,424.64 over four terms.",
+      "deadlineNote": "Fall 2027 reference: 1 October 2026 to 19 January 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.sfu.ca/fas/study/future-graduates/programs/master-cybersecurity.html",
+      "academicRequirement": "Related bachelor’s or equivalent with the required preparation and standing for the programme.",
+      "applicationFeeNote": "CAD 160 for applicants with international transcripts.",
+      "documentsNote": "Submit academic records, programme statements and academic references, plus approved English evidence if required.",
+      "researchNote": "The professional degree normally includes four semesters, including a four-month co-op.",
+      "applicationUrl": "https://www.sfu.ca/fas/study/future-graduates/apply/computing-science.html",
+      "scholarshipSlugs": [],
+      "sources": [
+        {
+          "url": "https://www.sfu.ca/fas/study/future-graduates/programs/master-cybersecurity.html",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.sfu.ca/fas/study/future-graduates/apply/computing-science.html",
+          "covers": "Application dates and documents"
+        },
+        {
+          "url": "https://www.sfu.ca/students/calendar/2027/spring/fees-and-regulations/admission/graduate-admission.html",
+          "covers": "University graduate English threshold"
+        },
+        {
+          "url": "https://www.sfu.ca/gradstudies/apply/common-questions-answers-applicants.html",
+          "covers": "International application fee"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-alberta-computing-science-thesis",
+      "name": "Computing Science (Thesis)",
+      "universitySlug": "university-of-alberta",
+      "degree": "MSc",
+      "discipline": "Computer Science",
+      "durationMonths": 24,
+      "credits": null,
+      "language": "English",
+      "englishRequirement": "Academic IELTS 7.0 overall and 6.5 in each band.",
+      "tuitionNote": "International tuition is assessed using the university’s applicable graduate schedule.",
+      "deadlineNote": "Fall 2027 thesis reference: opened 15 October 2026 and closes 15 December 2026. Supporting documents are due 15 January 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.ualberta.ca/en/graduate-programs/master-of-science-computing-science.html",
+      "academicRequirement": "Relevant four-year bachelor’s or equivalent, assessed for graduate-level computing preparation and academic standing.",
+      "applicationFeeNote": "CAD 135 non-refundable. Check the department’s separate computing fee-waiver call.",
+      "documentsNote": "Submit degree and transcript evidence, required English results and the department’s research and reference documents.",
+      "researchNote": "Thesis and research supervision through the Department of Computing Science.",
+      "applicationUrl": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/applications-and-admissions/index.html",
+      "scholarshipSlugs": [
+        "alberta-graduate-entrance-scholarship",
+        "alberta-graduate-excellence-scholarship"
+      ],
+      "sources": [
+        {
+          "url": "https://www.ualberta.ca/en/graduate-programs/master-of-science-computing-science.html",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/applications-and-admissions/index.html",
+          "covers": "Department admissions, language and calendar"
+        },
+        {
+          "url": "https://www.ualberta.ca/en/graduate-studies/admissions-programs/apply/graduate-studies-application-faqs.html",
+          "covers": "Application fee"
+        },
+        {
+          "url": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/entrance-scholarship.html",
+          "covers": "Award scope and applicable cycle"
+        },
+        {
+          "url": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/alberta-graduate-excellence-scholarship.html",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-toronto-applied-computing",
+      "name": "Applied Computing",
+      "universitySlug": "university-of-toronto",
+      "degree": "MScAC",
+      "discipline": "Computer Science",
+      "durationMonths": 16,
+      "credits": null,
+      "language": "English",
+      "englishRequirement": "The programme uses School of Graduate Studies English testing thresholds; check the published IELTS Academic route.",
+      "tuitionNote": "September 2026 international estimate: CAD 90,050 for the entire 16-month programme including the mandatory pre-programme fee.",
+      "deadlineNote": "Fall 2027 reference: 1 December 2026 at 23:59 Eastern Time. Autumn 2028 dates and requirements are pending.",
+      "url": "https://mscac.utoronto.ca/",
+      "academicRequirement": "Relevant undergraduate degree or international equivalent. Academic preparation depends on concentration. GRE is encouraged for applicants without a Canadian degree.",
+      "applicationFeeNote": null,
+      "documentsNote": "Degree and transcript evidence, statement, references and English proof where required. The admissions committee may invite applicants to an interview.",
+      "researchNote": "A 16-month professional programme with an applied research internship.",
+      "applicationUrl": "https://mscac.utoronto.ca/apply/",
+      "scholarshipSlugs": [],
+      "sources": [
+        {
+          "url": "https://mscac.utoronto.ca/",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://mscac.utoronto.ca/apply/",
+          "covers": "2027 admissions, documents and 2026 prior-cycle tuition"
+        },
+        {
+          "url": "https://www.sgs.utoronto.ca/future-students/admission-application-requirements/",
+          "covers": "University graduate language requirements"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-toronto-information",
+      "name": "Information",
+      "universitySlug": "university-of-toronto",
+      "degree": "Master of Information",
+      "discipline": "Information Systems",
+      "durationMonths": 24,
+      "credits": null,
+      "language": "English",
+      "englishRequirement": "Apply the published Faculty of Information and SGS English-language requirements.",
+      "tuitionNote": "International tuition and incidental charges vary by academic year. See the Faculty of Information fee guide.",
+      "deadlineNote": "The university’s September 2027 application cycle is published. Check the faculty instructions for the applicable deadline. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.sgs.utoronto.ca/programs/information/",
+      "academicRequirement": "Appropriate bachelor’s or recognised equivalent and the Faculty of Information’s academic requirements.",
+      "applicationFeeNote": null,
+      "documentsNote": "Academic transcripts and degree evidence plus the programme’s statement, references and applicable English documentation.",
+      "researchNote": "Full-time study is normally two years; learning pathways include information research and a co-op option.",
+      "applicationUrl": "https://ischool.utoronto.ca/future-students/apply-to-masters-programs/",
+      "scholarshipSlugs": [],
+      "sources": [
+        {
+          "url": "https://www.sgs.utoronto.ca/programs/information/",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.sgs.utoronto.ca/future-students/admission-application-requirements/",
+          "covers": "University graduate admissions"
+        },
+        {
+          "url": "https://ischool.utoronto.ca/graduate-students/money-matters-graduate/tuition-and-fees-graduate/",
+          "covers": "Degree length, co-op and fees"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-manitoba-computer-science",
+      "name": "Computer Science",
+      "universitySlug": "university-of-manitoba",
+      "degree": "MSc",
+      "discipline": "Computer Science",
+      "durationMonths": 24,
+      "credits": null,
+      "language": "English",
+      "englishRequirement": "Check the university’s accepted graduate English tests and required scores.",
+      "tuitionNote": "Programme fees are assessed in the first two terms, followed by continuing fees. See the graduate fee schedule.",
+      "deadlineNote": "Autumn 2028 dates and requirements are pending.",
+      "url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/computer-science-msc",
+      "academicRequirement": "Four-year computer science bachelor’s or equivalent with suitable courses, or a four-year bachelor’s with GPA 3.5 and equivalent computer science minor.",
+      "applicationFeeNote": null,
+      "documentsNote": "Submit academic records, English documentation and the department’s programme-specific application material.",
+      "researchNote": "Two-year research programme with a thesis and access to research labs in computing areas including robotics and interface design.",
+      "applicationUrl": "https://umanitoba.ca/graduate-studies/admissions/apply",
+      "scholarshipSlugs": [
+        "manitoba-graduate-fellowship"
+      ],
+      "sources": [
+        {
+          "url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/computer-science-msc",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://umanitoba.ca/science/computer-science/graduate-programs-application-info",
+          "covers": "Department applications and document requirements"
+        },
+        {
+          "url": "https://umanitoba.ca/registrar/tuition-fees/graduate",
+          "covers": "Graduate fees"
+        },
+        {
+          "url": "https://www.umanitoba.ca/graduate-studies/funding-awards/university-manitoba-graduate-fellowship-umgf",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "mcgill-university-computer-science-thesis",
+      "name": "Computer Science (Thesis)",
+      "universitySlug": "mcgill-university",
+      "degree": "MSc",
+      "discipline": "Computer Science",
+      "durationMonths": 18,
+      "credits": 45,
+      "language": "English",
+      "englishRequirement": "Academic IELTS 6.5 overall where proof is required.",
+      "tuitionNote": null,
+      "deadlineNote": "Published recurring fall deadline for international applicants: 1 January. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.cs.mcgill.ca/graduate/masters/mscthesis/",
+      "academicRequirement": "Recognised bachelor’s equivalent with sufficient computing and mathematics coursework. The school lists CGPA 3.2/4.0 as the minimum on the applicable scale.",
+      "applicationFeeNote": null,
+      "documentsNote": "Provide academic records, statement, references and accepted English evidence, and follow the school’s programme-specific guidance.",
+      "researchNote": "Supervised thesis research. The school gives a typical completion range of 18–24 months.",
+      "applicationUrl": "https://www.mcgill.ca/gradapplicants/how-apply",
+      "scholarshipSlugs": [
+        "mccall-macbain-scholars"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cs.mcgill.ca/graduate/masters/mscthesis/",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.cs.mcgill.ca/academic/graduate/admission-/",
+          "covers": "Department admission and cutoff"
+        },
+        {
+          "url": "https://www.mcgill.ca/gradapplicants/how-apply/you-apply-mcgill/proficiency",
+          "covers": "English test policy"
+        },
+        {
+          "url": "https://mccallmacbainscholars.org/apply/",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "mcgill-university-information-studies",
+      "name": "Information Studies",
+      "universitySlug": "mcgill-university",
+      "degree": "MISt",
+      "discipline": "Information Systems",
+      "durationMonths": 24,
+      "credits": null,
+      "language": "English",
+      "englishRequirement": "Where required, IELTS overall 7.5 and at least 7.5 in writing.",
+      "tuitionNote": null,
+      "deadlineNote": "Published recurring deadline for international applicants: 15 January. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.mcgill.ca/sis/programs/mist",
+      "academicRequirement": "Recognised bachelor’s with at least a B standing and the programme’s other application requirements.",
+      "applicationFeeNote": null,
+      "documentsNote": "Submit academic records, required references and the statement and English evidence requested by the school.",
+      "researchNote": "The professional programme includes pathways in information management, knowledge management and related fields.",
+      "applicationUrl": "https://www.mcgill.ca/sis/programs/mist/admissions",
+      "scholarshipSlugs": [
+        "mccall-macbain-scholars"
+      ],
+      "sources": [
+        {
+          "url": "https://www.mcgill.ca/sis/programs/mist",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.mcgill.ca/sis/programs/mist/admissions",
+          "covers": "Academic and language requirements and application steps"
+        },
+        {
+          "url": "https://www.mcgill.ca/gradapplicants/funding/external/mccall-macbain-scholarship",
+          "covers": "Provider confirms Information Studies recipients"
+        },
+        {
+          "url": "https://mccallmacbainscholars.org/apply/",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
     }
   ]
 }

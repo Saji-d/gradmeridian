@@ -1690,6 +1690,161 @@
       "scholarshipSlugs": [
         "tu-graz-high-potentials-masters"
       ]
+    },
+    {
+      "slug": "university-of-waterloo",
+      "name": "University of Waterloo",
+      "countryCode": "CA",
+      "city": "Waterloo",
+      "website": "https://uwaterloo.ca",
+      "admissionsUrl": "https://uwaterloo.ca/future-graduate-students/admissions/how-to-apply",
+      "fundingUrl": "https://uwaterloo.ca/current-graduate-students/awards-and-funding/international-student-funding",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://uwaterloo.ca/future-graduate-students/admissions/how-to-apply",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://uwaterloo.ca/current-graduate-students/awards-and-funding/international-student-funding",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "waterloo-international-masters-award-excellence"
+      ]
+    },
+    {
+      "slug": "simon-fraser-university",
+      "name": "Simon Fraser University",
+      "countryCode": "CA",
+      "city": "Burnaby",
+      "website": "https://www.sfu.ca",
+      "admissionsUrl": "https://www.sfu.ca/fas/study/future-graduates/apply/computing-science.html",
+      "fundingUrl": "https://www.sfu.ca/fas/computing/current-students/graduates/financial-support-scholarships.html",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.sfu.ca/fas/study/future-graduates/apply/computing-science.html",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://www.sfu.ca/fas/computing/current-students/graduates/financial-support-scholarships.html",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "sfu-computing-science-thesis-masters-funding"
+      ]
+    },
+    {
+      "slug": "university-of-alberta",
+      "name": "University of Alberta",
+      "countryCode": "CA",
+      "city": "Edmonton",
+      "website": "https://www.ualberta.ca",
+      "admissionsUrl": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/applications-and-admissions/index.html",
+      "fundingUrl": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/entrance-scholarship.html",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/applications-and-admissions/index.html",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/entrance-scholarship.html",
+          "covers": "Institution funding scope"
+        },
+        {
+          "url": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/alberta-graduate-excellence-scholarship.html",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "alberta-graduate-entrance-scholarship",
+        "alberta-graduate-excellence-scholarship"
+      ]
+    },
+    {
+      "slug": "university-of-toronto",
+      "name": "University of Toronto",
+      "countryCode": "CA",
+      "city": "Toronto",
+      "website": "https://www.utoronto.ca",
+      "admissionsUrl": "https://www.sgs.utoronto.ca/future-students/admission-application-requirements/",
+      "fundingUrl": "https://www.sgs.utoronto.ca/awards/ontario-graduate-scholarship/",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.sgs.utoronto.ca/future-students/admission-application-requirements/",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://www.sgs.utoronto.ca/awards/ontario-graduate-scholarship/",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "ontario-graduate-scholarship-toronto"
+      ]
+    },
+    {
+      "slug": "university-of-manitoba",
+      "name": "University of Manitoba",
+      "countryCode": "CA",
+      "city": "Winnipeg",
+      "website": "https://umanitoba.ca",
+      "admissionsUrl": "https://umanitoba.ca/graduate-studies/admissions/apply",
+      "fundingUrl": "https://www.umanitoba.ca/graduate-studies/funding-awards/university-manitoba-graduate-fellowship-umgf",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://umanitoba.ca/graduate-studies/admissions/apply",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://www.umanitoba.ca/graduate-studies/funding-awards/university-manitoba-graduate-fellowship-umgf",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "manitoba-graduate-fellowship"
+      ]
+    },
+    {
+      "slug": "mcgill-university",
+      "name": "McGill University",
+      "countryCode": "CA",
+      "city": "Montreal",
+      "website": "https://www.mcgill.ca",
+      "admissionsUrl": "https://www.mcgill.ca/gradapplicants/how-apply",
+      "fundingUrl": "https://mccallmacbainscholars.org/apply/",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.mcgill.ca/gradapplicants/how-apply",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://mccallmacbainscholars.org/apply/",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "mccall-macbain-scholars"
+      ]
     }
   ]
 }
