@@ -1,12 +1,12 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { Button } from "@/components/ui/button";
 import { dhakaDate } from "@/lib/format-date";
 import { useUnsavedWarning } from "@/features/workspace/unsaved";
 import { useStudyRecord } from "./study";
 
-function MockTimer({ minutes, children }: { minutes: number; children: (elapsedMinutes: number) => React.ReactNode }) {
+function MockTimer({ minutes, children }: { minutes: number; children: (elapsedMinutes: number) => ReactNode }) {
   const [deadline, setDeadline] = useState(0);
   const [remaining, setRemaining] = useState(0);
 
@@ -39,7 +39,7 @@ const writingTasks = [
   {
     id: "mock-writing-report",
     title: "Task 1 · Student travel",
-    prompt: "The figures show how 1,000 students travelled to a fictional college in each of two years. In 2020, 460 came by car, 300 by bus, 160 walked and 80 cycled. In 2025, the corresponding counts were 320, 340, 190 and 150. Summarise the main features and make relevant comparisons.",
+    prompt: "The table shows how 1,000 students travelled to a fictional college in each of two years. Summarise the main features and make relevant comparisons.",
     target: 150,
   },
   {
@@ -70,6 +70,16 @@ function WritingMock() {
           return <div key={id} className="workspace-form">
             <h3>{title}</h3>
             <p>{prompt}</p>
+            {id === "mock-writing-report" && <table>
+              <caption>Students by travel mode</caption>
+              <thead><tr><th scope="col">Mode</th><th scope="col">2020</th><th scope="col">2025</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Car</th><td>460</td><td>320</td></tr>
+                <tr><th scope="row">Bus</th><td>300</td><td>340</td></tr>
+                <tr><th scope="row">Walking</th><td>160</td><td>190</td></tr>
+                <tr><th scope="row">Cycling</th><td>80</td><td>150</td></tr>
+              </tbody>
+            </table>}
             <label>{title} response<textarea rows={8} maxLength={16000} disabled={!record}
               value={draft} onChange={(event) => setDrafts({ ...drafts, [id]: event.target.value })} /></label>
             <p>{words} words · minimum {target}</p>
@@ -97,7 +107,7 @@ function WritingMock() {
 }
 
 function SpeakingMock() {
-  const { record, save } = useStudyRecord();
+  const { record, save, status } = useStudyRecord();
   const [logged, setLogged] = useState(false);
   return <>
     <p>Ask a partner to read the questions and keep the interview to 11–14 minutes. The partner can see the prompts after starting the timer.</p>
@@ -129,7 +139,7 @@ function SpeakingMock() {
             id, date, skill: "speaking", kind: "self-assessment", minutes, notes: "Unofficial Speaking mock",
           }] })));
         }}>Log Speaking mock</Button>
-      {logged && <p role="status">Speaking mock added to progress.</p>}
+      <p role="status">{logged ? "Speaking mock added to progress." : status}</p>
     </>}</MockTimer>
   </>;
 }
