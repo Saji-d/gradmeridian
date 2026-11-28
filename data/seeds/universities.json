@@ -1845,6 +1845,121 @@
       "scholarshipSlugs": [
         "mccall-macbain-scholars"
       ]
+    },
+    {
+      "slug": "university-of-queensland",
+      "name": "The University of Queensland",
+      "countryCode": "AU",
+      "city": "Brisbane",
+      "website": "https://www.uq.edu.au",
+      "admissionsUrl": "https://study.uq.edu.au/admissions/postgraduate-coursework/submit-your-application",
+      "fundingUrl": "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://study.uq.edu.au/admissions/postgraduate-coursework/submit-your-application",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "uq-graduate-research-school-scholarship"
+      ]
+    },
+    {
+      "slug": "monash-university",
+      "name": "Monash University",
+      "countryCode": "AU",
+      "city": "Melbourne",
+      "website": "https://www.monash.edu",
+      "admissionsUrl": "https://www.monash.edu/admissions/apply/online",
+      "fundingUrl": "https://www.monash.edu/study/fees-scholarships/international-study-grants",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.monash.edu/admissions/apply/online",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://www.monash.edu/study/fees-scholarships/international-study-grants",
+          "covers": "Institution funding scope"
+        },
+        {
+          "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship?international=true",
+          "covers": "Institution funding scope"
+        },
+        {
+          "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/international-tuition-scholarship?domestic=true",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "monash-international-study-grant",
+        "monash-rtp-research-stipend",
+        "monash-international-tuition-scholarship"
+      ]
+    },
+    {
+      "slug": "unsw-sydney",
+      "name": "UNSW Sydney",
+      "countryCode": "AU",
+      "city": "Sydney",
+      "website": "https://www.unsw.edu.au",
+      "admissionsUrl": "https://www.unsw.edu.au/engineering/study-with-us/postgraduate-research/application-guide",
+      "fundingUrl": "https://www.unsw.edu.au/research/hdr/scholarships",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.unsw.edu.au/engineering/study-with-us/postgraduate-research/application-guide",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://www.unsw.edu.au/research/hdr/scholarships",
+          "covers": "Institution funding scope"
+        },
+        {
+          "url": "https://www.unsw.edu.au/research/hdr/scholarships",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "unsw-rtp-international-scholarship",
+        "unsw-university-international-postgraduate-award"
+      ]
+    },
+    {
+      "slug": "australian-national-university",
+      "name": "Australian National University",
+      "countryCode": "AU",
+      "city": "Canberra",
+      "website": "https://www.anu.edu.au",
+      "admissionsUrl": "https://study.anu.edu.au/apply/international-applications",
+      "fundingUrl": "https://study.anu.edu.au/scholarships/find-scholarship/anu-university-research-scholarships",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://study.anu.edu.au/apply/international-applications",
+          "covers": "Official institution and admissions guidance"
+        },
+        {
+          "url": "https://study.anu.edu.au/scholarships/find-scholarship/anu-university-research-scholarships",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "anu-university-research-scholarship"
+      ]
     }
   ]
 }

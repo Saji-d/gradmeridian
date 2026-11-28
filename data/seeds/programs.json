@@ -5320,6 +5320,404 @@
         }
       ],
       "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-queensland-data-science",
+      "name": "Data Science",
+      "universitySlug": "university-of-queensland",
+      "degree": "Master of Data Science",
+      "discipline": "Data Science",
+      "durationMonths": 24,
+      "credits": null,
+      "language": "English",
+      "englishRequirement": "IELTS Academic 6.5 overall and at least 6.0 in each section.",
+      "tuitionNote": "2027 indicative international tuition: AUD 60,952 per year at standard full-time load.",
+      "deadlineNote": "Check the 2027 semester and applicant-specific dates in the programme’s application guidance. 2028 admission dates and requirements are pending.",
+      "url": "https://study.uq.edu.au/study-options/programs/master-data-science-5660?student_type=international",
+      "academicRequirement": "Relevant bachelor’s or equivalent meeting the specified prerequisites. UQ assesses 1.5- or two-year entry according to academic preparation.",
+      "applicationFeeNote": "AUD 150 non-refundable per coursework application.",
+      "documentsNote": "Submit academic transcripts and programme-specific documents, with English proof and certified translations where required.",
+      "researchNote": "Advanced study in statistics and computing with opportunities for project or research work.",
+      "applicationUrl": "https://study.uq.edu.au/admissions/postgraduate-coursework/submit-your-application",
+      "scholarshipSlugs": [],
+      "sources": [
+        {
+          "url": "https://study.uq.edu.au/study-options/programs/master-data-science-5660?student_type=international",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://study.uq.edu.au/admissions/postgraduate-coursework/submit-your-application",
+          "covers": "Official application, fee and checklist"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-queensland-cyber-security",
+      "name": "Cyber Security",
+      "universitySlug": "university-of-queensland",
+      "degree": "Master of Cyber Security",
+      "discipline": "Cybersecurity",
+      "durationMonths": 24,
+      "credits": null,
+      "language": "English",
+      "englishRequirement": "IELTS Academic 6.5 overall and at least 6.0 in each section.",
+      "tuitionNote": "2027 indicative international tuition: AUD 60,952 per year at standard full-time load.",
+      "deadlineNote": "Check the 2027 semester and applicant-specific dates in the programme’s application guidance. 2028 admission dates and requirements are pending.",
+      "url": "https://study.uq.edu.au/study-options/programs/master-cyber-security-5257?year=2027",
+      "academicRequirement": "Relevant qualification or equivalent entry pathway under the programme rules. UQ assesses the available duration and study plan.",
+      "applicationFeeNote": "AUD 150 non-refundable per coursework application.",
+      "documentsNote": "Submit academic transcripts and programme-specific documents, with English proof and certified translations where required.",
+      "researchNote": "Applied coursework with a project or research option depending on the selected pathway.",
+      "applicationUrl": "https://study.uq.edu.au/admissions/postgraduate-coursework/submit-your-application",
+      "scholarshipSlugs": [],
+      "sources": [
+        {
+          "url": "https://study.uq.edu.au/study-options/programs/master-cyber-security-5257?year=2027",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://study.uq.edu.au/admissions/postgraduate-coursework/submit-your-application",
+          "covers": "Official application, fee and checklist"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-queensland-master-of-philosophy-computing",
+      "name": "Master of Philosophy – Electrical Engineering and Computer Science",
+      "universitySlug": "university-of-queensland",
+      "degree": "MPhil",
+      "discipline": "Computer Science",
+      "durationMonths": 18,
+      "credits": null,
+      "language": "English",
+      "englishRequirement": "IELTS Academic 6.5 overall and at least 6.0 in each section.",
+      "tuitionNote": "Research tuition varies by discipline and year. The linked research scholarship has separate tuition support.",
+      "deadlineNote": "For the published 2028 scholarship commencements, round 1 closes 25 January 2027 for RQ1, round 2 closes 31 May 2027 for RQ1–2, and round 3 closes 4 October 2027 for RQ1–3. These are funding deadlines. 2028 admission dates and requirements are pending.",
+      "url": "https://study.uq.edu.au/study-options/programs/master-philosophy-7500?year=2027",
+      "academicRequirement": "A relevant degree meeting UQ’s research entry rules, such as a bachelor’s with honours class IIB or equivalent. Other published routes include a bachelor’s with approved relevant experience.",
+      "applicationFeeNote": null,
+      "documentsNote": "Submit an expression of interest to obtain supervisor support, then a full application with academic records, research evidence and a current academic CV.",
+      "researchNote": "1.5–2 years full-time research leading to a thesis. The School of Electrical Engineering and Computer Science supports graduate research students.",
+      "applicationUrl": "https://study.uq.edu.au/study-options/programs/master-philosophy-7500?year=2027",
+      "scholarshipSlugs": [
+        "uq-graduate-research-school-scholarship"
+      ],
+      "sources": [
+        {
+          "url": "https://study.uq.edu.au/study-options/programs/master-philosophy-7500?year=2027",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://eecs.uq.edu.au/current-students/postgraduate-research-hdr-students",
+          "covers": "School graduate research support"
+        },
+        {
+          "url": "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "monash-university-artificial-intelligence",
+      "name": "Artificial Intelligence",
+      "universitySlug": "monash-university",
+      "degree": "Master of Artificial Intelligence",
+      "discipline": "Artificial Intelligence",
+      "durationMonths": 24,
+      "credits": 96,
+      "language": "English",
+      "englishRequirement": "IELTS Academic 6.5 overall and at least 6.0 in each section.",
+      "tuitionNote": "2027 published international fee: AUD 60,040 per 48 credit points.",
+      "deadlineNote": "Check Monash’s international application dates for the semester. 2028 admission dates and requirements are pending.",
+      "url": "https://www.monash.edu/study/courses/find-a-course/artificial-intelligence-c6007?international=true",
+      "academicRequirement": "The two-year route accepts a bachelor’s equivalent with at least a 60% average. The 1.5-year route requires substantial computing and mathematics content.",
+      "applicationFeeNote": "AUD 125 for a direct international application unless an officially recognised waiver applies.",
+      "documentsNote": "Provide academic records, accepted English evidence and required documents through the international application.",
+      "researchNote": "AI coursework includes research or industry-oriented project options.",
+      "applicationUrl": "https://www.monash.edu/admissions/apply/online",
+      "scholarshipSlugs": [
+        "monash-international-study-grant"
+      ],
+      "sources": [
+        {
+          "url": "https://www.monash.edu/study/courses/find-a-course/artificial-intelligence-c6007?international=true",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.monash.edu/admissions/apply/online",
+          "covers": "International application and fee"
+        },
+        {
+          "url": "https://www.monash.edu/study/fees-scholarships/international-study-grants",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "monash-university-data-science",
+      "name": "Data Science",
+      "universitySlug": "monash-university",
+      "degree": "Master of Data Science",
+      "discipline": "Data Science",
+      "durationMonths": 24,
+      "credits": 96,
+      "language": "English",
+      "englishRequirement": "IELTS Academic 6.5 overall and at least 6.0 in each section.",
+      "tuitionNote": "2027 published international fee: AUD 57,540 per 48 credit points.",
+      "deadlineNote": "Check Monash’s international application dates for the semester. 2028 admission dates and requirements are pending.",
+      "url": "https://www.monash.edu/study/courses/find-a-course/data-science-c6004?international=true",
+      "academicRequirement": "The two-year route accepts a bachelor’s equivalent with at least a 60% average. The 1.5-year route requires a cognate IT discipline or a relevant degree with the required IT and mathematics subjects.",
+      "applicationFeeNote": "AUD 125 for a direct international application unless an officially recognised waiver applies.",
+      "documentsNote": "Provide academic records, accepted English evidence and required documents through the international application.",
+      "researchNote": "Options include data science research or application projects.",
+      "applicationUrl": "https://www.monash.edu/admissions/apply/online",
+      "scholarshipSlugs": [
+        "monash-international-study-grant"
+      ],
+      "sources": [
+        {
+          "url": "https://www.monash.edu/study/courses/find-a-course/data-science-c6004?international=true",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.monash.edu/admissions/apply/online",
+          "covers": "International application and fee"
+        },
+        {
+          "url": "https://www.monash.edu/study/fees-scholarships/international-study-grants",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "monash-university-information-technology",
+      "name": "Information Technology",
+      "universitySlug": "monash-university",
+      "degree": "Master of Information Technology",
+      "discipline": "Information Technology",
+      "durationMonths": 24,
+      "credits": 96,
+      "language": "English",
+      "englishRequirement": "IELTS Academic 6.5 overall and at least 6.0 in each section.",
+      "tuitionNote": "2027 published international fee: AUD 57,540 per 48 credit points.",
+      "deadlineNote": "Check Monash’s international application dates for the semester. 2028 admission dates and requirements are pending.",
+      "url": "https://www.monash.edu/study/courses/find-a-course/information-technology-c6001?international=true",
+      "academicRequirement": "The two-year route accepts a bachelor’s equivalent with at least a 60% average. The 1.5-year route requires cognate study including programming, architecture, operating systems and networks.",
+      "applicationFeeNote": "AUD 125 for a direct international application unless an officially recognised waiver applies.",
+      "documentsNote": "Provide academic records, accepted English evidence and required documents through the international application.",
+      "researchNote": "Options include an applied IT project or a research thesis, depending on the study plan.",
+      "applicationUrl": "https://www.monash.edu/admissions/apply/online",
+      "scholarshipSlugs": [
+        "monash-international-study-grant"
+      ],
+      "sources": [
+        {
+          "url": "https://www.monash.edu/study/courses/find-a-course/information-technology-c6001?international=true",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.monash.edu/admissions/apply/online",
+          "covers": "International application and fee"
+        },
+        {
+          "url": "https://www.monash.edu/study/fees-scholarships/international-study-grants",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "unsw-sydney-information-technology",
+      "name": "Information Technology",
+      "universitySlug": "unsw-sydney",
+      "degree": "Master of Information Technology",
+      "discipline": "Information Technology",
+      "durationMonths": 24,
+      "credits": null,
+      "language": "English",
+      "englishRequirement": "See UNSW’s approved English evidence and programme requirements.",
+      "tuitionNote": "2026 indicative international fees: AUD 63,000 for the first year and AUD 130,500 to complete the degree, including estimated study costs.",
+      "deadlineNote": "The provider has announced its 2028 academic calendar change. Check the applicable intake and duration in the admissions guidance. 2028 admission dates and requirements are pending.",
+      "url": "https://www.unsw.edu.au/study/postgraduate/master-of-information-technology?studentType=International",
+      "academicRequirement": "Three-year AQF level 7 bachelor’s or equivalent with at least a 65% average for the published entry route. Relevant previous study can change the available entry point.",
+      "applicationFeeNote": "Standard international coursework application fee is AUD 150 where applicable.",
+      "documentsNote": "Provide your degree evidence, academic records and any English or prior-study evidence requested in the application.",
+      "researchNote": "Work across IT specialisations and graduate projects. The normal duration is two years, with possible intake or prior-study variations.",
+      "applicationUrl": "https://www.unsw.edu.au/study/how-to-apply",
+      "scholarshipSlugs": [],
+      "sources": [
+        {
+          "url": "https://www.unsw.edu.au/study/postgraduate/master-of-information-technology?studentType=International",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.unsw.edu.au/study/how-to-apply/apply-online-faqs",
+          "covers": "International application fee and conditions"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "unsw-sydney-master-of-philosophy-computer-science-and-engineering",
+      "name": "Master of Philosophy – Computer Science and Engineering",
+      "universitySlug": "unsw-sydney",
+      "degree": "MPhil",
+      "discipline": "Computer Science",
+      "durationMonths": 18,
+      "credits": null,
+      "language": "English",
+      "englishRequirement": "See the university’s English evidence requirements for higher degrees by research.",
+      "tuitionNote": "Research tuition depends on fee status and candidature. Review the separate tuition support for the linked research awards.",
+      "deadlineNote": "Check research admissions and the separate scholarship schedule. UNSW publishes a 16 April 2027 deadline for the reviewed international scholarship round. 2028 admission dates and requirements are pending.",
+      "url": "https://www.unsw.edu.au/engineering/study-with-us/postgraduate-research/master-of-philosophy",
+      "academicRequirement": "An appropriate relevant bachelor’s at the level required by the Faculty Higher Degree Committee, or an approved equivalent.",
+      "applicationFeeNote": "The university’s application portal exempts postgraduate research applications from the standard processing fee.",
+      "documentsNote": "Seek a supervisor and submit the research proposal, degree and academic records, plus the required supporting material.",
+      "researchNote": "The MPhil involves supervised research, generally 1.5–2 years full-time. Computing research is available in the Engineering faculty.",
+      "applicationUrl": "https://www.unsw.edu.au/engineering/study-with-us/postgraduate-research/application-guide",
+      "scholarshipSlugs": [
+        "unsw-rtp-international-scholarship",
+        "unsw-university-international-postgraduate-award"
+      ],
+      "sources": [
+        {
+          "url": "https://www.unsw.edu.au/engineering/study-with-us/postgraduate-research/master-of-philosophy",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://www.unsw.edu.au/engineering/study-with-us/postgraduate-research/application-guide",
+          "covers": "Research application and supervisor guidance"
+        },
+        {
+          "url": "https://www.unsw.edu.au/study/how-to-apply/apply-online-faqs",
+          "covers": "Postgraduate research processing fee exemption"
+        },
+        {
+          "url": "https://www.unsw.edu.au/research/hdr/master-of-philosophy",
+          "covers": "Research degree duration"
+        },
+        {
+          "url": "https://www.handbook.unsw.edu.au/research/specialisations/2026/COMPFR",
+          "covers": "Computing research field"
+        },
+        {
+          "url": "https://www.unsw.edu.au/research/hdr/scholarships",
+          "covers": "Award scope and applicable cycle; Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "australian-national-university-computing",
+      "name": "Computing",
+      "universitySlug": "australian-national-university",
+      "degree": "Master of Computing",
+      "discipline": "Computer Science",
+      "durationMonths": 24,
+      "credits": 96,
+      "language": "English",
+      "englishRequirement": "IELTS Academic 6.5 overall and at least 6.0 in each section.",
+      "tuitionNote": "2027 indicative international tuition: AUD 57,640 per year.",
+      "deadlineNote": "Check the ANU international application dates for the intended semester. 2028 admission dates and requirements are pending.",
+      "url": "https://programsandcourses.anu.edu.au/2027/program/7706XMCOMP",
+      "academicRequirement": "Bachelor’s equivalent with converted GPA 5.0/7.0, or GPA 4.0 with three years of eligible related professional experience.",
+      "applicationFeeNote": "AUD 150 per direct international coursework application.",
+      "documentsNote": "Submit academic records, English proof and documentation for any professional experience used to meet the published criteria.",
+      "researchNote": "Coursework and computing projects across professional software development and specialisation options.",
+      "applicationUrl": "https://study.anu.edu.au/apply/international-applications",
+      "scholarshipSlugs": [],
+      "sources": [
+        {
+          "url": "https://programsandcourses.anu.edu.au/2027/program/7706XMCOMP",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://study.anu.edu.au/apply/international-applications",
+          "covers": "Application and fee"
+        },
+        {
+          "url": "https://policies.anu.edu.au/ppl/document/ANUP_000408",
+          "covers": "English language policy"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "australian-national-university-applied-data-analytics",
+      "name": "Applied Data Analytics",
+      "universitySlug": "australian-national-university",
+      "degree": "Master of Applied Data Analytics",
+      "discipline": "Data Science",
+      "durationMonths": 18,
+      "credits": 72,
+      "language": "English",
+      "englishRequirement": "IELTS Academic 6.5 overall and at least 6.0 in each section.",
+      "tuitionNote": "2027 indicative international tuition: AUD 57,640 per year.",
+      "deadlineNote": "Check the ANU international application dates for the intended semester. 2028 admission dates and requirements are pending.",
+      "url": "https://programsandcourses.anu.edu.au/program/MADAN",
+      "academicRequirement": "Bachelor’s equivalent with GPA 5.0/7.0, qualifying ANU Graduate Certificate with 4.5/7.0 or ten years of qualifying related professional experience.",
+      "applicationFeeNote": "AUD 150 per direct international coursework application.",
+      "documentsNote": "Submit academic records, English proof and documentation for any professional experience used to meet the published criteria.",
+      "researchNote": "Study in statistics, computing and applied research methods over 1.5 years full-time.",
+      "applicationUrl": "https://study.anu.edu.au/apply/international-applications",
+      "scholarshipSlugs": [],
+      "sources": [
+        {
+          "url": "https://programsandcourses.anu.edu.au/program/MADAN",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://study.anu.edu.au/apply/international-applications",
+          "covers": "Application and fee"
+        },
+        {
+          "url": "https://policies.anu.edu.au/ppl/document/ANUP_000408",
+          "covers": "English language policy"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "australian-national-university-master-of-philosophy-computing",
+      "name": "Master of Philosophy – School of Computing",
+      "universitySlug": "australian-national-university",
+      "degree": "MPhil",
+      "discipline": "Computer Science",
+      "durationMonths": 24,
+      "credits": null,
+      "language": "English",
+      "englishRequirement": "Apply ANU’s published English-language rules for higher degrees by research.",
+      "tuitionNote": "2027 indicative international tuition: AUD 58,925 per year.",
+      "deadlineNote": "Check the research admission and scholarship schedule for the intended start. 2028 admission dates and requirements are pending.",
+      "url": "https://programsandcourses.anu.edu.au/program/8714xmphil",
+      "academicRequirement": "Relevant bachelor’s with distinction or equivalent, often high distinction, or an alternative qualifying research route stated by ANU.",
+      "applicationFeeNote": null,
+      "documentsNote": "Submit the research application with prior academic evidence and the school’s required proposal and supervision documentation.",
+      "researchNote": "Two-year supervised computing research degree with a research thesis.",
+      "applicationUrl": "https://study.anu.edu.au/apply/research-applications",
+      "scholarshipSlugs": [
+        "anu-university-research-scholarship"
+      ],
+      "sources": [
+        {
+          "url": "https://programsandcourses.anu.edu.au/program/8714xmphil",
+          "covers": "Official degree, curriculum and programme scope"
+        },
+        {
+          "url": "https://policies.anu.edu.au/ppl/document/ANUP_000408",
+          "covers": "Research admission English policy"
+        },
+        {
+          "url": "https://study.anu.edu.au/scholarships/find-scholarship/anu-university-research-scholarships",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
     }
   ]
 }
