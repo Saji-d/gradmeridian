@@ -2108,7 +2108,15 @@
         "sourceUrl": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
         "verifiedOn": "2026-11-28"
       },
-      "linkedUniversities": {}
+      "linkedUniversities": {
+        "lut-university": {
+          "status": "fee",
+          "amount": 100,
+          "currency": "EUR",
+          "sourceUrl": "https://www.lut.fi/en/degree-programmes-software-engineering",
+          "verifiedOn": "2026-11-28"
+        }
+      }
     },
     "jyu-continuing-student-scholarship-2027": {
       "sourceUrl": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
@@ -2669,7 +2677,15 @@
         "sourceUrl": "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees",
         "verifiedOn": "2026-11-28"
       },
-      "linkedUniversities": {}
+      "linkedUniversities": {
+        "university-of-turku": {
+          "status": "fee",
+          "amount": 100,
+          "currency": "EUR",
+          "sourceUrl": "https://www.lut.fi/en/degree-programmes-software-engineering",
+          "verifiedOn": "2026-11-28"
+        }
+      }
     },
     "cybersure-emjm-scholarship-2027": {
       "sourceUrl": "https://www.cybersure-master.eu/admission",
@@ -4196,6 +4212,15 @@
       "familyAllowance": {
         "status": "unknown",
         "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      },
+      "linkedUniversities": {
+        "abo-akademi-university": {
+          "status": "fee",
+          "amount": 100,
+          "currency": "EUR",
+          "sourceUrl": "https://www.lut.fi/en/degree-programmes-software-engineering",
+          "verifiedOn": "2026-11-28"
+        }
       }
     },
     "abo-akademi-second-year-waiver": {
@@ -4222,6 +4247,15 @@
       "familyAllowance": {
         "status": "unknown",
         "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      },
+      "linkedUniversities": {
+        "abo-akademi-university": {
+          "status": "fee",
+          "amount": 100,
+          "currency": "EUR",
+          "sourceUrl": "https://www.lut.fi/en/degree-programmes-software-engineering",
+          "verifiedOn": "2026-11-28"
+        }
       }
     },
     "vaasa-international-excellence": {
@@ -4306,6 +4340,15 @@
       "familyAllowance": {
         "status": "unknown",
         "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      },
+      "linkedUniversities": {
+        "university-of-eastern-finland": {
+          "status": "fee",
+          "amount": 100,
+          "currency": "EUR",
+          "sourceUrl": "https://www.lut.fi/en/degree-programmes-software-engineering",
+          "verifiedOn": "2026-11-28"
+        }
       }
     },
     "uef-second-year-progress-waiver": {
@@ -4330,6 +4373,15 @@
       "familyAllowance": {
         "status": "unknown",
         "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      },
+      "linkedUniversities": {
+        "university-of-eastern-finland": {
+          "status": "fee",
+          "amount": 100,
+          "currency": "EUR",
+          "sourceUrl": "https://www.lut.fi/en/degree-programmes-software-engineering",
+          "verifiedOn": "2026-11-28"
+        }
       }
     },
     "intermaths-erasmus-mundus": {

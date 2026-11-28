@@ -882,6 +882,116 @@
       "scholarshipSlugs": [
         "halmstad-university-scholarship"
       ]
+    },
+    {
+      "slug": "lut-university",
+      "name": "LUT University",
+      "countryCode": "FI",
+      "city": "Lappeenranta",
+      "website": "https://www.lut.fi",
+      "admissionsUrl": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies",
+      "fundingUrl": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies",
+          "covers": "Institution and admissions guidance"
+        },
+        {
+          "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+          "covers": "Institution funding terms"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "lut-masters-second-year-scholarship-2027"
+      ]
+    },
+    {
+      "slug": "university-of-turku",
+      "name": "University of Turku",
+      "countryCode": "FI",
+      "city": "Turku",
+      "website": "https://www.utu.fi",
+      "admissionsUrl": "https://www.utu.fi/en/study-at-utu/apply-to-masters-programmes",
+      "fundingUrl": "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.utu.fi/en/study-at-utu/apply-to-masters-programmes",
+          "covers": "Institution and admissions guidance"
+        },
+        {
+          "url": "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees",
+          "covers": "Institution funding terms"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "turku-masters-continuing-student-scholarship-2027"
+      ]
+    },
+    {
+      "slug": "abo-akademi-university",
+      "name": "Åbo Akademi University",
+      "countryCode": "FI",
+      "city": "Turku",
+      "website": "https://www.abo.fi",
+      "admissionsUrl": "https://www.abo.fi/en/study/apply/international-master-programmes/academic-requirements/admission-to-masters-degree-programme-in-information-technology/",
+      "fundingUrl": "https://www.abo.fi/en/study/apply/international-master-programmes/scholarship-programme-for-master-students/",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.abo.fi/en/study/apply/international-master-programmes/academic-requirements/admission-to-masters-degree-programme-in-information-technology/",
+          "covers": "Institution and admissions guidance"
+        },
+        {
+          "url": "https://www.abo.fi/en/study/apply/international-master-programmes/scholarship-programme-for-master-students/",
+          "covers": "Institution funding terms"
+        },
+        {
+          "url": "https://www.abo.fi/en/study/apply/international-master-programmes/scholarship-programme-for-master-students/",
+          "covers": "Institution funding terms"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "abo-akademi-early-commitment",
+        "abo-akademi-second-year-waiver"
+      ]
+    },
+    {
+      "slug": "university-of-eastern-finland",
+      "name": "University of Eastern Finland",
+      "countryCode": "FI",
+      "city": "Joensuu",
+      "website": "https://www.uef.fi",
+      "admissionsUrl": "https://www.uef.fi/en/degree-programme/masters-degree-programme-in-information-technology",
+      "fundingUrl": "https://www.uef.fi/en/tuition-fees-waivers-and-scholarships?s=09",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.uef.fi/en/degree-programme/masters-degree-programme-in-information-technology",
+          "covers": "Institution and admissions guidance"
+        },
+        {
+          "url": "https://www.uef.fi/en/tuition-fees-waivers-and-scholarships?s=09",
+          "covers": "Institution funding terms"
+        },
+        {
+          "url": "https://www.uef.fi/en/tuition-fees-waivers-and-scholarships?s=09",
+          "covers": "Institution funding terms"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "uef-first-year-early-bird",
+        "uef-second-year-progress-waiver"
+      ]
     }
   ]
 }

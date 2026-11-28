@@ -1911,6 +1911,433 @@
         }
       ],
       "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-turku-ict-data-analytics",
+      "name": "Information and Communication Technology – Data Analytics",
+      "universitySlug": "university-of-turku",
+      "degree": "Master of Science",
+      "discipline": "Data Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: IELTS Academic 6.5 overall with at least 6.0 in each component.",
+      "tuitionNote": "Autumn 2027 reference: EUR 12,000 per academic year for fee-paying students.",
+      "deadlineNote": "Autumn 2027: applications 7–21 January 2027, closing 15:00 Finnish time (UTC+2). Enclosures due 28 January at 15:00 Finnish time. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-information-and-communication-technology-data-analytics",
+      "academicRequirement": "Autumn 2027 reference: Recognised first-cycle degree equivalent to 180 ECTS or three years, granting access to master’s studies. Relevant fields include computing and related quantitative subjects such as statistics, mathematics or physics with sufficient programming.",
+      "applicationFeeNote": "EUR 100 for applicants liable for Finland’s national higher education application fee. The same fee covers applications starting in the same academic term.",
+      "documentsNote": "Upload degree certificate, transcript, any required official translations and proof of English. See the track page for programme-specific enclosures.",
+      "researchNote": "The department offers thesis topics linked to its applied research and external collaborations.",
+      "applicationUrl": "https://studyinfo.fi/konfo/en/",
+      "scholarshipSlugs": [
+        "turku-masters-continuing-student-scholarship-2027"
+      ],
+      "sources": [
+        {
+          "url": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-information-and-communication-technology-data-analytics",
+          "covers": "Official programme, degree, structure and tuition"
+        },
+        {
+          "url": "https://www.utu.fi/en/study-at-utu/apply-to-masters-programmes",
+          "covers": "Admissions criteria, documents or application schedule"
+        },
+        {
+          "url": "https://www.lut.fi/en/degree-programmes-software-engineering",
+          "covers": "National application fee"
+        },
+        {
+          "url": "https://www.utu.fi/en/study-at-utu/language-requirements-for-masters-degree-programmes",
+          "covers": "Accepted English tests and thresholds"
+        },
+        {
+          "url": "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees",
+          "covers": "University award scope and application cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-turku-ict-cyber-security",
+      "name": "Information and Communication Technology – Cyber Security",
+      "universitySlug": "university-of-turku",
+      "degree": "Master of Science (Technology)",
+      "discipline": "Cybersecurity",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: IELTS Academic 6.5 overall with at least 6.0 in each component.",
+      "tuitionNote": "Autumn 2027 reference: EUR 12,000 per academic year for fee-paying students.",
+      "deadlineNote": "Autumn 2027: applications 7–21 January 2027, closing 15:00 Finnish time (UTC+2). Enclosures due 28 January at 15:00 Finnish time. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-information-and-communication-technology-cyber-security",
+      "academicRequirement": "Autumn 2027 reference: Recognised first-cycle degree equivalent to 180 ECTS or three years, granting access to master’s studies. A relevant prior degree in computing, information technology or a closely related field.",
+      "applicationFeeNote": "EUR 100 for applicants liable for Finland’s national higher education application fee. The same fee covers applications starting in the same academic term.",
+      "documentsNote": "Upload degree certificate, transcript, any required official translations and proof of English. See the track page for programme-specific enclosures.",
+      "researchNote": "Thesis work is part of the track.",
+      "applicationUrl": "https://studyinfo.fi/konfo/en/",
+      "scholarshipSlugs": [
+        "turku-masters-continuing-student-scholarship-2027"
+      ],
+      "sources": [
+        {
+          "url": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-information-and-communication-technology-cyber-security",
+          "covers": "Official programme, degree, structure and tuition"
+        },
+        {
+          "url": "https://www.utu.fi/en/study-at-utu/apply-to-masters-programmes",
+          "covers": "Admissions criteria, documents or application schedule"
+        },
+        {
+          "url": "https://www.lut.fi/en/degree-programmes-software-engineering",
+          "covers": "National application fee"
+        },
+        {
+          "url": "https://www.utu.fi/en/study-at-utu/language-requirements-for-masters-degree-programmes",
+          "covers": "Accepted English tests and thresholds"
+        },
+        {
+          "url": "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees",
+          "covers": "University award scope and application cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-turku-ict-robotics-and-autonomous-systems",
+      "name": "Information and Communication Technology – Robotics and Autonomous Systems",
+      "universitySlug": "university-of-turku",
+      "degree": "Master of Science (Technology)",
+      "discipline": "Robotics",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: IELTS Academic 6.5 overall with at least 6.0 in each component.",
+      "tuitionNote": "Autumn 2027 reference: EUR 12,000 per academic year for fee-paying students.",
+      "deadlineNote": "Autumn 2027: applications 7–21 January 2027, closing 15:00 Finnish time (UTC+2). Enclosures due 28 January at 15:00 Finnish time. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-information-and-communication-technology-robotics-and",
+      "academicRequirement": "Autumn 2027 reference: Recognised first-cycle degree equivalent to 180 ECTS or three years, granting access to master’s studies. A relevant prior degree with sufficient embedded systems and programming knowledge.",
+      "applicationFeeNote": "EUR 100 for applicants liable for Finland’s national higher education application fee. The same fee covers applications starting in the same academic term.",
+      "documentsNote": "Upload degree certificate, transcript, any required official translations and proof of English. See the track page for programme-specific enclosures.",
+      "researchNote": "Research-oriented projects in robotics and autonomous systems.",
+      "applicationUrl": "https://studyinfo.fi/konfo/en/",
+      "scholarshipSlugs": [
+        "turku-masters-continuing-student-scholarship-2027"
+      ],
+      "sources": [
+        {
+          "url": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-information-and-communication-technology-robotics-and",
+          "covers": "Official programme, degree, structure and tuition"
+        },
+        {
+          "url": "https://www.utu.fi/en/study-at-utu/apply-to-masters-programmes",
+          "covers": "Admissions criteria, documents or application schedule"
+        },
+        {
+          "url": "https://www.lut.fi/en/degree-programmes-software-engineering",
+          "covers": "National application fee"
+        },
+        {
+          "url": "https://www.utu.fi/en/study-at-utu/language-requirements-for-masters-degree-programmes",
+          "covers": "Accepted English tests and thresholds"
+        },
+        {
+          "url": "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees",
+          "covers": "University award scope and application cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-turku-ict-software-engineering",
+      "name": "Information and Communication Technology – Software Engineering",
+      "universitySlug": "university-of-turku",
+      "degree": "Master of Science (Technology)",
+      "discipline": "Software Engineering",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: IELTS Academic 6.5 overall with at least 6.0 in each component.",
+      "tuitionNote": "Autumn 2027 reference: EUR 12,000 per academic year for fee-paying students.",
+      "deadlineNote": "Autumn 2027: applications 7–21 January 2027, closing 15:00 Finnish time (UTC+2). Enclosures due 28 January at 15:00 Finnish time. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-information-and-communication-technology-software-engineering",
+      "academicRequirement": "Autumn 2027 reference: Recognised first-cycle degree equivalent to 180 ECTS or three years, granting access to master’s studies. A relevant prior degree with sufficient programming and software engineering fundamentals.",
+      "applicationFeeNote": "EUR 100 for applicants liable for Finland’s national higher education application fee. The same fee covers applications starting in the same academic term.",
+      "documentsNote": "Upload degree certificate, transcript, any required official translations and proof of English. See the track page for programme-specific enclosures.",
+      "researchNote": "Master’s thesis and projects in software engineering.",
+      "applicationUrl": "https://studyinfo.fi/konfo/en/",
+      "scholarshipSlugs": [
+        "turku-masters-continuing-student-scholarship-2027"
+      ],
+      "sources": [
+        {
+          "url": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-information-and-communication-technology-software-engineering",
+          "covers": "Official programme, degree, structure and tuition"
+        },
+        {
+          "url": "https://www.utu.fi/en/study-at-utu/apply-to-masters-programmes",
+          "covers": "Admissions criteria, documents or application schedule"
+        },
+        {
+          "url": "https://www.lut.fi/en/degree-programmes-software-engineering",
+          "covers": "National application fee"
+        },
+        {
+          "url": "https://www.utu.fi/en/study-at-utu/language-requirements-for-masters-degree-programmes",
+          "covers": "Accepted English tests and thresholds"
+        },
+        {
+          "url": "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees",
+          "covers": "University award scope and application cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "lut-university-software-engineering",
+      "name": "Software Engineering",
+      "universitySlug": "lut-university",
+      "degree": "Master of Science (Technology)",
+      "discipline": "Software Engineering",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: IELTS Academic 6.5 is one recognised route.",
+      "tuitionNote": "Autumn 2027 reference: EUR 15,000 per academic year for fee-paying students.",
+      "deadlineNote": "Autumn 2027 rolling applications opened 1 October 2026 and close 31 March 2027. Check the programme page for the applicable cutoff time. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.lut.fi/en/studies/technology/masters-programmes-technology/masters-programme-software-engineering",
+      "academicRequirement": "Autumn 2027 reference: Comparable bachelor’s degree and at least 24 ECTS in software engineering or accepted related computing fields.",
+      "applicationFeeNote": "EUR 100 for applicants liable for Finland’s national higher education application fee. The same fee covers applications starting in the same academic term.",
+      "documentsNote": "Apply in Studyinfo with degree certificate, transcript, any official translations and accepted English evidence. Follow the programme’s checklist.",
+      "researchNote": "The programme includes a master’s thesis.",
+      "applicationUrl": "https://studyinfo.fi/konfo/en/",
+      "scholarshipSlugs": [
+        "lut-masters-second-year-scholarship-2027"
+      ],
+      "sources": [
+        {
+          "url": "https://www.lut.fi/en/studies/technology/masters-programmes-technology/masters-programme-software-engineering",
+          "covers": "Official programme, degree, structure and tuition"
+        },
+        {
+          "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies",
+          "covers": "Admissions criteria, documents or application schedule"
+        },
+        {
+          "url": "https://www.lut.fi/en/degree-programmes-software-engineering",
+          "covers": "National application fee"
+        },
+        {
+          "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/admission-criteria-software-engineering",
+          "covers": "Programme-specific academic criteria"
+        },
+        {
+          "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/english-proficiency-for-masters-programmes",
+          "covers": "Accepted English tests"
+        },
+        {
+          "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+          "covers": "University award scope and application cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "lut-university-data-centric-engineering",
+      "name": "Data-Centric Engineering",
+      "universitySlug": "lut-university",
+      "degree": "Master of Science (Technology)",
+      "discipline": "Data Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: IELTS Academic 6.5 is one recognised route.",
+      "tuitionNote": "Autumn 2027 reference: EUR 15,000 per academic year for fee-paying students.",
+      "deadlineNote": "Autumn 2027 rolling applications opened 1 October 2026 and close 31 March 2027. Check the programme page for the applicable cutoff time. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.lut.fi/en/studies/technology/masters-programmes-technology/masters-programme-data-centric-engineering",
+      "academicRequirement": "Autumn 2027 reference: Comparable bachelor’s degree. The specialisation determines the required 60 ECTS subject area, including computing or quantitative subjects for the AI/data science option.",
+      "applicationFeeNote": "EUR 100 for applicants liable for Finland’s national higher education application fee. The same fee covers applications starting in the same academic term.",
+      "documentsNote": "Apply in Studyinfo with degree certificate, transcript, any official translations and accepted English evidence. Follow the programme’s checklist.",
+      "researchNote": "Includes a master’s thesis and specialisations in data science and AI, computer vision, or applied mathematics.",
+      "applicationUrl": "https://studyinfo.fi/konfo/en/",
+      "scholarshipSlugs": [
+        "lut-masters-second-year-scholarship-2027"
+      ],
+      "sources": [
+        {
+          "url": "https://www.lut.fi/en/studies/technology/masters-programmes-technology/masters-programme-data-centric-engineering",
+          "covers": "Official programme, degree, structure and tuition"
+        },
+        {
+          "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies",
+          "covers": "Admissions criteria, documents or application schedule"
+        },
+        {
+          "url": "https://www.lut.fi/en/degree-programmes-software-engineering",
+          "covers": "National application fee"
+        },
+        {
+          "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/admission-criteria-data-centric-engineering",
+          "covers": "Programme-specific academic criteria"
+        },
+        {
+          "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/english-proficiency-for-masters-programmes",
+          "covers": "Accepted English tests"
+        },
+        {
+          "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+          "covers": "University award scope and application cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "lut-university-software-product-management-and-business",
+      "name": "Software Product Management and Business",
+      "universitySlug": "lut-university",
+      "degree": "Master of Science (Technology)",
+      "discipline": "Technology Management",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: IELTS Academic 6.5 is one recognised route.",
+      "tuitionNote": "Autumn 2027 reference: EUR 15,000 per academic year for fee-paying students.",
+      "deadlineNote": "Autumn 2027 rolling applications opened 1 October 2026 and close 31 March 2027. Check the programme page for the applicable cutoff time. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.lut.fi/en/studies/technology/masters-programmes-technology/masters-programme-software-product-management-and",
+      "academicRequirement": "Autumn 2027 reference: The route from a completed bachelor’s degree calls for at least 24 ECTS in software engineering or accepted related fields.",
+      "applicationFeeNote": "EUR 100 for applicants liable for Finland’s national higher education application fee. The same fee covers applications starting in the same academic term.",
+      "documentsNote": "Apply in Studyinfo with degree certificate, transcript, any official translations and accepted English evidence. Follow the programme’s checklist.",
+      "researchNote": "Includes a master's thesis in software product management or a related topic.",
+      "applicationUrl": "https://studyinfo.fi/konfo/en/",
+      "scholarshipSlugs": [
+        "lut-masters-second-year-scholarship-2027"
+      ],
+      "sources": [
+        {
+          "url": "https://www.lut.fi/en/studies/technology/masters-programmes-technology/masters-programme-software-product-management-and",
+          "covers": "Official programme, degree, structure and tuition"
+        },
+        {
+          "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies",
+          "covers": "Admissions criteria, documents or application schedule"
+        },
+        {
+          "url": "https://www.lut.fi/en/degree-programmes-software-engineering",
+          "covers": "National application fee"
+        },
+        {
+          "url": "https://www.lut.fi/en/studies/technology/masters-programmes-technology/masters-programme-software-product-management-and",
+          "covers": "Programme-specific academic criteria"
+        },
+        {
+          "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/english-proficiency-for-masters-programmes",
+          "covers": "Accepted English tests"
+        },
+        {
+          "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+          "covers": "University award scope and application cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "abo-akademi-university-information-technology",
+      "name": "Information Technology",
+      "universitySlug": "abo-akademi-university",
+      "degree": "Master of Science (Technology)",
+      "discipline": "Information Technology",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": null,
+      "tuitionNote": "Autumn 2027 reference: EUR 12,000 per academic year for fee-paying students.",
+      "deadlineNote": "Autumn 2027 applications: 7–21 January 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.abo.fi/en/study-programme/masters-degree-programme-in-information-technology/",
+      "academicRequirement": "Autumn 2027 reference: University-level bachelor’s in computer science, computer engineering or a closely related field.",
+      "applicationFeeNote": "EUR 100 for applicants liable for Finland’s national higher education application fee. The same fee covers applications starting in the same academic term.",
+      "documentsNote": "Check the programme’s general academic and English proof instructions and submit the application via Studyinfo.",
+      "researchNote": "Independent research through the thesis with possible industry interaction.",
+      "applicationUrl": "https://studyinfo.fi/konfo/en/",
+      "scholarshipSlugs": [
+        "abo-akademi-early-commitment",
+        "abo-akademi-second-year-waiver"
+      ],
+      "sources": [
+        {
+          "url": "https://www.abo.fi/en/study-programme/masters-degree-programme-in-information-technology/",
+          "covers": "Official programme, degree, structure and tuition"
+        },
+        {
+          "url": "https://www.abo.fi/en/study/apply/international-master-programmes/academic-requirements/admission-to-masters-degree-programme-in-information-technology/",
+          "covers": "Admissions criteria, documents or application schedule"
+        },
+        {
+          "url": "https://www.lut.fi/en/degree-programmes-software-engineering",
+          "covers": "National application fee"
+        },
+        {
+          "url": "https://www.abo.fi/en/study/tuition-fees/",
+          "covers": "2027 tuition schedule"
+        },
+        {
+          "url": "https://www.abo.fi/en/study/apply/international-master-programmes/scholarship-programme-for-master-students/",
+          "covers": "University award scope and application cycle"
+        },
+        {
+          "url": "https://www.abo.fi/en/study/apply/international-master-programmes/scholarship-programme-for-master-students/",
+          "covers": "University award scope and application cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-eastern-finland-information-technology",
+      "name": "Information Technology",
+      "universitySlug": "university-of-eastern-finland",
+      "degree": "MSc",
+      "discipline": "Information Technology",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: IELTS Academic 6.5 overall with a minimum of 6.0 per component.",
+      "tuitionNote": "Autumn 2027 reference: EUR 10,000 per academic year for fee-paying students.",
+      "deadlineNote": "Autumn 2027 applications: 7–21 January 2027, closing at 15:00 Finnish time (UTC+2). Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.uef.fi/en/degree-programme/masters-degree-programme-in-information-technology",
+      "academicRequirement": "Autumn 2027 reference: Applicants are assessed for a relevant previous degree. See the programme page for published selection criteria.",
+      "applicationFeeNote": "EUR 100 for applicants liable for Finland’s national higher education application fee. The same fee covers applications starting in the same academic term.",
+      "documentsNote": "Submit the degree certificate, transcript and English proof. Review the university’s rules for verifying qualifications from Bangladesh.",
+      "researchNote": "Students may join research groups during their MSc. Local IT companies may offer thesis placements.",
+      "applicationUrl": "https://studyinfo.fi/konfo/en/",
+      "scholarshipSlugs": [
+        "uef-first-year-early-bird",
+        "uef-second-year-progress-waiver"
+      ],
+      "sources": [
+        {
+          "url": "https://www.uef.fi/en/degree-programme/masters-degree-programme-in-information-technology",
+          "covers": "Official programme, degree, structure and tuition"
+        },
+        {
+          "url": "https://www.uef.fi/en/degree-programme/masters-degree-programme-in-information-technology",
+          "covers": "Admissions criteria, documents or application schedule"
+        },
+        {
+          "url": "https://www.lut.fi/en/degree-programmes-software-engineering",
+          "covers": "National application fee"
+        },
+        {
+          "url": "https://www.uef.fi/en/country-specific-requirements-for-applicants-to-masters-programmes",
+          "covers": "Bangladesh qualification document verification"
+        },
+        {
+          "url": "https://www.uef.fi/en/tuition-fees-waivers-and-scholarships?s=09",
+          "covers": "University award scope and application cycle"
+        },
+        {
+          "url": "https://www.uef.fi/en/tuition-fees-waivers-and-scholarships?s=09",
+          "covers": "University award scope and application cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
     }
   ]
 }
