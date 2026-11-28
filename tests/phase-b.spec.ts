@@ -1,4 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
+import programmes from "../data/seeds/programs.json";
+import universities from "../data/seeds/universities.json";
 
 const phone = { width: 390, height: 844 };
 const day = (offset: number) => new Date(Date.now() + 6 * 3_600_000 + offset * 86_400_000).toISOString().slice(0, 10);
@@ -39,12 +41,12 @@ test("counts universities and programmes, removes filters from chips and shows u
   for (const label of ["Linked programmes", "Linked scholarships", "Disciplines"]) await expect(first.getByText(label, { exact: true })).toBeVisible();
   await page.getByRole("link", { name: /Remove filter Country/ }).click();
   await expect(page).toHaveURL(/\/universities$/);
-  await expect(page.getByRole("heading", { name: "25 universities" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: `${universities.items.length} universities` })).toBeVisible();
 
   await page.goto("/programs");
   await expect(page.getByRole("article")).toHaveCount(6);
-  await page.getByRole("button", { name: "Show all 39 programmes" }).click();
-  await expect(page.getByRole("article")).toHaveCount(39);
+  await page.getByRole("button", { name: `Show all ${programmes.items.length} programmes` }).click();
+  await expect(page.getByRole("article")).toHaveCount(programmes.items.length);
   await expect(page.getByRole("article").filter({ hasText: "Not verified" }).first()).toBeVisible();
   await expect(page.getByRole("article").getByText(/^(0|Free)$/)).toHaveCount(0);
 

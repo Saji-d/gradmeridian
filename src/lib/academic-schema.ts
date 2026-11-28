@@ -27,6 +27,9 @@ const program = z.object({
   discipline: z.enum(disciplines), durationMonths: z.number().int().positive().nullable(),
   credits: z.number().positive().nullable(), language: str.nullable(), englishRequirement: str.nullable(),
   tuitionNote: str.nullable(), deadlineNote: str.nullable(), url,
+  academicRequirement: str.nullable().optional(), applicationFeeNote: str.nullable().optional(),
+  documentsNote: str.nullable().optional(), researchNote: str.nullable().optional(),
+  applicationUrl: url.nullable().optional(), scholarshipSlugs: z.array(slug).optional(),
 });
 
 export const academicCatalog = z.object({

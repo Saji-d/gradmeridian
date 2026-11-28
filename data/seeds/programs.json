@@ -1,5 +1,5 @@
 {
-  "verifiedOn": "2026-11-25",
+  "verifiedOn": "2026-11-28",
   "items": [
     {
       "slug": "university-of-bonn-computer-science-msc",
@@ -923,6 +923,994 @@
           "covers": "programme name and degree"
         }
       ]
+    },
+    {
+      "slug": "chalmers-university-of-technology-computing-systems",
+      "name": "Computing Systems",
+      "universitySlug": "chalmers-university-of-technology",
+      "degree": "MSc",
+      "discipline": "Distributed Systems",
+      "durationMonths": 24,
+      "credits": null,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: English 6/Level 2. IELTS Academic 6.5 overall with at least 5.5 in each section is one route.",
+      "tuitionNote": "Autumn 2027: SEK 380,000 total for fee-paying students.",
+      "deadlineNote": "Autumn 2027 international round: 16 October 2026 to 15 January 2027. Fee and supporting documents due 1 February 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.chalmers.se/en/education/find-masters-programme/computing-systems-msc/",
+      "academicRequirement": "Autumn 2027 reference: Science, engineering or technology bachelor’s. At least 18 credits each in mathematics and computing, including specified calculus, linear algebra, a discrete mathematics/statistics/probability course, hardware and programming. For studies completed in Bangladesh, the central admissions baseline is a four-year bachelor’s degree or a bachelor’s plus a master’s totalling four years, subject to the published exceptions.",
+      "applicationFeeNote": "SEK 900 for fee-paying applicants through University Admissions (reviewed for the 2027 cycle).",
+      "documentsNote": "For Bangladeshi qualifications: registrar-issued degree certificates and transcripts, proof of English, evidence for specific entry requirements and identification. The issuing university must send the attested transcript in a sealed envelope directly to University Admissions. Check the Bangladesh guidance for certification and mailing instructions.",
+      "researchNote": "Systems research and a possible industry-linked thesis. The programme offers a Distributed Systems and Networks specialisation.",
+      "applicationUrl": "https://www.universityadmissions.se/intl/start",
+      "scholarshipSlugs": [],
+      "sources": [
+        {
+          "url": "https://www.chalmers.se/en/education/find-masters-programme/computing-systems-msc/",
+          "covers": "Programme, curriculum, entry and application details"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/apply-to-masters/provide-application-documents-masters/country-instructions/bangladesh/",
+          "covers": "Bangladesh degree equivalence and documentation"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+          "covers": "English 6/Level 2 IELTS equivalence"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+          "covers": "National 2027 first admissions round schedule"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/instructions-regarding-the-application-fee/",
+          "covers": "Central application fee"
+        },
+        {
+          "url": "https://www.chalmers.se/en/education/application-and-admission/apply-for-masters-programmes/",
+          "covers": "Chalmers admissions and English requirements"
+        },
+        {
+          "url": "https://www.chalmers.se/en/education/application-and-admission/tuition-fees/",
+          "covers": "Tuition schedule from academic year 2027/28"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "chalmers-university-of-technology-computer-science",
+      "name": "Computer Science",
+      "universitySlug": "chalmers-university-of-technology",
+      "degree": "MSc",
+      "discipline": "Computer Science",
+      "durationMonths": 24,
+      "credits": null,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: English 6/Level 2. IELTS Academic 6.5 overall with at least 5.5 in each section is one route.",
+      "tuitionNote": "Autumn 2027: SEK 380,000 total for fee-paying students.",
+      "deadlineNote": "Autumn 2027 international round: 16 October 2026 to 15 January 2027. Fee and supporting documents due 1 February 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.chalmers.se/en/education/find-masters-programme/computer-science-msc/",
+      "academicRequirement": "Autumn 2027 reference: Science, engineering or technology bachelor’s. At least 18 credits each in maths and computing, including calculus, linear algebra, programming and algorithms or data structures. Review the restriction on counting discrete mathematics credits twice. For studies completed in Bangladesh, the central admissions baseline is a four-year bachelor’s degree or a bachelor’s plus a master’s totalling four years, subject to the published exceptions.",
+      "applicationFeeNote": "SEK 900 for fee-paying applicants through University Admissions (reviewed for the 2027 cycle).",
+      "documentsNote": "For Bangladeshi qualifications: registrar-issued degree certificates and transcripts, proof of English, evidence for specific entry requirements and identification. The issuing university must send the attested transcript in a sealed envelope directly to University Admissions. Check the Bangladesh guidance for certification and mailing instructions.",
+      "researchNote": "Group research project followed by a thesis with academic or industry options.",
+      "applicationUrl": "https://www.universityadmissions.se/intl/start",
+      "scholarshipSlugs": [],
+      "sources": [
+        {
+          "url": "https://www.chalmers.se/en/education/find-masters-programme/computer-science-msc/",
+          "covers": "Programme, curriculum, entry and application details"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/apply-to-masters/provide-application-documents-masters/country-instructions/bangladesh/",
+          "covers": "Bangladesh degree equivalence and documentation"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+          "covers": "English 6/Level 2 IELTS equivalence"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+          "covers": "National 2027 first admissions round schedule"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/instructions-regarding-the-application-fee/",
+          "covers": "Central application fee"
+        },
+        {
+          "url": "https://www.chalmers.se/en/education/application-and-admission/apply-for-masters-programmes/",
+          "covers": "Chalmers admissions and English requirements"
+        },
+        {
+          "url": "https://www.chalmers.se/en/education/application-and-admission/tuition-fees/",
+          "covers": "Tuition schedule from academic year 2027/28"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "chalmers-university-of-technology-software-engineering",
+      "name": "Software Engineering",
+      "universitySlug": "chalmers-university-of-technology",
+      "degree": "MSc",
+      "discipline": "Software Engineering",
+      "durationMonths": 24,
+      "credits": null,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: English 6/Level 2. IELTS Academic 6.5 overall with at least 5.5 in each section is one route.",
+      "tuitionNote": "Autumn 2027: SEK 380,000 total for fee-paying students.",
+      "deadlineNote": "Autumn 2027 international round: 16 October 2026 to 15 January 2027. Fee and supporting documents due 1 February 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.chalmers.se/en/education/find-masters-programme/software-engineering-msc/",
+      "academicRequirement": "Autumn 2027 reference: Relevant engineering or computing bachelor’s. At least 12 credits of maths (6 discrete), 18 of programming (6 object-oriented), 6 of algorithms/data structures and 6 of introductory software engineering. For studies completed in Bangladesh, the central admissions baseline is a four-year bachelor’s degree or a bachelor’s plus a master’s totalling four years, subject to the published exceptions.",
+      "applicationFeeNote": "SEK 900 for fee-paying applicants through University Admissions (reviewed for the 2027 cycle).",
+      "documentsNote": "For Bangladeshi qualifications: registrar-issued degree certificates and transcripts, proof of English, evidence for specific entry requirements and identification. The issuing university must send the attested transcript in a sealed envelope directly to University Admissions. Check the Bangladesh guidance for certification and mailing instructions.",
+      "researchNote": "Research projects, seminars and thesis work are linked to current software engineering research and industry.",
+      "applicationUrl": "https://www.universityadmissions.se/intl/start",
+      "scholarshipSlugs": [],
+      "sources": [
+        {
+          "url": "https://www.chalmers.se/en/education/find-masters-programme/software-engineering-msc/",
+          "covers": "Programme, curriculum, entry and application details"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/apply-to-masters/provide-application-documents-masters/country-instructions/bangladesh/",
+          "covers": "Bangladesh degree equivalence and documentation"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+          "covers": "English 6/Level 2 IELTS equivalence"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+          "covers": "National 2027 first admissions round schedule"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/instructions-regarding-the-application-fee/",
+          "covers": "Central application fee"
+        },
+        {
+          "url": "https://www.chalmers.se/en/education/application-and-admission/apply-for-masters-programmes/",
+          "covers": "Chalmers admissions and English requirements"
+        },
+        {
+          "url": "https://www.chalmers.se/en/education/application-and-admission/tuition-fees/",
+          "covers": "Tuition schedule from academic year 2027/28"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "chalmers-university-of-technology-artificial-intelligence",
+      "name": "Artificial Intelligence",
+      "universitySlug": "chalmers-university-of-technology",
+      "degree": "MSc",
+      "discipline": "Artificial Intelligence",
+      "durationMonths": 24,
+      "credits": null,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: English 6/Level 2. IELTS Academic 6.5 overall with at least 5.5 in each section is one route.",
+      "tuitionNote": "Autumn 2027: SEK 380,000 total for fee-paying students.",
+      "deadlineNote": "Autumn 2027 international round: 16 October 2026 to 15 January 2027. Fee and supporting documents due 1 February 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.chalmers.se/en/education/find-masters-programme/artificial-intelligence-msc/",
+      "academicRequirement": "Autumn 2027 reference: Science, engineering or technology bachelor’s. At least 30 maths credits with multivariable analysis, linear algebra and statistics, plus 6 credits each in programming, algorithms/data structures and AI/data science/machine learning. For studies completed in Bangladesh, the central admissions baseline is a four-year bachelor’s degree or a bachelor’s plus a master’s totalling four years, subject to the published exceptions.",
+      "applicationFeeNote": "SEK 900 for fee-paying applicants through University Admissions (reviewed for the 2027 cycle).",
+      "documentsNote": "For Bangladeshi qualifications: registrar-issued degree certificates and transcripts, proof of English, evidence for specific entry requirements and identification. The issuing university must send the attested transcript in a sealed envelope directly to University Admissions. Check the Bangladesh guidance for certification and mailing instructions.",
+      "researchNote": "Possible thesis with AI research groups or outside organisations.",
+      "applicationUrl": "https://www.universityadmissions.se/intl/start",
+      "scholarshipSlugs": [],
+      "sources": [
+        {
+          "url": "https://www.chalmers.se/en/education/find-masters-programme/artificial-intelligence-msc/",
+          "covers": "Programme, curriculum, entry and application details"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/apply-to-masters/provide-application-documents-masters/country-instructions/bangladesh/",
+          "covers": "Bangladesh degree equivalence and documentation"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+          "covers": "English 6/Level 2 IELTS equivalence"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+          "covers": "National 2027 first admissions round schedule"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/instructions-regarding-the-application-fee/",
+          "covers": "Central application fee"
+        },
+        {
+          "url": "https://www.chalmers.se/en/education/application-and-admission/apply-for-masters-programmes/",
+          "covers": "Chalmers admissions and English requirements"
+        },
+        {
+          "url": "https://www.chalmers.se/en/education/application-and-admission/tuition-fees/",
+          "covers": "Tuition schedule from academic year 2027/28"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "chalmers-university-of-technology-mathematics-statistics-and-data-science",
+      "name": "Mathematics, Statistics and Data Science",
+      "universitySlug": "chalmers-university-of-technology",
+      "degree": "MSc",
+      "discipline": "Data Science",
+      "durationMonths": 24,
+      "credits": null,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: English 6/Level 2. IELTS Academic 6.5 overall with at least 5.5 in each section is one route.",
+      "tuitionNote": "Autumn 2027: SEK 380,000 total for fee-paying students.",
+      "deadlineNote": "Autumn 2027 international round: 16 October 2026 to 15 January 2027. Fee and supporting documents due 1 February 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.chalmers.se/en/education/find-masters-programme/mathematics-statistics-and-data-science-msc/",
+      "academicRequirement": "Autumn 2027 reference: Science, engineering or technology bachelor’s with 37.5 mathematics credits, including linear algebra, multivariable analysis and mathematical statistics, plus programming. For studies completed in Bangladesh, the central admissions baseline is a four-year bachelor’s degree or a bachelor’s plus a master’s totalling four years, subject to the published exceptions.",
+      "applicationFeeNote": "SEK 900 for fee-paying applicants through University Admissions (reviewed for the 2027 cycle).",
+      "documentsNote": "For Bangladeshi qualifications: registrar-issued degree certificates and transcripts, proof of English, evidence for specific entry requirements and identification. The issuing university must send the attested transcript in a sealed envelope directly to University Admissions. Check the Bangladesh guidance for certification and mailing instructions.",
+      "researchNote": "Project and thesis opportunities in applied mathematics, statistics and computational science.",
+      "applicationUrl": "https://www.universityadmissions.se/intl/start",
+      "scholarshipSlugs": [],
+      "sources": [
+        {
+          "url": "https://www.chalmers.se/en/education/find-masters-programme/mathematics-statistics-and-data-science-msc/",
+          "covers": "Programme, curriculum, entry and application details"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/apply-to-masters/provide-application-documents-masters/country-instructions/bangladesh/",
+          "covers": "Bangladesh degree equivalence and documentation"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+          "covers": "English 6/Level 2 IELTS equivalence"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+          "covers": "National 2027 first admissions round schedule"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/instructions-regarding-the-application-fee/",
+          "covers": "Central application fee"
+        },
+        {
+          "url": "https://www.chalmers.se/en/education/application-and-admission/apply-for-masters-programmes/",
+          "covers": "Chalmers admissions and English requirements"
+        },
+        {
+          "url": "https://www.chalmers.se/en/education/application-and-admission/tuition-fees/",
+          "covers": "Tuition schedule from academic year 2027/28"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "uppsala-university-information-systems",
+      "name": "Information Systems",
+      "universitySlug": "uppsala-university",
+      "degree": "Master of Social Science",
+      "discipline": "Information Systems",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: English 6/Level 2. IELTS Academic 6.5 overall with at least 5.5 in each section is one route.",
+      "tuitionNote": "Autumn 2027: SEK 276,000 total for fee-paying students.",
+      "deadlineNote": "Autumn 2027 international round: 16 October 2026 to 15 January 2027. Fee and supporting documents due 1 February 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.uu.se/en/study/programme/masters-programme-information-systems",
+      "academicRequirement": "Autumn 2027 reference: Recognised bachelor’s and 90 credits in information systems or similar. For studies completed in Bangladesh, the central admissions baseline is a four-year bachelor’s degree or a bachelor’s plus a master’s totalling four years, subject to the published exceptions.",
+      "applicationFeeNote": "SEK 900 for fee-paying applicants through University Admissions (reviewed for the 2027 cycle).",
+      "documentsNote": "For Bangladeshi qualifications: registrar-issued degree certificates and transcripts, proof of English, evidence for specific entry requirements and identification. The issuing university must send the attested transcript in a sealed envelope directly to University Admissions. Check the Bangladesh guidance for certification and mailing instructions. Include Uppsala’s programme-specific application summary sheet.",
+      "researchNote": "Independent information systems thesis with possible company or organisation collaboration.",
+      "applicationUrl": "https://www.universityadmissions.se/intl/start",
+      "scholarshipSlugs": [
+        "uppsala-global-scholarship-2027"
+      ],
+      "sources": [
+        {
+          "url": "https://www.uu.se/en/study/programme/masters-programme-information-systems",
+          "covers": "Programme, curriculum, entry and application details"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/apply-to-masters/provide-application-documents-masters/country-instructions/bangladesh/",
+          "covers": "Bangladesh degree equivalence and documentation"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+          "covers": "English 6/Level 2 IELTS equivalence"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+          "covers": "National 2027 first admissions round schedule"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/instructions-regarding-the-application-fee/",
+          "covers": "Central application fee"
+        },
+        {
+          "url": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships",
+          "covers": "Scholarship terms and programme scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "uppsala-university-data-science-machine-learning-and-statistics",
+      "name": "Data Science – Machine Learning and Statistics",
+      "universitySlug": "uppsala-university",
+      "degree": "MSc",
+      "discipline": "Machine Learning",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: English 6/Level 2. IELTS Academic 6.5 overall with at least 5.5 in each section is one route.",
+      "tuitionNote": "Autumn 2027: SEK 300,000 total for fee-paying students.",
+      "deadlineNote": "Autumn 2027 international round: 16 October 2026 to 15 January 2027. Fee and supporting documents due 1 February 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.uu.se/en/study/programme/masters-programme-data-science-machine-learning-and-statistics",
+      "academicRequirement": "Autumn 2027 reference: Recognised bachelor’s and 80 credits across computing and maths, including at least 15 computing (10 programming) and 30 maths (5 each in linear algebra, multivariable calculus and statistics/probability). For studies completed in Bangladesh, the central admissions baseline is a four-year bachelor’s degree or a bachelor’s plus a master’s totalling four years, subject to the published exceptions.",
+      "applicationFeeNote": "SEK 900 for fee-paying applicants through University Admissions (reviewed for the 2027 cycle).",
+      "documentsNote": "For Bangladeshi qualifications: registrar-issued degree certificates and transcripts, proof of English, evidence for specific entry requirements and identification. The issuing university must send the attested transcript in a sealed envelope directly to University Admissions. Check the Bangladesh guidance for certification and mailing instructions. Include Uppsala’s programme-specific application summary sheet.",
+      "researchNote": "Project course and a thesis that can be completed at a company or research lab.",
+      "applicationUrl": "https://www.universityadmissions.se/intl/start",
+      "scholarshipSlugs": [
+        "uppsala-global-scholarship-2027"
+      ],
+      "sources": [
+        {
+          "url": "https://www.uu.se/en/study/programme/masters-programme-data-science-machine-learning-and-statistics",
+          "covers": "Programme, curriculum, entry and application details"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/apply-to-masters/provide-application-documents-masters/country-instructions/bangladesh/",
+          "covers": "Bangladesh degree equivalence and documentation"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+          "covers": "English 6/Level 2 IELTS equivalence"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+          "covers": "National 2027 first admissions round schedule"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/instructions-regarding-the-application-fee/",
+          "covers": "Central application fee"
+        },
+        {
+          "url": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships",
+          "covers": "Scholarship terms and programme scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "uppsala-university-data-science-data-engineering",
+      "name": "Data Science – Data Engineering",
+      "universitySlug": "uppsala-university",
+      "degree": "MSc",
+      "discipline": "Data Engineering",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: English 6/Level 2. IELTS Academic 6.5 overall with at least 5.5 in each section is one route.",
+      "tuitionNote": "Autumn 2027: SEK 300,000 total for fee-paying students.",
+      "deadlineNote": "Autumn 2027 international round: 16 October 2026 to 15 January 2027. Fee and supporting documents due 1 February 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.uu.se/en/study/programme/masters-programme-data-science-data-engineering",
+      "academicRequirement": "Autumn 2027 reference: Recognised bachelor’s and 80 credits across computing and maths, including at least 15 computing (10 programming) and 30 maths (5 each in linear algebra, multivariable calculus and statistics/probability). For studies completed in Bangladesh, the central admissions baseline is a four-year bachelor’s degree or a bachelor’s plus a master’s totalling four years, subject to the published exceptions.",
+      "applicationFeeNote": "SEK 900 for fee-paying applicants through University Admissions (reviewed for the 2027 cycle).",
+      "documentsNote": "For Bangladeshi qualifications: registrar-issued degree certificates and transcripts, proof of English, evidence for specific entry requirements and identification. The issuing university must send the attested transcript in a sealed envelope directly to University Admissions. Check the Bangladesh guidance for certification and mailing instructions. Include Uppsala’s programme-specific application summary sheet.",
+      "researchNote": "Project work and an independent master’s thesis.",
+      "applicationUrl": "https://www.universityadmissions.se/intl/start",
+      "scholarshipSlugs": [
+        "uppsala-global-scholarship-2027"
+      ],
+      "sources": [
+        {
+          "url": "https://www.uu.se/en/study/programme/masters-programme-data-science-data-engineering",
+          "covers": "Programme, curriculum, entry and application details"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/apply-to-masters/provide-application-documents-masters/country-instructions/bangladesh/",
+          "covers": "Bangladesh degree equivalence and documentation"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+          "covers": "English 6/Level 2 IELTS equivalence"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+          "covers": "National 2027 first admissions round schedule"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/instructions-regarding-the-application-fee/",
+          "covers": "Central application fee"
+        },
+        {
+          "url": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships",
+          "covers": "Scholarship terms and programme scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "uppsala-university-human-computer-interaction",
+      "name": "Human–Computer Interaction",
+      "universitySlug": "uppsala-university",
+      "degree": "Master of Social Science",
+      "discipline": "Human-Computer Interaction",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: English 6/Level 2. IELTS Academic 6.5 overall with at least 5.5 in each section is one route.",
+      "tuitionNote": "Autumn 2027: SEK 276,000 total for fee-paying students.",
+      "deadlineNote": "Autumn 2027 international round: 16 October 2026 to 15 January 2027. Fee and supporting documents due 1 February 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.uu.se/en/study/programme/masters-programme-human-computer-interaction",
+      "academicRequirement": "Autumn 2027 reference: Recognised bachelor’s and 30 credits in IT-related studies, design, psychology or sociology. For studies completed in Bangladesh, the central admissions baseline is a four-year bachelor’s degree or a bachelor’s plus a master’s totalling four years, subject to the published exceptions.",
+      "applicationFeeNote": "SEK 900 for fee-paying applicants through University Admissions (reviewed for the 2027 cycle).",
+      "documentsNote": "For Bangladeshi qualifications: registrar-issued degree certificates and transcripts, proof of English, evidence for specific entry requirements and identification. The issuing university must send the attested transcript in a sealed envelope directly to University Admissions. Check the Bangladesh guidance for certification and mailing instructions. Include Uppsala’s programme-specific application summary sheet.",
+      "researchNote": "The 30-credit thesis may be completed as part of a departmental research project or a company design internship.",
+      "applicationUrl": "https://www.universityadmissions.se/intl/start",
+      "scholarshipSlugs": [
+        "uppsala-global-scholarship-2027"
+      ],
+      "sources": [
+        {
+          "url": "https://www.uu.se/en/study/programme/masters-programme-human-computer-interaction",
+          "covers": "Programme, curriculum, entry and application details"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/apply-to-masters/provide-application-documents-masters/country-instructions/bangladesh/",
+          "covers": "Bangladesh degree equivalence and documentation"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+          "covers": "English 6/Level 2 IELTS equivalence"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+          "covers": "National 2027 first admissions round schedule"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/instructions-regarding-the-application-fee/",
+          "covers": "Central application fee"
+        },
+        {
+          "url": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships",
+          "covers": "Scholarship terms and programme scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "uppsala-university-computer-science",
+      "name": "Computer Science",
+      "universitySlug": "uppsala-university",
+      "degree": "MSc",
+      "discipline": "Computer Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: English 6/Level 2. IELTS Academic 6.5 overall with at least 5.5 in each section is one route.",
+      "tuitionNote": "Autumn 2027: SEK 300,000 total for fee-paying students.",
+      "deadlineNote": "Autumn 2027 international round: 16 October 2026 to 15 January 2027. Fee and supporting documents due 1 February 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.uu.se/en/study/programme/masters-programme-computer-science",
+      "academicRequirement": "Autumn 2027 reference: Recognised bachelor’s, 90 credits in computer science covering programming, algorithms, data structures, architecture and operating systems, plus 30 credits in mathematics. For studies completed in Bangladesh, the central admissions baseline is a four-year bachelor’s degree or a bachelor’s plus a master’s totalling four years, subject to the published exceptions.",
+      "applicationFeeNote": "SEK 900 for fee-paying applicants through University Admissions (reviewed for the 2027 cycle).",
+      "documentsNote": "For Bangladeshi qualifications: registrar-issued degree certificates and transcripts, proof of English, evidence for specific entry requirements and identification. The issuing university must send the attested transcript in a sealed envelope directly to University Admissions. Check the Bangladesh guidance for certification and mailing instructions. Include Uppsala’s programme-specific application summary sheet.",
+      "researchNote": "Master’s thesis in computer science.",
+      "applicationUrl": "https://www.universityadmissions.se/intl/start",
+      "scholarshipSlugs": [
+        "uppsala-global-scholarship-2027"
+      ],
+      "sources": [
+        {
+          "url": "https://www.uu.se/en/study/programme/masters-programme-computer-science",
+          "covers": "Programme, curriculum, entry and application details"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/apply-to-masters/provide-application-documents-masters/country-instructions/bangladesh/",
+          "covers": "Bangladesh degree equivalence and documentation"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+          "covers": "English 6/Level 2 IELTS equivalence"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+          "covers": "National 2027 first admissions round schedule"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/instructions-regarding-the-application-fee/",
+          "covers": "Central application fee"
+        },
+        {
+          "url": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships",
+          "covers": "Scholarship terms and programme scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "umea-university-computing-science",
+      "name": "Computing Science",
+      "universitySlug": "umea-university",
+      "degree": "MSc",
+      "discipline": "Computer Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: English 6/Level 2. IELTS Academic 6.5 overall with at least 5.5 in each section is one route.",
+      "tuitionNote": "Autumn 2027: SEK 304,600 total for fee-paying students.",
+      "deadlineNote": "Autumn 2027 international round: 16 October 2026 to 15 January 2027. Fee and supporting documents due 1 February 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.umu.se/en/education/programmes/masters-programme-in-computing-science/",
+      "academicRequirement": "Autumn 2027 reference: Bachelor’s equivalent to 180 ECTS. At least 75 ECTS in computer science including a 15 ECTS thesis, 22.5 ECTS in maths including formal logic, 7.5 ECTS in theoretical computer science, and practical and theoretical programming and algorithms skills. For studies completed in Bangladesh, the central admissions baseline is a four-year bachelor’s degree or a bachelor’s plus a master’s totalling four years, subject to the published exceptions.",
+      "applicationFeeNote": "SEK 900 for fee-paying applicants through University Admissions (reviewed for the 2027 cycle).",
+      "documentsNote": "For Bangladeshi qualifications: registrar-issued degree certificates and transcripts, proof of English, evidence for specific entry requirements and identification. The issuing university must send the attested transcript in a sealed envelope directly to University Admissions. Check the Bangladesh guidance for certification and mailing instructions.",
+      "researchNote": "Student research conference and a degree project.",
+      "applicationUrl": "https://www.universityadmissions.se/intl/start",
+      "scholarshipSlugs": [
+        "umea-international-scholarship-2027"
+      ],
+      "sources": [
+        {
+          "url": "https://www.umu.se/en/education/programmes/masters-programme-in-computing-science/",
+          "covers": "Programme, curriculum, entry and application details"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/apply-to-masters/provide-application-documents-masters/country-instructions/bangladesh/",
+          "covers": "Bangladesh degree equivalence and documentation"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+          "covers": "English 6/Level 2 IELTS equivalence"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+          "covers": "National 2027 first admissions round schedule"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/instructions-regarding-the-application-fee/",
+          "covers": "Central application fee"
+        },
+        {
+          "url": "https://www.umu.se/en/education/application-and-admission/scholarships/",
+          "covers": "Scholarship terms and programme scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "umea-university-artificial-intelligence",
+      "name": "Artificial Intelligence",
+      "universitySlug": "umea-university",
+      "degree": "MSc",
+      "discipline": "Artificial Intelligence",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: English 6/Level 2. IELTS Academic 6.5 overall with at least 5.5 in each section is one route.",
+      "tuitionNote": "Autumn 2027: SEK 304,600 total for fee-paying students.",
+      "deadlineNote": "Autumn 2027 international round: 16 October 2026 to 15 January 2027. Fee and supporting documents due 1 February 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.umu.se/en/education/programmes/masters-programme-in-artificial-intelligence/",
+      "academicRequirement": "Autumn 2027 reference: Bachelor’s equivalent to 180 ECTS. At least 90 ECTS in computing, mathematics or mathematical statistics, with 30 ECTS in computing covering programming, data structures and algorithms, and 22.5 ECTS in maths covering calculus, linear algebra and either formal logic or mathematical statistics. For studies completed in Bangladesh, the central admissions baseline is a four-year bachelor’s degree or a bachelor’s plus a master’s totalling four years, subject to the published exceptions.",
+      "applicationFeeNote": "SEK 900 for fee-paying applicants through University Admissions (reviewed for the 2027 cycle).",
+      "documentsNote": "For Bangladeshi qualifications: registrar-issued degree certificates and transcripts, proof of English, evidence for specific entry requirements and identification. The issuing university must send the attested transcript in a sealed envelope directly to University Admissions. Check the Bangladesh guidance for certification and mailing instructions.",
+      "researchNote": "Degree project and research-led teaching in AI.",
+      "applicationUrl": "https://www.universityadmissions.se/intl/start",
+      "scholarshipSlugs": [
+        "umea-international-scholarship-2027"
+      ],
+      "sources": [
+        {
+          "url": "https://www.umu.se/en/education/programmes/masters-programme-in-artificial-intelligence/",
+          "covers": "Programme, curriculum, entry and application details"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/apply-to-masters/provide-application-documents-masters/country-instructions/bangladesh/",
+          "covers": "Bangladesh degree equivalence and documentation"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+          "covers": "English 6/Level 2 IELTS equivalence"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+          "covers": "National 2027 first admissions round schedule"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/instructions-regarding-the-application-fee/",
+          "covers": "Central application fee"
+        },
+        {
+          "url": "https://www.umu.se/en/education/application-and-admission/scholarships/",
+          "covers": "Scholarship terms and programme scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-skovde-data-science",
+      "name": "Data Science",
+      "universitySlug": "university-of-skovde",
+      "degree": "MSc",
+      "discipline": "Data Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: English 6/Level 2. IELTS Academic 6.5 overall with at least 5.5 in each section is one route.",
+      "tuitionNote": "Autumn 2027: SEK 310,000 total for fee-paying students.",
+      "deadlineNote": "On-campus offering. Autumn 2027 international round: 16 October 2026 to 15 January 2027. Fee and supporting documents due 1 February 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.his.se/en/education/informatics/data-science-masters-programme-dscma/",
+      "academicRequirement": "Autumn 2027 reference: Bachelor’s equivalent to 180 credits, with 7.5 credits each in programming and maths or statistics. For studies completed in Bangladesh, the central admissions baseline is a four-year bachelor’s degree or a bachelor’s plus a master’s totalling four years, subject to the published exceptions.",
+      "applicationFeeNote": "SEK 900 for fee-paying applicants through University Admissions (reviewed for the 2027 cycle).",
+      "documentsNote": "For Bangladeshi qualifications: registrar-issued degree certificates and transcripts, proof of English, evidence for specific entry requirements and identification. The issuing university must send the attested transcript in a sealed envelope directly to University Admissions. Check the Bangladesh guidance for certification and mailing instructions.",
+      "researchNote": "Master’s thesis in informatics.",
+      "applicationUrl": "https://www.universityadmissions.se/intl/search?freeText=HS-41321",
+      "scholarshipSlugs": [
+        "skovde-masters-scholarship"
+      ],
+      "sources": [
+        {
+          "url": "https://www.his.se/en/education/informatics/data-science-masters-programme-dscma/",
+          "covers": "Programme, curriculum, entry and application details"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/apply-to-masters/provide-application-documents-masters/country-instructions/bangladesh/",
+          "covers": "Bangladesh degree equivalence and documentation"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+          "covers": "English 6/Level 2 IELTS equivalence"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+          "covers": "National 2027 first admissions round schedule"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/instructions-regarding-the-application-fee/",
+          "covers": "Central application fee"
+        },
+        {
+          "url": "https://www.his.se/en/education/admission/bachelor-master-programme-students/scholarships/masters-scholarships/",
+          "covers": "Scholarship terms and programme scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-skovde-privacy-information-and-cybersecurity",
+      "name": "Privacy, Information and Cybersecurity",
+      "universitySlug": "university-of-skovde",
+      "degree": "MSc",
+      "discipline": "Cybersecurity",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: English 6/Level 2. IELTS Academic 6.5 overall with at least 5.5 in each section is one route.",
+      "tuitionNote": "Autumn 2027: SEK 310,000 total for fee-paying students.",
+      "deadlineNote": "On-campus offering. Autumn 2027 international round: 16 October 2026 to 15 January 2027. Fee and supporting documents due 1 February 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.his.se/en/education/informatics/privacy-information-and-cybersecurity-masters-programme-iicma/",
+      "academicRequirement": "Autumn 2027 reference: Bachelor’s equivalent to 180 credits in informatics, computer science or a related field. For studies completed in Bangladesh, the central admissions baseline is a four-year bachelor’s degree or a bachelor’s plus a master’s totalling four years, subject to the published exceptions.",
+      "applicationFeeNote": "SEK 900 for fee-paying applicants through University Admissions (reviewed for the 2027 cycle).",
+      "documentsNote": "For Bangladeshi qualifications: registrar-issued degree certificates and transcripts, proof of English, evidence for specific entry requirements and identification. The issuing university must send the attested transcript in a sealed envelope directly to University Admissions. Check the Bangladesh guidance for certification and mailing instructions.",
+      "researchNote": "Master’s thesis in informatics.",
+      "applicationUrl": "https://www.universityadmissions.se/intl/search?freeText=HS-41323",
+      "scholarshipSlugs": [
+        "skovde-masters-scholarship"
+      ],
+      "sources": [
+        {
+          "url": "https://www.his.se/en/education/informatics/privacy-information-and-cybersecurity-masters-programme-iicma/",
+          "covers": "Programme, curriculum, entry and application details"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/apply-to-masters/provide-application-documents-masters/country-instructions/bangladesh/",
+          "covers": "Bangladesh degree equivalence and documentation"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+          "covers": "English 6/Level 2 IELTS equivalence"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+          "covers": "National 2027 first admissions round schedule"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/instructions-regarding-the-application-fee/",
+          "covers": "Central application fee"
+        },
+        {
+          "url": "https://www.his.se/en/education/admission/bachelor-master-programme-students/scholarships/masters-scholarships/",
+          "covers": "Scholarship terms and programme scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "dalarna-university-data-science",
+      "name": "Data Science",
+      "universitySlug": "dalarna-university",
+      "degree": "MSc",
+      "discipline": "Data Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: English 6/Level 2. IELTS Academic 6.5 overall with at least 5.5 in each section is one route.",
+      "tuitionNote": "Autumn 2027: SEK 300,000 total for fee-paying students.",
+      "deadlineNote": "Autumn 2027 international round: 16 October 2026 to 15 January 2027. Fee and supporting documents due 1 February 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.du.se/en/study-at-du/programmes-courses-and-course-packages/programmes/data-science-masters-programme/",
+      "academicRequirement": "Autumn 2027 reference: Bachelor’s degree of at least 180 credits in data science. For studies completed in Bangladesh, the central admissions baseline is a four-year bachelor’s degree or a bachelor’s plus a master’s totalling four years, subject to the published exceptions.",
+      "applicationFeeNote": "SEK 900 for fee-paying applicants through University Admissions (reviewed for the 2027 cycle).",
+      "documentsNote": "For Bangladeshi qualifications: registrar-issued degree certificates and transcripts, proof of English, evidence for specific entry requirements and identification. The issuing university must send the attested transcript in a sealed envelope directly to University Admissions. Check the Bangladesh guidance for certification and mailing instructions.",
+      "researchNote": "The curriculum includes thesis work.",
+      "applicationUrl": "https://www.universityadmissions.se/intl/start",
+      "scholarshipSlugs": [
+        "dalarna-first-scholarship"
+      ],
+      "sources": [
+        {
+          "url": "https://www.du.se/en/study-at-du/programmes-courses-and-course-packages/programmes/data-science-masters-programme/",
+          "covers": "Programme, curriculum, entry and application details"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/apply-to-masters/provide-application-documents-masters/country-instructions/bangladesh/",
+          "covers": "Bangladesh degree equivalence and documentation"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+          "covers": "English 6/Level 2 IELTS equivalence"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+          "covers": "National 2027 first admissions round schedule"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/instructions-regarding-the-application-fee/",
+          "covers": "Central application fee"
+        },
+        {
+          "url": "https://www.du.se/scholarships",
+          "covers": "Scholarship terms and programme scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "jonkoping-university-software-engineering-for-ai",
+      "name": "Software Engineering for AI",
+      "universitySlug": "jonkoping-university",
+      "degree": "MSc",
+      "discipline": "Software Engineering",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: English 6/Level 2. IELTS Academic 6.5 overall with at least 5.5 in each section is one route.",
+      "tuitionNote": "Autumn 2027: SEK 340,000 total for fee-paying students.",
+      "deadlineNote": "Autumn 2027: University Admissions closes 15 January 2027. The separate JU direct route closes 2 May 2027. Both opened 16 October 2026. Autumn 2028 dates and requirements are pending.",
+      "url": "https://ju.se/en/study-at-ju/our-programmes/master-programmes/software-engineering-for-ai-master-autumn-2027-mu110.html",
+      "academicRequirement": "Autumn 2027 reference: Bachelor’s equivalent to 180 ECTS. At least 90 credits in a relevant computing field, 15 in mathematics and 30 in programming or software development. For studies completed in Bangladesh, the central admissions baseline is a four-year bachelor’s degree or a bachelor’s plus a master’s totalling four years, subject to the published exceptions.",
+      "applicationFeeNote": "SEK 900 for fee-paying applicants through University Admissions (reviewed for the 2027 cycle).",
+      "documentsNote": "For Bangladeshi qualifications: registrar-issued degree certificates and transcripts, proof of English, evidence for specific entry requirements and identification. The issuing university must send the attested transcript in a sealed envelope directly to University Admissions. Check the Bangladesh guidance for certification and mailing instructions. The separate JU direct route has its own application instructions.",
+      "researchNote": "30-credit thesis with potential industry or research-group collaboration.",
+      "applicationUrl": "https://www.universityadmissions.se/intl/start",
+      "scholarshipSlugs": [
+        "jonkoping-university-scholarship"
+      ],
+      "sources": [
+        {
+          "url": "https://ju.se/en/study-at-ju/our-programmes/master-programmes/software-engineering-for-ai-master-autumn-2027-mu110.html",
+          "covers": "Programme, curriculum, entry and application details"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/apply-to-masters/provide-application-documents-masters/country-instructions/bangladesh/",
+          "covers": "Bangladesh degree equivalence and documentation"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+          "covers": "English 6/Level 2 IELTS equivalence"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+          "covers": "National 2027 first admissions round schedule"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/instructions-regarding-the-application-fee/",
+          "covers": "Central application fee"
+        },
+        {
+          "url": "https://ju.se/en/education/how-to-apply/language-requirements",
+          "covers": "JU English requirements"
+        },
+        {
+          "url": "https://ju.se/en/study-at-ju/application-and-admission/scholarships-and-funding/scholarships-from-jonkoping-university.html",
+          "covers": "Scholarship terms and programme scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "linkoping-university-computer-science",
+      "name": "Computer Science",
+      "universitySlug": "linkoping-university",
+      "degree": "MSc",
+      "discipline": "Computer Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: English 6/Level 2. IELTS Academic 6.5 overall with at least 5.5 in each section is one route.",
+      "tuitionNote": "Autumn 2027: SEK 332,000 total for fee-paying students.",
+      "deadlineNote": "Autumn 2027 international round: 16 October 2026 to 15 January 2027. Fee and supporting documents due 1 February 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://liu.se/en/education/program/6mics",
+      "academicRequirement": "Autumn 2027 reference: Swedish-equivalent bachelor’s with a minor in computing or a related subject, including 60 ECTS in computing and at least 24 ECTS of relevant maths covering discrete maths, linear algebra and calculus. See the programme’s computing subject breakdown. For studies completed in Bangladesh, the central admissions baseline is a four-year bachelor’s degree or a bachelor’s plus a master’s totalling four years, subject to the published exceptions.",
+      "applicationFeeNote": "SEK 900 for fee-paying applicants through University Admissions (reviewed for the 2027 cycle).",
+      "documentsNote": "For Bangladeshi qualifications: registrar-issued degree certificates and transcripts, proof of English, evidence for specific entry requirements and identification. The issuing university must send the attested transcript in a sealed envelope directly to University Admissions. Check the Bangladesh guidance for certification and mailing instructions. Provide course descriptions if the transcript does not show the prerequisite content clearly.",
+      "researchNote": "Thesis can be a university research project or in collaboration with a company.",
+      "applicationUrl": "https://www.universityadmissions.se/intl/start",
+      "scholarshipSlugs": [
+        "liu-international-scholarship-2027"
+      ],
+      "sources": [
+        {
+          "url": "https://liu.se/en/education/program/6mics",
+          "covers": "Programme, curriculum, entry and application details"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/apply-to-masters/provide-application-documents-masters/country-instructions/bangladesh/",
+          "covers": "Bangladesh degree equivalence and documentation"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+          "covers": "English 6/Level 2 IELTS equivalence"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+          "covers": "National 2027 first admissions round schedule"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/instructions-regarding-the-application-fee/",
+          "covers": "Central application fee"
+        },
+        {
+          "url": "https://liu.se/en/article/scholarships",
+          "covers": "Scholarship terms and programme scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "linkoping-university-data-science-and-information-engineering",
+      "name": "Data Science and Information Engineering",
+      "universitySlug": "linkoping-university",
+      "degree": "MSc",
+      "discipline": "Data Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: English 6/Level 2. IELTS Academic 6.5 overall with at least 5.5 in each section is one route.",
+      "tuitionNote": "Autumn 2027: SEK 332,000 total for fee-paying students.",
+      "deadlineNote": "Autumn 2027 international round: 16 October 2026 to 15 January 2027. Fee and supporting documents due 1 February 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://liu.se/en/education/program/6mdsi",
+      "academicRequirement": "Autumn 2027 reference: Swedish-equivalent bachelor’s in electrical or computer engineering, computer science, applied physics, mathematics or equivalent, 30 ECTS of relevant maths including linear algebra and probability, and introductory programming. For studies completed in Bangladesh, the central admissions baseline is a four-year bachelor’s degree or a bachelor’s plus a master’s totalling four years, subject to the published exceptions.",
+      "applicationFeeNote": "SEK 900 for fee-paying applicants through University Admissions (reviewed for the 2027 cycle).",
+      "documentsNote": "For Bangladeshi qualifications: registrar-issued degree certificates and transcripts, proof of English, evidence for specific entry requirements and identification. The issuing university must send the attested transcript in a sealed envelope directly to University Admissions. Check the Bangladesh guidance for certification and mailing instructions. Provide course descriptions if the transcript does not show the prerequisite content clearly.",
+      "researchNote": "Thesis with a technology company or an internal research project.",
+      "applicationUrl": "https://www.universityadmissions.se/intl/search?freeText=LIU-91107",
+      "scholarshipSlugs": [
+        "liu-international-scholarship-2027"
+      ],
+      "sources": [
+        {
+          "url": "https://liu.se/en/education/program/6mdsi",
+          "covers": "Programme, curriculum, entry and application details"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/apply-to-masters/provide-application-documents-masters/country-instructions/bangladesh/",
+          "covers": "Bangladesh degree equivalence and documentation"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+          "covers": "English 6/Level 2 IELTS equivalence"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+          "covers": "National 2027 first admissions round schedule"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/instructions-regarding-the-application-fee/",
+          "covers": "Central application fee"
+        },
+        {
+          "url": "https://liu.se/en/article/scholarships",
+          "covers": "Scholarship terms and programme scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "orebro-university-ai-data-science-and-social-robotics-applied-to-global-health",
+      "name": "AI, Data Science and Social Robotics Applied to Global Health",
+      "universitySlug": "orebro-university",
+      "degree": null,
+      "discipline": "Artificial Intelligence",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Autumn 2027 reference: English 6/Level 2. IELTS Academic 6.5 overall with at least 5.5 in each section is one route.",
+      "tuitionNote": "Autumn 2027: SEK 282,104 total for fee-paying students.",
+      "deadlineNote": "Autumn 2027 international round: 16 October 2026 to 15 January 2027. Fee and supporting documents due 1 February 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.oru.se/english/study/master-students/masters-programmes/masters-programme-in-ai-data-science-and-social-robotics-applied-to-global-health/20272",
+      "academicRequirement": "Autumn 2027 reference: At least 180 first-cycle credits with a computer science or engineering major, 30 credits in maths and 15 in programming including algorithms and data structures. For studies completed in Bangladesh, the central admissions baseline is a four-year bachelor’s degree or a bachelor’s plus a master’s totalling four years, subject to the published exceptions.",
+      "applicationFeeNote": "SEK 900 for fee-paying applicants through University Admissions (reviewed for the 2027 cycle).",
+      "documentsNote": "For Bangladeshi qualifications: registrar-issued degree certificates and transcripts, proof of English, evidence for specific entry requirements and identification. The issuing university must send the attested transcript in a sealed envelope directly to University Admissions. Check the Bangladesh guidance for certification and mailing instructions.",
+      "researchNote": "The programme combines AI, robotics and global health study across partner institutions.",
+      "applicationUrl": "https://www.universityadmissions.se/intl/start",
+      "scholarshipSlugs": [],
+      "sources": [
+        {
+          "url": "https://www.oru.se/english/study/master-students/masters-programmes/masters-programme-in-ai-data-science-and-social-robotics-applied-to-global-health/20272",
+          "covers": "Programme, curriculum, entry and application details"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/apply-to-masters/provide-application-documents-masters/country-instructions/bangladesh/",
+          "covers": "Bangladesh degree equivalence and documentation"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+          "covers": "English 6/Level 2 IELTS equivalence"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+          "covers": "National 2027 first admissions round schedule"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/instructions-regarding-the-application-fee/",
+          "covers": "Central application fee"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "halmstad-university-information-technology-data-science-ai-and-machine-learning",
+      "name": "Information Technology – Data Science, AI and Machine Learning",
+      "universitySlug": "halmstad-university",
+      "degree": "MSc",
+      "discipline": "Data Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Published admissions reference: English 6/Level 2. IELTS Academic 6.5 overall with at least 5.5 in each section is one route.",
+      "tuitionNote": "Published reference total: SEK 318,000 for fee-paying students. Recheck for the target intake.",
+      "deadlineNote": "Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.hh.se/english/education/programmes/masters-programme-in-information-technology---data-science-ai-and-machine-learning.html",
+      "academicRequirement": "Published admissions reference: Bachelor’s in engineering or an engineering subject, with 90 credits in computer engineering, computing or electrical engineering, including 15 programming and a 15-credit thesis. 30 credits in mathematics or in linear algebra and calculus. For studies completed in Bangladesh, the central admissions baseline is a four-year bachelor’s degree or a bachelor’s plus a master’s totalling four years, subject to the published exceptions.",
+      "applicationFeeNote": "SEK 900 for fee-paying applicants through University Admissions (reviewed for the 2027 cycle).",
+      "documentsNote": "For Bangladeshi qualifications: registrar-issued degree certificates and transcripts, proof of English, evidence for specific entry requirements and identification. The issuing university must send the attested transcript in a sealed envelope directly to University Admissions. Check the Bangladesh guidance for certification and mailing instructions. Submit university-issued programming syllabi with course content and learning outcomes.",
+      "researchNote": "Thesis may be written with an external partner.",
+      "applicationUrl": "https://www.universityadmissions.se/intl/start",
+      "scholarshipSlugs": [
+        "halmstad-university-scholarship"
+      ],
+      "sources": [
+        {
+          "url": "https://www.hh.se/english/education/programmes/masters-programme-in-information-technology---data-science-ai-and-machine-learning.html",
+          "covers": "Programme, curriculum, entry and application details"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/apply-to-masters/provide-application-documents-masters/country-instructions/bangladesh/",
+          "covers": "Bangladesh degree equivalence and documentation"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+          "covers": "English 6/Level 2 IELTS equivalence"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+          "covers": "National 2027 first admissions round schedule"
+        },
+        {
+          "url": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/instructions-regarding-the-application-fee/",
+          "covers": "Central application fee"
+        },
+        {
+          "url": "https://www.hh.se/english/education/apply-to-halmstad-university/scholarships.html",
+          "covers": "Scholarship terms and programme scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
     }
   ]
 }
