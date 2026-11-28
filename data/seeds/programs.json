@@ -1916,7 +1916,7 @@
       "slug": "university-of-turku-ict-data-analytics",
       "name": "Information and Communication Technology – Data Analytics",
       "universitySlug": "university-of-turku",
-      "degree": "Master of Science",
+      "degree": "Master of Science (Technology)",
       "discipline": "Data Science",
       "durationMonths": 24,
       "credits": 120,
@@ -2213,10 +2213,6 @@
       ],
       "sources": [
         {
-          "url": "https://www.lut.fi/en/studies/technology/masters-programmes-technology/masters-programme-software-product-management-and",
-          "covers": "Official programme, degree, structure and tuition"
-        },
-        {
           "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies",
           "covers": "Admissions criteria, documents or application schedule"
         },
@@ -2226,7 +2222,7 @@
         },
         {
           "url": "https://www.lut.fi/en/studies/technology/masters-programmes-technology/masters-programme-software-product-management-and",
-          "covers": "Programme-specific academic criteria"
+          "covers": "Official programme, degree, structure and tuition"
         },
         {
           "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/english-proficiency-for-masters-programmes",
@@ -2243,7 +2239,7 @@
       "slug": "abo-akademi-university-information-technology",
       "name": "Information Technology",
       "universitySlug": "abo-akademi-university",
-      "degree": "Master of Science (Technology)",
+      "degree": "MSc or MSc (Technology), depending on specialisation",
       "discipline": "Information Technology",
       "durationMonths": 24,
       "credits": 120,
@@ -2281,10 +2277,6 @@
         {
           "url": "https://www.abo.fi/en/study/apply/international-master-programmes/scholarship-programme-for-master-students/",
           "covers": "University award scope and application cycle"
-        },
-        {
-          "url": "https://www.abo.fi/en/study/apply/international-master-programmes/scholarship-programme-for-master-students/",
-          "covers": "University award scope and application cycle"
         }
       ],
       "verifiedOn": "2026-11-28"
@@ -2304,7 +2296,7 @@
       "url": "https://www.uef.fi/en/degree-programme/masters-degree-programme-in-information-technology",
       "academicRequirement": "Autumn 2027 reference: Applicants are assessed for a relevant previous degree. See the programme page for published selection criteria.",
       "applicationFeeNote": "EUR 100 for applicants liable for Finland’s national higher education application fee. The same fee covers applications starting in the same academic term.",
-      "documentsNote": "Submit the degree certificate, transcript and English proof. Review the university’s rules for verifying qualifications from Bangladesh.",
+      "documentsNote": "Submit the degree certificate, transcript and English proof. Review the university’s rules for verifying qualifications from Bangladesh. UEF provides a Bangladesh MOFA e-Apostille verification route for documents with the required verification details.",
       "researchNote": "Students may join research groups during their MSc. Local IT companies may offer thesis placements.",
       "applicationUrl": "https://studyinfo.fi/konfo/en/",
       "scholarshipSlugs": [
@@ -2317,20 +2309,12 @@
           "covers": "Official programme, degree, structure and tuition"
         },
         {
-          "url": "https://www.uef.fi/en/degree-programme/masters-degree-programme-in-information-technology",
-          "covers": "Admissions criteria, documents or application schedule"
-        },
-        {
           "url": "https://www.lut.fi/en/degree-programmes-software-engineering",
           "covers": "National application fee"
         },
         {
           "url": "https://www.uef.fi/en/country-specific-requirements-for-applicants-to-masters-programmes",
           "covers": "Bangladesh qualification document verification"
-        },
-        {
-          "url": "https://www.uef.fi/en/tuition-fees-waivers-and-scholarships?s=09",
-          "covers": "University award scope and application cycle"
         },
         {
           "url": "https://www.uef.fi/en/tuition-fees-waivers-and-scholarships?s=09",
@@ -2377,10 +2361,6 @@
         {
           "url": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
           "covers": "Award availability and conditions"
-        },
-        {
-          "url": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
-          "covers": "Award availability and conditions"
         }
       ],
       "verifiedOn": "2026-11-28"
@@ -2423,10 +2403,6 @@
         {
           "url": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
           "covers": "Award availability and conditions"
-        },
-        {
-          "url": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
-          "covers": "Award availability and conditions"
         }
       ],
       "verifiedOn": "2026-11-28"
@@ -2465,10 +2441,6 @@
         {
           "url": "https://www.tuni.fi/en/tau/masters-programmes/language-requirements",
           "covers": "Language requirements"
-        },
-        {
-          "url": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
-          "covers": "Award availability and conditions"
         },
         {
           "url": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
@@ -2709,14 +2681,14 @@
       "credits": 120,
       "language": "English",
       "englishRequirement": "C1 English with IELTS Academic 7.0 among the recognised proofs.",
-      "tuitionNote": "The university charges a mandatory semester contribution and lists no general tuition.",
-      "deadlineNote": "Consult the published application window for each intake. Autumn 2028 dates and requirements are pending.",
+      "tuitionNote": "The university charges a mandatory semester contribution and lists no general tuition. The linked merit award is for continuing students. Two-year master’s students can apply after one completed semester.",
+      "deadlineNote": "Winter 2027/28: 15 February to 31 March 2027. Autumn 2028 dates and requirements are pending.",
       "url": "https://www.inf.uni-hamburg.de/en/studies/master/dsai.html",
       "academicRequirement": "Qualifying bachelor’s under the programme rules. Applicants relying on subject equivalence need 24 maths ECTS, including 6 in stochastics, and 60 computer science ECTS matching the listed curriculum.",
       "applicationFeeNote": null,
       "documentsNote": "Submit the degree and transcript, English proof and programme-specific course or qualification evidence.",
       "researchNote": "Research-oriented modules and a master’s thesis.",
-      "applicationUrl": "https://www.uni-hamburg.de/en/campuscenter/bewerbung/master/zugangsvoraussetzungen/weitere.html",
+      "applicationUrl": "https://www.stine.uni-hamburg.de/",
       "scholarshipSlugs": [
         "hamburg-international-merit"
       ],
@@ -2750,14 +2722,14 @@
       "credits": 120,
       "language": "English",
       "englishRequirement": "IELTS overall 6.5 is an accepted route, with section requirements specified in the application guide.",
-      "tuitionNote": "The university charges a mandatory semester contribution and lists no general tuition.",
-      "deadlineNote": "Consult the published application window for each intake. Autumn 2028 dates and requirements are pending.",
+      "tuitionNote": "The university charges a mandatory semester contribution and lists no general tuition. The linked merit award is for continuing students. Two-year master’s students can apply after one completed semester.",
+      "deadlineNote": "Published winter application window: 15 February to 31 March. Autumn 2028 dates and requirements are pending.",
       "url": "https://www.inf.uni-hamburg.de/en/studies/master/ias/",
       "academicRequirement": "Bachelor’s in computing or a qualifying related area, with subject preparation demonstrated in the application.",
       "applicationFeeNote": null,
       "documentsNote": "Submit the degree and transcript, English proof and programme-specific course or qualification evidence.",
       "researchNote": "Study and research opportunities in intelligent and adaptive computing systems.",
-      "applicationUrl": "https://www.uni-hamburg.de/en/campuscenter/bewerbung/master/zugangsvoraussetzungen/weitere.html",
+      "applicationUrl": "https://www.stine.uni-hamburg.de/",
       "scholarshipSlugs": [
         "hamburg-international-merit"
       ],
