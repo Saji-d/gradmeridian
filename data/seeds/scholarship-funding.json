@@ -5726,6 +5726,526 @@
         "status": "unknown",
         "detail": "Spouse and dependant funding is unconfirmed."
       }
+    },
+    "aiss-erasmus-mundus": {
+      "sourceUrl": "https://aissprogram.eu/funding-and-costs/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "The award lists EUR 1,400 monthly, covered programme fees and health insurance. Study moves across participating institutions.",
+        "sourceUrl": "https://aissprogram.eu/funding-and-costs/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The award lists EUR 1,400 monthly, covered programme fees and health insurance. Study moves across participating institutions.",
+        "duration": "Up to 24 months",
+        "sourceUrl": "https://aissprogram.eu/funding-and-costs/",
+        "verifiedOn": "2026-11-28",
+        "amount": 1400,
+        "currency": "EUR",
+        "period": "month"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed source does not establish spouse or dependant financial support."
+      },
+      "insurance": {
+        "status": "provided",
+        "detail": "Programme health insurance.",
+        "sourceUrl": "https://aissprogram.eu/funding-and-costs/",
+        "verifiedOn": "2026-11-28"
+      }
+    },
+    "epfl-master-excellence-fellowship": {
+      "sourceUrl": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "sourceUrl": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "none",
+        "percentage": null,
+        "detail": "CHF 10,000 per semester for up to four semesters. Students pay their own tuition and living costs from available funds.",
+        "sourceUrl": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "CHF 10,000 per semester for up to four semesters. Students pay their own tuition and living costs from available funds.",
+        "duration": "Up to four semesters",
+        "sourceUrl": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+        "verifiedOn": "2026-11-28",
+        "amount": 10000,
+        "currency": "CHF",
+        "period": "semester"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed source does not establish spouse or dependant financial support."
+      }
+    },
+    "smaccs-erasmus-mundus": {
+      "sourceUrl": "https://www.smaccs.eu/practical/scholarships/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "The consortium lists EUR 1,400 per month for up to 24 months under the 2027 scholarship edition.",
+        "sourceUrl": "https://www.smaccs.eu/practical/scholarships/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The consortium lists EUR 1,400 per month for up to 24 months under the 2027 scholarship edition.",
+        "duration": "Up to 24 months",
+        "sourceUrl": "https://www.smaccs.eu/practical/scholarships/",
+        "verifiedOn": "2026-11-28",
+        "amount": 1400,
+        "currency": "EUR",
+        "period": "month"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed source does not establish spouse or dependant financial support."
+      }
+    },
+    "uva-science-amsterdam-merit-scholarship": {
+      "sourceUrl": "https://www.uva.nl/en/education/fees-and-funding/masters-scholarships-and-loans/science",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "none",
+        "percentage": null,
+        "detail": "The faculty lists one EUR 26,125 award for September 2027. The recipient remains liable for full tuition.",
+        "sourceUrl": "https://www.uva.nl/en/education/fees-and-funding/masters-scholarships-and-loans/science",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The faculty lists one EUR 26,125 award for September 2027. The recipient remains liable for full tuition.",
+        "duration": null,
+        "sourceUrl": "https://www.uva.nl/en/education/fees-and-funding/masters-scholarships-and-loans/science",
+        "verifiedOn": "2026-11-28",
+        "amount": 26125,
+        "currency": "EUR",
+        "period": "program-total"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed source does not establish spouse or dependant financial support."
+      }
+    },
+    "groningen-eric-bleumink-fellowship": {
+      "sourceUrl": "https://www.rug.nl/education/scholarships/eric-bleumink-fellowship?lang=en",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "sourceUrl": "https://www.rug.nl/education/scholarships/eric-bleumink-fellowship?lang=en",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Covers tuition, subsistence, books, international travel and health insurance for an eligible 12–24 month master’s.",
+        "sourceUrl": "https://www.rug.nl/education/scholarships/eric-bleumink-fellowship?lang=en",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "Covers tuition, subsistence, books, international travel and health insurance for an eligible 12–24 month master’s.",
+        "duration": "12–24 months",
+        "sourceUrl": "https://www.rug.nl/education/scholarships/eric-bleumink-fellowship?lang=en",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed source does not establish spouse or dependant financial support."
+      },
+      "insurance": {
+        "status": "provided",
+        "detail": "Health insurance is covered.",
+        "sourceUrl": "https://www.rug.nl/education/scholarships/eric-bleumink-fellowship?lang=en",
+        "verifiedOn": "2026-11-28"
+      }
+    },
+    "snu-graduate-scholarship-foreign-students": {
+      "sourceUrl": "https://oga.snu.ac.kr/scholarship_notice-board/?mod=document&uid=574",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "sourceUrl": "https://oga.snu.ac.kr/scholarship_notice-board/?mod=document&uid=574",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "The spring 2027 call provides a tuition waiver for up to four semesters and a monthly stipend for the specified duration.",
+        "sourceUrl": "https://oga.snu.ac.kr/scholarship_notice-board/?mod=document&uid=574",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The spring 2027 call provides a tuition waiver for up to four semesters and a monthly stipend for the specified duration.",
+        "duration": null,
+        "sourceUrl": "https://oga.snu.ac.kr/scholarship_notice-board/?mod=document&uid=574",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed source does not establish spouse or dependant financial support."
+      }
+    },
+    "snu-global-graduate-scholarship": {
+      "sourceUrl": "https://art.snu.ac.kr/wp-content/uploads/2026/06/ENG-SNU-Global-ScholarshipGS-for-Fall-2026.pdf",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "The fall 2026 call covers one semester. GS1 includes a full tuition waiver and KRW 1,200,000 per month. GS2 provides a full tuition waiver.",
+        "sourceUrl": "https://art.snu.ac.kr/wp-content/uploads/2026/06/ENG-SNU-Global-ScholarshipGS-for-Fall-2026.pdf",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "conditional",
+        "detail": "GS1 only. GS2 does not include the stipend.",
+        "variants": [
+          {
+            "amount": 1200000,
+            "currency": "KRW",
+            "period": "month",
+            "duration": "Six months",
+            "scope": "Fall 2026 GS1 only",
+            "sourceUrl": "https://art.snu.ac.kr/wp-content/uploads/2026/06/ENG-SNU-Global-ScholarshipGS-for-Fall-2026.pdf",
+            "verifiedOn": "2026-11-28"
+          }
+        ],
+        "sourceUrl": "https://art.snu.ac.kr/wp-content/uploads/2026/06/ENG-SNU-Global-ScholarshipGS-for-Fall-2026.pdf",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed source does not establish spouse or dependant financial support."
+      }
+    },
+    "korea-university-global-leader-scholarship": {
+      "sourceUrl": "https://graduate2.korea.ac.kr/scholarship/scholarships.html?wno=62",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "The published first-semester Type A award covers entrance and tuition fees and provides KRW 500,000 per month. Continued funding requires another selection.",
+        "sourceUrl": "https://graduate2.korea.ac.kr/scholarship/scholarships.html?wno=62",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The published first-semester Type A award covers entrance and tuition fees and provides KRW 500,000 per month. Continued funding requires another selection.",
+        "duration": "First semester",
+        "sourceUrl": "https://graduate2.korea.ac.kr/scholarship/scholarships.html?wno=62",
+        "verifiedOn": "2026-11-28",
+        "amount": 500000,
+        "currency": "KRW",
+        "period": "month"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed source does not establish spouse or dependant financial support."
+      }
+    },
+    "yonsei-global-leader-fellowship": {
+      "sourceUrl": "https://graduate.yonsei.ac.kr/graduate_en/scholar/foreigner_scholar.do",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Published benefits include full entrance and tuition fees and a stipend for up to four master’s semesters.",
+        "sourceUrl": "https://graduate.yonsei.ac.kr/graduate_en/scholar/foreigner_scholar.do",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "Published benefits include full entrance and tuition fees and a stipend for up to four master’s semesters.",
+        "duration": "Up to four master’s semesters",
+        "sourceUrl": "https://graduate.yonsei.ac.kr/graduate_en/scholar/foreigner_scholar.do",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed source does not establish spouse or dependant financial support."
+      }
+    },
+    "manitoba-graduate-fellowship": {
+      "sourceUrl": "https://www.umanitoba.ca/graduate-studies/funding-awards/university-manitoba-graduate-fellowship-umgf",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "CAD 20,000 for a 12-month master’s award period, with up to 24 months according to the funding eligibility rules.",
+        "sourceUrl": "https://www.umanitoba.ca/graduate-studies/funding-awards/university-manitoba-graduate-fellowship-umgf",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "CAD 20,000 for a 12-month master’s award period, with up to 24 months according to the funding eligibility rules.",
+        "duration": "Up to 24 months under the published eligibility table",
+        "sourceUrl": "https://www.umanitoba.ca/graduate-studies/funding-awards/university-manitoba-graduate-fellowship-umgf",
+        "verifiedOn": "2026-11-28",
+        "amount": 20000,
+        "currency": "CAD",
+        "period": "year"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed source does not establish spouse or dependant financial support."
+      }
+    },
+    "sfu-computing-science-thesis-masters-funding": {
+      "sourceUrl": "https://www.sfu.ca/fas/computing/current-students/graduates/financial-support-scholarships.html",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "sourceUrl": "https://www.sfu.ca/fas/computing/current-students/graduates/financial-support-scholarships.html",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "The school lists minimum funding of CAD 24,000 annually for two years for thesis MSc students. The professional master’s follows a separate funding policy.",
+        "sourceUrl": "https://www.sfu.ca/fas/computing/current-students/graduates/financial-support-scholarships.html",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The school lists minimum funding of CAD 24,000 annually for two years for thesis MSc students. The professional master’s follows a separate funding policy.",
+        "duration": "Two years",
+        "sourceUrl": "https://www.sfu.ca/fas/computing/current-students/graduates/financial-support-scholarships.html",
+        "verifiedOn": "2026-11-28",
+        "amount": 24000,
+        "currency": "CAD",
+        "period": "year"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed source does not establish spouse or dependant financial support."
+      }
+    },
+    "ontario-graduate-scholarship-toronto": {
+      "sourceUrl": "https://www.sgs.utoronto.ca/awards/ontario-graduate-scholarship/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "CAD 5,000 per session for two or three consecutive sessions under the published terms.",
+        "sourceUrl": "https://www.sgs.utoronto.ca/awards/ontario-graduate-scholarship/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "CAD 5,000 per session for two or three consecutive sessions under the published terms.",
+        "duration": "Two or three consecutive sessions",
+        "sourceUrl": "https://www.sgs.utoronto.ca/awards/ontario-graduate-scholarship/",
+        "verifiedOn": "2026-11-28",
+        "amount": 5000,
+        "currency": "CAD",
+        "period": "semester"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed source does not establish spouse or dependant financial support."
+      }
+    },
+    "unsw-rtp-international-scholarship": {
+      "sourceUrl": "https://www.unsw.edu.au/research/hdr/scholarships",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "The published 2027 award combines a tuition scholarship and AUD 39,991 annually. The RTP International package also includes single overseas student health cover.",
+        "sourceUrl": "https://www.unsw.edu.au/research/hdr/scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The published 2027 award combines a tuition scholarship and AUD 39,991 annually. The RTP International package also includes single overseas student health cover.",
+        "duration": null,
+        "sourceUrl": "https://www.unsw.edu.au/research/hdr/scholarships",
+        "verifiedOn": "2026-11-28",
+        "amount": 39991,
+        "currency": "AUD",
+        "period": "year"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed source does not establish spouse or dependant financial support."
+      },
+      "insurance": {
+        "status": "provided",
+        "detail": "Single overseas student health cover.",
+        "sourceUrl": "https://www.unsw.edu.au/research/hdr/scholarships",
+        "verifiedOn": "2026-11-28"
+      }
+    },
+    "unsw-university-international-postgraduate-award": {
+      "sourceUrl": "https://www.unsw.edu.au/research/hdr/scholarships",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "The published 2027 award combines a tuition scholarship and AUD 39,991 annually. UIPA is a university award with separate published benefits.",
+        "sourceUrl": "https://www.unsw.edu.au/research/hdr/scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The published 2027 award combines a tuition scholarship and AUD 39,991 annually. UIPA is a university award with separate published benefits.",
+        "duration": null,
+        "sourceUrl": "https://www.unsw.edu.au/research/hdr/scholarships",
+        "verifiedOn": "2026-11-28",
+        "amount": 39991,
+        "currency": "AUD",
+        "period": "year"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed source does not establish spouse or dependant financial support."
+      }
+    },
+    "deakin-rtp-research-scholarship": {
+      "sourceUrl": "https://www.deakin.edu.au/study/fees-and-scholarships/scholarships/find-a-scholarship/rtp-and-duprs",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Deakin lists AUD 37,450 per year at the 2026 rate. For a research master’s, the stipend and fee offset may each run for two years under the award terms.",
+        "sourceUrl": "https://www.deakin.edu.au/study/fees-and-scholarships/scholarships/find-a-scholarship/rtp-and-duprs",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "Deakin lists AUD 37,450 per year at the 2026 rate. For a research master’s, the stipend and fee offset may each run for two years under the award terms.",
+        "duration": "Two years for research master’s",
+        "sourceUrl": "https://www.deakin.edu.au/study/fees-and-scholarships/scholarships/find-a-scholarship/rtp-and-duprs",
+        "verifiedOn": "2026-11-28",
+        "amount": 37450,
+        "currency": "AUD",
+        "period": "year"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed source does not establish spouse or dependant financial support."
+      }
+    },
+    "jees-international-study-support-scholarship": {
+      "sourceUrl": "https://www.jees.or.jp/en/foundation/jees-scholarship-ss-en/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "The 2026 support rate is JPY 50,000 monthly.",
+        "sourceUrl": "https://www.jees.or.jp/en/foundation/jees-scholarship-ss-en/",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The 2026 support rate is JPY 50,000 monthly.",
+        "duration": null,
+        "sourceUrl": "https://www.jees.or.jp/en/foundation/jees-scholarship-ss-en/",
+        "verifiedOn": "2026-11-28",
+        "amount": 50000,
+        "currency": "JPY",
+        "period": "month"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed source does not establish spouse or dependant financial support."
+      }
     }
   }
 }
