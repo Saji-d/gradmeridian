@@ -1,6 +1,7 @@
 import { deadlineOrder, deadlinePassed } from "../../lib/deadline";
 import { dhakaDate } from "../../lib/format-date";
 import type { Scholarship } from "@/lib/scholarship-schema";
+import { interleavePriorityDestinations } from "./destination-priority";
 import type { Preferences, Profile } from "./profile";
 
 import { expandedRules, type Result, type Evidence, type Factor, type ReviewedRules } from "./eligibility-rules";
@@ -209,7 +210,7 @@ export const matchSorts = {
   recent: "Recently reviewed",
 };
 
-export function sortMatches(awards: Scholarship[], profile: Profile, preferences: Preferences, sort: string, now: Date) {
+export function sortMatches(awards: Scholarship[], profile: Profile, preferences: Preferences, sort: string, now: Date, ownerDestinations = false) {
   const today = dhakaDate(now);
   const disciplines = new Set((profile.preferredDisciplines ?? []).map(disciplineKey));
   const items = awards.filter(({ countryCode }) =>
@@ -240,6 +241,12 @@ export function sortMatches(awards: Scholarship[], profile: Profile, preferences
     recent: (a, b) => b.award.verifiedOn.localeCompare(a.award.verifiedOn),
   };
   const chosen = Object.hasOwn(compare, sort) ? compare[sort as keyof typeof compare] : compare.alignment;
-  return items.sort((a, b) => a.tier - b.tier || chosen(a, b) ||
-    a.award.name.localeCompare(b.award.name) || a.award.slug.localeCompare(b.award.slug));
+  const compareName: Compare = (a, b) =>
+    a.award.name.localeCompare(b.award.name) || a.award.slug.localeCompare(b.award.slug);
+  const ownerOrder = ownerDestinations && ["alignment", "country"].includes(sort);
+  const compareRank: Compare = (a, b) => a.tier - b.tier || chosen(a, b) || (ownerOrder ? a.priority - b.priority : 0);
+  items.sort((a, b) => compareRank(a, b) || compareName(a, b));
+  if (!ownerOrder) return items;
+  return interleavePriorityDestinations(items, ({ award }) => award.countryCode,
+    ({ tier, score, priority }) => `${tier}:${sort === "alignment" ? score : "country"}:${priority}`, compareRank);
 }

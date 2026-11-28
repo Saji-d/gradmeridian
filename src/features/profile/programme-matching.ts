@@ -1,4 +1,5 @@
 import type { AcademicCatalog } from "@/lib/academic-schema";
+import { interleavePriorityDestinations } from "./destination-priority";
 import type { Preferences, Profile } from "./profile";
 
 export type Programme = AcademicCatalog["programs"][number];
@@ -33,7 +34,7 @@ export function rankedProgrammes(catalogue: AcademicCatalog, profile: Profile, p
     .filter((field): field is string => Boolean(field)).map((field) => field.trim().toLowerCase()
       .replace(/^(cse|computer science (?:and|&) engineering)$/, "computer science")
       .replace(/^information system$/, "information systems")));
-  return catalogue.programs.flatMap((programme) => {
+  const items = catalogue.programs.flatMap((programme) => {
     const discipline = programmeDiscipline(programme);
     const university = universities.get(programme.universitySlug);
     if (!discipline || !university || preferences.excludedCountries.includes(university.countryCode) ||
@@ -42,9 +43,14 @@ export function rankedProgrammes(catalogue: AcademicCatalog, profile: Profile, p
     const country = preferences.prioritizedCountries.indexOf(university.countryCode);
     return [{ programme, discipline, university, preferred, priority: priority.has(discipline),
       country: country < 0 ? preferences.prioritizedCountries.length : country }];
-  }).sort((a, b) => Number(b.priority) - Number(a.priority) || Number(b.preferred) - Number(a.preferred) ||
-    a.country - b.country || a.programme.name.localeCompare(b.programme.name) ||
+  });
+  const compareFit = (a: typeof items[number], b: typeof items[number]) =>
+    Number(b.priority) - Number(a.priority) || Number(b.preferred) - Number(a.preferred);
+  const compare = (a: typeof items[number], b: typeof items[number]) => compareFit(a, b) || a.country - b.country;
+  items.sort((a, b) => compare(a, b) || a.programme.name.localeCompare(b.programme.name) ||
     a.programme.slug.localeCompare(b.programme.slug));
+  return interleavePriorityDestinations(items, ({ university }) => university.countryCode,
+    ({ priority, preferred, country }) => `${priority}:${preferred}:${country}`, compare);
 }
 
 export function compareIelts(requirement: string | null, profile: Profile) {
