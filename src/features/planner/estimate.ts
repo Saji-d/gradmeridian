@@ -13,7 +13,7 @@ export const periodLabels: Record<BudgetPeriod, string> = {
   "program-total": "Whole programme",
   unknown: "Not set",
 };
-export const countryCurrencies: Record<string, string> = {
+const countryCurrencies: Record<string, string> = {
   AE: "AED", AU: "AUD", CA: "CAD", CH: "CHF", DE: "EUR", FI: "EUR", FR: "EUR", GB: "GBP",
   HU: "HUF", IE: "EUR", IT: "EUR", JP: "JPY", KR: "KRW", NL: "EUR", SA: "SAR", SE: "SEK", TR: "TRY", US: "USD",
 };

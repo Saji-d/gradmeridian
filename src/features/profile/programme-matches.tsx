@@ -33,6 +33,7 @@ export function ProgrammeMatches({ catalogue, awards, rates, now }: {
   const parsed = plannerSchema.safeParse(saved?.value);
   const plans = parsed.success && !saved?.unreadable ? plannerSlots.map((slot) => parsed.data[slot]) : [];
   const items = rankedProgrammes(catalogue, profile ?? {}, preferences);
+  const wantsFullFunding = profile?.fundingPreferences?.some((value) => /\bfull(?:y)? (?:funding|funded)\b/i.test(value));
   const today = dhakaDate(new Date(now));
   const bySlug = new Map(awards.map((award) => [award.slug, award]));
 
@@ -68,13 +69,13 @@ export function ProgrammeMatches({ catalogue, awards, rates, now }: {
             <Check label="IELTS reference bands" state={ielts?.state}>{programme.englishRequirement ?? "Confirm the accepted English evidence."} {ielts?.reason} <Link href="/ielts">IELTS Academy</Link></Check>
             <Check label="Bangladesh route">{profile?.nationality === "BD" ? "Check Bangladesh-specific credential and citizenship rules." : "Confirm your citizenship and the relevant credential equivalencies."}</Check>
             <Check label="2028 application fee">{programme.applicationFeeNote ? `Published reference: ${programme.applicationFeeNote}` : "Check programme charges and available fee waivers."}</Check>
-            <Check label="Spouse visa">{destination ? <a href={destination.spouseVisa.sourceUrl}>{spouseLabels[destination.spouseVisa.status]}</a> : "Country evidence is pending."} <Link href={`/family#${university.countryCode}`}>Check the route for this degree</Link>.</Check>
-            <Check label="Spouse work rights">{destination ? <a href={destination.workRights.sourceUrl}>{workLabels[destination.workRights.status]}</a> : "Country evidence is pending."} {university.countryCode === "CA" && programme.durationMonths != null && `The listed ${programme.durationMonths}-month duration ${programme.durationMonths >= 16 ? "reaches" : "falls below"} the current 16-month threshold for the master’s route. Confirm the duration on the admission documents and check exceptions and 2028 rules.`} <Link href={`/family#${university.countryCode}`}>Review applicable conditions</Link>.</Check>
+            <Check label="Spouse visa">{destination ? <a href={destination.spouseVisa.sourceUrl ?? undefined}>{spouseLabels[destination.spouseVisa.status]}</a> : "Country evidence is pending."} <Link href={`/family#${university.countryCode}`}>Check the route for this degree</Link>.</Check>
+            <Check label="Spouse work rights">{destination ? <a href={destination.workRights.sourceUrl ?? undefined}>{workLabels[destination.workRights.status]}</a> : "Country evidence is pending."} {university.countryCode === "CA" && programme.durationMonths != null && `The listed ${programme.durationMonths}-month duration ${programme.durationMonths >= 16 ? "reaches" : "falls below"} the current 16-month threshold for the master’s route. Confirm the duration on the admission documents and check exceptions and 2028 rules.`} <Link href={`/family#${university.countryCode}`}>Review applicable conditions</Link>.</Check>
             <Check label="Two-person affordability">{estimate?.gapBdt != null && rates?.rateDate
               ? `A saved plan for this institution, duration and award estimates a household ${estimate.gapBdt < 0 ? "surplus" : "funding gap"} of BDT ${displayNumber(Math.abs(estimate.gapBdt))}, using ${rates.sourceName} rates dated ${rates.rateDate}. Verify that the inputs apply to this programme.`
               : "Prepare a two-person budget covering tuition, fees, housing, travel and available support."} <Link href="/planner">Household planner</Link>.</Check>
             <Check label="2028 funding">{linked.length ? "Review the linked award scopes below and confirm the new call." : "Ask the university about funding for this specific programme."}
-              {profile?.fundingPreferences?.length ? " Compare tuition and stipend coverage with your saved funding preferences." : ""}</Check>
+              {wantsFullFunding && " Your preference is full funding. Confirm that the award includes both tuition and student living costs."}</Check>
           </ul>
           {linked.length > 0 && <ul>{linked.map((award) => {
             const historical = evaluate(award, profile ?? {}, today);
@@ -87,6 +88,8 @@ export function ProgrammeMatches({ catalogue, awards, rates, now }: {
                 <p>{window?.status === "confirmed"
                   ? <>Official 2028 funding dates: {window.cycles.map((cycle) => <a key={cycle.id} href={cycle.source}>{cycle.closes ?? cycle.opens} ({cycle.intake}) </a>)}</>
                   : window?.status === "tentative" ? `Tentative planning window: ${window.estimate.window}` : "2028 funding dates are pending."}</p>
+                {wantsFullFunding && /^(full|full funding)$/i.test(award.fundingType ?? "") &&
+                  <p>The catalogue lists full student funding for this award. Check actual coverage, including any costs for your spouse.</p>}
                 <p>Recorded funding reference: {tuitionText(evidence)} · {stipendText(evidence)} · Award application fee: {feeText(evidence.scholarshipApplicationFee)}.</p>
                 <p>Eligibility reference for {award.cycle?.label ?? "the recorded call"}</p>
                 <ul>{historical.requirements.map(({ label, state, reason }) =>

@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { cookies } from "next/headers";
+import { accessCookie } from "@/features/owner/auth";
 import { Suspense } from "react";
 import { Loading } from "@/components/loading";
 import { Heading } from "@/components/editorial";
@@ -17,13 +19,16 @@ const spouseStatuses = Object.fromEntries(family.items.map(({ code, spouseVisa }
 ]));
 
 async function MatchList() {
+  const hasSession = (await cookies()).has(accessCookie);
   const [catalogue, academic, rates] = await Promise.all([
-    getScholarships().catch(() => null), getAcademics(), getCurrencyRates().catch(() => null),
+    getScholarships().catch(() => null),
+    hasSession ? getAcademics() : null,
+    hasSession ? getCurrencyRates().catch(() => null) : null,
   ]);
   const now = new Date().toISOString();
   return <>
     <SnapshotNotice />
-    <ProgrammeMatches catalogue={academic} awards={catalogue?.items ?? []} rates={rates?.payload ?? null} now={now} />
+    {academic && <ProgrammeMatches catalogue={academic} awards={catalogue?.items ?? []} rates={rates?.payload ?? null} now={now} />}
     {catalogue ? <Matches awards={catalogue.items} now={now} spouseStatuses={spouseStatuses} />
       : <p role="status">The scholarship catalogue is unavailable. Try again later.</p>}
   </>;

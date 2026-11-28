@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
-import { academics, scholarships } from "@/lib/catalog";
-import { compareIelts, programmeDiscipline, rankedProgrammes } from "@/features/profile/programme-matching";
-import { preferencesSchema } from "@/features/profile/profile";
+import { academics, scholarships } from "../src/lib/catalog";
+import { compareIelts, programmeDiscipline, rankedProgrammes } from "../src/features/profile/programme-matching";
+import { preferencesSchema } from "../src/features/profile/profile";
 
 describe("personal programme matching", () => {
   it("ranks related programmes ahead according to field preferences and respects destination exclusions", () => {

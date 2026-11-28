@@ -9,7 +9,7 @@ import { convertToBdt, dailySourceUrl, type CurrencyRatePayload } from "@/lib/cu
 import { livingCategories } from "@/lib/living-costs";
 import { formatDate } from "@/lib/format-date";
 
-import { countryCurrencies, displayNumber, makeLines, periodLabels, updatedLine, type LineConfig } from "@/features/planner/estimate";
+import { displayNumber, makeLines, periodLabels, updatedLine, type LineConfig } from "@/features/planner/estimate";
 import { useAccountMode } from "@/features/sync/account";
 import * as account from "@/features/sync/store";
 import {
