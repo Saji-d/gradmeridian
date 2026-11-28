@@ -2,6 +2,7 @@ import { cache } from "react";
 import { academics, scholarships } from "./catalog";
 import { scholarshipCatalog } from "./scholarship-schema";
 import { academicCatalog } from "./academic-schema";
+import { withLeidenRankingProfiles } from "./leiden-ranking";
 import { supabaseEndpoint } from "./supabase";
 
 // One cached copy of each catalogue serves lists, search and detail pages alike.
@@ -21,9 +22,9 @@ async function readCatalog(rpc: string) {
 export const getAcademics = cache(async () => {
   try {
     const data = await readCatalog("read_academic_catalog");
-    return { ...(data === null ? academics : academicCatalog.parse(data)), usingSnapshot: false };
+    return { ...withLeidenRankingProfiles(data === null ? academics : academicCatalog.parse(data)), usingSnapshot: false };
   } catch {
-    return { ...academics, usingSnapshot: true };
+    return { ...withLeidenRankingProfiles(academics), usingSnapshot: true };
   }
 });
 
