@@ -882,6 +882,247 @@
       "scholarshipSlugs": [
         "halmstad-university-scholarship"
       ]
+    },
+    {
+      "slug": "lut-university",
+      "name": "LUT University",
+      "countryCode": "FI",
+      "city": "Lappeenranta",
+      "website": "https://www.lut.fi",
+      "admissionsUrl": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies",
+      "fundingUrl": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies",
+          "covers": "Institution and admissions guidance"
+        },
+        {
+          "url": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
+          "covers": "Institution funding terms"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "lut-masters-second-year-scholarship-2027"
+      ]
+    },
+    {
+      "slug": "university-of-turku",
+      "name": "University of Turku",
+      "countryCode": "FI",
+      "city": "Turku",
+      "website": "https://www.utu.fi",
+      "admissionsUrl": "https://www.utu.fi/en/study-at-utu/apply-to-masters-programmes",
+      "fundingUrl": "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.utu.fi/en/study-at-utu/apply-to-masters-programmes",
+          "covers": "Institution and admissions guidance"
+        },
+        {
+          "url": "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees",
+          "covers": "Institution funding terms"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "turku-masters-continuing-student-scholarship-2027"
+      ]
+    },
+    {
+      "slug": "abo-akademi-university",
+      "name": "Åbo Akademi University",
+      "countryCode": "FI",
+      "city": "Turku",
+      "website": "https://www.abo.fi",
+      "admissionsUrl": "https://www.abo.fi/en/study/apply/international-master-programmes/academic-requirements/admission-to-masters-degree-programme-in-information-technology/",
+      "fundingUrl": "https://www.abo.fi/en/study/apply/international-master-programmes/scholarship-programme-for-master-students/",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.abo.fi/en/study/apply/international-master-programmes/academic-requirements/admission-to-masters-degree-programme-in-information-technology/",
+          "covers": "Institution and admissions guidance"
+        },
+        {
+          "url": "https://www.abo.fi/en/study/apply/international-master-programmes/scholarship-programme-for-master-students/",
+          "covers": "Institution funding terms"
+        },
+        {
+          "url": "https://www.abo.fi/en/study/apply/international-master-programmes/scholarship-programme-for-master-students/",
+          "covers": "Institution funding terms"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "abo-akademi-early-commitment",
+        "abo-akademi-second-year-waiver"
+      ]
+    },
+    {
+      "slug": "university-of-eastern-finland",
+      "name": "University of Eastern Finland",
+      "countryCode": "FI",
+      "city": "Joensuu",
+      "website": "https://www.uef.fi",
+      "admissionsUrl": "https://www.uef.fi/en/degree-programme/masters-degree-programme-in-information-technology",
+      "fundingUrl": "https://www.uef.fi/en/tuition-fees-waivers-and-scholarships?s=09",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.uef.fi/en/degree-programme/masters-degree-programme-in-information-technology",
+          "covers": "Institution and admissions guidance"
+        },
+        {
+          "url": "https://www.uef.fi/en/tuition-fees-waivers-and-scholarships?s=09",
+          "covers": "Institution funding terms"
+        },
+        {
+          "url": "https://www.uef.fi/en/tuition-fees-waivers-and-scholarships?s=09",
+          "covers": "Institution funding terms"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "uef-first-year-early-bird",
+        "uef-second-year-progress-waiver"
+      ]
+    },
+    {
+      "slug": "tampere-university",
+      "name": "Tampere University",
+      "countryCode": "FI",
+      "city": "Tampere",
+      "website": "https://www.tuni.fi",
+      "admissionsUrl": "https://www.tuni.fi/en/tau/masters-programmes/applying",
+      "fundingUrl": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.tuni.fi/en/tau/masters-programmes/applying",
+          "covers": "Institution and admissions guidance"
+        },
+        {
+          "url": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
+          "covers": "Institution funding terms"
+        },
+        {
+          "url": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
+          "covers": "Institution funding terms"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "tampere-tuition-scholarship-2027",
+        "tampere-early-bird-discount-2027"
+      ]
+    },
+    {
+      "slug": "university-of-passau",
+      "name": "University of Passau",
+      "countryCode": "DE",
+      "city": "Passau",
+      "website": "https://www.uni-passau.de",
+      "admissionsUrl": "https://www.uni-passau.de/en/apply/apply-with-intl-qualifications/",
+      "fundingUrl": null,
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.uni-passau.de/en/apply/apply-with-intl-qualifications/",
+          "covers": "Institution and admissions guidance"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": []
+    },
+    {
+      "slug": "university-of-potsdam",
+      "name": "University of Potsdam",
+      "countryCode": "DE",
+      "city": "Potsdam",
+      "website": "https://www.uni-potsdam.de",
+      "admissionsUrl": "https://www.uni-potsdam.de/en/studium/what-to-study/master/data-science",
+      "fundingUrl": null,
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.uni-potsdam.de/en/studium/what-to-study/master/data-science",
+          "covers": "Institution and admissions guidance"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": []
+    },
+    {
+      "slug": "university-of-freiburg",
+      "name": "University of Freiburg",
+      "countryCode": "DE",
+      "city": "Freiburg",
+      "website": "https://uni-freiburg.de",
+      "admissionsUrl": "https://www.tf.uni-freiburg.de/en/study-programs/computer-science/m-sc-computer-science",
+      "fundingUrl": null,
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.tf.uni-freiburg.de/en/study-programs/computer-science/m-sc-computer-science",
+          "covers": "Institution and admissions guidance"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": []
+    },
+    {
+      "slug": "university-of-hamburg",
+      "name": "University of Hamburg",
+      "countryCode": "DE",
+      "city": "Hamburg",
+      "website": "https://www.uni-hamburg.de",
+      "admissionsUrl": "https://www.uni-hamburg.de/en/campuscenter/bewerbung/master/zugangsvoraussetzungen/weitere.html",
+      "fundingUrl": "https://www.uni-hamburg.de/en/internationales/studierende/incoming/studium-mit-abschluss/waehrend-des-studiums/finanzierung/leistungsstipendien/",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.uni-hamburg.de/en/campuscenter/bewerbung/master/zugangsvoraussetzungen/weitere.html",
+          "covers": "Institution and admissions guidance"
+        },
+        {
+          "url": "https://www.uni-hamburg.de/en/internationales/studierende/incoming/studium-mit-abschluss/waehrend-des-studiums/finanzierung/leistungsstipendien/",
+          "covers": "Institution funding terms"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "hamburg-international-merit"
+      ]
+    },
+    {
+      "slug": "rwth-aachen-university",
+      "name": "RWTH Aachen University",
+      "countryCode": "DE",
+      "city": "Aachen",
+      "website": "https://www.rwth-aachen.de",
+      "admissionsUrl": "https://sc.informatik.rwth-aachen.de/en/studium/master/master-data-science/application-for-admission/",
+      "fundingUrl": null,
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://sc.informatik.rwth-aachen.de/en/studium/master/master-data-science/application-for-admission/",
+          "covers": "Institution and admissions guidance"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": []
     }
   ]
 }

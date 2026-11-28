@@ -1175,6 +1175,15 @@
         "detail": "Applicants request the scholarship on the same Studyinfo admission application.",
         "sourceUrl": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
         "verifiedOn": "2026-11-27"
+      },
+      "linkedUniversities": {
+        "tampere-university": {
+          "status": "fee",
+          "amount": 100,
+          "currency": "EUR",
+          "sourceUrl": "https://www.tuni.fi/en/tau/masters-programmes/applying",
+          "verifiedOn": "2026-11-28"
+        }
       }
     },
     "ediss-erasmus-mundus-scholarship-2027": {
@@ -2108,7 +2117,15 @@
         "sourceUrl": "https://www.lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
         "verifiedOn": "2026-11-28"
       },
-      "linkedUniversities": {}
+      "linkedUniversities": {
+        "lut-university": {
+          "status": "fee",
+          "amount": 100,
+          "currency": "EUR",
+          "sourceUrl": "https://www.lut.fi/en/degree-programmes-software-engineering",
+          "verifiedOn": "2026-11-28"
+        }
+      }
     },
     "jyu-continuing-student-scholarship-2027": {
       "sourceUrl": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
@@ -2669,7 +2686,15 @@
         "sourceUrl": "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees",
         "verifiedOn": "2026-11-28"
       },
-      "linkedUniversities": {}
+      "linkedUniversities": {
+        "university-of-turku": {
+          "status": "fee",
+          "amount": 100,
+          "currency": "EUR",
+          "sourceUrl": "https://www.lut.fi/en/degree-programmes-software-engineering",
+          "verifiedOn": "2026-11-28"
+        }
+      }
     },
     "cybersure-emjm-scholarship-2027": {
       "sourceUrl": "https://www.cybersure-master.eu/admission",
@@ -3578,6 +3603,15 @@
         "detail": "No spouse/dependant financial support is stated on the checked award page.",
         "sourceUrl": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
         "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {
+        "tampere-university": {
+          "status": "fee",
+          "amount": 100,
+          "currency": "EUR",
+          "sourceUrl": "https://www.tuni.fi/en/tau/masters-programmes/applying",
+          "verifiedOn": "2026-11-28"
+        }
       }
     },
     "friedrich-ebert-international-students-masters": {
@@ -4196,6 +4230,15 @@
       "familyAllowance": {
         "status": "unknown",
         "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      },
+      "linkedUniversities": {
+        "abo-akademi-university": {
+          "status": "fee",
+          "amount": 100,
+          "currency": "EUR",
+          "sourceUrl": "https://www.lut.fi/en/degree-programmes-software-engineering",
+          "verifiedOn": "2026-11-28"
+        }
       }
     },
     "abo-akademi-second-year-waiver": {
@@ -4222,6 +4265,15 @@
       "familyAllowance": {
         "status": "unknown",
         "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      },
+      "linkedUniversities": {
+        "abo-akademi-university": {
+          "status": "fee",
+          "amount": 100,
+          "currency": "EUR",
+          "sourceUrl": "https://www.lut.fi/en/degree-programmes-software-engineering",
+          "verifiedOn": "2026-11-28"
+        }
       }
     },
     "vaasa-international-excellence": {
@@ -4306,6 +4358,15 @@
       "familyAllowance": {
         "status": "unknown",
         "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      },
+      "linkedUniversities": {
+        "university-of-eastern-finland": {
+          "status": "fee",
+          "amount": 100,
+          "currency": "EUR",
+          "sourceUrl": "https://www.lut.fi/en/degree-programmes-software-engineering",
+          "verifiedOn": "2026-11-28"
+        }
       }
     },
     "uef-second-year-progress-waiver": {
@@ -4330,6 +4391,15 @@
       "familyAllowance": {
         "status": "unknown",
         "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      },
+      "linkedUniversities": {
+        "university-of-eastern-finland": {
+          "status": "fee",
+          "amount": 100,
+          "currency": "EUR",
+          "sourceUrl": "https://www.lut.fi/en/degree-programmes-software-engineering",
+          "verifiedOn": "2026-11-28"
+        }
       }
     },
     "intermaths-erasmus-mundus": {
@@ -4742,6 +4812,11 @@
         "duration": null,
         "sourceUrl": "https://www.uni-hamburg.de/en/internationales/studierende/incoming/studium-mit-abschluss/waehrend-des-studiums/finanzierung/leistungsstipendien/",
         "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {
+        "university-of-hamburg": {
+          "status": "unknown"
+        }
       }
     },
     "bicocca-international-scholarship": {
