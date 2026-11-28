@@ -3224,28 +3224,26 @@
       "sourceUrl": "https://www.umu.se/en/education/application-and-admission/scholarships/",
       "checkedOn": "2026-11-28",
       "universityApplicationFee": {
+        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+        "verifiedOn": "2026-11-28",
         "status": "fee",
         "amount": 900,
         "currency": "SEK",
-        "refundability": "non-refundable",
-        "waiver": "unknown",
-        "waiverDetails": "Exemptions may apply under University Admissions rules.",
-        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/terms-and-conditions/",
-        "verifiedOn": "2026-11-28"
+        "detail": "One admissions application fee per semester when liable."
       },
       "scholarshipApplicationFee": {
         "status": "unknown",
         "detail": "No scholarship application fee statement found on the checked official page."
       },
       "tuitionCoverage": {
-        "status": "partial",
-        "percentage": null,
-        "detail": "Selected awards are full or partial (Umeå) / 50% (Karlstad/Tampere); exact award terms are provider-selected.",
         "sourceUrl": "https://www.umu.se/en/education/application-and-admission/scholarships/",
-        "verifiedOn": "2026-11-28"
+        "verifiedOn": "2026-11-28",
+        "status": "variable",
+        "percentage": null,
+        "detail": "Full or partial tuition-fee waiver, depending on selection."
       },
       "stipend": {
-        "status": "not-included",
+        "status": "unknown",
         "detail": "No living stipend is stated on the checked award page.",
         "sourceUrl": "https://www.umu.se/en/education/application-and-admission/scholarships/",
         "verifiedOn": "2026-11-28"
@@ -3258,187 +3256,177 @@
       }
     },
     "karlstad-global-scholarship-2027": {
-      "sourceUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+      "sourceUrl": "https://www.kau.se/en/karlstad-university-global-scholarship",
       "checkedOn": "2026-11-28",
       "universityApplicationFee": {
+        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+        "verifiedOn": "2026-11-28",
         "status": "fee",
         "amount": 900,
         "currency": "SEK",
-        "refundability": "non-refundable",
-        "waiver": "unknown",
-        "waiverDetails": "Exemptions may apply under University Admissions rules.",
-        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/terms-and-conditions/",
-        "verifiedOn": "2026-11-28"
+        "detail": "One admissions application fee per semester when liable."
       },
       "scholarshipApplicationFee": {
         "status": "unknown",
         "detail": "No scholarship application fee statement found on the checked official page."
       },
       "tuitionCoverage": {
+        "sourceUrl": "https://www.kau.se/en/karlstad-university-global-scholarship",
+        "verifiedOn": "2026-11-28",
         "status": "partial",
         "percentage": 50,
-        "detail": "Selected awards are full or partial (Umeå) / 50% (Karlstad/Tampere); exact award terms are provider-selected.",
-        "sourceUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
-        "verifiedOn": "2026-11-28"
+        "detail": "50% tuition waiver. Amount-based awards are spread across tuition instalments."
       },
       "stipend": {
-        "status": "not-included",
+        "status": "unknown",
         "detail": "No living stipend is stated on the checked award page.",
-        "sourceUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+        "sourceUrl": "https://www.kau.se/en/karlstad-university-global-scholarship",
         "verifiedOn": "2026-11-28"
       },
       "familyAllowance": {
         "status": "unknown",
         "detail": "No spouse/dependant financial support is stated on the checked award page.",
-        "sourceUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+        "sourceUrl": "https://www.kau.se/en/karlstad-university-global-scholarship",
         "verifiedOn": "2026-11-28"
       }
     },
     "karlstad-eh-international-scholarship-2027": {
-      "sourceUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+      "sourceUrl": "https://www.kau.se/en/karlstad-university-eh-international-programme-scholarship",
       "checkedOn": "2026-11-28",
       "universityApplicationFee": {
+        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+        "verifiedOn": "2026-11-28",
         "status": "fee",
         "amount": 900,
         "currency": "SEK",
-        "refundability": "non-refundable",
-        "waiver": "unknown",
-        "waiverDetails": "Exemptions may apply under University Admissions rules.",
-        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/terms-and-conditions/",
-        "verifiedOn": "2026-11-28"
+        "detail": "One admissions application fee per semester when liable."
       },
       "scholarshipApplicationFee": {
         "status": "unknown",
         "detail": "No scholarship application fee statement found on the checked official page."
       },
       "tuitionCoverage": {
-        "status": "variable",
-        "percentage": null,
-        "detail": "Tuition coverage is stated but the percentage/amount is not published.",
-        "sourceUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
-        "verifiedOn": "2026-11-28"
+        "sourceUrl": "https://www.kau.se/en/karlstad-university-eh-international-programme-scholarship",
+        "verifiedOn": "2026-11-28",
+        "status": "partial",
+        "percentage": 50,
+        "detail": "50% tuition waiver. Amount-based awards are spread across tuition instalments."
       },
       "stipend": {
-        "status": "not-included",
+        "status": "unknown",
         "detail": "No living stipend is stated on the checked award page.",
-        "sourceUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+        "sourceUrl": "https://www.kau.se/en/karlstad-university-eh-international-programme-scholarship",
         "verifiedOn": "2026-11-28"
       },
       "familyAllowance": {
         "status": "unknown",
         "detail": "No spouse/dependant financial support is stated on the checked award page.",
-        "sourceUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+        "sourceUrl": "https://www.kau.se/en/karlstad-university-eh-international-programme-scholarship",
         "verifiedOn": "2026-11-28"
       }
     },
     "karlstad-erna-gruppen-scholarship-2027": {
-      "sourceUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+      "sourceUrl": "https://www.kau.se/en/erna-gruppen-international-programme-scholarship",
       "checkedOn": "2026-11-28",
       "universityApplicationFee": {
+        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+        "verifiedOn": "2026-11-28",
         "status": "fee",
         "amount": 900,
         "currency": "SEK",
-        "refundability": "non-refundable",
-        "waiver": "unknown",
-        "waiverDetails": "Exemptions may apply under University Admissions rules.",
-        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/terms-and-conditions/",
-        "verifiedOn": "2026-11-28"
+        "detail": "One admissions application fee per semester when liable."
       },
       "scholarshipApplicationFee": {
         "status": "unknown",
         "detail": "No scholarship application fee statement found on the checked official page."
       },
       "tuitionCoverage": {
-        "status": "variable",
+        "sourceUrl": "https://www.kau.se/en/erna-gruppen-international-programme-scholarship",
+        "verifiedOn": "2026-11-28",
+        "status": "partial",
         "percentage": null,
-        "detail": "Fixed tuition reduction amount is stated in the scholarship description, not a percentage of tuition.",
-        "sourceUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
-        "verifiedOn": "2026-11-28"
+        "detail": "SEK 100,000 tuition reduction. Amount-based awards are spread across tuition instalments."
       },
       "stipend": {
-        "status": "not-included",
+        "status": "unknown",
         "detail": "No living stipend is stated on the checked award page.",
-        "sourceUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+        "sourceUrl": "https://www.kau.se/en/erna-gruppen-international-programme-scholarship",
         "verifiedOn": "2026-11-28"
       },
       "familyAllowance": {
         "status": "unknown",
         "detail": "No spouse/dependant financial support is stated on the checked award page.",
-        "sourceUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+        "sourceUrl": "https://www.kau.se/en/erna-gruppen-international-programme-scholarship",
         "verifiedOn": "2026-11-28"
       }
     },
     "karlstad-infrakraft-scholarship-2027": {
-      "sourceUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+      "sourceUrl": "https://www.kau.se/infrakraft-international-programme-scholarship",
       "checkedOn": "2026-11-28",
       "universityApplicationFee": {
+        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+        "verifiedOn": "2026-11-28",
         "status": "fee",
         "amount": 900,
         "currency": "SEK",
-        "refundability": "non-refundable",
-        "waiver": "unknown",
-        "waiverDetails": "Exemptions may apply under University Admissions rules.",
-        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/terms-and-conditions/",
-        "verifiedOn": "2026-11-28"
+        "detail": "One admissions application fee per semester when liable."
       },
       "scholarshipApplicationFee": {
         "status": "unknown",
         "detail": "No scholarship application fee statement found on the checked official page."
       },
       "tuitionCoverage": {
-        "status": "variable",
+        "sourceUrl": "https://www.kau.se/infrakraft-international-programme-scholarship",
+        "verifiedOn": "2026-11-28",
+        "status": "partial",
         "percentage": null,
-        "detail": "Fixed tuition reduction amount is stated in the scholarship description, not a percentage of tuition.",
-        "sourceUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
-        "verifiedOn": "2026-11-28"
+        "detail": "SEK 50,000 tuition reduction. Amount-based awards are spread across tuition instalments."
       },
       "stipend": {
-        "status": "not-included",
+        "status": "unknown",
         "detail": "No living stipend is stated on the checked award page.",
-        "sourceUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+        "sourceUrl": "https://www.kau.se/infrakraft-international-programme-scholarship",
         "verifiedOn": "2026-11-28"
       },
       "familyAllowance": {
         "status": "unknown",
         "detail": "No spouse/dependant financial support is stated on the checked award page.",
-        "sourceUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+        "sourceUrl": "https://www.kau.se/infrakraft-international-programme-scholarship",
         "verifiedOn": "2026-11-28"
       }
     },
     "karlstad-uddeholms-scholarship-2027": {
-      "sourceUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+      "sourceUrl": "https://www.kau.se/en/uddeholms-international-programme-scholarship",
       "checkedOn": "2026-11-28",
       "universityApplicationFee": {
+        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+        "verifiedOn": "2026-11-28",
         "status": "fee",
         "amount": 900,
         "currency": "SEK",
-        "refundability": "non-refundable",
-        "waiver": "unknown",
-        "waiverDetails": "Exemptions may apply under University Admissions rules.",
-        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/terms-and-conditions/",
-        "verifiedOn": "2026-11-28"
+        "detail": "One admissions application fee per semester when liable."
       },
       "scholarshipApplicationFee": {
         "status": "unknown",
         "detail": "No scholarship application fee statement found on the checked official page."
       },
       "tuitionCoverage": {
-        "status": "variable",
+        "sourceUrl": "https://www.kau.se/en/uddeholms-international-programme-scholarship",
+        "verifiedOn": "2026-11-28",
+        "status": "partial",
         "percentage": null,
-        "detail": "Fixed tuition reduction amount is stated in the scholarship description, not a percentage of tuition.",
-        "sourceUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
-        "verifiedOn": "2026-11-28"
+        "detail": "SEK 100,000 tuition reduction. Amount-based awards are spread across tuition instalments."
       },
       "stipend": {
-        "status": "not-included",
+        "status": "unknown",
         "detail": "No living stipend is stated on the checked award page.",
-        "sourceUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+        "sourceUrl": "https://www.kau.se/en/uddeholms-international-programme-scholarship",
         "verifiedOn": "2026-11-28"
       },
       "familyAllowance": {
         "status": "unknown",
         "detail": "No spouse/dependant financial support is stated on the checked award page.",
-        "sourceUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+        "sourceUrl": "https://www.kau.se/en/uddeholms-international-programme-scholarship",
         "verifiedOn": "2026-11-28"
       }
     },
@@ -3446,28 +3434,26 @@
       "sourceUrl": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
       "checkedOn": "2026-11-28",
       "universityApplicationFee": {
+        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+        "verifiedOn": "2026-11-28",
         "status": "fee",
         "amount": 900,
         "currency": "SEK",
-        "refundability": "non-refundable",
-        "waiver": "unknown",
-        "waiverDetails": "Exemptions may apply under University Admissions rules.",
-        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/terms-and-conditions/",
-        "verifiedOn": "2026-11-28"
+        "detail": "One admissions application fee per semester when liable."
       },
       "scholarshipApplicationFee": {
         "status": "unknown",
         "detail": "No scholarship application fee statement found on the checked official page."
       },
       "tuitionCoverage": {
-        "status": "partial",
-        "percentage": 75,
-        "detail": "Historical Chalmers regulations state 75% reduction; 2027 scholarship page says named 2027 terms are not yet published. Do not treat historical percentage as confirmed for 2027.",
         "sourceUrl": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
-        "verifiedOn": "2026-11-28"
+        "verifiedOn": "2026-11-28",
+        "status": "unknown",
+        "percentage": null,
+        "detail": "Historical regulations list a 75% tuition reduction. Named terms for the 2027 intake are pending."
       },
       "stipend": {
-        "status": "not-included",
+        "status": "unknown",
         "detail": "No living stipend is stated on the checked award page.",
         "sourceUrl": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
         "verifiedOn": "2026-11-28"
@@ -3483,110 +3469,34 @@
       "sourceUrl": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
       "checkedOn": "2026-11-28",
       "universityApplicationFee": {
+        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+        "verifiedOn": "2026-11-28",
         "status": "fee",
         "amount": 900,
         "currency": "SEK",
-        "refundability": "non-refundable",
-        "waiver": "unknown",
-        "waiverDetails": "Exemptions may apply under University Admissions rules.",
-        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/terms-and-conditions/",
-        "verifiedOn": "2026-11-28"
+        "detail": "One admissions application fee per semester when liable."
       },
       "scholarshipApplicationFee": {
         "status": "unknown",
         "detail": "No scholarship application fee statement found on the checked official page."
       },
       "tuitionCoverage": {
-        "status": "partial",
-        "percentage": 75,
-        "detail": "Historical Chalmers regulations state 75% reduction; 2027 scholarship page says named 2027 terms are not yet published. Do not treat historical percentage as confirmed for 2027.",
         "sourceUrl": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
-        "verifiedOn": "2026-11-28"
-      },
-      "stipend": {
-        "status": "not-included",
-        "detail": "No living stipend is stated on the checked award page.",
-        "sourceUrl": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
-        "verifiedOn": "2026-11-28"
-      },
-      "familyAllowance": {
+        "verifiedOn": "2026-11-28",
         "status": "unknown",
-        "detail": "No spouse/dependant financial support is stated on the checked award page.",
-        "sourceUrl": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
-        "verifiedOn": "2026-11-28"
-      }
-    },
-    "helsinki-master-scholarship-2027-batch2": {
-      "sourceUrl": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
-      "checkedOn": "2026-11-28",
-      "universityApplicationFee": {
-        "status": "fee",
-        "amount": 100,
-        "currency": "EUR",
-        "refundability": "non-refundable",
-        "waiver": "unknown",
-        "waiverDetails": "National exemptions may apply; the fee route is confirmed in the application instructions.",
-        "sourceUrl": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-international-masters-programmes/how-apply",
-        "verifiedOn": "2026-11-28"
-      },
-      "scholarshipApplicationFee": {
-        "status": "unknown",
-        "detail": "No scholarship application fee statement found on the checked official page."
-      },
-      "tuitionCoverage": {
-        "status": "variable",
         "percentage": null,
-        "detail": "2027 scholarships are 50% or 100% tuition waivers; most are 50%.",
-        "sourceUrl": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
-        "verifiedOn": "2026-11-28"
+        "detail": "Historical regulations list a 75% tuition reduction. Named terms for the 2027 intake are pending."
       },
       "stipend": {
-        "status": "not-included",
+        "status": "unknown",
         "detail": "No living stipend is stated on the checked award page.",
-        "sourceUrl": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+        "sourceUrl": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
         "verifiedOn": "2026-11-28"
       },
       "familyAllowance": {
         "status": "unknown",
         "detail": "No spouse/dependant financial support is stated on the checked award page.",
-        "sourceUrl": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
-        "verifiedOn": "2026-11-28"
-      }
-    },
-    "tampere-masters-scholarship-2027-batch2": {
-      "sourceUrl": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
-      "checkedOn": "2026-11-28",
-      "universityApplicationFee": {
-        "status": "fee",
-        "amount": 100,
-        "currency": "EUR",
-        "refundability": "non-refundable",
-        "waiver": "unknown",
-        "waiverDetails": "National exemptions may apply; the fee route is confirmed in the application instructions.",
-        "sourceUrl": "https://www.tuni.fi/en/tau/masters-programmes/applying",
-        "verifiedOn": "2026-11-28"
-      },
-      "scholarshipApplicationFee": {
-        "status": "unknown",
-        "detail": "No scholarship application fee statement found on the checked official page."
-      },
-      "tuitionCoverage": {
-        "status": "partial",
-        "percentage": 50,
-        "detail": "Selected awards are full or partial (Umeå) / 50% (Karlstad/Tampere); exact award terms are provider-selected.",
-        "sourceUrl": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
-        "verifiedOn": "2026-11-28"
-      },
-      "stipend": {
-        "status": "not-included",
-        "detail": "No living stipend is stated on the checked award page.",
-        "sourceUrl": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
-        "verifiedOn": "2026-11-28"
-      },
-      "familyAllowance": {
-        "status": "unknown",
-        "detail": "No spouse/dependant financial support is stated on the checked award page.",
-        "sourceUrl": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
+        "sourceUrl": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
         "verifiedOn": "2026-11-28"
       }
     },
@@ -3604,8 +3514,10 @@
         "verifiedOn": "2026-11-28"
       },
       "scholarshipApplicationFee": {
-        "status": "unknown",
-        "detail": "No scholarship application fee statement found on the checked official page."
+        "sourceUrl": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
+        "verifiedOn": "2026-11-28",
+        "status": "not-required",
+        "detail": "No separate application for the early-bird discount."
       },
       "tuitionCoverage": {
         "status": "partial",
@@ -3615,7 +3527,7 @@
         "verifiedOn": "2026-11-28"
       },
       "stipend": {
-        "status": "not-included",
+        "status": "unknown",
         "detail": "No living stipend is stated on the checked award page.",
         "sourceUrl": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
         "verifiedOn": "2026-11-28"
@@ -3624,53 +3536,6 @@
         "status": "unknown",
         "detail": "No spouse/dependant financial support is stated on the checked award page.",
         "sourceUrl": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
-        "verifiedOn": "2026-11-28"
-      }
-    },
-    "daad-master-studies-all-disciplines-2027": {
-      "sourceUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50026200",
-      "checkedOn": "2026-11-28",
-      "universityApplicationFee": {
-        "status": "unknown",
-        "detail": "Amount or applicability not stated on the checked award source; confirm with the degree application route."
-      },
-      "scholarshipApplicationFee": {
-        "status": "unknown",
-        "detail": "No scholarship application fee statement found on the checked official page."
-      },
-      "tuitionCoverage": {
-        "status": "none",
-        "percentage": null,
-        "detail": "DAAD explicitly states it does not cover tuition fees.",
-        "sourceUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50026200",
-        "verifiedOn": "2026-11-28"
-      },
-      "stipend": {
-        "status": "provided",
-        "amount": 992,
-        "currency": "EUR",
-        "period": "month",
-        "duration": "10–24 months; up to the standard programme period",
-        "detail": "DAAD graduate rate; €460 annual study allowance is separate.",
-        "sourceUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50026200",
-        "verifiedOn": "2026-11-28"
-      },
-      "travel": {
-        "status": "conditional",
-        "detail": "Travel allowance available on application; conditions apply.",
-        "sourceUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50026200",
-        "verifiedOn": "2026-11-28"
-      },
-      "insurance": {
-        "status": "provided",
-        "detail": "Contributions towards health, accident and personal liability insurance.",
-        "sourceUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50026200",
-        "verifiedOn": "2026-11-28"
-      },
-      "familyAllowance": {
-        "status": "conditional",
-        "detail": "DAAD says a monthly accompanying-family allowance may be available under conditions; the amount and spouse-specific eligibility must be checked under current DAAD terms.",
-        "sourceUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50026200",
         "verifiedOn": "2026-11-28"
       }
     },
@@ -3709,10 +3574,10 @@
         "verifiedOn": "2026-11-28"
       },
       "familyAllowance": {
-        "status": "unknown",
-        "detail": "The provider mentions child allowance but does not state spouse/dependant allowance. Child support does not establish spouse support.",
-        "sourceUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=10000153",
-        "verifiedOn": "2026-11-28"
+        "sourceUrl": "https://www.fes.de/studienfoerderung/information-in-english",
+        "verifiedOn": "2026-11-28",
+        "status": "conditional",
+        "detail": "EUR 276 family allowance when eligible. DAAD mentions scholars with a child. Spouse-specific eligibility is unconfirmed."
       }
     },
     "kaist-international-graduate-scholarship": {
@@ -3723,8 +3588,10 @@
         "detail": "Amount or applicability not stated on the checked award source; confirm with the degree application route."
       },
       "scholarshipApplicationFee": {
-        "status": "unknown",
-        "detail": "No scholarship application fee statement found on the checked official page."
+        "sourceUrl": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship/",
+        "verifiedOn": "2026-11-28",
+        "status": "not-required",
+        "detail": "Consideration through graduate admission."
       },
       "tuitionCoverage": {
         "status": "full",
@@ -3734,16 +3601,22 @@
         "verifiedOn": "2026-11-28"
       },
       "stipend": {
-        "status": "not-included",
-        "detail": "No living stipend is stated on the checked award page.",
         "sourceUrl": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship/",
-        "verifiedOn": "2026-11-28"
+        "verifiedOn": "2026-11-28",
+        "status": "provided",
+        "detail": "Amount depends on the college and participation in research."
       },
       "familyAllowance": {
         "status": "unknown",
         "detail": "No spouse/dependant financial support is stated on the checked award page.",
         "sourceUrl": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship/",
         "verifiedOn": "2026-11-28"
+      },
+      "insurance": {
+        "sourceUrl": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship/",
+        "verifiedOn": "2026-11-28",
+        "status": "provided",
+        "detail": "KAIST lists National Health Insurance."
       }
     },
     "kaist-global-presidential-scholarship-masters": {
@@ -3754,8 +3627,10 @@
         "detail": "Amount or applicability not stated on the checked award source; confirm with the degree application route."
       },
       "scholarshipApplicationFee": {
-        "status": "unknown",
-        "detail": "No scholarship application fee statement found on the checked official page."
+        "sourceUrl": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship/",
+        "verifiedOn": "2026-11-28",
+        "status": "not-required",
+        "detail": "Consideration through graduate admission."
       },
       "tuitionCoverage": {
         "status": "full",
@@ -3782,15 +3657,17 @@
       }
     },
     "gist-international-graduate-scholarship": {
-      "sourceUrl": "https://www.gist.ac.kr/iadm/html/sub05/0503.html",
+      "sourceUrl": "https://www.gist.ac.kr/iadm/html/sub04/0401.html",
       "checkedOn": "2026-11-28",
       "universityApplicationFee": {
         "status": "unknown",
         "detail": "Amount or applicability not stated on the checked award source; confirm with the degree application route."
       },
       "scholarshipApplicationFee": {
-        "status": "unknown",
-        "detail": "No scholarship application fee statement found on the checked official page."
+        "sourceUrl": "https://www.gist.ac.kr/iadm/html/sub04/0401.html",
+        "verifiedOn": "2026-11-28",
+        "status": "not-required",
+        "detail": "No separate scholarship application."
       },
       "tuitionCoverage": {
         "status": "full",
@@ -3800,16 +3677,19 @@
         "verifiedOn": "2026-11-28"
       },
       "stipend": {
+        "sourceUrl": "https://www.gist.ac.kr/iadm/html/sub04/0401.html",
+        "verifiedOn": "2026-11-28",
         "status": "conditional",
-        "detail": "Monthly student and other allowances are listed; entitlement depends on the current GIST funding schedule, credit/GPA conditions and student category. Do not infer research assistantship amount.",
-        "sourceUrl": "https://www.gist.ac.kr/iadm/html/sub05/0503.html",
-        "verifiedOn": "2026-11-28"
+        "amount": 140000,
+        "currency": "KRW",
+        "period": "month",
+        "detail": "Master’s student allowance and about KRW 100,000 meal allowance require nine previous-semester credits. KRW 120,000 international allowance requires previous-semester GPA of at least 3.0/4.5. Research funding depends on participation."
       },
       "travel": {
-        "status": "provided",
-        "detail": "One-way flight reimbursement is listed for international graduate students; conditions apply.",
-        "sourceUrl": "https://www.gist.ac.kr/iadm/html/sub05/0503.html",
-        "verifiedOn": "2026-11-28"
+        "sourceUrl": "https://www.gist.ac.kr/iadm/html/sub04/0401.html",
+        "verifiedOn": "2026-11-28",
+        "status": "conditional",
+        "detail": "One-way incoming flight reimbursement under GIST rules."
       },
       "insurance": {
         "status": "provided",
@@ -3821,41 +3701,6 @@
         "status": "unknown",
         "detail": "No spouse/dependant financial support is stated.",
         "sourceUrl": "https://www.gist.ac.kr/iadm/html/sub05/0503.html",
-        "verifiedOn": "2026-11-28"
-      }
-    },
-    "posco-global-scholarship-korea": {
-      "sourceUrl": "https://postf.org/en/asia/abroad/business",
-      "checkedOn": "2026-11-28",
-      "universityApplicationFee": {
-        "status": "unknown",
-        "detail": "Amount or applicability not stated on the checked award source; confirm with the degree application route."
-      },
-      "scholarshipApplicationFee": {
-        "status": "unknown",
-        "detail": "No scholarship application fee statement found on the checked official page."
-      },
-      "tuitionCoverage": {
-        "status": "full",
-        "percentage": 100,
-        "detail": "Official source states full tuition support, subject to award/degree conditions.",
-        "sourceUrl": "https://postf.org/en/asia/abroad/business",
-        "verifiedOn": "2026-11-28"
-      },
-      "stipend": {
-        "status": "provided",
-        "amount": 1000000,
-        "currency": "KRW",
-        "period": "month",
-        "duration": "22 months",
-        "detail": "Published amount and duration; selection/continuation conditions apply.",
-        "sourceUrl": "https://postf.org/en/asia/abroad/business",
-        "verifiedOn": "2026-11-28"
-      },
-      "familyAllowance": {
-        "status": "unknown",
-        "detail": "No spouse/dependant allowance is stated on the checked scholarship page.",
-        "sourceUrl": "https://postf.org/en/asia/abroad/business",
         "verifiedOn": "2026-11-28"
       }
     },
@@ -3921,10 +3766,10 @@
         "verifiedOn": "2026-11-28"
       },
       "stipend": {
-        "status": "not-included",
-        "detail": "No living stipend is stated on the checked award page.",
         "sourceUrl": "https://www.tudelft.nl/onderwijs/studievoorlichting/praktische-zaken/scholarships",
-        "verifiedOn": "2026-11-28"
+        "verifiedOn": "2026-11-28",
+        "status": "provided",
+        "detail": "Living-cost contribution uses the IND amount updated annually. EUR 14,200 was the 2026/27 figure."
       },
       "familyAllowance": {
         "status": "unknown",
@@ -3952,7 +3797,7 @@
         "verifiedOn": "2026-11-28"
       },
       "stipend": {
-        "status": "not-included",
+        "status": "unknown",
         "detail": "No living stipend is stated on the checked award page.",
         "sourceUrl": "https://www.tudelft.nl/onderwijs/studievoorlichting/praktische-zaken/scholarships",
         "verifiedOn": "2026-11-28"
@@ -3983,20 +3828,16 @@
         "verifiedOn": "2026-11-28"
       },
       "stipend": {
-        "status": "provided",
-        "amount": 44293,
-        "currency": "AUD",
-        "period": "year",
-        "duration": "2027 published rate; research-master tenure up to 7 research periods",
-        "detail": "2027 rate, subject to annual indexation. The 2028 amount is not published.",
         "sourceUrl": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
-        "verifiedOn": "2026-11-28"
+        "verifiedOn": "2026-11-28",
+        "status": "provided",
+        "detail": "The published 2027 rate is AUD 44,293 annually. 2028 rate unconfirmed."
       },
       "insurance": {
-        "status": "provided",
-        "detail": "Single Overseas Student Health Cover (OSHC) is included under RTP fee offset terms.",
         "sourceUrl": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
-        "verifiedOn": "2026-11-28"
+        "verifiedOn": "2026-11-28",
+        "status": "provided",
+        "detail": "Single overseas student health cover under the international fee offset."
       },
       "familyAllowance": {
         "status": "unknown",
@@ -4013,8 +3854,10 @@
         "detail": "Amount or applicability not stated on the checked award source; confirm with the degree application route."
       },
       "scholarshipApplicationFee": {
-        "status": "unknown",
-        "detail": "No scholarship application fee statement found on the checked official page."
+        "sourceUrl": "https://uwaterloo.ca/current-graduate-students/awards-and-funding/international-student-funding",
+        "verifiedOn": "2026-11-28",
+        "status": "not-required",
+        "detail": "Faculties nominate eligible applicants from admission files."
       },
       "tuitionCoverage": {
         "status": "unknown",
@@ -4076,39 +3919,37 @@
       }
     },
     "karlstad-lofbergs-scholarship-2027": {
-      "sourceUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+      "sourceUrl": "https://www.kau.se/en/lofbergs-international-programme-scholarship",
       "checkedOn": "2026-11-28",
       "universityApplicationFee": {
+        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/pay-your-application-fee/",
+        "verifiedOn": "2026-11-28",
         "status": "fee",
         "amount": 900,
         "currency": "SEK",
-        "refundability": "non-refundable",
-        "waiver": "unknown",
-        "waiverDetails": "Exemptions may apply under University Admissions rules.",
-        "sourceUrl": "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/terms-and-conditions/",
-        "verifiedOn": "2026-11-28"
+        "detail": "One admissions application fee per semester when liable."
       },
       "scholarshipApplicationFee": {
         "status": "unknown",
         "detail": "No scholarship application fee statement found on the checked official page."
       },
       "tuitionCoverage": {
-        "status": "variable",
+        "sourceUrl": "https://www.kau.se/en/lofbergs-international-programme-scholarship",
+        "verifiedOn": "2026-11-28",
+        "status": "partial",
         "percentage": null,
-        "detail": "Fixed tuition reduction amount is stated in the scholarship description, not a percentage of tuition.",
-        "sourceUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
-        "verifiedOn": "2026-11-28"
+        "detail": "SEK 100,000 tuition reduction. Amount-based awards are spread across tuition instalments."
       },
       "stipend": {
-        "status": "not-included",
+        "status": "unknown",
         "detail": "No living stipend is stated on the checked award page.",
-        "sourceUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+        "sourceUrl": "https://www.kau.se/en/lofbergs-international-programme-scholarship",
         "verifiedOn": "2026-11-28"
       },
       "familyAllowance": {
         "status": "unknown",
         "detail": "No spouse/dependant financial support is stated on the checked award page.",
-        "sourceUrl": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+        "sourceUrl": "https://www.kau.se/en/lofbergs-international-programme-scholarship",
         "verifiedOn": "2026-11-28"
       }
     }

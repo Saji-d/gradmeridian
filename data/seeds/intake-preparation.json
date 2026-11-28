@@ -790,10 +790,10 @@
         "notes": "2027 timeline: eligible applicants are invited 2–5 February; register interest by 5 March 23:59 CET. The precise opening date of the invitation form is not published."
       }
     ],
-    "guidance": "For a 2028 master’s plan, confirm the next official call, programme eligibility, document checklist, application fee and funding terms before applying. Track spouse/dependant financial support separately; do not infer visa rights from scholarship funding.",
+    "guidance": "Apply to a full English-taught programme in the first international round, rank it first, and follow the personal scholarship invitation.",
     "estimate": {
       "window": "January to March 2028, tentative",
-      "basis": "Umeå states awards are offered each autumn. This timing extrapolates only the published 2027 University Admissions and invitation timeline; 2028 dates are not announced. All dates remain tentative until officially announced.",
+      "basis": "Umeå states awards are offered each autumn. This timing extrapolates only the published 2027 University Admissions and invitation timeline; 2028 dates are not announced.",
       "source": "https://www.umu.se/en/education/application-and-admission/scholarships/"
     }
   },
@@ -803,18 +803,18 @@
       {
         "id": "2027",
         "intake": "Autumn 2027",
-        "opens": null,
-        "closes": null,
-        "source": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+        "opens": "2027-03-01",
+        "closes": "2027-03-15",
+        "source": "https://www.kau.se/en/karlstad-university-global-scholarship",
         "reviewedOn": "2026-11-28",
-        "notes": "Official page states January–February 2027; exact opening and closing dates are not yet published."
+        "notes": "The individual award page states 1–15 March 2027. Apply for the eligible degree and pay the admissions fee first."
       }
     ],
-    "guidance": "For a 2028 master’s plan, confirm the next official call, programme eligibility, document checklist, application fee and funding terms before applying. Track spouse/dependant financial support separately; do not infer visa rights from scholarship funding.",
+    "guidance": "Follow the scholarship form linked on the individual award page after submitting the degree application.",
     "estimate": {
-      "window": "January to February 2028, tentative",
-      "basis": "Karlstad published a January–February 2027 application period for this recurring scholarship committee round. No 2028 dates or terms are announced. All dates remain tentative until officially announced.",
-      "source": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship"
+      "window": "March 2028, tentative",
+      "basis": "The 2027 individual award page lists a 1–15 March window. Check the next call for the applicable dates and programme list.",
+      "source": "https://www.kau.se/en/karlstad-university-global-scholarship"
     }
   },
   {
@@ -823,18 +823,18 @@
       {
         "id": "2027",
         "intake": "Autumn 2027",
-        "opens": null,
-        "closes": null,
-        "source": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+        "opens": "2027-03-01",
+        "closes": "2027-03-15",
+        "source": "https://www.kau.se/en/karlstad-university-eh-international-programme-scholarship",
         "reviewedOn": "2026-11-28",
-        "notes": "Official page states January–February 2027; exact dates and scholarship amount are not published."
+        "notes": "The individual award page states 1–15 March 2027. Apply for the eligible degree and pay the admissions fee first."
       }
     ],
-    "guidance": "For a 2028 master’s plan, confirm the next official call, programme eligibility, document checklist, application fee and funding terms before applying. Track spouse/dependant financial support separately; do not infer visa rights from scholarship funding.",
+    "guidance": "Follow the scholarship form linked on the individual award page after submitting the degree application.",
     "estimate": {
-      "window": "January to February 2028, tentative",
-      "basis": "Karlstad published a January–February 2027 application period for this recurring scholarship committee round. No 2028 dates or terms are announced. All dates remain tentative until officially announced.",
-      "source": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship"
+      "window": "March 2028, tentative",
+      "basis": "The 2027 individual award page lists a 1–15 March window. Check the next call for the applicable dates and programme list.",
+      "source": "https://www.kau.se/en/karlstad-university-eh-international-programme-scholarship"
     }
   },
   {
@@ -843,18 +843,18 @@
       {
         "id": "2027",
         "intake": "Autumn 2027",
-        "opens": null,
-        "closes": null,
-        "source": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+        "opens": "2027-03-01",
+        "closes": "2027-03-15",
+        "source": "https://www.kau.se/en/erna-gruppen-international-programme-scholarship",
         "reviewedOn": "2026-11-28",
-        "notes": "Official page states January–February 2027; exact dates not published."
+        "notes": "The individual award page states 1–15 March 2027. Apply for the eligible degree and pay the admissions fee first."
       }
     ],
-    "guidance": "For a 2028 master’s plan, confirm the next official call, programme eligibility, document checklist, application fee and funding terms before applying. Track spouse/dependant financial support separately; do not infer visa rights from scholarship funding.",
+    "guidance": "Follow the scholarship form linked on the individual award page after submitting the degree application.",
     "estimate": {
-      "window": "January to February 2028, tentative",
-      "basis": "Karlstad published a January–February 2027 application period for this recurring scholarship committee round. No 2028 dates or terms are announced. All dates remain tentative until officially announced.",
-      "source": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship"
+      "window": "March 2028, tentative",
+      "basis": "The 2027 individual award page lists a 1–15 March window. Check the next call for the applicable dates and programme list.",
+      "source": "https://www.kau.se/en/erna-gruppen-international-programme-scholarship"
     }
   },
   {
@@ -863,18 +863,18 @@
       {
         "id": "2027",
         "intake": "Autumn 2027",
-        "opens": null,
-        "closes": null,
-        "source": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+        "opens": "2027-03-01",
+        "closes": "2027-03-15",
+        "source": "https://www.kau.se/infrakraft-international-programme-scholarship",
         "reviewedOn": "2026-11-28",
-        "notes": "Official page states January–February 2027; exact dates not published."
+        "notes": "The individual award page states 1–15 March 2027. Apply for the eligible degree and pay the admissions fee first."
       }
     ],
-    "guidance": "For a 2028 master’s plan, confirm the next official call, programme eligibility, document checklist, application fee and funding terms before applying. Track spouse/dependant financial support separately; do not infer visa rights from scholarship funding.",
+    "guidance": "Follow the scholarship form linked on the individual award page after submitting the degree application.",
     "estimate": {
-      "window": "January to February 2028, tentative",
-      "basis": "Karlstad published a January–February 2027 application period for this recurring scholarship committee round. No 2028 dates or terms are announced. All dates remain tentative until officially announced.",
-      "source": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship"
+      "window": "March 2028, tentative",
+      "basis": "The 2027 individual award page lists a 1–15 March window. Check the next call for the applicable dates and programme list.",
+      "source": "https://www.kau.se/infrakraft-international-programme-scholarship"
     }
   },
   {
@@ -883,18 +883,18 @@
       {
         "id": "2027",
         "intake": "Autumn 2027",
-        "opens": null,
-        "closes": null,
-        "source": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+        "opens": "2027-03-01",
+        "closes": "2027-03-15",
+        "source": "https://www.kau.se/en/lofbergs-international-programme-scholarship",
         "reviewedOn": "2026-11-28",
-        "notes": "Official page states January–February 2027; exact dates not published."
+        "notes": "The individual award page states 1–15 March 2027. Apply for the eligible degree and pay the admissions fee first."
       }
     ],
-    "guidance": "For a 2028 master’s plan, confirm the next official call, programme eligibility, document checklist, application fee and funding terms before applying. Track spouse/dependant financial support separately; do not infer visa rights from scholarship funding.",
+    "guidance": "Follow the scholarship form linked on the individual award page after submitting the degree application.",
     "estimate": {
-      "window": "January to February 2028, tentative",
-      "basis": "Karlstad published a January–February 2027 application period for this recurring scholarship committee round. No 2028 dates or terms are announced. All dates remain tentative until officially announced.",
-      "source": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship"
+      "window": "March 2028, tentative",
+      "basis": "The 2027 individual award page lists a 1–15 March window. Check the next call for the applicable dates and programme list.",
+      "source": "https://www.kau.se/en/lofbergs-international-programme-scholarship"
     }
   },
   {
@@ -903,18 +903,18 @@
       {
         "id": "2027",
         "intake": "Autumn 2027",
-        "opens": null,
-        "closes": null,
-        "source": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship",
+        "opens": "2027-03-01",
+        "closes": "2027-03-15",
+        "source": "https://www.kau.se/en/uddeholms-international-programme-scholarship",
         "reviewedOn": "2026-11-28",
-        "notes": "Official page states January–February 2027; exact dates not published."
+        "notes": "The individual award page states 1–15 March 2027. Apply for the eligible degree and pay the admissions fee first."
       }
     ],
-    "guidance": "For a 2028 master’s plan, confirm the next official call, programme eligibility, document checklist, application fee and funding terms before applying. Track spouse/dependant financial support separately; do not infer visa rights from scholarship funding.",
+    "guidance": "Follow the scholarship form linked on the individual award page after submitting the degree application.",
     "estimate": {
-      "window": "January to February 2028, tentative",
-      "basis": "Karlstad published a January–February 2027 application period for this recurring scholarship committee round. No 2028 dates or terms are announced. All dates remain tentative until officially announced.",
-      "source": "https://www.kau.se/en/education/study-us/stipendier-och-bidrag/scholarships-through-karlstad-universitys-scholarship"
+      "window": "March 2028, tentative",
+      "basis": "The 2027 individual award page lists a 1–15 March window. Check the next call for the applicable dates and programme list.",
+      "source": "https://www.kau.se/en/uddeholms-international-programme-scholarship"
     }
   },
   {
@@ -930,10 +930,10 @@
         "notes": "Chalmers says scholarship applications run from late November 2026 to mid-January 2027; page warns named 2027 terms are not yet published."
       }
     ],
-    "guidance": "For a 2028 master’s plan, confirm the next official call, programme eligibility, document checklist, application fee and funding terms before applying. Track spouse/dependant financial support separately; do not infer visa rights from scholarship funding.",
+    "guidance": "Submit the master’s application, then complete Chalmers’ separate scholarship application. Verify the published 2027 IPOET rules before relying on prior-year terms.",
     "estimate": {
       "window": "Late November 2027 to mid-January 2028, tentative",
-      "basis": "Chalmers states that the 2027 scholarship application period runs late November 2026 to mid-January 2027. No 2028 window or named award terms are announced. All dates remain tentative until officially announced.",
+      "basis": "Chalmers states that the 2027 scholarship application period runs late November 2026 to mid-January 2027. No 2028 window or named award terms are announced.",
       "source": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/"
     }
   },
@@ -950,51 +950,11 @@
         "notes": "Chalmers says scholarship applications run from late November 2026 to mid-January 2027; page warns named 2027 terms are not yet published."
       }
     ],
-    "guidance": "For a 2028 master’s plan, confirm the next official call, programme eligibility, document checklist, application fee and funding terms before applying. Track spouse/dependant financial support separately; do not infer visa rights from scholarship funding.",
+    "guidance": "Submit the master’s application and Chalmers scholarship application; recheck named 2027 award rules when published.",
     "estimate": {
       "window": "Late November 2027 to mid-January 2028, tentative",
-      "basis": "Chalmers states that the 2027 scholarship application period runs late November 2026 to mid-January 2027. No 2028 window or named award terms are announced. All dates remain tentative until officially announced.",
+      "basis": "Chalmers states that the 2027 scholarship application period runs late November 2026 to mid-January 2027. No 2028 window or named award terms are announced.",
       "source": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/"
-    }
-  },
-  {
-    "slug": "helsinki-master-scholarship-2027-batch2",
-    "cycles": [
-      {
-        "id": "2027",
-        "intake": "Autumn 2027",
-        "opens": "2027-01-05",
-        "closes": "2027-01-19",
-        "source": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
-        "reviewedOn": "2026-11-28",
-        "notes": "Application 5–19 January 2027; required attachments due 26 January. Tuition waiver continuation requires at least 55 ECTS/year."
-      }
-    ],
-    "guidance": "For a 2028 master’s plan, confirm the next official call, programme eligibility, document checklist, application fee and funding terms before applying. Track spouse/dependant financial support separately; do not infer visa rights from scholarship funding.",
-    "estimate": {
-      "window": "January 2028, tentative",
-      "basis": "Helsinki says there is one master’s intake per academic year. The estimate follows the published 5–19 January 2027 application dates; no 2028 dates are announced. All dates remain tentative until officially announced.",
-      "source": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme"
-    }
-  },
-  {
-    "slug": "tampere-masters-scholarship-2027-batch2",
-    "cycles": [
-      {
-        "id": "2027",
-        "intake": "Autumn 2027",
-        "opens": "2026-12-14",
-        "closes": "2027-01-07",
-        "source": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
-        "reviewedOn": "2026-11-28",
-        "notes": "Application period 14 December 2026–7 January 2027; attachments due 14 January. Scholarship decision accompanies admission."
-      }
-    ],
-    "guidance": "For a 2028 master’s plan, confirm the next official call, programme eligibility, document checklist, application fee and funding terms before applying. Track spouse/dependant financial support separately; do not infer visa rights from scholarship funding.",
-    "estimate": {
-      "window": "December 2027 to January 2028, tentative",
-      "basis": "Tampere’s 2027 master’s application round ran 14 December–7 January. This is a planning estimate only; no 2028 scholarship terms or dates are published. All dates remain tentative until officially announced.",
-      "source": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships"
     }
   },
   {
@@ -1003,72 +963,61 @@
       {
         "id": "2027",
         "intake": "Autumn 2027",
-        "opens": "2026-12-14",
-        "closes": "2027-01-07",
-        "source": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships",
+        "opens": null,
+        "closes": "2027-04-13",
+        "source": "https://www.tuni.fi/en/tau/masters-programmes/applying",
         "reviewedOn": "2026-11-28",
-        "notes": "Scholarship/early-bird dates depend on the offer; official page says the €2,000 offer is available to fee-paying students not receiving the scholarship."
+        "notes": "Applications for admission run 14 December to 7 January. Standard-round early-bird acceptance and reduced tuition payment are due 13 April 2027 at 23:59 Finland time. The general rule is within 21 days of notification."
       }
     ],
-    "guidance": "For a 2028 master’s plan, confirm the next official call, programme eligibility, document checklist, application fee and funding terms before applying. Track spouse/dependant financial support separately; do not infer visa rights from scholarship funding.",
+    "guidance": "Apply for master’s admission. After an eligible offer, accept and pay the reduced tuition by the offer deadline.",
     "estimate": {
       "window": "December 2027 to January 2028, tentative",
-      "basis": "Tampere’s 2027 master’s application round ran 14 December–7 January. This is a planning estimate only; no 2028 scholarship terms or dates are published. All dates remain tentative until officially announced.",
+      "basis": "Tampere’s 2027 master’s application round ran 14 December–7 January. This is a planning estimate only; no 2028 scholarship terms or dates are published.",
       "source": "https://www.tuni.fi/en/tau/financial-matters/tuition-fees-and-scholarships"
-    }
-  },
-  {
-    "slug": "daad-master-studies-all-disciplines-2027",
-    "cycles": [
-      {
-        "id": "2027",
-        "intake": "Winter semester 2027",
-        "opens": "2026-06-01",
-        "closes": "2026-12-01",
-        "source": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50026200",
-        "reviewedOn": "2026-11-28",
-        "notes": "Official deadline 1 December 2026; selection March 2027; funding from October 2027. Only winter-semester starts."
-      }
-    ],
-    "guidance": "For a 2028 master’s plan, confirm the next official call, programme eligibility, document checklist, application fee and funding terms before applying. Track spouse/dependant financial support separately; do not infer visa rights from scholarship funding.",
-    "estimate": {
-      "window": "June to December 2027, tentative",
-      "basis": "DAAD states applications open 1 June and deadlines are updated annually in the second quarter; the published 2027/28 deadline is 1 December 2026. The 2028/29 call is not announced. All dates remain tentative until officially announced.",
-      "source": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50026200"
     }
   },
   {
     "slug": "friedrich-ebert-international-students-masters",
     "cycles": [
       {
-        "id": "2027",
+        "id": "recurring",
         "intake": "Master’s study in Germany",
         "opens": null,
         "closes": null,
-        "source": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=10000153",
+        "source": "https://www.fes.de/studienfoerderung/information-in-english",
         "reviewedOn": "2026-11-28",
-        "notes": "Provider accepts applications year-round but uses specific timelines; no next exact deadline on the checked DAAD record."
+        "notes": "Apply by the end of the first master’s semester. Check the provider programme description for the applicable deadline."
       }
     ],
-    "guidance": "For a 2028 master’s plan, confirm the next official call, programme eligibility, document checklist, application fee and funding terms before applying. Track spouse/dependant financial support separately; do not infer visa rights from scholarship funding."
+    "guidance": "Follow the foundation’s German-language application instructions."
   },
   {
     "slug": "kaist-international-graduate-scholarship",
     "cycles": [
       {
-        "id": "2027",
-        "intake": "Spring or fall entry",
-        "opens": null,
-        "closes": null,
-        "source": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship/",
+        "id": "spring-2027",
+        "intake": "Spring 2027",
+        "opens": "2026-08-18",
+        "closes": "2026-09-01",
+        "source": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines",
         "reviewedOn": "2026-11-28",
-        "notes": "KAIST publishes spring and fall admission rounds; no 2028 schedule verified. Applicants are considered through the graduate application."
+        "notes": "Closed."
+      },
+      {
+        "id": "2027",
+        "intake": "Fall 2027",
+        "opens": "2027-01-07",
+        "closes": "2027-02-05",
+        "source": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines",
+        "reviewedOn": "2026-11-28",
+        "notes": "Fall 2027 published admission window. Spring 2027 closed on 1 September 2026."
       }
     ],
-    "guidance": "For a 2028 master’s plan, confirm the next official call, programme eligibility, document checklist, application fee and funding terms before applying. Track spouse/dependant financial support separately; do not infer visa rights from scholarship funding.",
+    "guidance": "Select KAIST Scholarship as your funding source in the graduate admission application.",
     "estimate": {
       "window": "Spring or fall 2028, dates unannounced",
-      "basis": "KAIST’s official scholarship page identifies spring and fall admission periods. No 2028 dates or stipend amounts are announced. All dates remain tentative until officially announced.",
+      "basis": "KAIST’s official scholarship page identifies spring and fall admission periods. No 2028 dates or stipend amounts are announced.",
       "source": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship/"
     }
   },
@@ -1076,19 +1025,28 @@
     "slug": "kaist-global-presidential-scholarship-masters",
     "cycles": [
       {
-        "id": "2027",
-        "intake": "Spring or fall entry",
-        "opens": null,
-        "closes": null,
-        "source": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship/",
+        "id": "spring-2027",
+        "intake": "Spring 2027",
+        "opens": "2026-08-18",
+        "closes": "2026-09-01",
+        "source": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines",
         "reviewedOn": "2026-11-28",
-        "notes": "KGPS is a named automatic-selection track under KAIST graduate admission. No 2028 dates announced."
+        "notes": "Closed."
+      },
+      {
+        "id": "2027",
+        "intake": "Fall 2027",
+        "opens": "2027-01-07",
+        "closes": "2027-02-05",
+        "source": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines",
+        "reviewedOn": "2026-11-28",
+        "notes": "Fall 2027 published admission window. Spring 2027 closed on 1 September 2026."
       }
     ],
-    "guidance": "For a 2028 master’s plan, confirm the next official call, programme eligibility, document checklist, application fee and funding terms before applying. Track spouse/dependant financial support separately; do not infer visa rights from scholarship funding.",
+    "guidance": "Select KAIST Scholarship as your funding source in the graduate admission application.",
     "estimate": {
       "window": "Spring or fall 2028, dates unannounced",
-      "basis": "KGPS is selected through the KAIST spring/fall graduate admission. This is a planning window only; no 2028 schedule is announced. All dates remain tentative until officially announced.",
+      "basis": "KGPS is selected through the KAIST spring/fall graduate admission. This is a planning window only; no 2028 schedule is announced.",
       "source": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship/"
     }
   },
@@ -1096,42 +1054,31 @@
     "slug": "gist-international-graduate-scholarship",
     "cycles": [
       {
-        "id": "2027",
+        "id": "spring-2027",
         "intake": "Spring 2027",
         "opens": "2026-09-07",
         "closes": "2026-10-07",
-        "source": "https://www.gist.ac.kr/iadm/html/sub05/0503.html",
+        "source": "https://www.gist.ac.kr/iadm/html/sub02/020101.html",
         "reviewedOn": "2026-11-28",
-        "notes": "Official application closed 7 October 2026 at 17:00 KST; results and enrollment dates are in the official notice."
-      }
-    ],
-    "guidance": "For a 2028 master’s plan, confirm the next official call, programme eligibility, document checklist, application fee and funding terms before applying. Track spouse/dependant financial support separately; do not infer visa rights from scholarship funding."
-  },
-  {
-    "slug": "posco-global-scholarship-korea",
-    "cycles": [
+        "notes": "Closed."
+      },
       {
         "id": "2027",
-        "intake": "Master’s entry in 2027",
-        "opens": null,
-        "closes": null,
-        "source": "https://postf.org/en/asia/abroad/business",
+        "intake": "Fall 2027",
+        "opens": "2027-03-09",
+        "closes": "2027-04-08",
+        "source": "https://www.gist.ac.kr/iadm/html/sub02/020101.html",
         "reviewedOn": "2026-11-28",
-        "notes": "Foundation lists a recurring annual selection; institution admission/recommendation is scheduled around November–December, interviews around January and decisions around February. Exact 2027 candidate dates not published."
+        "notes": "Fall 2027 published admissions. The previous spring 2027 round closed on 7 October 2026 at 17:00 KST."
       }
     ],
-    "guidance": "For a 2028 master’s plan, confirm the next official call, programme eligibility, document checklist, application fee and funding terms before applying. Track spouse/dependant financial support separately; do not infer visa rights from scholarship funding.",
-    "estimate": {
-      "window": "2028 annual selection, tentative; timing not published",
-      "basis": "The Foundation describes an annual selection and lists an admission/recommendation/interview sequence, but no next-year dates are announced. All dates remain tentative until officially announced.",
-      "source": "https://postf.org/en/asia/abroad/business"
-    }
+    "guidance": "Use the graduate admissions procedure linked from the schedule. Scholarship consideration is automatic."
   },
   {
     "slug": "adb-japan-scholarship-program",
     "cycles": [
       {
-        "id": "2027",
+        "id": "recurring",
         "intake": "Institution-specific master’s entry",
         "opens": null,
         "closes": null,
@@ -1140,7 +1087,7 @@
         "notes": "No single scholarship deadline: designated institutions set dates. The 2027 cycle has institution-specific deadlines; no common 2028 call or timeline was verified."
       }
     ],
-    "guidance": "For a 2028 master’s plan, confirm the next official call, programme eligibility, document checklist, application fee and funding terms before applying. Track spouse/dependant financial support separately; do not infer visa rights from scholarship funding."
+    "guidance": "Request the scholarship forms from the designated institution and submit them with the admissions application at least six months before the planned start."
   },
   {
     "slug": "tudelft-van-effen-excellence-2027",
@@ -1148,17 +1095,17 @@
       {
         "id": "2027",
         "intake": "Autumn 2027",
-        "opens": "2026-10-15",
+        "opens": null,
         "closes": "2026-12-01",
         "source": "https://www.tudelft.nl/onderwijs/studievoorlichting/praktische-zaken/scholarships",
         "reviewedOn": "2026-11-28",
         "notes": "Scholarship deadline 1 December 2026 at 23:59 CET; admission and funding conditional on meeting course criteria."
       }
     ],
-    "guidance": "For a 2028 master’s plan, confirm the next official call, programme eligibility, document checklist, application fee and funding terms before applying. Track spouse/dependant financial support separately; do not infer visa rights from scholarship funding.",
+    "guidance": "Submit the MSc application with the scholarship form, references and English evidence or exemption by the scholarship deadline.",
     "estimate": {
       "window": "Autumn 2027 scholarship deadline, tentative around December",
-      "basis": "TU Delft describes this as an annual award; its 2027 call closes 1 December 2026. The 2028 deadline and amount are not published. All dates remain tentative until officially announced.",
+      "basis": "TU Delft describes this as an annual award; its 2027 call closes 1 December 2026. The 2028 deadline and amount are not published.",
       "source": "https://www.tudelft.nl/onderwijs/studievoorlichting/praktische-zaken/scholarships"
     }
   },
@@ -1168,17 +1115,17 @@
       {
         "id": "2027",
         "intake": "Autumn 2027",
-        "opens": "2026-10-15",
+        "opens": null,
         "closes": "2026-12-01",
         "source": "https://www.tudelft.nl/onderwijs/studievoorlichting/praktische-zaken/scholarships",
         "reviewedOn": "2026-11-28",
         "notes": "Official deadline 1 December 2026 at 23:59 CET; course-specific award, not a general CSE scholarship."
       }
     ],
-    "guidance": "For a 2028 master’s plan, confirm the next official call, programme eligibility, document checklist, application fee and funding terms before applying. Track spouse/dependant financial support separately; do not infer visa rights from scholarship funding.",
+    "guidance": "Submit the MSc application with the scholarship form, references and English evidence or exemption by the scholarship deadline.",
     "estimate": {
       "window": "Autumn 2027 scholarship deadline, tentative around December",
-      "basis": "TU Delft’s 2027 Microelectronics call closes 1 December 2026. No next-cycle date or award amount is published. All dates remain tentative until officially announced.",
+      "basis": "TU Delft’s 2027 Microelectronics call closes 1 December 2026. No next-cycle date or award amount is published.",
       "source": "https://www.tudelft.nl/onderwijs/studievoorlichting/praktische-zaken/scholarships"
     }
   },
@@ -1186,19 +1133,27 @@
     "slug": "sydney-rtp-international-research-masters-2028",
     "cycles": [
       {
+        "id": "2027-research-periods-3-4",
+        "intake": "Research Periods 3–4 2027",
+        "opens": null,
+        "closes": "2026-12-18",
+        "source": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+        "reviewedOn": "2026-11-28"
+      },
+      {
         "id": "2028-research-periods-1-2",
         "intake": "Research Periods 1–2 2028",
-        "opens": "2027-09-10",
+        "opens": null,
         "closes": "2027-09-10",
         "source": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
         "reviewedOn": "2026-11-28",
         "notes": "Official 2028 deadline: 10 September 2027; outcomes start 16 November and finalise 20 December 2027. 2028 research periods 3–4 timing is explicitly estimated by the university."
       }
     ],
-    "guidance": "For a 2028 master’s plan, confirm the next official call, programme eligibility, document checklist, application fee and funding terms before applying. Track spouse/dependant financial support separately; do not infer visa rights from scholarship funding.",
+    "guidance": "Apply for a research degree and submit the university’s linked RTP scholarship form by the applicable deadline.",
     "estimate": {
       "window": "Mid-December 2027, tentative for research periods 3–4 of 2028",
-      "basis": "The university marks this timing as an estimate on its official 2028 research-award timeline. Research periods 1–2 have the confirmed 10 September 2027 deadline. All dates remain tentative until officially announced.",
+      "basis": "The university labels its timeline for research periods 3–4 as an estimate. Periods 1–2 have a confirmed 10 September 2027 deadline.",
       "source": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html"
     }
   },
@@ -1206,7 +1161,7 @@
     "slug": "waterloo-international-masters-award-excellence",
     "cycles": [
       {
-        "id": "2027",
+        "id": "recurring",
         "intake": "Research master’s entry",
         "opens": null,
         "closes": null,
@@ -1215,13 +1170,13 @@
         "notes": "No separate scholarship deadline; depends on programme admission and faculty allocation. Current verified amount is CAD 2,500 per term for up to five terms."
       }
     ],
-    "guidance": "For a 2028 master’s plan, confirm the next official call, programme eligibility, document checklist, application fee and funding terms before applying. Track spouse/dependant financial support separately; do not infer visa rights from scholarship funding."
+    "guidance": "Apply to an eligible graduate programme. Faculty nomination is based on the admission application."
   },
   {
     "slug": "postech-ruth-satter-international-graduate-scholarship",
     "cycles": [
       {
-        "id": "2027",
+        "id": "recurring",
         "intake": "Master’s programme at POSTECH",
         "opens": null,
         "closes": null,
@@ -1230,6 +1185,6 @@
         "notes": "POSTECH lists three awards per year; no 2027 deadline or application instructions are published on the reviewed page."
       }
     ],
-    "guidance": "For a 2028 master’s plan, confirm the next official call, programme eligibility, document checklist, application fee and funding terms before applying. Track spouse/dependant financial support separately; do not infer visa rights from scholarship funding."
+    "guidance": "Check the current provider call and programme documents before applying."
   }
 ]
