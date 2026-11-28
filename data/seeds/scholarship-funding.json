@@ -2651,7 +2651,22 @@
         "sourceUrl": "https://www.edisu.pv.it/en/download/4769/?tmstv=1795809854",
         "verifiedOn": "2026-11-28"
       },
-      "linkedUniversities": {}
+      "linkedUniversities": {
+        "university-of-pavia": {
+          "status": "unknown",
+          "amount": null,
+          "currency": null,
+          "variants": [],
+          "refundability": "unknown",
+          "waiver": "unknown",
+          "waiverDetails": null,
+          "waiverSourceUrl": null,
+          "waiverVerifiedOn": null,
+          "detail": "No university application fee statement was found on checked call sources.",
+          "sourceUrl": null,
+          "verifiedOn": null
+        }
+      }
     },
     "turku-masters-continuing-student-scholarship-2027": {
       "sourceUrl": "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees",
@@ -3299,7 +3314,36 @@
         "sourceUrl": "https://www.edisu.piemonte.it/en/scholarships-and-grants/financial-benefits/scholarship-and-grants",
         "verifiedOn": "2026-11-28"
       },
-      "linkedUniversities": {}
+      "linkedUniversities": {
+        "politecnico-di-torino": {
+          "status": "unknown",
+          "amount": null,
+          "currency": null,
+          "variants": [],
+          "refundability": "unknown",
+          "waiver": "unknown",
+          "waiverDetails": null,
+          "waiverSourceUrl": null,
+          "waiverVerifiedOn": null,
+          "detail": "No application fee statement found on the checked scholarship sources.",
+          "sourceUrl": null,
+          "verifiedOn": null
+        },
+        "university-of-turin": {
+          "status": "unknown",
+          "amount": null,
+          "currency": null,
+          "variants": [],
+          "refundability": "unknown",
+          "waiver": "unknown",
+          "waiverDetails": null,
+          "waiverSourceUrl": null,
+          "waiverVerifiedOn": null,
+          "detail": "No application fee statement found on the checked scholarship sources.",
+          "sourceUrl": null,
+          "verifiedOn": null
+        }
+      }
     },
     "umea-international-scholarship-2027": {
       "sourceUrl": "https://www.umu.se/en/education/application-and-admission/scholarships/",
@@ -4907,6 +4951,11 @@
         "period": "year",
         "sourceUrl": "https://en.unimib.it/study/information-international-students/bicocca-international-scholarship",
         "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {
+        "university-of-milan-bicocca": {
+          "status": "unknown"
+        }
       }
     },
     "ergo-emilia-romagna-scholarship": {
@@ -5001,6 +5050,11 @@
         "duration": null,
         "sourceUrl": "https://laziodisco.it/on-line-il-bando-diritto-allo-studio-2026-2027/",
         "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {
+        "sapienza-university-of-rome": {
+          "status": "unknown"
+        }
       }
     },
     "talents-4-unito": {
@@ -5032,6 +5086,11 @@
         "period": "year",
         "sourceUrl": "https://en.unito.it/studying-unito/scholarships-international-students",
         "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {
+        "university-of-turin": {
+          "status": "unknown"
+        }
       }
     },
     "polito-mathematical-engineering-international": {
@@ -5063,6 +5122,11 @@
         "period": "program-total",
         "sourceUrl": "https://www.polito.it/en/education/services-and-life-at-politecnico/right-to-education-and-tuition-fees/scholarships-and-awards?tipo_borsa=S&tipo_iscriz=P&tipo_laurea=M",
         "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {
+        "politecnico-di-torino": {
+          "status": "unknown"
+        }
       }
     },
     "padua-computational-finance-department-award": {

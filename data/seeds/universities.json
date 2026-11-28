@@ -1238,6 +1238,198 @@
         "bologna-international-talents",
         "ergo-emilia-romagna-scholarship"
       ]
+    },
+    {
+      "slug": "university-of-pavia",
+      "name": "University of Pavia",
+      "countryCode": "IT",
+      "city": "Pavia",
+      "website": "https://www.unipv.eu",
+      "admissionsUrl": "https://webing.unipv.eu/home/international/international-applications/",
+      "fundingUrl": "https://www.edisu.pv.it/en/services/call-for-ordinary-scholarship/",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://webing.unipv.eu/home/international/international-applications/",
+          "covers": "Official university and admission guidance"
+        },
+        {
+          "url": "https://www.edisu.pv.it/en/services/call-for-ordinary-scholarship/",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "edisu-pavia-ordinary-scholarship-2026"
+      ]
+    },
+    {
+      "slug": "university-of-milan-bicocca",
+      "name": "University of Milano-Bicocca",
+      "countryCode": "IT",
+      "city": "Milan",
+      "website": "https://www.unimib.it",
+      "admissionsUrl": "https://apply.unimib.it/",
+      "fundingUrl": "https://en.unimib.it/study/information-international-students/bicocca-international-scholarship",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://apply.unimib.it/",
+          "covers": "Official university and admission guidance"
+        },
+        {
+          "url": "https://en.unimib.it/study/information-international-students/bicocca-international-scholarship",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "bicocca-international-scholarship"
+      ]
+    },
+    {
+      "slug": "politecnico-di-torino",
+      "name": "Politecnico di Torino",
+      "countryCode": "IT",
+      "city": "Turin",
+      "website": "https://www.polito.it",
+      "admissionsUrl": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/master-s-degree-programmes/applicants-with-a-non-italian-qualification",
+      "fundingUrl": "https://www.edisu.piemonte.it/en/scholarships-and-grants/financial-benefits/scholarship-and-grants",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/master-s-degree-programmes/applicants-with-a-non-italian-qualification",
+          "covers": "Official university and admission guidance"
+        },
+        {
+          "url": "https://www.edisu.piemonte.it/en/scholarships-and-grants/financial-benefits/scholarship-and-grants",
+          "covers": "Institution funding scope"
+        },
+        {
+          "url": "https://www.polito.it/en/education/services-and-life-at-politecnico/right-to-education-and-tuition-fees/scholarships-and-awards?tipo_borsa=S&tipo_iscriz=P&tipo_laurea=M",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "edisu-piemonte-scholarship-2026",
+        "polito-mathematical-engineering-international"
+      ]
+    },
+    {
+      "slug": "sapienza-university-of-rome",
+      "name": "Sapienza University of Rome",
+      "countryCode": "IT",
+      "city": "Rome",
+      "website": "https://www.uniroma1.it",
+      "admissionsUrl": "https://www.uniroma1.it/en/admissions",
+      "fundingUrl": "https://laziodisco.it/on-line-il-bando-diritto-allo-studio-2026-2027/",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.uniroma1.it/en/admissions",
+          "covers": "Official university and admission guidance"
+        },
+        {
+          "url": "https://laziodisco.it/on-line-il-bando-diritto-allo-studio-2026-2027/",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "lazio-disco-right-to-study"
+      ]
+    },
+    {
+      "slug": "university-of-turin",
+      "name": "University of Turin",
+      "countryCode": "IT",
+      "city": "Turin",
+      "website": "https://en.unito.it",
+      "admissionsUrl": "https://en.unito.it/studying-unito/international-degree-seeking-students/application-international-students",
+      "fundingUrl": "https://en.unito.it/studying-unito/scholarships-international-students",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://en.unito.it/studying-unito/international-degree-seeking-students/application-international-students",
+          "covers": "Official university and admission guidance"
+        },
+        {
+          "url": "https://en.unito.it/studying-unito/scholarships-international-students",
+          "covers": "Institution funding scope"
+        },
+        {
+          "url": "https://www.edisu.piemonte.it/en/scholarships-and-grants/financial-benefits/scholarship-and-grants",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "talents-4-unito",
+        "edisu-piemonte-scholarship-2026"
+      ]
+    },
+    {
+      "slug": "ca-foscari-university-of-venice",
+      "name": "Ca’ Foscari University of Venice",
+      "countryCode": "IT",
+      "city": "Venice",
+      "website": "https://www.unive.it",
+      "admissionsUrl": "https://www.unive.it/pag/12520/?L=1",
+      "fundingUrl": null,
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.unive.it/pag/12520/?L=1",
+          "covers": "Official university and admission guidance"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": []
+    },
+    {
+      "slug": "university-of-genoa",
+      "name": "University of Genoa",
+      "countryCode": "IT",
+      "city": "Genoa",
+      "website": "https://unige.it",
+      "admissionsUrl": "https://unige.it/en/international-enrolment",
+      "fundingUrl": null,
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://unige.it/en/international-enrolment",
+          "covers": "Official university and admission guidance"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": []
+    },
+    {
+      "slug": "university-of-milan",
+      "name": "University of Milan",
+      "countryCode": "IT",
+      "city": "Milan",
+      "website": "https://www.unimi.it",
+      "admissionsUrl": "https://www.unimi.it/en/study/bachelor-and-master-study/degree-programme-enrolment/enrolment-masters-programme/open-admission-master-programmes",
+      "fundingUrl": null,
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.unimi.it/en/study/bachelor-and-master-study/degree-programme-enrolment/enrolment-masters-programme/open-admission-master-programmes",
+          "covers": "Official university and admission guidance"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": []
     }
   ]
 }
