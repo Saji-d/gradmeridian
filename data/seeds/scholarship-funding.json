@@ -1775,7 +1775,22 @@
         "sourceUrl": null,
         "verifiedOn": null
       },
-      "linkedUniversities": {}
+      "linkedUniversities": {
+        "university-of-pisa": {
+          "status": "unknown",
+          "amount": null,
+          "currency": null,
+          "variants": [],
+          "refundability": "unknown",
+          "waiver": "unknown",
+          "waiverDetails": null,
+          "waiverSourceUrl": null,
+          "waiverVerifiedOn": null,
+          "detail": "Scholarship applicants must pay the admission application fee; the amount is not stated in the scholarship call.",
+          "sourceUrl": null,
+          "verifiedOn": null
+        }
+      }
     },
     "axel-adler-scholarship-2027": {
       "sourceUrl": "https://www.gu.se/en/study-in-gothenburg/apply/scholarships-for-fee-paying-students/axel-adler-scholarship",
@@ -2366,7 +2381,22 @@
         "sourceUrl": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
         "verifiedOn": "2026-11-28"
       },
-      "linkedUniversities": {}
+      "linkedUniversities": {
+        "university-of-padua": {
+          "status": "unknown",
+          "amount": null,
+          "currency": null,
+          "variants": [],
+          "refundability": "unknown",
+          "waiver": "unknown",
+          "waiverDetails": null,
+          "waiverSourceUrl": null,
+          "waiverVerifiedOn": null,
+          "detail": "No scholarship-specific fee or waiver is stated on the checked official pages.",
+          "sourceUrl": null,
+          "verifiedOn": null
+        }
+      }
     },
     "padua-regional-scholarship-2026": {
       "sourceUrl": "https://www.unipd.it/en/borse-studio-regionali",
@@ -2446,7 +2476,22 @@
         "sourceUrl": "https://www.unipd.it/en/borse-studio-regionali",
         "verifiedOn": "2026-11-28"
       },
-      "linkedUniversities": {}
+      "linkedUniversities": {
+        "university-of-padua": {
+          "status": "unknown",
+          "amount": null,
+          "currency": null,
+          "variants": [],
+          "refundability": "unknown",
+          "waiver": "unknown",
+          "waiverDetails": null,
+          "waiverSourceUrl": null,
+          "waiverVerifiedOn": null,
+          "detail": "No scholarship-specific fee or waiver is stated on the checked official pages.",
+          "sourceUrl": null,
+          "verifiedOn": null
+        }
+      }
     },
     "stockholm-university-scholarship-scheme-2027": {
       "sourceUrl": "https://www.su.se/scholarships",
@@ -4657,6 +4702,15 @@
       "familyAllowance": {
         "status": "unknown",
         "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      },
+      "linkedUniversities": {
+        "university-of-trento": {
+          "status": "fee",
+          "amount": 30,
+          "currency": "EUR",
+          "sourceUrl": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-disi-26-27.pdf",
+          "verifiedOn": "2026-11-28"
+        }
       }
     },
     "bologna-international-talents": {
@@ -4688,6 +4742,11 @@
       "familyAllowance": {
         "status": "unknown",
         "detail": "The reviewed award terms do not establish spouse or dependant funding."
+      },
+      "linkedUniversities": {
+        "university-of-bologna": {
+          "status": "unknown"
+        }
       }
     },
     "heinrich-boell-international-masters": {
@@ -4876,6 +4935,11 @@
         "duration": null,
         "sourceUrl": "https://www.er-go.it/cosa-fare-per/bandi-di-concorso/leggi-il-bando",
         "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {
+        "university-of-bologna": {
+          "status": "unknown"
+        }
       }
     },
     "opera-universitaria-trento-scholarship": {
@@ -4904,6 +4968,11 @@
         "duration": null,
         "sourceUrl": "https://www.operauni.tn.it/en/news/call-for-application-2026-2027-applications-now-open/",
         "verifiedOn": "2026-11-28"
+      },
+      "linkedUniversities": {
+        "university-of-trento": {
+          "status": "unknown"
+        }
       }
     },
     "lazio-disco-right-to-study": {

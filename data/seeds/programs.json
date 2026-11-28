@@ -2826,6 +2826,499 @@
         }
       ],
       "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-pisa-computer-science",
+      "name": "Computer Science",
+      "universitySlug": "university-of-pisa",
+      "degree": "Laurea Magistrale",
+      "discipline": "Computer Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Published requirement: English B2.",
+      "tuitionNote": "2026/27 reference: maximum base contribution EUR 2,900. The university applies country coefficients for some households with income or assets abroad, plus regional tax and the first-enrolment stamp duty.",
+      "deadlineNote": "2027/28 departmental non-EU application deadline: 1 February 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.unipi.it/en/education/courses/master-degree/computer-science-wif-lm-en/",
+      "academicRequirement": "A relevant first degree with adequate computing fundamentals; the programme evaluates transcript and preparation and may use a subject assessment.",
+      "applicationFeeNote": null,
+      "documentsNote": "Degree and academic records plus accepted English proof. Check the relevant call for any other enclosures.",
+      "researchNote": "Coursework and thesis options span computing systems, software and research topics.",
+      "applicationUrl": "https://applymscenglish.unipi.it/",
+      "scholarshipSlugs": [
+        "dsu-toscana-university-of-pisa-2026"
+      ],
+      "sources": [
+        {
+          "url": "https://www.unipi.it/en/education/courses/master-degree/computer-science-wif-lm-en/",
+          "covers": "Official programme, degree and curriculum"
+        },
+        {
+          "url": "https://didattica.di.unipi.it/en/internazionale/degrees-offered-in-english/",
+          "covers": "Department application rounds"
+        },
+        {
+          "url": "https://www.unipi.it/en/education/registration/fees/tuition-fees-for-degree-courses/",
+          "covers": "Prior-year tuition and regional tax"
+        },
+        {
+          "url": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/dsu-scholarship-university-of-pisa/",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-pisa-artificial-intelligence-and-data-engineering",
+      "name": "Artificial Intelligence and Data Engineering",
+      "universitySlug": "university-of-pisa",
+      "degree": "Laurea Magistrale",
+      "discipline": "Artificial Intelligence",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "2027/28 reference: B2 certificate from an internationally recognised provider or accepted alternative.",
+      "tuitionNote": "2026/27 reference: maximum base contribution EUR 2,900. The university applies country coefficients for some households with income or assets abroad, plus regional tax and the first-enrolment stamp duty.",
+      "deadlineNote": "2027/28 call: applications close 1 February 2027 at 23:59 GMT. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.unipi.it/en/education/courses/master-degree/artificial-intelligence-and-data-engineering-wai-lm-en/",
+      "academicRequirement": "2027/28 reference: suitable university-level engineering or computing degree and preparation in foundational and engineering subjects. The call excludes certain professional qualification types.",
+      "applicationFeeNote": "2027/28 call: EUR 30 via the university’s application portal.",
+      "documentsNote": "Provide English proof, degree or study status documentation, transcripts and any translations and other enclosures specified in the call.",
+      "researchNote": "Research and thesis work at the intersection of AI and data engineering.",
+      "applicationUrl": "https://applymscenglish.unipi.it/",
+      "scholarshipSlugs": [
+        "dsu-toscana-university-of-pisa-2026"
+      ],
+      "sources": [
+        {
+          "url": "https://www.unipi.it/en/education/courses/master-degree/artificial-intelligence-and-data-engineering-wai-lm-en/",
+          "covers": "Official programme, degree and curriculum"
+        },
+        {
+          "url": "https://didattica.di.unipi.it/en/internazionale/degrees-offered-in-english/",
+          "covers": "Department application rounds"
+        },
+        {
+          "url": "https://www.unipi.it/en/education/registration/fees/tuition-fees-for-degree-courses/",
+          "covers": "Prior-year tuition and regional tax"
+        },
+        {
+          "url": "https://applymscenglish.unipi.it/downloads/downloadpdf/bandicdl/2027/bando_6_wai-lm_en.pdf",
+          "covers": "2027/28 programme call"
+        },
+        {
+          "url": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/dsu-scholarship-university-of-pisa/",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-pisa-data-science-and-business-informatics",
+      "name": "Data Science and Business Informatics",
+      "universitySlug": "university-of-pisa",
+      "degree": "Laurea Magistrale",
+      "discipline": "Data Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Published requirement: English B2.",
+      "tuitionNote": "2026/27 reference: maximum base contribution EUR 2,900. The university applies country coefficients for some households with income or assets abroad, plus regional tax and the first-enrolment stamp duty.",
+      "deadlineNote": "2027/28 departmental non-EU application deadline: 1 February 2027. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.unipi.it/en/education/courses/master-degree/data-science-and-business-informatics-wdb-lm-en/",
+      "academicRequirement": "A relevant bachelor’s degree. Other degree classes may be considered if they include at least 40 recognised credits in listed computing, mathematics, physics, statistics, economics or management subject areas.",
+      "applicationFeeNote": "2027/28 non-EU call: EUR 30.",
+      "documentsNote": "Submit academic records and accepted proof of English. The department may assess preparation by interview.",
+      "researchNote": "The programme includes research and thesis work in data science and its business applications.",
+      "applicationUrl": "https://applymscenglish.unipi.it/",
+      "scholarshipSlugs": [
+        "dsu-toscana-university-of-pisa-2026"
+      ],
+      "sources": [
+        {
+          "url": "https://www.unipi.it/en/education/courses/master-degree/data-science-and-business-informatics-wdb-lm-en/",
+          "covers": "Official programme, degree and curriculum"
+        },
+        {
+          "url": "https://didattica.di.unipi.it/en/internazionale/degrees-offered-in-english/",
+          "covers": "Department application rounds"
+        },
+        {
+          "url": "https://www.unipi.it/en/education/registration/fees/tuition-fees-for-degree-courses/",
+          "covers": "Prior-year tuition and regional tax"
+        },
+        {
+          "url": "https://applymscenglish.unipi.it/downloads/downloadpdf/bandicdl/2027/bando_3_wdb-lm_en.pdf",
+          "covers": "2027/28 programme call"
+        },
+        {
+          "url": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/dsu-scholarship-university-of-pisa/",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-padua-computer-science",
+      "name": "Computer Science",
+      "universitySlug": "university-of-padua",
+      "degree": "Laurea Magistrale",
+      "discipline": "Computer Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "Published requirement: English CEFR B2.",
+      "tuitionNote": "2026/27 reference: fixed fee categories depend on degree group, nationality and household residence. Consult the published table and country list.",
+      "deadlineNote": "2027/28 first institutional call opened 15 September 2026 for most programmes. Confirm the course-specific deadline in the portal. Autumn 2028 dates and requirements are pending.",
+      "url": "https://informatica.math.unipd.it/en/master/",
+      "academicRequirement": "A bachelor’s degree or equivalent, with subject preparation as specified in the application call.",
+      "applicationFeeNote": null,
+      "documentsNote": "Provide academic records and any required translations and English evidence. Check the programme page for its list.",
+      "researchNote": "Specialised studies lead to a master’s thesis.",
+      "applicationUrl": "https://apply.unipd.it/",
+      "scholarshipSlugs": [
+        "padua-international-excellence-2026",
+        "padua-regional-scholarship-2026"
+      ],
+      "sources": [
+        {
+          "url": "https://informatica.math.unipd.it/en/master/",
+          "covers": "Official programme, degree and curriculum"
+        },
+        {
+          "url": "https://www.unipd.it/en/ammissione-studenti-internazionali",
+          "covers": "International application procedures"
+        },
+        {
+          "url": "https://www.unipd.it/en/tuition-fees",
+          "covers": "Tuition and fee categories"
+        },
+        {
+          "url": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+          "covers": "Award scope and applicable cycle"
+        },
+        {
+          "url": "https://www.unipd.it/en/borse-studio-regionali",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-padua-data-science",
+      "name": "Data Science",
+      "universitySlug": "university-of-padua",
+      "degree": "Laurea Magistrale",
+      "discipline": "Data Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "2026/27 reference: English B2 for reading and listening.",
+      "tuitionNote": "2026/27 reference: fixed fee categories depend on degree group, nationality and household residence. Consult the published table and country list.",
+      "deadlineNote": "2027/28 first institutional call opened 15 September 2026 for most programmes. Confirm the course-specific deadline in the portal. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.unipd.it/en/corsi-di-laurea/data-science",
+      "academicRequirement": "2026/27 reference: relevant qualifying degree and, for the credit-based route, 30 ECTS across listed subjects with minima in mathematics/statistics and computing.",
+      "applicationFeeNote": null,
+      "documentsNote": "Provide academic records and any required translations and English evidence. Check the programme page for its list.",
+      "researchNote": "Research-oriented data science training and thesis.",
+      "applicationUrl": "https://apply.unipd.it/",
+      "scholarshipSlugs": [
+        "padua-international-excellence-2026",
+        "padua-regional-scholarship-2026"
+      ],
+      "sources": [
+        {
+          "url": "https://www.unipd.it/en/corsi-di-laurea/data-science",
+          "covers": "Official programme, degree and curriculum"
+        },
+        {
+          "url": "https://www.unipd.it/en/ammissione-studenti-internazionali",
+          "covers": "International application procedures"
+        },
+        {
+          "url": "https://www.unipd.it/en/tuition-fees",
+          "covers": "Tuition and fee categories"
+        },
+        {
+          "url": "https://datascience.math.unipd.it/admission/",
+          "covers": "Degree, credit and language requirements"
+        },
+        {
+          "url": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+          "covers": "Award scope and applicable cycle"
+        },
+        {
+          "url": "https://www.unipd.it/en/borse-studio-regionali",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-padua-cybersecurity",
+      "name": "Cybersecurity",
+      "universitySlug": "university-of-padua",
+      "degree": "Laurea Magistrale",
+      "discipline": "Cybersecurity",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": null,
+      "tuitionNote": "2026/27 reference: fixed fee categories depend on degree group, nationality and household residence. Consult the published table and country list.",
+      "deadlineNote": "2027/28 first institutional call opened 15 September 2026 for most programmes. Confirm the course-specific deadline in the portal. Autumn 2028 dates and requirements are pending.",
+      "url": "https://www.unipd.it/en/node/71427",
+      "academicRequirement": "A recognised prior degree and programme-specific preparation. Check the international admission call for subject and language criteria.",
+      "applicationFeeNote": null,
+      "documentsNote": "Provide academic records and any required translations and English evidence. Check the programme page for its list.",
+      "researchNote": "Interdisciplinary cybersecurity projects and a final thesis.",
+      "applicationUrl": "https://apply.unipd.it/",
+      "scholarshipSlugs": [
+        "padua-international-excellence-2026",
+        "padua-regional-scholarship-2026"
+      ],
+      "sources": [
+        {
+          "url": "https://www.unipd.it/en/node/71427",
+          "covers": "Official programme, degree and curriculum"
+        },
+        {
+          "url": "https://www.unipd.it/en/ammissione-studenti-internazionali",
+          "covers": "International application procedures"
+        },
+        {
+          "url": "https://www.unipd.it/en/tuition-fees",
+          "covers": "Tuition and fee categories"
+        },
+        {
+          "url": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+          "covers": "Award scope and applicable cycle"
+        },
+        {
+          "url": "https://www.unipd.it/en/borse-studio-regionali",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-trento-computer-science",
+      "name": "Computer Science",
+      "universitySlug": "university-of-trento",
+      "degree": "Laurea Magistrale",
+      "discipline": "Computer Science",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "2026/27 reference: English B2. The admission guidance identifies accepted language evidence.",
+      "tuitionNote": "2026/27 reference: the fee depends on admission score in the first year and credits earned in later years.",
+      "deadlineNote": "The reviewed 2026/27 non-EU call is closed. Autumn 2028 dates and requirements are pending.",
+      "url": "https://corsi.unitn.it/en/computer-science-master",
+      "academicRequirement": "2026/27 reference: Recognised bachelor’s of at least three years in computer science or related study, with transcript evidencing the required preparation.",
+      "applicationFeeNote": "2026/27 call: EUR 30.",
+      "documentsNote": "Degree or expected completion certificate, academic transcript with grading scale, accepted B2 proof and required translations. See the call for additional documents.",
+      "researchNote": "The degree allows specialisation and thesis research.",
+      "applicationUrl": "https://webapps.unitn.it/Apply/en/Web/Home",
+      "scholarshipSlugs": [
+        "unitrento-disi-international-scholarship",
+        "opera-universitaria-trento-scholarship"
+      ],
+      "sources": [
+        {
+          "url": "https://corsi.unitn.it/en/computer-science-master",
+          "covers": "Official programme, degree and curriculum"
+        },
+        {
+          "url": "https://corsi.unitn.it/en/computer-science-master/enrollment/admission-non-europeans",
+          "covers": "Non-EU requirements and earlier application cycle"
+        },
+        {
+          "url": "https://www.unitn.it/en/study/fees-scholarships-accommodation/tuition-fees/non-eu-citizens/masters-degrees-english",
+          "covers": "Score- and progress-based fees"
+        },
+        {
+          "url": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-disi-26-27.pdf",
+          "covers": "Award scope and applicable cycle"
+        },
+        {
+          "url": "https://www.operauni.tn.it/en/news/call-for-application-2026-2027-applications-now-open/",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-trento-artificial-intelligence-systems",
+      "name": "Artificial Intelligence Systems",
+      "universitySlug": "university-of-trento",
+      "degree": "Laurea Magistrale",
+      "discipline": "Artificial Intelligence",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "2026/27 reference: English B2. The admission guidance identifies accepted language evidence.",
+      "tuitionNote": "2026/27 reference: the fee depends on admission score in the first year and credits earned in later years.",
+      "deadlineNote": "The reviewed 2026/27 non-EU call is closed. Autumn 2028 dates and requirements are pending.",
+      "url": "https://corsi.unitn.it/en/artificial-intelligence-systems",
+      "academicRequirement": "2026/27 reference: Recognised qualifying first degree with suitable preparation for AI systems as listed in the departmental admission call.",
+      "applicationFeeNote": "2026/27 call: EUR 30.",
+      "documentsNote": "Degree or expected completion certificate, academic transcript with grading scale, accepted B2 proof and required translations. See the call for additional documents.",
+      "researchNote": "Research and thesis work in AI systems, with an optional double-degree route.",
+      "applicationUrl": "https://webapps.unitn.it/Apply/en/Web/Home",
+      "scholarshipSlugs": [
+        "unitrento-disi-international-scholarship",
+        "opera-universitaria-trento-scholarship"
+      ],
+      "sources": [
+        {
+          "url": "https://corsi.unitn.it/en/artificial-intelligence-systems",
+          "covers": "Official programme, degree and curriculum"
+        },
+        {
+          "url": "https://corsi.unitn.it/en/artificial-intelligence-systems/enrollment/admission-non-europeans",
+          "covers": "Non-EU requirements and earlier application cycle"
+        },
+        {
+          "url": "https://www.unitn.it/en/study/fees-scholarships-accommodation/tuition-fees/non-eu-citizens/masters-degrees-english",
+          "covers": "Score- and progress-based fees"
+        },
+        {
+          "url": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-disi-26-27.pdf",
+          "covers": "Award scope and applicable cycle"
+        },
+        {
+          "url": "https://www.operauni.tn.it/en/news/call-for-application-2026-2027-applications-now-open/",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-trento-information-engineering",
+      "name": "Information Engineering",
+      "universitySlug": "university-of-trento",
+      "degree": "Laurea Magistrale",
+      "discipline": "Information Technology",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "2026/27 reference: English B2. The admission guidance identifies accepted language evidence.",
+      "tuitionNote": "2026/27 reference: the fee depends on admission score in the first year and credits earned in later years.",
+      "deadlineNote": "The reviewed 2026/27 non-EU call is closed. Autumn 2028 dates and requirements are pending.",
+      "url": "https://corsi.unitn.it/en/information-engineering",
+      "academicRequirement": "2026/27 reference: Relevant first-cycle qualifications assessed against the call’s engineering and information-science requirements.",
+      "applicationFeeNote": "2026/27 call: EUR 30.",
+      "documentsNote": "Degree or expected completion certificate, academic transcript with grading scale, accepted B2 proof and required translations. See the call for additional documents.",
+      "researchNote": "The degree includes information engineering project and thesis work.",
+      "applicationUrl": "https://webapps.unitn.it/Apply/en/Web/Home",
+      "scholarshipSlugs": [
+        "unitrento-disi-international-scholarship",
+        "opera-universitaria-trento-scholarship"
+      ],
+      "sources": [
+        {
+          "url": "https://corsi.unitn.it/en/information-engineering",
+          "covers": "Official programme, degree and curriculum"
+        },
+        {
+          "url": "https://corsi.unitn.it/en/information-engineering/enrollment/admission-non-europeans",
+          "covers": "Non-EU requirements and earlier application cycle"
+        },
+        {
+          "url": "https://www.unitn.it/en/study/fees-scholarships-accommodation/tuition-fees/non-eu-citizens/masters-degrees-english",
+          "covers": "Score- and progress-based fees"
+        },
+        {
+          "url": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-disi-26-27.pdf",
+          "covers": "Award scope and applicable cycle"
+        },
+        {
+          "url": "https://www.operauni.tn.it/en/news/call-for-application-2026-2027-applications-now-open/",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-bologna-artificial-intelligence",
+      "name": "Artificial Intelligence",
+      "universitySlug": "university-of-bologna",
+      "degree": "Laurea Magistrale",
+      "discipline": "Artificial Intelligence",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "English B2. The programme guidance lists IELTS 5.5 and above among approved evidence routes.",
+      "tuitionNote": "2026/27 reference: fixed EUR 157.04 instalment plus a variable amount. The university offers income-based and country-based concessions where conditions are met.",
+      "deadlineNote": "2027/28 first intake: 26 November 2026 to 12 January 2027 at 13:00 Italian time. See the call for later rounds and applicable quotas. Autumn 2028 dates and requirements are pending.",
+      "url": "https://corsi.unibo.it/2cycle/artificial-intelligence/",
+      "academicRequirement": "Relevant first-cycle qualification and curriculum assessed under the 2027/28 call.",
+      "applicationFeeNote": null,
+      "documentsNote": "Submit degree and transcript, English proof and any required admission enclosures. Check the call for verification and selection procedures.",
+      "researchNote": "Work in AI methods and systems culminates in a second-cycle thesis.",
+      "applicationUrl": "https://studenti.unibo.it/sol/welcome.htm?siteLanguage=en",
+      "scholarshipSlugs": [
+        "ergo-emilia-romagna-scholarship"
+      ],
+      "sources": [
+        {
+          "url": "https://corsi.unibo.it/2cycle/artificial-intelligence/",
+          "covers": "Official programme, degree and curriculum"
+        },
+        {
+          "url": "https://corsi.unibo.it/2cycle/artificial-intelligence/how-to-enrol",
+          "covers": "Application rules and 2027/28 call"
+        },
+        {
+          "url": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions",
+          "covers": "Tuition calculation and concessions"
+        },
+        {
+          "url": "https://www.er-go.it/cosa-fare-per/bandi-di-concorso/leggi-il-bando",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-of-bologna-digital-transformation-management",
+      "name": "Digital Transformation Management",
+      "universitySlug": "university-of-bologna",
+      "degree": "Laurea Magistrale",
+      "discipline": "Digital Transformation",
+      "durationMonths": 24,
+      "credits": 120,
+      "language": "English",
+      "englishRequirement": "English competence as specified by the programme admission call.",
+      "tuitionNote": "2026/27 reference: fixed EUR 157.04 instalment plus a variable amount. The university offers income-based and country-based concessions where conditions are met.",
+      "deadlineNote": "The reviewed 2026/27 call is closed. Autumn 2028 dates and requirements are pending.",
+      "url": "https://corsi.unibo.it/2cycle/DigitalTransformationManagement/",
+      "academicRequirement": "A qualifying bachelor’s and the prior subject preparation and assessment criteria specified by the admissions call.",
+      "applicationFeeNote": "2026/27 call: EUR 50, non-refundable.",
+      "documentsNote": "Submit degree and transcript, English proof and any required admission enclosures. Check the call for verification and selection procedures.",
+      "researchNote": "The degree applies computing and management to digital transformation with a final project or thesis.",
+      "applicationUrl": "https://studenti.unibo.it/sol/welcome.htm?siteLanguage=en",
+      "scholarshipSlugs": [
+        "ergo-emilia-romagna-scholarship"
+      ],
+      "sources": [
+        {
+          "url": "https://corsi.unibo.it/2cycle/DigitalTransformationManagement/",
+          "covers": "Official programme, degree and curriculum"
+        },
+        {
+          "url": "https://corsi.unibo.it/2cycle/DigitalTransformationManagement/how-to-enrol",
+          "covers": "2026/27 application and selection guidance"
+        },
+        {
+          "url": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions",
+          "covers": "Tuition calculation and concessions"
+        },
+        {
+          "url": "https://www.er-go.it/cosa-fare-per/bandi-di-concorso/leggi-il-bando",
+          "covers": "Award scope and applicable cycle"
+        }
+      ],
+      "verifiedOn": "2026-11-28"
     }
   ]
 }

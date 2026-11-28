@@ -1123,6 +1123,121 @@
       ],
       "verifiedOn": "2026-11-28",
       "scholarshipSlugs": []
+    },
+    {
+      "slug": "university-of-pisa",
+      "name": "University of Pisa",
+      "countryCode": "IT",
+      "city": "Pisa",
+      "website": "https://www.unipi.it",
+      "admissionsUrl": "https://didattica.di.unipi.it/en/internazionale/degrees-offered-in-english/",
+      "fundingUrl": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/dsu-scholarship-university-of-pisa/",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://didattica.di.unipi.it/en/internazionale/degrees-offered-in-english/",
+          "covers": "Official university and admission guidance"
+        },
+        {
+          "url": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/dsu-scholarship-university-of-pisa/",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "dsu-toscana-university-of-pisa-2026"
+      ]
+    },
+    {
+      "slug": "university-of-padua",
+      "name": "University of Padua",
+      "countryCode": "IT",
+      "city": "Padua",
+      "website": "https://www.unipd.it",
+      "admissionsUrl": "https://www.unipd.it/en/ammissione-studenti-internazionali",
+      "fundingUrl": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.unipd.it/en/ammissione-studenti-internazionali",
+          "covers": "Official university and admission guidance"
+        },
+        {
+          "url": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+          "covers": "Institution funding scope"
+        },
+        {
+          "url": "https://www.unipd.it/en/borse-studio-regionali",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "padua-international-excellence-2026",
+        "padua-regional-scholarship-2026"
+      ]
+    },
+    {
+      "slug": "university-of-trento",
+      "name": "University of Trento",
+      "countryCode": "IT",
+      "city": "Trento",
+      "website": "https://www.unitn.it",
+      "admissionsUrl": "https://www.unitn.it/en/admission-courses-taught-english",
+      "fundingUrl": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-disi-26-27.pdf",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.unitn.it/en/admission-courses-taught-english",
+          "covers": "Official university and admission guidance"
+        },
+        {
+          "url": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-disi-26-27.pdf",
+          "covers": "Institution funding scope"
+        },
+        {
+          "url": "https://www.operauni.tn.it/en/news/call-for-application-2026-2027-applications-now-open/",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "unitrento-disi-international-scholarship",
+        "opera-universitaria-trento-scholarship"
+      ]
+    },
+    {
+      "slug": "university-of-bologna",
+      "name": "University of Bologna",
+      "countryCode": "IT",
+      "city": "Bologna",
+      "website": "https://www.unibo.it",
+      "admissionsUrl": "https://www.unibo.it/en/study/second-cycle-degree",
+      "fundingUrl": "https://corsi.unibo.it/2cycle/PreciseSustainableAgriculture/notice-board/international-talents-unibo-scholarships-for-international-students-a-y-2025-26",
+      "rorId": null,
+      "rankings": [],
+      "sources": [
+        {
+          "url": "https://www.unibo.it/en/study/second-cycle-degree",
+          "covers": "Official university and admission guidance"
+        },
+        {
+          "url": "https://corsi.unibo.it/2cycle/PreciseSustainableAgriculture/notice-board/international-talents-unibo-scholarships-for-international-students-a-y-2025-26",
+          "covers": "Institution funding scope"
+        },
+        {
+          "url": "https://www.er-go.it/cosa-fare-per/bandi-di-concorso/leggi-il-bando",
+          "covers": "Institution funding scope"
+        }
+      ],
+      "verifiedOn": "2026-11-28",
+      "scholarshipSlugs": [
+        "bologna-international-talents",
+        "ergo-emilia-romagna-scholarship"
+      ]
     }
   ]
 }
