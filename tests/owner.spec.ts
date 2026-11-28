@@ -182,7 +182,11 @@ test.describe("with the local stack", () => {
       await expect(page.getByLabel("University", { exact: true })).toHaveValue(secret);
       await page.goto("/my-matches");
       await expect(page.getByRole("heading", { name: "2028 programme shortlist" })).toBeVisible();
-      await page.getByText(/Eligibility and preparation/).first().click();
+      const topProgramme = page.locator('section[aria-labelledby="programme-matches"] article').first();
+      await expect(topProgramme).toContainText("· Canada");
+      await topProgramme.getByText(/Eligibility and preparation/).click();
+      await expect(topProgramme.getByText("Canada master’s duration · satisfied for reference")).toBeVisible();
+      await expect(topProgramme.getByText("Separate proof of funds for two.")).toBeVisible();
       await expect(page.getByText("2028 admissions · unknown").first()).toBeVisible();
       await expect(page.getByRole("article").first()).toBeVisible();
       await page.goto("/settings");
