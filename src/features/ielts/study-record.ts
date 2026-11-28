@@ -33,7 +33,11 @@ export const studySchema = z.object({
   pathway: z.partialRecord(z.enum(pathwayIds), z.boolean()).optional(),
   completed: z.array(z.string().regex(/^\d{4}-\d\d-\d\d$/)).max(168),
   sessions: z.array(session).max(400),
-  drafts: z.object({ task1: z.string().max(16000), task2: z.string().max(16000) }),
+  drafts: z.object({
+    task1: z.string().max(16000), task2: z.string().max(16000),
+    "task1-energy": z.string().max(16000).optional(),
+    "task2-transport": z.string().max(16000).optional(),
+  }),
   recording: z.string().max(1_500_000).regex(/^data:audio\/(?:webm|ogg|mp4|wav|mpeg)(?:;codecs=[\w.,-]+)?;base64,[A-Za-z0-9+/]+=*$/).optional(),
 });
 
