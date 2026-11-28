@@ -7138,6 +7138,1242 @@
         }
       ],
       "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "heinrich-boell-international-masters",
+      "name": "Heinrich Böll Foundation Scholarship for International Master’s Students",
+      "provider": "Heinrich Böll Foundation",
+      "providerType": "foundation",
+      "countryCode": "DE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible master’s programmes in Germany"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "A competitive study scholarship with financial and programme support for selected graduate students."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "International graduates applying before starting a master’s in Germany. Selection assesses academics, civic engagement and alignment with the foundation’s goals.",
+          "mandatory": true
+        }
+      ],
+      "english": "German proficiency is required even for English-taught degrees. Check the foundation’s accepted evidence.",
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": "2027-01-15",
+        "closes": "2027-03-01",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "notes": "Spring application round. The foundation separately lists 15 July–1 September 2027 for the fall round.",
+        "confirmedClosed": false
+      },
+      "summary": "A competitive study scholarship with financial and programme support for selected graduate students.",
+      "officialUrl": "https://www.boell.de/en/scholarships",
+      "applicationUrl": "https://www.boell.de/en/applying-scholarship",
+      "applicationProcedure": "Read the graduate applicant information sheet and submit supporting documents through the foundation’s portal.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 dates, eligibility and benefits are unconfirmed.",
+        "Admission fee unconfirmed.",
+        "Spouse and dependant funding terms are unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.boell.de/en/scholarships",
+          "covers": "Official award terms and application instructions."
+        },
+        {
+          "url": "https://www.boell.de/en/applying-scholarship",
+          "covers": "Selection process and graduate requirements."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "konrad-adenauer-international-masters",
+      "name": "Konrad Adenauer Foundation International Scholarship",
+      "provider": "Konrad Adenauer Foundation",
+      "providerType": "foundation",
+      "countryCode": "DE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible master’s programmes in Germany"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "Master’s scholars may receive up to EUR 992 per month, normally for two years. Tuition reimbursement of up to EUR 750 per semester is exceptional."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "Non-EU applicant with above-average academic performance, documented civic engagement and suitable German. The application route depends on current residence.",
+          "mandatory": true
+        }
+      ],
+      "english": "German B2 by the start of studies is expected even for English-language programmes.",
+      "documents": [],
+      "cycle": {
+        "label": "Recurring scholarship",
+        "opens": null,
+        "closes": null,
+        "academicYear": null,
+        "intake": null,
+        "notes": "The domestic selection closes each 15 July at noon as published. A Bangladesh-based selection date is unconfirmed.",
+        "confirmedClosed": false
+      },
+      "summary": "Master’s scholars may receive up to EUR 992 per month, normally for two years. Tuition reimbursement of up to EUR 750 per semester is exceptional.",
+      "officialUrl": "https://www.kas.de/en/web/begabtenfoerderung-und%20kultur/international-talent-development",
+      "applicationUrl": "https://www.kas.de/en/web/begabtenfoerderung-und%20kultur/international-talent-development",
+      "applicationProcedure": "Check regional overseas selection. Applicants who already live in Germany use the foundation’s domestic selection process.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 dates, eligibility and benefits are unconfirmed.",
+        "Admission fee unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.kas.de/en/web/begabtenfoerderung-und%20kultur/international-talent-development",
+          "covers": "Official award terms and application instructions."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "rosa-luxemburg-international-masters",
+      "name": "Rosa Luxemburg Foundation Scholarship for International Master’s Students",
+      "provider": "Rosa Luxemburg Foundation",
+      "providerType": "foundation",
+      "countryCode": "DE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible master’s programmes in Germany"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "Study funding for eligible master’s students. If admitted under the second-semester route, funding applies to the third and fourth semesters."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "Foreign master’s students who are studying in Germany temporarily, have strong academic results and show political or social engagement relevant to the foundation.",
+          "mandatory": true
+        }
+      ],
+      "english": "Evidence of B2 German or better is required.",
+      "documents": [],
+      "cycle": {
+        "label": "Recurring scholarship",
+        "opens": null,
+        "closes": null,
+        "academicYear": null,
+        "intake": null,
+        "notes": "The foundation lists 1 October for a scholarship beginning the following April.",
+        "confirmedClosed": false
+      },
+      "summary": "Study funding for eligible master’s students. If admitted under the second-semester route, funding applies to the third and fourth semesters.",
+      "officialUrl": "https://www.rosalux.de/en/foundation/studienwerk/scholarships/study-scholarship",
+      "applicationUrl": "https://www.rosalux.de/en/foundation/studienwerk/scholarships/study-scholarship",
+      "applicationProcedure": "Apply to the international-student route and check the rules for beginning or continuing master’s students.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 dates, eligibility and benefits are unconfirmed.",
+        "Admission fee unconfirmed.",
+        "Spouse and dependant funding terms are unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.rosalux.de/en/foundation/studienwerk/scholarships/study-scholarship",
+          "covers": "Official award terms and application instructions."
+        },
+        {
+          "url": "https://www.rosalux.de/en/foundation/studienwerk",
+          "covers": "Programme overview and general dates."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "friedrich-naumann-international-masters",
+      "name": "Friedrich Naumann Foundation Scholarship for Non-EU Master’s Students",
+      "provider": "Friedrich Naumann Foundation",
+      "providerType": "foundation",
+      "countryCode": "DE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible master’s programmes in Germany"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "Competitive funding for master’s students through the foundation’s international scholarship route."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "Non-EU applicant entering a full master’s in Germany or with at least two funded semesters still available. The foundation considers strong grades, liberal values and engagement.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "Recurring scholarship",
+        "opens": null,
+        "closes": null,
+        "academicYear": null,
+        "intake": null,
+        "notes": "The published dates relate to the referenced round. Later terms are unconfirmed.",
+        "confirmedClosed": false
+      },
+      "summary": "Competitive funding for master’s students through the foundation’s international scholarship route.",
+      "officialUrl": "https://www.freiheit.org/scholarships-foreign-students-non-eu-countries-1",
+      "applicationUrl": "https://www.freiheit.org/scholarships-foreign-students-non-eu-countries-1",
+      "applicationProcedure": "Use the foreign-student route and prepare documentation of academic performance and engagement.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 dates, eligibility and benefits are unconfirmed.",
+        "Admission fee unconfirmed.",
+        "Spouse and dependant funding terms are unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.freiheit.org/scholarships-foreign-students-non-eu-countries-1",
+          "covers": "Official award terms and application instructions."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "hamburg-international-merit",
+      "name": "University of Hamburg Merit Scholarship for International Students",
+      "provider": "University of Hamburg",
+      "providerType": "university",
+      "countryCode": "DE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "All fields at the University of Hamburg"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "Up to EUR 992 per month under the published merit scheme."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "International degree student at Universität Hamburg who meets the enrolment and academic merit conditions. The scholarship is for continuing students.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [
+        "Academic record",
+        "Evaluations on the university form",
+        "Residence evidence"
+      ],
+      "cycle": {
+        "label": "Recurring scholarship",
+        "opens": null,
+        "closes": null,
+        "academicYear": null,
+        "intake": null,
+        "notes": "The April deadline is 15 April for funding starting on 1 October. The university publishes two recurring rounds.",
+        "confirmedClosed": false
+      },
+      "summary": "Up to EUR 992 per month under the published merit scheme.",
+      "officialUrl": "https://www.uni-hamburg.de/en/internationales/studierende/incoming/studium-mit-abschluss/waehrend-des-studiums/finanzierung/leistungsstipendien/",
+      "applicationUrl": "https://www.uni-hamburg.de/en/internationales/studierende/incoming/studium-mit-abschluss/waehrend-des-studiums/finanzierung/leistungsstipendien/",
+      "applicationProcedure": "Use the university’s merit scholarship form for the relevant round and arrange the required evaluations.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 dates, eligibility and benefits are unconfirmed.",
+        "Admission fee unconfirmed.",
+        "Spouse and dependant funding terms are unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.uni-hamburg.de/en/internationales/studierende/incoming/studium-mit-abschluss/waehrend-des-studiums/finanzierung/leistungsstipendien/",
+          "covers": "Official award terms and application instructions."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "bicocca-international-scholarship",
+      "name": "Bicocca International Scholarship",
+      "provider": "University of Milano-Bicocca",
+      "providerType": "university",
+      "countryCode": "IT",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Master’s degrees taught in English at Milano-Bicocca"
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The 2026/27 scheme provides EUR 10,000 gross per academic year and waives tuition. Administrative and regional charges remain payable."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "International applicant with a qualifying foreign credential. The highest-ranked eligible candidate in each English-taught programme is selected under the call.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2026 intake",
+        "opens": null,
+        "closes": null,
+        "academicYear": "2026",
+        "intake": "2026 intake",
+        "notes": "The published dates relate to the referenced round. Later terms are unconfirmed.",
+        "confirmedClosed": true
+      },
+      "summary": "The 2026/27 scheme provides EUR 10,000 gross per academic year and waives tuition. Administrative and regional charges remain payable.",
+      "officialUrl": "https://en.unimib.it/study/information-international-students/bicocca-international-scholarship",
+      "applicationUrl": "https://en.unimib.it/study/information-international-students/bicocca-international-scholarship",
+      "applicationProcedure": "Follow the international admission instructions and the Bicocca International Scholarship call for the chosen degree.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 dates, eligibility and benefits are unconfirmed.",
+        "Admission fee unconfirmed.",
+        "Spouse and dependant funding terms are unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://en.unimib.it/study/information-international-students/bicocca-international-scholarship",
+          "covers": "Official award terms and application instructions."
+        },
+        {
+          "url": "https://en.unimib.it/sites/sten/files/2026-01/Bando%20BISP%202026_2027.pdf",
+          "covers": "2026/27 scholarship call and eligibility."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "ergo-emilia-romagna-scholarship",
+      "name": "ER.GO Emilia-Romagna Right-to-Study Scholarship",
+      "provider": "ER.GO",
+      "providerType": "government",
+      "countryCode": "IT",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible master’s programmes in Emilia-Romagna, including University of Bologna"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The regional award amount varies by financial status, residence category and possible supplements. Housing has its own rules."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "The annual call applies financial and academic conditions. Students with household income or assets abroad have separate evidence rules.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [
+        "Household income and asset evidence",
+        "Study and accommodation documentation if required"
+      ],
+      "cycle": {
+        "label": "2026 intake",
+        "opens": "2026-06-23",
+        "closes": "2026-08-24",
+        "academicYear": "2026",
+        "intake": "2026 intake",
+        "notes": "Dates refer to the 2026/27 ordinary scholarship round. ER.GO publishes other benefit and housing deadlines separately.",
+        "confirmedClosed": true,
+        "closesTime": "16:00",
+        "timeZone": "Europe/Rome"
+      },
+      "summary": "The regional award amount varies by financial status, residence category and possible supplements. Housing has its own rules.",
+      "officialUrl": "https://www.er-go.it/cosa-fare-per/bandi-di-concorso/leggi-il-bando",
+      "applicationUrl": "https://www.er-go.it/cosa-fare-per/bandi-di-concorso/leggi-il-bando",
+      "applicationProcedure": "Submit the scholarship application through ER.GO and provide the documentation specified for household assets or income outside Italy.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 dates, eligibility and benefits are unconfirmed.",
+        "Admission fee unconfirmed.",
+        "Spouse and dependant funding terms are unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.er-go.it/cosa-fare-per/bandi-di-concorso/leggi-il-bando",
+          "covers": "Official award terms and application instructions."
+        },
+        {
+          "url": "https://www.er-go.it/cosa-fare-per/bandi-di-concorso/leggi-il-bando/scadenze/%40%40display-file/file/scadenze.pdf",
+          "covers": "Ordinary scholarship dates."
+        },
+        {
+          "url": "https://www.er-go.it/cosa-fare-per/bandi-di-concorso/importi-pagamenti-e-revoche/importi",
+          "covers": "Financial tiers and residence classifications."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "opera-universitaria-trento-scholarship",
+      "name": "Opera Universitaria Trento Right-to-Education Scholarship",
+      "provider": "Opera Universitaria",
+      "providerType": "government",
+      "countryCode": "IT",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible master’s programmes in Trento"
+      ],
+      "fundingType": "full",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The closed 2026/27 call offers right-to-education scholarships and tuition-fee exemption. Accommodation is subject to separate deadlines and conditions."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "Eligible student at a covered institution meeting the call’s financial and academic rules. The call gives requirements for assets and income abroad.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2026 intake",
+        "opens": "2026-07-13",
+        "closes": "2026-09-07",
+        "academicYear": "2026",
+        "intake": "2026 intake",
+        "notes": "The published dates relate to the referenced round. Later terms are unconfirmed.",
+        "confirmedClosed": true
+      },
+      "summary": "The closed 2026/27 call offers right-to-education scholarships and tuition-fee exemption. Accommodation is subject to separate deadlines and conditions.",
+      "officialUrl": "https://www.operauni.tn.it/en/news/call-for-application-2026-2027-applications-now-open/",
+      "applicationUrl": "https://www.operauni.tn.it/en/news/call-for-application-2026-2027-applications-now-open/",
+      "applicationProcedure": "Apply through Opera Universitaria’s online procedure and check the call for foreign household documentation.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 dates, eligibility and benefits are unconfirmed.",
+        "Admission fee unconfirmed.",
+        "Spouse and dependant funding terms are unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.operauni.tn.it/en/news/call-for-application-2026-2027-applications-now-open/",
+          "covers": "Official award terms and application instructions."
+        },
+        {
+          "url": "https://www.operauni.tn.it/en/news/call-for-application-2026-2027/",
+          "covers": "Complete call and conditions."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "lazio-disco-right-to-study",
+      "name": "Lazio DiSCo Right-to-Study Scholarship",
+      "provider": "Lazio DiSCo",
+      "providerType": "government",
+      "countryCode": "IT",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible master’s programmes in Lazio"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The regional call lists study grants, with funding and housing determined under separate provisions."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "Applicants for a qualifying master’s programme must meet financial and academic criteria. Consult the call for household income or assets outside Italy.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2026 intake",
+        "opens": null,
+        "closes": "2026-07-22",
+        "academicYear": "2026",
+        "intake": "2026 intake",
+        "notes": "The published dates relate to the referenced round. Later terms are unconfirmed.",
+        "confirmedClosed": true,
+        "closesTime": "12:00",
+        "timeZone": "Europe/Rome"
+      },
+      "summary": "The regional call lists study grants, with funding and housing determined under separate provisions.",
+      "officialUrl": "https://laziodisco.it/on-line-il-bando-diritto-allo-studio-2026-2027/",
+      "applicationUrl": "https://laziodisco.it/on-line-il-bando-diritto-allo-studio-2026-2027/",
+      "applicationProcedure": "Submit the first-phase application through the DiSCo portal and follow the call’s instructions on foreign household documentation.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 dates, eligibility and benefits are unconfirmed.",
+        "Admission fee unconfirmed.",
+        "Spouse and dependant funding terms are unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://laziodisco.it/on-line-il-bando-diritto-allo-studio-2026-2027/",
+          "covers": "Official award terms and application instructions."
+        },
+        {
+          "url": "https://laziodisco.it/wp-content/uploads/2026/06/BANDO-DIRITTO-ALLO-STUDIO-26-27-1.pdf",
+          "covers": "Full eligibility rules and application steps."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "talents-4-unito",
+      "name": "Talents 4 UniTo",
+      "provider": "University of Turin",
+      "providerType": "university",
+      "countryCode": "IT",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "English-taught, unrestricted-entry master’s programmes listed in the call"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The 2026/27 call provides EUR 10,000 gross per year for two years and exempts tuition apart from the first enrolment instalment each year."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "International applicant enrolling in the first year of a listed English-taught master’s programme. Check the call’s foreign qualification requirements.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2026 intake",
+        "opens": null,
+        "closes": null,
+        "academicYear": "2026",
+        "intake": "2026 intake",
+        "notes": "The published dates relate to the referenced round. Later terms are unconfirmed.",
+        "confirmedClosed": true
+      },
+      "summary": "The 2026/27 call provides EUR 10,000 gross per year for two years and exempts tuition apart from the first enrolment instalment each year.",
+      "officialUrl": "https://en.unito.it/studying-unito/scholarships-international-students",
+      "applicationUrl": "https://en.unito.it/studying-unito/scholarships-international-students",
+      "applicationProcedure": "Apply for admission and follow the steps in the Talents 4 UniTo call before the applicable deadline.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 dates, eligibility and benefits are unconfirmed.",
+        "Admission fee unconfirmed.",
+        "Spouse and dependant funding terms are unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://en.unito.it/studying-unito/scholarships-international-students",
+          "covers": "Official award terms and application instructions."
+        },
+        {
+          "url": "https://en.unito.it/sites/sten/files/bando_talents4unito_2026_2027_en.pdf",
+          "covers": "2026/27 programme list, value and remaining enrolment charges."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "polito-mathematical-engineering-international",
+      "name": "Politecnico di Torino Mathematical Engineering Scholarship",
+      "provider": "Politecnico di Torino",
+      "providerType": "university",
+      "countryCode": "IT",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Mathematical Engineering"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The 2027/28 call offers three scholarships of EUR 16,000 gross each."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "Applicants with a foreign qualification who apply to, and enrol for the first time in, Mathematical Engineering in 2027/28 under the call.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": "2026-10-14",
+        "closes": "2027-01-29",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "notes": "The published dates relate to the referenced round. Later terms are unconfirmed.",
+        "confirmedClosed": false,
+        "closesTime": "23:55",
+        "timeZone": "Europe/Rome"
+      },
+      "summary": "The 2027/28 call offers three scholarships of EUR 16,000 gross each.",
+      "officialUrl": "https://www.polito.it/en/education/services-and-life-at-politecnico/right-to-education-and-tuition-fees/scholarships-and-awards?tipo_borsa=S&tipo_iscriz=P&tipo_laurea=M",
+      "applicationUrl": "https://www.polito.it/en/education/services-and-life-at-politecnico/right-to-education-and-tuition-fees/scholarships-and-awards?tipo_borsa=S&tipo_iscriz=P&tipo_laurea=M",
+      "applicationProcedure": "Submit the degree application and follow the separate scholarship instructions on the university’s awards page.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 dates, eligibility and benefits are unconfirmed.",
+        "Admission fee unconfirmed.",
+        "Spouse and dependant funding terms are unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.polito.it/en/education/services-and-life-at-politecnico/right-to-education-and-tuition-fees/scholarships-and-awards?tipo_borsa=S&tipo_iscriz=P&tipo_laurea=M",
+          "covers": "Official award terms and application instructions."
+        },
+        {
+          "url": "https://www.polito.it/sites/default/files/2026-10/MathEng_English_track_2027-28.pdf",
+          "covers": "English track curriculum and degree scope."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "padua-computational-finance-department-award",
+      "name": "University of Padua Computational Finance Department Award",
+      "provider": "University of Padua Department of Mathematics",
+      "providerType": "university",
+      "countryCode": "IT",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Computational Finance"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "EUR 8,000 gross in the first academic year. Renewal for another EUR 8,000 is conditional under the department call."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "The 2026/27 department call applies a qualifying first degree requirement and requires applicants to be younger than 25 at its deadline.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2026 intake",
+        "opens": null,
+        "closes": null,
+        "academicYear": "2026",
+        "intake": "2026 intake",
+        "notes": "The published dates relate to the referenced round. Later terms are unconfirmed.",
+        "confirmedClosed": true
+      },
+      "summary": "EUR 8,000 gross in the first academic year. Renewal for another EUR 8,000 is conditional under the department call.",
+      "officialUrl": "https://www.math.unipd.it/files/20260824-premio-4-2026-announcement.pdf",
+      "applicationUrl": "https://www.math.unipd.it/news/premi-di-studio/",
+      "applicationProcedure": "Review the department call and apply under the instructions for enrolment in Computational Finance.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 dates, eligibility and benefits are unconfirmed.",
+        "Admission fee unconfirmed.",
+        "Spouse and dependant funding terms are unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.math.unipd.it/files/20260824-premio-4-2026-announcement.pdf",
+          "covers": "Official award terms and application instructions."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "tu-graz-high-potentials-masters",
+      "name": "TU Graz High Potentials Master’s Scholarships",
+      "provider": "Graz University of Technology and partner organisations",
+      "providerType": "university",
+      "countryCode": "AT",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Computer Science",
+        "Information and Computer Engineering",
+        "Software Engineering and Management",
+        "Data Science"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The university advertises up to EUR 17,600 for master’s scholars over as many as two years. Specific scholarship terms vary by sponsor."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "Applicants from Austria or abroad choose a scholarship whose degree and sponsor criteria they meet.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": "2026-10-15",
+        "closes": "2027-02-15",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "notes": "The published dates relate to the referenced round. Later terms are unconfirmed.",
+        "confirmedClosed": false
+      },
+      "summary": "The university advertises up to EUR 17,600 for master’s scholars over as many as two years. Specific scholarship terms vary by sponsor.",
+      "officialUrl": "https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/financial-matters/scholarships-for-students/scholarships-tu-graz-high-potentials",
+      "applicationUrl": "https://survey.tugraz.at/index.php/126271?lang=en",
+      "applicationProcedure": "Identify a covered degree and scholarship, then submit the TU Graz scholarship application.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 dates, eligibility and benefits are unconfirmed.",
+        "Admission fee unconfirmed.",
+        "Spouse and dependant funding terms are unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/financial-matters/scholarships-for-students/scholarships-tu-graz-high-potentials",
+          "covers": "Official award terms and application instructions."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "university-twente-scholarship",
+      "name": "University of Twente Scholarship",
+      "provider": "University of Twente",
+      "providerType": "university",
+      "countryCode": "NL",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Qualifying University of Twente MSc programmes"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "EUR 3,000–22,000 for one year. A second-year award of the same value can be available subject to progress requirements."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "Non-EU/EEA applicant provisionally admitted to a qualifying September 2027 MSc, with strong academic results and the specified English evidence.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": null,
+        "closes": "2027-04-01",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "notes": "University lists 16:00 CET as the 2027 closing time. Confirm the local clock convention with the university.",
+        "confirmedClosed": false
+      },
+      "summary": "EUR 3,000–22,000 for one year. A second-year award of the same value can be available subject to progress requirements.",
+      "officialUrl": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+      "applicationUrl": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+      "applicationProcedure": "Apply for the degree, obtain admission and then use the UTS form. Check the listed programmes and eligibility conditions.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 dates, eligibility and benefits are unconfirmed.",
+        "Admission fee unconfirmed.",
+        "Spouse and dependant funding terms are unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+          "covers": "Official award terms and application instructions."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "vu-fellowship-programme",
+      "name": "VU Fellowship Programme",
+      "provider": "Vrije Universiteit Amsterdam",
+      "providerType": "university",
+      "countryCode": "NL",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible English-taught VU Amsterdam master’s programmes"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "VUFP covers tuition fees only. VU Amsterdam considers applicants for separate living-cost support under different award terms."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "Prospective non-EU/EEA student with a strong academic record and conditional admission to a qualifying master’s programme.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": "2026-11-01",
+        "closes": "2027-02-01",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "notes": "The published dates relate to the referenced round. Later terms are unconfirmed.",
+        "confirmedClosed": false,
+        "closesTime": "23:59",
+        "timeZone": "Europe/Amsterdam"
+      },
+      "summary": "VUFP covers tuition fees only. VU Amsterdam considers applicants for separate living-cost support under different award terms.",
+      "officialUrl": "https://vu.nl/en/education/more-about/incoming-master-scholarships",
+      "applicationUrl": "https://vu.nl/en/education/more-about/incoming-master-scholarships",
+      "applicationProcedure": "Apply early for admission, then use the VU scholarship form once conditionally admitted. The university advises applying to the degree by 1 December.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 dates, eligibility and benefits are unconfirmed.",
+        "Admission fee unconfirmed.",
+        "Spouse and dependant funding terms are unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://vu.nl/en/education/more-about/incoming-master-scholarships",
+          "covers": "Official award terms and application instructions."
+        },
+        {
+          "url": "https://vu.nl/en/education/more-about/apply-masters-programme",
+          "covers": "Admissions dates and scholarship timing."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "itc-excellence-scholarship",
+      "name": "ITC Excellence Scholarship Programme",
+      "provider": "University of Twente ITC",
+      "providerType": "university",
+      "countryCode": "NL",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Geo-Information Science and Earth Observation",
+        "Spatial Engineering"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The 2027 ITC scheme contributes toward the overall budget. The student covers the remaining tuition, living costs, insurance and permit expenses."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "Applicants to an eligible ITC master’s should meet academic requirements and demonstrate they can finance the remaining costs.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": null,
+        "closes": null,
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "notes": "The published dates relate to the referenced round. Later terms are unconfirmed.",
+        "confirmedClosed": false
+      },
+      "summary": "The 2027 ITC scheme contributes toward the overall budget. The student covers the remaining tuition, living costs, insurance and permit expenses.",
+      "officialUrl": "https://www.utwente.nl/en/itc/education/study-costs/scholarships/scholarship-finder/itc-excellence-scholarship-programme/",
+      "applicationUrl": "https://www.utwente.nl/en/itc/education/study-costs/scholarships/scholarship-finder/itc-excellence-scholarship-programme/",
+      "applicationProcedure": "Apply for the eligible degree and complete the scholarship process. The 2027 page identifies 1 May as the separate payment deadline.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 dates, eligibility and benefits are unconfirmed.",
+        "Admission fee unconfirmed.",
+        "Spouse and dependant funding terms are unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.utwente.nl/en/itc/education/study-costs/scholarships/scholarship-finder/itc-excellence-scholarship-programme/",
+          "covers": "Official award terms and application instructions."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "kipaji-university-of-twente-scholarship",
+      "name": "Kipaji Scholarship",
+      "provider": "University of Twente",
+      "providerType": "university",
+      "countryCode": "NL",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Computer Science",
+        "Business Information Technology",
+        "Other UTS-qualifying University of Twente MSc programmes"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "A supplementary award of up to EUR 12,000 for eligible UTS recipients."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "Bangladesh is listed by the provider. The candidate must receive a University of Twente Scholarship and meet the additional Kipaji selection requirements.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": null,
+        "closes": "2027-04-01",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "notes": "The published dates relate to the referenced round. Later terms are unconfirmed.",
+        "confirmedClosed": false
+      },
+      "summary": "A supplementary award of up to EUR 12,000 for eligible UTS recipients.",
+      "officialUrl": "https://www.utwente.nl/en/itc/education/study-costs/scholarships/scholarship-finder/kipaji-scholarship/",
+      "applicationUrl": "https://www.utwente.nl/en/itc/education/study-costs/scholarships/scholarship-finder/kipaji-scholarship/",
+      "applicationProcedure": "Request Kipaji consideration in your UTS motivation letter. The faculty nominates candidates and may ask for a letter explaining how they will use their studies in their home country.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 dates, eligibility and benefits are unconfirmed.",
+        "Admission fee unconfirmed.",
+        "Spouse and dependant funding terms are unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.utwente.nl/en/itc/education/study-costs/scholarships/scholarship-finder/kipaji-scholarship/",
+          "covers": "Official award terms and application instructions."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "radboud-scholarship-programme",
+      "name": "Radboud Scholarship Programme",
+      "provider": "Radboud University",
+      "providerType": "university",
+      "countryCode": "NL",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible English-taught master’s programmes, including Faculty of Science programmes"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "Reduced tuition plus student visa, permit and listed insurance costs. The award page flags its 2027/28 residual tuition figure as provisional."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "Non-EU/EEA applicant with a bachelor’s degree earned outside the Netherlands and no Dutch degree or previous Dutch education except qualifying exchange. Full-time enrolment required.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027 intake",
+        "opens": null,
+        "closes": "2027-01-31",
+        "academicYear": "2027",
+        "intake": "2027 intake",
+        "notes": "Initial submission deadline. Complete and resubmit by 14 February 2027 at 23:59 CET.",
+        "confirmedClosed": false,
+        "closesTime": "23:59",
+        "timeZone": "Europe/Amsterdam"
+      },
+      "summary": "Reduced tuition plus student visa, permit and listed insurance costs. The award page flags its 2027/28 residual tuition figure as provisional.",
+      "officialUrl": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+      "applicationUrl": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+      "applicationProcedure": "Request the award during the OSIRIS degree application, pay the handling fee if applicable and resubmit a complete file by the follow-up deadline.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 dates, eligibility and benefits are unconfirmed.",
+        "Admission fee unconfirmed.",
+        "Spouse and dependant funding terms are unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+          "covers": "Official award terms and application instructions."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "flanders-master-mind-kuleuven",
+      "name": "Flanders Master Mind Scholarship (KU Leuven route)",
+      "provider": "Flemish Ministry of Education and Training",
+      "providerType": "government",
+      "countryCode": "BE",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible master’s at KU Leuven, including Computer Science where listed"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The 2026/27 call provided EUR 10,225 per academic year and a tuition waiver. Hosts could still charge the minimum local rate under the call."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "Outstanding international applicants need nomination from an eligible host. Verify the eligible programme and country route for each cycle.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2026 intake",
+        "opens": null,
+        "closes": null,
+        "academicYear": "2026",
+        "intake": "2026 intake",
+        "notes": "The 2026/27 government call is closed. KU Leuven flags its 2027/28 dates and terms as preliminary pending confirmation.",
+        "confirmedClosed": true
+      },
+      "summary": "The 2026/27 call provided EUR 10,225 per academic year and a tuition waiver. Hosts could still charge the minimum local rate under the call.",
+      "officialUrl": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+      "applicationUrl": "https://www.kuleuven.be/scholarships/year/2027-2028/master-mind-scholarship",
+      "applicationProcedure": "Apply for a qualifying master’s and follow the host’s nomination procedure. KU Leuven uses a candidacy form and registration.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 dates, eligibility and benefits are unconfirmed.",
+        "Admission fee unconfirmed.",
+        "Spouse and dependant funding terms are unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+          "covers": "Official award terms and application instructions."
+        },
+        {
+          "url": "https://www.kuleuven.be/scholarships/year/2027-2028/master-mind-scholarship",
+          "covers": "Preliminary 2027/28 university nomination route."
+        },
+        {
+          "url": "https://www.kuleuven.be/scholarships/year/2027-2028/eligible-programmes-2027-2028",
+          "covers": "University programme list."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "paris-saclay-international-masters-scholarship",
+      "name": "Université Paris-Saclay International Master’s Scholarship",
+      "provider": "Université Paris-Saclay",
+      "providerType": "university",
+      "countryCode": "FR",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible M1 and M2 programmes across academic fields"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Award support",
+          "detail": "The 2026 scheme provided EUR 10,000 per year and a travel and visa contribution of up to EUR 900, subject to the published rules."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Award conditions",
+          "detail": "Selected international applicants under 30 in the year of application and admitted to an eligible non-apprenticeship master’s. First-time study in France is required subject to stated exceptions. Other funding over EUR 600 per month and listed awards are incompatible.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2026 intake",
+        "opens": null,
+        "closes": "2026-03-31",
+        "academicYear": "2026",
+        "intake": "2026 intake",
+        "notes": "Scholarship and referee deadline after nomination. Programme coordinator selection closed 25 March 2026.",
+        "confirmedClosed": true,
+        "closesTime": "23:59",
+        "timeZone": "Europe/Paris"
+      },
+      "summary": "The 2026 scheme provided EUR 10,000 per year and a travel and visa contribution of up to EUR 900, subject to the published rules.",
+      "officialUrl": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+      "applicationUrl": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+      "applicationProcedure": "Apply for the master’s early enough for nomination. If invited, submit the scholarship form and arrange up to two references as instructed.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "2028 dates, eligibility and benefits are unconfirmed.",
+        "Admission fee unconfirmed.",
+        "Spouse and dependant funding terms are unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+          "covers": "Official award terms and application instructions."
+        },
+        {
+          "url": "https://www.universite-paris-saclay.fr/sites/default/files/2026-01/regulations_of_the_international_masters_scholarship_program_universite_paris-saclay.pdf",
+          "covers": "Regulations, funding and eligibility."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
     }
   ]
 }

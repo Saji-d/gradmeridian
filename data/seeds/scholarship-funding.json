@@ -4542,6 +4542,555 @@
         "status": "unknown",
         "detail": "The reviewed award terms do not establish spouse or dependant funding."
       }
+    },
+    "heinrich-boell-international-masters": {
+      "sourceUrl": "https://www.boell.de/en/scholarships",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "A competitive study scholarship with financial and programme support for selected graduate students.",
+        "sourceUrl": "https://www.boell.de/en/scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant support."
+      }
+    },
+    "konrad-adenauer-international-masters": {
+      "sourceUrl": "https://www.kas.de/en/web/begabtenfoerderung-und%20kultur/international-talent-development",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "partial",
+        "percentage": null,
+        "detail": "Master’s scholars may receive up to EUR 992 per month, normally for two years. Tuition reimbursement of up to EUR 750 per semester is exceptional.",
+        "sourceUrl": "https://www.kas.de/en/web/begabtenfoerderung-und%20kultur/international-talent-development",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "conditional",
+        "amount": 276,
+        "currency": "EUR",
+        "period": "unknown",
+        "detail": "EUR 276 family allowance on request if the spouse lives in Germany for more than three months.",
+        "sourceUrl": "https://www.kas.de/en/web/begabtenfoerderung-und%20kultur/international-talent-development",
+        "verifiedOn": "2026-11-28"
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "Master’s scholars may receive up to EUR 992 per month, normally for two years. Tuition reimbursement of up to EUR 750 per semester is exceptional.",
+        "duration": "Generally two years",
+        "sourceUrl": "https://www.kas.de/en/web/begabtenfoerderung-und%20kultur/international-talent-development",
+        "verifiedOn": "2026-11-28"
+      }
+    },
+    "rosa-luxemburg-international-masters": {
+      "sourceUrl": "https://www.rosalux.de/en/foundation/studienwerk/scholarships/study-scholarship",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "Study funding for eligible master’s students. If admitted under the second-semester route, funding applies to the third and fourth semesters.",
+        "sourceUrl": "https://www.rosalux.de/en/foundation/studienwerk/scholarships/study-scholarship",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant support."
+      }
+    },
+    "friedrich-naumann-international-masters": {
+      "sourceUrl": "https://www.freiheit.org/scholarships-foreign-students-non-eu-countries-1",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "Competitive funding for master’s students through the foundation’s international scholarship route.",
+        "sourceUrl": "https://www.freiheit.org/scholarships-foreign-students-non-eu-countries-1",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant support."
+      }
+    },
+    "hamburg-international-merit": {
+      "sourceUrl": "https://www.uni-hamburg.de/en/internationales/studierende/incoming/studium-mit-abschluss/waehrend-des-studiums/finanzierung/leistungsstipendien/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "Up to EUR 992 per month under the published merit scheme.",
+        "sourceUrl": "https://www.uni-hamburg.de/en/internationales/studierende/incoming/studium-mit-abschluss/waehrend-des-studiums/finanzierung/leistungsstipendien/",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant support."
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "Up to EUR 992 per month under the published merit scheme.",
+        "duration": null,
+        "sourceUrl": "https://www.uni-hamburg.de/en/internationales/studierende/incoming/studium-mit-abschluss/waehrend-des-studiums/finanzierung/leistungsstipendien/",
+        "verifiedOn": "2026-11-28"
+      }
+    },
+    "bicocca-international-scholarship": {
+      "sourceUrl": "https://en.unimib.it/study/information-international-students/bicocca-international-scholarship",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "The 2026/27 scheme provides EUR 10,000 gross per academic year and waives tuition. Administrative and regional charges remain payable.",
+        "sourceUrl": "https://en.unimib.it/study/information-international-students/bicocca-international-scholarship",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant support."
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The 2026/27 scheme provides EUR 10,000 gross per academic year and waives tuition. Administrative and regional charges remain payable.",
+        "duration": null,
+        "amount": 10000,
+        "currency": "EUR",
+        "period": "year",
+        "sourceUrl": "https://en.unimib.it/study/information-international-students/bicocca-international-scholarship",
+        "verifiedOn": "2026-11-28"
+      }
+    },
+    "ergo-emilia-romagna-scholarship": {
+      "sourceUrl": "https://www.er-go.it/cosa-fare-per/bandi-di-concorso/leggi-il-bando",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "The regional award amount varies by financial status, residence category and possible supplements. Housing has its own rules.",
+        "sourceUrl": "https://www.er-go.it/cosa-fare-per/bandi-di-concorso/leggi-il-bando",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant support."
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The regional award amount varies by financial status, residence category and possible supplements. Housing has its own rules.",
+        "duration": null,
+        "sourceUrl": "https://www.er-go.it/cosa-fare-per/bandi-di-concorso/leggi-il-bando",
+        "verifiedOn": "2026-11-28"
+      }
+    },
+    "opera-universitaria-trento-scholarship": {
+      "sourceUrl": "https://www.operauni.tn.it/en/news/call-for-application-2026-2027-applications-now-open/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "The closed 2026/27 call offers right-to-education scholarships and tuition-fee exemption. Accommodation is subject to separate deadlines and conditions.",
+        "sourceUrl": "https://www.operauni.tn.it/en/news/call-for-application-2026-2027-applications-now-open/",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant support."
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The closed 2026/27 call offers right-to-education scholarships and tuition-fee exemption. Accommodation is subject to separate deadlines and conditions.",
+        "duration": null,
+        "sourceUrl": "https://www.operauni.tn.it/en/news/call-for-application-2026-2027-applications-now-open/",
+        "verifiedOn": "2026-11-28"
+      }
+    },
+    "lazio-disco-right-to-study": {
+      "sourceUrl": "https://laziodisco.it/on-line-il-bando-diritto-allo-studio-2026-2027/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "The regional call lists study grants, with funding and housing determined under separate provisions.",
+        "sourceUrl": "https://laziodisco.it/on-line-il-bando-diritto-allo-studio-2026-2027/",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant support."
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The regional call lists study grants, with funding and housing determined under separate provisions.",
+        "duration": null,
+        "sourceUrl": "https://laziodisco.it/on-line-il-bando-diritto-allo-studio-2026-2027/",
+        "verifiedOn": "2026-11-28"
+      }
+    },
+    "talents-4-unito": {
+      "sourceUrl": "https://en.unito.it/studying-unito/scholarships-international-students",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "partial",
+        "percentage": null,
+        "detail": "The 2026/27 call provides EUR 10,000 gross per year for two years and exempts tuition apart from the first enrolment instalment each year.",
+        "sourceUrl": "https://en.unito.it/studying-unito/scholarships-international-students",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant support."
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The 2026/27 call provides EUR 10,000 gross per year for two years and exempts tuition apart from the first enrolment instalment each year.",
+        "duration": "Two years",
+        "amount": 10000,
+        "currency": "EUR",
+        "period": "year",
+        "sourceUrl": "https://en.unito.it/studying-unito/scholarships-international-students",
+        "verifiedOn": "2026-11-28"
+      }
+    },
+    "polito-mathematical-engineering-international": {
+      "sourceUrl": "https://www.polito.it/en/education/services-and-life-at-politecnico/right-to-education-and-tuition-fees/scholarships-and-awards?tipo_borsa=S&tipo_iscriz=P&tipo_laurea=M",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "The 2027/28 call offers three scholarships of EUR 16,000 gross each.",
+        "sourceUrl": "https://www.polito.it/en/education/services-and-life-at-politecnico/right-to-education-and-tuition-fees/scholarships-and-awards?tipo_borsa=S&tipo_iscriz=P&tipo_laurea=M",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant support."
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The 2027/28 call offers three scholarships of EUR 16,000 gross each.",
+        "duration": null,
+        "amount": 16000,
+        "currency": "EUR",
+        "period": "program-total",
+        "sourceUrl": "https://www.polito.it/en/education/services-and-life-at-politecnico/right-to-education-and-tuition-fees/scholarships-and-awards?tipo_borsa=S&tipo_iscriz=P&tipo_laurea=M",
+        "verifiedOn": "2026-11-28"
+      }
+    },
+    "padua-computational-finance-department-award": {
+      "sourceUrl": "https://www.math.unipd.it/files/20260824-premio-4-2026-announcement.pdf",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "EUR 8,000 gross in the first academic year. Renewal for another EUR 8,000 is conditional under the department call.",
+        "sourceUrl": "https://www.math.unipd.it/files/20260824-premio-4-2026-announcement.pdf",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant support."
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "EUR 8,000 gross in the first academic year. Renewal for another EUR 8,000 is conditional under the department call.",
+        "duration": "Second year conditional",
+        "amount": 8000,
+        "currency": "EUR",
+        "period": "year",
+        "sourceUrl": "https://www.math.unipd.it/files/20260824-premio-4-2026-announcement.pdf",
+        "verifiedOn": "2026-11-28"
+      }
+    },
+    "tu-graz-high-potentials-masters": {
+      "sourceUrl": "https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/financial-matters/scholarships-for-students/scholarships-tu-graz-high-potentials",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "The university advertises up to EUR 17,600 for master’s scholars over as many as two years. Specific scholarship terms vary by sponsor.",
+        "sourceUrl": "https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/financial-matters/scholarships-for-students/scholarships-tu-graz-high-potentials",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant support."
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The university advertises up to EUR 17,600 for master’s scholars over as many as two years. Specific scholarship terms vary by sponsor.",
+        "duration": "Up to two years",
+        "sourceUrl": "https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/financial-matters/scholarships-for-students/scholarships-tu-graz-high-potentials",
+        "verifiedOn": "2026-11-28"
+      }
+    },
+    "university-twente-scholarship": {
+      "sourceUrl": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "EUR 3,000–22,000 for one year. A second-year award of the same value can be available subject to progress requirements.",
+        "sourceUrl": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant support."
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "EUR 3,000–22,000 for one year. A second-year award of the same value can be available subject to progress requirements.",
+        "duration": "One year, possible second year",
+        "sourceUrl": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+        "verifiedOn": "2026-11-28"
+      }
+    },
+    "vu-fellowship-programme": {
+      "sourceUrl": "https://vu.nl/en/education/more-about/incoming-master-scholarships",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "VUFP covers tuition fees only. VU Amsterdam considers applicants for separate living-cost support under different award terms.",
+        "sourceUrl": "https://vu.nl/en/education/more-about/incoming-master-scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant support."
+      },
+      "stipend": {
+        "status": "not-included",
+        "detail": "VUFP pays tuition only. Separate living-cost awards have their own terms.",
+        "sourceUrl": "https://vu.nl/en/education/more-about/incoming-master-scholarships",
+        "verifiedOn": "2026-11-28"
+      }
+    },
+    "itc-excellence-scholarship": {
+      "sourceUrl": "https://www.utwente.nl/en/itc/education/study-costs/scholarships/scholarship-finder/itc-excellence-scholarship-programme/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "partial",
+        "percentage": null,
+        "detail": "The 2027 ITC scheme contributes toward the overall budget. The student covers the remaining tuition, living costs, insurance and permit expenses.",
+        "sourceUrl": "https://www.utwente.nl/en/itc/education/study-costs/scholarships/scholarship-finder/itc-excellence-scholarship-programme/",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant support."
+      }
+    },
+    "kipaji-university-of-twente-scholarship": {
+      "sourceUrl": "https://www.utwente.nl/en/itc/education/study-costs/scholarships/scholarship-finder/kipaji-scholarship/",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "A supplementary award of up to EUR 12,000 for eligible UTS recipients.",
+        "sourceUrl": "https://www.utwente.nl/en/itc/education/study-costs/scholarships/scholarship-finder/kipaji-scholarship/",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant support."
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "A supplementary award of up to EUR 12,000 for eligible UTS recipients.",
+        "duration": null,
+        "sourceUrl": "https://www.utwente.nl/en/itc/education/study-costs/scholarships/scholarship-finder/kipaji-scholarship/",
+        "verifiedOn": "2026-11-28"
+      }
+    },
+    "radboud-scholarship-programme": {
+      "sourceUrl": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "sourceUrl": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+        "verifiedOn": "2026-11-28"
+      },
+      "tuitionCoverage": {
+        "status": "partial",
+        "percentage": null,
+        "detail": "Reduced tuition plus student visa, permit and listed insurance costs. The award page flags its 2027/28 residual tuition figure as provisional.",
+        "sourceUrl": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant support."
+      }
+    },
+    "flanders-master-mind-kuleuven": {
+      "sourceUrl": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "partial",
+        "percentage": null,
+        "detail": "The 2026/27 call provided EUR 10,225 per academic year and a tuition waiver. Hosts could still charge the minimum local rate under the call.",
+        "sourceUrl": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant support."
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The 2026/27 call provided EUR 10,225 per academic year and a tuition waiver. Hosts could still charge the minimum local rate under the call.",
+        "duration": null,
+        "amount": 10225,
+        "currency": "EUR",
+        "period": "year",
+        "sourceUrl": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+        "verifiedOn": "2026-11-28"
+      }
+    },
+    "paris-saclay-international-masters-scholarship": {
+      "sourceUrl": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+      "checkedOn": "2026-11-28",
+      "universityApplicationFee": {
+        "status": "unknown"
+      },
+      "scholarshipApplicationFee": {
+        "status": "unknown"
+      },
+      "tuitionCoverage": {
+        "status": "unknown",
+        "percentage": null,
+        "detail": "The 2026 scheme provided EUR 10,000 per year and a travel and visa contribution of up to EUR 900, subject to the published rules.",
+        "sourceUrl": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+        "verifiedOn": "2026-11-28"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The reviewed award terms do not establish spouse or dependant support."
+      },
+      "stipend": {
+        "status": "provided",
+        "detail": "The 2026 scheme provided EUR 10,000 per year and a travel and visa contribution of up to EUR 900, subject to the published rules.",
+        "duration": null,
+        "amount": 10000,
+        "currency": "EUR",
+        "period": "year",
+        "sourceUrl": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+        "verifiedOn": "2026-11-28"
+      }
     }
   }
 }
