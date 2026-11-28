@@ -2,6 +2,24 @@
   "verifiedOn": "2026-11-25",
   "items": [
     {
+      "id": "idp-academic-familiarisation",
+      "name": "IDP IELTS Academic computer familiarisation test",
+      "provider": "IDP IELTS",
+      "official": true,
+      "url": "https://ielts.idp.com/about/ielts-familiarisation-tests",
+      "modules": [
+        "listening",
+        "reading",
+        "writing"
+      ],
+      "durationMinutes": null,
+      "variant": "academic",
+      "access": "free",
+      "registrationRequired": false,
+      "scoring": "Use IDP’s Listening and Reading answer keys for raw scores. The publisher supplies no personal Writing score.",
+      "explanations": "IDP lists 40 Listening questions, 40 Academic Reading questions and two Academic Writing tasks. If the practice screen is untimed, use about 30 minutes for Listening and 60 minutes each for Reading and Writing. Practise Speaking separately."
+    },
+    {
       "id": "bc-academic-practice",
       "name": "British Council IELTS Academic practice tests",
       "provider": "British Council",

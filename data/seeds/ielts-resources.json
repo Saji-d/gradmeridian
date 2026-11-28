@@ -338,6 +338,38 @@
       "outcome": "Experience timed test-centre practice and identify skills to improve."
     },
     {
+      "id": "idp-skill-videos",
+      "name": "IELTS Prepare by IDP video lessons",
+      "provider": "IDP IELTS",
+      "official": true,
+      "url": "https://ielts.idp.com/page/vodcast-ielts-prepare-by-idp",
+      "module": "general",
+      "variant": "both",
+      "category": "videos",
+      "level": "all",
+      "access": "free",
+      "registrationRequired": false,
+      "restrictions": "Video playback depends on YouTube access. Choose Academic advice for Reading and Writing.",
+      "description": "The official episode guide links to free video lessons on all four skills.",
+      "outcome": "Use episodes 5–8 for Listening, Reading, Writing and Speaking, in that order."
+    },
+    {
+      "id": "cam-academic-excerpt",
+      "name": "Cambridge IELTS 20 Academic sample excerpt",
+      "provider": "Cambridge University Press & Assessment",
+      "official": true,
+      "url": "https://assets.cambridge.org/97810098/14904/excerpt/9781009814904_excerpt.pdf",
+      "module": "general",
+      "variant": "academic",
+      "category": "pdf",
+      "level": "all",
+      "access": "free",
+      "registrationRequired": false,
+      "restrictions": "The full commercial book and its digital pack are sold separately.",
+      "description": "A free excerpt released by the publisher. For the full book, check your library using ISBN 9781009814904.",
+      "outcome": "Inspect authentic sample material before choosing a practice book."
+    },
+    {
       "id": "cam-ielts",
       "name": "Cambridge English IELTS preparation",
       "provider": "Cambridge English",

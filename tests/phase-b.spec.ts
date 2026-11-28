@@ -62,18 +62,18 @@ test("counts universities and programmes, removes filters from chips and shows u
 test("searches and filters resources and mock tests with counts and an empty state", async ({ page }) => {
   await page.setViewportSize(phone);
   await page.goto("/ielts/resources");
-  await expect(page.getByRole("heading", { name: "44 resources" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "46 resources" })).toBeVisible();
   await page.getByRole("button", { name: "Filter", exact: true }).click();
   await page.getByRole("combobox", { name: "Skill", exact: true }).selectOption("writing");
   await page.getByRole("button", { name: "Apply filters" }).click();
   await expect(page.getByRole("heading", { name: "7 resources" })).toBeVisible();
   await page.getByRole("link", { name: /Remove filter Skill/ }).click();
-  await expect(page.getByRole("heading", { name: "44 resources" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "46 resources" })).toBeVisible();
   await page.getByRole("searchbox", { name: "Search" }).fill("no-such-resource");
   await page.getByRole("button", { name: "Submit search" }).click();
   await expect(page.getByText("Nothing matches this search and these filters.")).toBeVisible();
   await page.getByRole("link", { name: "Show all resources" }).click();
-  await expect(page.getByRole("heading", { name: "44 resources" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "46 resources" })).toBeVisible();
 
   await page.goto("/ielts/mock-tests?access=free_registration");
   await expect(page.getByRole("heading", { name: "3 mock tests" })).toBeVisible();

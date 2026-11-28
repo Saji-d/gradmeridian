@@ -6,6 +6,7 @@ import { format, humanize, mocks, resources } from "@/lib/catalog";
 import { ObjectivePractice } from "@/features/ielts/objective";
 import { PathwayCourse } from "@/features/ielts/pathway-course";
 import { NextPractice } from "@/features/ielts/next-practice";
+import { languageExercises } from "@/features/ielts/study-levels";
 import { lessons } from "@/features/ielts/lessons";
 import { WritingPractice } from "@/features/ielts/writing";
 import { SpeakingPractice } from "@/features/ielts/speaking";
@@ -74,7 +75,13 @@ export function IeltsLanguage({ section }: { section: keyof typeof languageTitle
     <div className="learning-board">
       <section className="learning-routine"><h2>Practice routine</h2><ol className="learning-steps">
         {lessons[section].map(task => <li key={task}>{task}</li>)}
-      </ol></section>
+      </ol>
+        <h3>Try it</h3>
+        {languageExercises[section].map(({ prompt, explanation }, index) => <div key={prompt}>
+          <p>{prompt}</p>
+          <details><summary>Review exercise {index + 1}</summary><p>{explanation}</p></details>
+        </div>)}
+      </section>
       <section><h2>Selected resources</h2><ResourceList nested items={resources.items.filter((item) => item.module === section)} /></section>
     </div>
   </>;
@@ -136,6 +143,7 @@ export function IeltsPathway() {
       <h2>Free official short courses</h2>
       <a className="standalone" href="https://takeielts.britishcouncil.org/prepare/ielts-ready">British Council IELTS Ready</a>
       <p>The free membership includes short Listening and Speaking courses. A British Council account is required.</p>
+      <p><Link href="/ielts/resources?type=videos">Watch official IELTS preparation videos</Link></p>
     </section>
   </>;
 }
