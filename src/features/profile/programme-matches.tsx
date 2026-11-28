@@ -15,7 +15,7 @@ import { useAccountMode } from "@/features/sync/account";
 import { entry } from "@/features/sync/store";
 import { dhakaDate } from "@/lib/format-date";
 import { evaluate } from "./matching";
-import { compareIelts, rankedProgrammes } from "./programme-matching";
+import { compareAcademicGrade, compareIelts, rankedProgrammes } from "./programme-matching";
 import { useProfileStorage } from "./storage";
 
 function Check({ label, state = "unknown", children }: { label: string; state?: string; children: ReactNode }) {
@@ -43,6 +43,7 @@ export function ProgrammeMatches({ catalogue, awards, rates, now }: {
     {!items.length && <p>Review your destination settings to see additional programmes.</p>}
     <ShowMore noun="programmes" step={6}>{items.map(({ programme, university, discipline, preferred }) => {
       const destination = familyFor(university.countryCode);
+      const grade = compareAcademicGrade(programme, profile ?? {});
       const ielts = compareIelts(programme.englishRequirement, profile ?? {});
       const linked = (programme.scholarshipSlugs ?? []).flatMap((slug) => {
         const award = bySlug.get(slug);
@@ -63,6 +64,7 @@ export function ProgrammeMatches({ catalogue, awards, rates, now }: {
             <Check label="Academic entry" state={profile?.bachelorDegree ? "unknown" : "missing"}>
               {programme.academicRequirement ?? "Confirm accepted degrees, transcript credits and grade equivalency with admissions."} Prepare transcripts and module descriptions.
             </Check>
+            {grade && <Check label="Academic grade" state={grade.state}>{grade.reason}</Check>}
             <Check label="Experience" state={profile?.experienceMonths == null && !profile?.researchExperience?.length && !profile?.employmentHistory?.length && !profile?.relevantFullTimeExperienceMonths ? "missing" : "unknown"}>
               {programme.researchNote ?? "Check whether professional experience, research or supervisor approval is required."} Prepare a CV and relevant evidence.
             </Check>

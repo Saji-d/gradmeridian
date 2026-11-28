@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { academics, scholarships } from "../src/lib/catalog";
-import { compareIelts, programmeDiscipline, rankedProgrammes } from "../src/features/profile/programme-matching";
+import { compareAcademicGrade, compareIelts, programmeDiscipline, rankedProgrammes } from "../src/features/profile/programme-matching";
 import { preferencesSchema } from "../src/features/profile/profile";
 
 describe("personal programme matching", () => {
@@ -20,6 +20,14 @@ describe("personal programme matching", () => {
     expect(compareIelts(reference, { ...profile, ieltsSpeaking: 5 })?.state).toBe("missing");
     expect(compareIelts(reference, { ...profile, ieltsSpeaking: 5.5 })?.state).toBe("satisfied for reference");
     expect(compareIelts("IELTS accepted.", profile)).toBeNull();
+  });
+
+  it("scopes grade comparisons to the published route and original scale", () => {
+    const graz = academics.programs.find(({ slug }) => slug === "tu-graz-computer-science")!;
+    expect(compareAcademicGrade(graz, { nationality: "BD", cgpa: 3.8, gradingScale: 4 })?.state).toBe("unknown");
+    expect(compareAcademicGrade(graz, { allDegreesCompletedInBangladesh: "yes", cgpa: 3.8, gradingScale: 5 })?.state).toBe("unknown");
+    expect(compareAcademicGrade(graz, { allDegreesCompletedInBangladesh: "yes", cgpa: 3.7, gradingScale: 4 })?.state).toBe("missing for reference");
+    expect(compareAcademicGrade(graz, { allDegreesCompletedInBangladesh: "yes", cgpa: 3.75, gradingScale: 4 })?.state).toBe("satisfied for reference");
   });
 
   it("has a recorded official source for every programme-level scholarship link", () => {

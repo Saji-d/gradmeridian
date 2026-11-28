@@ -58,3 +58,26 @@ export function compareIelts(requirement: string | null, profile: Profile) {
     ? { state: "satisfied for reference", reason: "Your recorded bands meet this reference threshold. Verify test type, validity and 2028 acceptance." }
     : { state: "missing", reason: "At least one recorded band falls below this reference threshold. Prepare for a retake or check alternative evidence." };
 }
+
+export function compareAcademicGrade(programme: Programme, profile: Profile) {
+  const graz = programme.universitySlug === "tu-graz" &&
+    programme.academicRequirement?.includes("Bangladesh bachelor’s-only route");
+  const mcgill = programme.slug === "mcgill-university-computer-science-thesis";
+  if (!graz && !mcgill) return null;
+  if (graz && profile.allDegreesCompletedInBangladesh !== "yes") {
+    return { state: "unknown", reason: "Confirm where you completed your degree before using this Bangladesh credential reference." };
+  }
+  if (profile.cgpa == null || profile.gradingScale == null) {
+    return { state: "missing", reason: "Record your bachelor’s CGPA and its original grading scale." };
+  }
+  if (profile.gradingScale !== 4) {
+    return { state: "unknown", reason: "Ask the provider how it evaluates your original grading scale." };
+  }
+  const threshold = graz ? 3.75 : 3.2;
+  if (profile.cgpa >= threshold) {
+    return { state: "satisfied for reference", reason: "Your recorded grade reaches the published reference. Verify credit, degree and 2028 conditions separately." };
+  }
+  return { state: "missing for reference", reason: graz
+    ? "Your recorded grade is below the published threshold. Confirm which credential route applies with admissions."
+    : "Your recorded grade is below the usual published threshold. Ask admissions about its coursework exception." };
+}
