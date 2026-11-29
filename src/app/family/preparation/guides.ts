@@ -1,4 +1,6 @@
-export const reviewedOn = "2026-11-28";
+import { additionalGuides } from "./additional-guides";
+
+export const reviewedOn = "2026-11-29";
 
 type Step = {
   title: string;
@@ -6,7 +8,7 @@ type Step = {
   sources: [label: string, url: string][];
 };
 
-type Guide = { country: string; code: string; steps: Step[] };
+export type Guide = { country: string; code: string; steps: Step[] };
 
 export const guides: Guide[] = [
   {
@@ -81,4 +83,5 @@ export const guides: Guide[] = [
       },
     ],
   },
+  ...additionalGuides,
 ];
