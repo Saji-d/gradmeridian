@@ -58,6 +58,8 @@ test("filters verified Leiden profiles and keeps missing coverage explicit", asy
     .toHaveAttribute("href", "https://ror.org/03dbr7087");
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
   await page.goto("/universities/dalarna-university");
+  await expect(page.getByRole("link", { name: "QS · Sustainability 2026" })).toHaveAttribute("href", "https://www.topuniversities.com/universities/dalarna-university");
+  await page.goto("/universities/university-of-skovde");
   await expect(page.getByText("No reviewed ranking profiles are listed.")).toBeVisible();
 });
 

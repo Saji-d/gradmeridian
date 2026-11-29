@@ -19,6 +19,7 @@ describe("academic rows", () => {
     });
     expect(rows.filter(({ rankings }) => rankings.includes(credit))).toHaveLength(22);
     expect(rows.find(({ slug }) => slug === "university-of-toronto")?.rankings).toContain(credit);
-    expect(rows.find(({ slug }) => slug === "dalarna-university")?.rankings).toEqual([]);
+    expect(rows.find(({ slug }) => slug === "dalarna-university")?.rankings).toEqual(["QS, Sustainability 2026"]);
+    expect(rows.find(({ slug }) => slug === "university-of-skovde")?.rankings).toEqual([]);
   });
 });
