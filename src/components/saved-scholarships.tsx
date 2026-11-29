@@ -3,13 +3,19 @@ import { BookmarkLibrary, IntakeNotifications } from "@/components/scholarship-b
 import { destination, humanize } from "@/lib/catalog";
 import { describeDeadline } from "@/lib/deadline";
 import { intakeAnnouncements, preparationEntries } from "@/lib/intake-preparation";
+import type { Scholarship } from "@/lib/scholarship-schema";
 import { SnapshotNotice } from "./snapshot-notice";
 import { getScholarships } from "@/lib/scholarship-data";
 
+const announcements = intakeAnnouncements(preparationEntries);
+const announcedSlugs = new Set(announcements.map(({ slug }) => slug));
+
+function intakeNames(items: Scholarship[]) {
+  return Object.fromEntries(items.filter(({ slug }) => announcedSlugs.has(slug)).map(({ slug, name }) => [slug, name]));
+}
+
 export async function ScholarshipIntakeUpdates() {
-  const announcements = intakeAnnouncements(preparationEntries);
-  const names = announcements.length
-    ? Object.fromEntries((await getScholarships()).items.map(({ slug, name }) => [slug, name])) : {};
+  const names = announcements.length ? intakeNames((await getScholarships()).items) : {};
   return <IntakeNotifications announcements={announcements} names={names} />;
 }
 
@@ -20,7 +26,7 @@ export async function SavedScholarships({ compare = false }: { compare?: boolean
     <Heading title={compare ? "Compare scholarships" : "Bookmarks"} description={compare
       ? "Choose two or three saved scholarships to compare their funding, deadlines and eligibility."
       : "Revisit the scholarships you saved."} />
-    {!compare && <ScholarshipIntakeUpdates />}
+    {!compare && <IntakeNotifications announcements={announcements} names={intakeNames(items)} />}
     <BookmarkLibrary compare={compare} items={items.map((item) => ({
       slug: item.slug, name: item.name, destination: destination(item.countryCode),
       funding: item.fundingType ? humanize(item.fundingType) : "Not verified",
