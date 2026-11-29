@@ -1,5 +1,5 @@
 import { blankScenario, plannerSchema, plannerSlots, type PlannerRecord } from "../planner/record";
-import type { ApplicationsRecord } from "../applications/record";
+import { browserApplicationsSchema, type ApplicationsRecord } from "../applications/record";
 import type { StudyRecord } from "../ielts/study-record";
 import { recordSchemas, type RecordName } from "./records";
 
@@ -12,7 +12,7 @@ const byId = <T extends { id: string }>(account: T[], browser: T[]) =>
  * Throws when the combined record exceeds its limits, so nothing is dropped silently.
  */
 export function mergeRecords(name: RecordName, account: unknown, browser: unknown): unknown {
-  const local = recordSchemas[name].parse(browser);
+  const local = name === "applications" ? browserApplicationsSchema.parse(browser) : recordSchemas[name].parse(browser);
   if (account === undefined || account === null) return local;
   const saved = recordSchemas[name].parse(account);
   if (name === "planner") {
@@ -61,7 +61,7 @@ const differing = <T extends { id: string }>(account: T[], browser: T[]) => brow
 
 /** What the browser holds that the account's merged copy does not, in words for the owner. */
 export function differences(name: RecordName, merged: unknown, browser: unknown): string[] {
-  const local = recordSchemas[name].parse(browser);
+  const local = name === "applications" ? browserApplicationsSchema.parse(browser) : recordSchemas[name].parse(browser);
   const found: string[] = [];
   if (name === "applications") {
     const a = recordSchemas.applications.parse(merged);
