@@ -10630,6 +10630,492 @@
         }
       ],
       "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "invest-your-talent-italy",
+      "name": "Invest Your Talent in Italy",
+      "provider": "Italian Ministry of Foreign Affairs and International Cooperation",
+      "providerType": "government",
+      "countryCode": "IT",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Computer science",
+        "AI and data engineering",
+        "Software engineering",
+        "Cybersecurity",
+        "Data science"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Stipend",
+          "detail": "The 2026/27 call offered EUR 10,800 for nine months, payable in instalments after enrolment and subject to attendance and exam requirements."
+        },
+        {
+          "label": "Tuition",
+          "detail": "Participating institutions waived tuition contributions. Budget separately for regional taxes, insurance, housing and travel."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Citizenship and residence",
+          "detail": "The 2026/27 call included Bangladeshi citizens resident in Bangladesh. It required birth on or after 1 January 2000 for new applicants.",
+          "mandatory": true
+        },
+        {
+          "label": "Eligible study",
+          "detail": "A qualifying bachelor's degree, evidence of at least B2 English, a listed course and a compulsory internship apply. Check the next call's rules.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2026/27",
+        "intake": "October 2026",
+        "academicYear": "2026/27",
+        "opens": "2026-04-20",
+        "closes": "2026-05-11",
+        "confirmedClosed": true,
+        "notes": "This call is closed. Autumn 2028 dates, eligibility and funding are pending.",
+        "closesTime": "18:00",
+        "timeZone": "Europe/Rome"
+      },
+      "summary": "The 2026/27 call offered EUR 10,800 for nine months, payable in instalments after enrolment and subject to attendance and exam requirements.",
+      "officialUrl": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/current-call",
+      "applicationUrl": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/current-call",
+      "applicationProcedure": "Apply to a listed programme separately, then apply in the IYT portal when the call opens. Check the exact course and year before relying on funding.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Autumn 2028 terms and household coverage are unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/current-call",
+          "covers": "Official call, stipend, fee exclusions and application rules."
+        },
+        {
+          "url": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/courses",
+          "covers": "Eligible course list, including computing, software engineering and data science."
+        }
+      ],
+      "verifiedOn": "2026-11-29"
+    },
+    {
+      "slug": "brescia-dsu-right-to-study",
+      "name": "University of Brescia Right-to-Study Scholarship",
+      "provider": "University of Brescia",
+      "providerType": "university",
+      "countryCode": "IT",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Analytics and Data Science for Economics and Management",
+        "Eligible master's programmes at Brescia"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Need-based support",
+          "detail": "The 2026/27 university call covers scholarships and access to accommodation and catering. Verify the award amount and tuition treatment for your student category."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Enrolment and financial assessment",
+          "detail": "Check the university call for income, housing and academic conditions. Confirm which Bangladesh family financial documents or alternative evidence apply.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": null,
+      "summary": "The 2026/27 university call covers scholarships and access to accommodation and catering. Verify the award amount and tuition treatment for your student category.",
+      "officialUrl": "https://www.unibs.it/en/Call-applications-access-right-study-services-scholarships-and-servicesy-AY%202026-2027",
+      "applicationUrl": "https://www.unibs.it/en/Call-applications-access-right-study-services-scholarships-and-servicesy-AY%202026-2027",
+      "applicationProcedure": "Use University of Brescia Online Services and activate two-factor authentication. Check the new call for application dates, financial evidence and renewal conditions.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Autumn 2028 terms and household coverage are unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.unibs.it/en/Call-applications-access-right-study-services-scholarships-and-servicesy-AY%202026-2027",
+          "covers": "University's published 2026/27 right-to-study call and application channel."
+        },
+        {
+          "url": "https://www.unibs.it/en/cds-datascience",
+          "covers": "English-taught data science master's route at Brescia."
+        }
+      ],
+      "verifiedOn": "2026-11-29"
+    },
+    {
+      "slug": "sydney-international-stipend-masters",
+      "name": "University of Sydney International Stipend and Tuition Fee Scholarship",
+      "provider": "University of Sydney",
+      "providerType": "university",
+      "countryCode": "AU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Computing and engineering higher degrees by research",
+        "Research master's"
+      ],
+      "fundingType": "fully_funded",
+      "tuitionCoveragePct": 100,
+      "benefits": [
+        {
+          "label": "Stipend",
+          "detail": "The university publishes AUD 44,293 per year at the 2027 rate, with separate possible relocation and thesis allowances."
+        },
+        {
+          "label": "Tuition",
+          "detail": "Recipients automatically receive the University of Sydney Tuition Fee Scholarship. For a research master's, confirm the funded duration in the award terms."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Research degree",
+          "detail": "Open by competition to international higher-degree research students. The university notes a selection preference for doctoral students.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2028",
+        "intake": "Research periods 1 and 2, 2028",
+        "academicYear": "2028",
+        "opens": null,
+        "closes": "2027-09-10",
+        "confirmedClosed": false,
+        "notes": "The first two 2028 research periods have a published submission deadline. The university gives only an estimated December 2027 window for periods 3 and 4."
+      },
+      "summary": "The university publishes AUD 44,293 per year at the 2027 rate, with separate possible relocation and thesis allowances.",
+      "officialUrl": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+      "applicationUrl": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+      "applicationProcedure": "File the research degree and additional scholarship application by the round deadline. Recheck the stipend and funded length for 2028.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Autumn 2028 terms and household coverage are unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+          "covers": "Distinct university scholarship, paired tuition coverage, published rate and schedule."
+        },
+        {
+          "url": "https://www.sydney.edu.au/content/dam/corporate/documents/scholarships/rtp-acceptances/tcs-usydis-stipend-2027-final.pdf",
+          "covers": "University stipend conditions and allowance exclusions."
+        }
+      ],
+      "verifiedOn": "2026-11-29"
+    },
+    {
+      "slug": "unsw-international-student-award",
+      "name": "UNSW International Student Award",
+      "provider": "UNSW Sydney",
+      "providerType": "university",
+      "countryCode": "AU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Information technology",
+        "Artificial intelligence",
+        "Database systems",
+        "Cybersecurity"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 20,
+      "benefits": [
+        {
+          "label": "Tuition contribution",
+          "detail": "The published award contributes 20% of tuition fees for eligible 2026 and 2027 starts."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Citizenship and offer",
+          "detail": "Bangladesh is on the published country list. Eligible new full-time on-campus postgraduate coursework students can be considered. Programme and calendar exclusions apply.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": null,
+      "summary": "The published award contributes 20% of tuition fees for eligible 2026 and 2027 starts.",
+      "officialUrl": "https://www.scholarships.unsw.edu.au/international-student-award",
+      "applicationUrl": "https://www.scholarships.unsw.edu.au/international-student-award",
+      "applicationProcedure": "Follow the award instructions with the admission application. The provider currently limits the offer to 2026 and 2027 starts, so wait for a new call before using it in a 2028 budget.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Autumn 2028 terms and household coverage are unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.scholarships.unsw.edu.au/international-student-award",
+          "covers": "Published coverage, approved starts and study conditions."
+        },
+        {
+          "url": "https://www.scholarships.unsw.edu.au/sites/default/files/2026-04/International%20Student%20Award_Terms%20and%20Conditions_2026%20updated.pdf",
+          "covers": "Country list and eligibility terms."
+        },
+        {
+          "url": "https://www.unsw.edu.au/study/postgraduate/master-of-information-technology",
+          "covers": "Computing programme and AI specialisation."
+        }
+      ],
+      "verifiedOn": "2026-11-29"
+    },
+    {
+      "slug": "adelaide-academic-excellence",
+      "name": "Adelaide Academic Excellence Scholarship",
+      "provider": "Adelaide University",
+      "providerType": "university",
+      "countryCode": "AU",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Postgraduate coursework",
+        "Applied Artificial Intelligence",
+        "Computing and Innovation",
+        "Cyber Security"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": 50,
+      "benefits": [
+        {
+          "label": "Tuition",
+          "detail": "Adelaide's 2026 international degree chart describes a competitive 50% tuition reduction for eligible postgraduate coursework students."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Academic merit",
+          "detail": "For outstanding commencing international students. Ask the university to confirm the accepted equivalence of your Bangladesh grades and that your chosen programme participates.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": null,
+      "summary": "Adelaide's 2026 international degree chart describes a competitive 50% tuition reduction for eligible postgraduate coursework students.",
+      "officialUrl": "https://adelaideuni.edu.au/content/dam/adelaideuniversity/documents/study/pdfs/Adelaide%20University_2026%20Degree%20Charts_A4_July%202025_WEB.pdf",
+      "applicationUrl": "https://adelaideuni.edu.au/content/dam/adelaideuniversity/documents/study/pdfs/Adelaide%20University_2026%20Degree%20Charts_A4_July%202025_WEB.pdf",
+      "applicationProcedure": "Check Adelaide University's current form, supporting documents and submission process before applying. Confirm renewal conditions and budget for remaining fees and living costs.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Autumn 2028 terms and household coverage are unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://adelaideuni.edu.au/content/dam/adelaideuniversity/documents/study/pdfs/Adelaide%20University_2026%20Degree%20Charts_A4_July%202025_WEB.pdf",
+          "covers": "Award and international computing coursework degrees."
+        },
+        {
+          "url": "https://adelaideuni.edu.au/content/dam/adelaideuniversity/documents/study/pdfs/Adelaide%20Academic%20Excellence%20Scholarship%20Application%20Form.pdf",
+          "covers": "Application form and academic criteria."
+        }
+      ],
+      "verifiedOn": "2026-11-29"
+    },
+    {
+      "slug": "nl-scholarship",
+      "name": "NL Scholarship",
+      "provider": "Dutch Ministry of Education, Culture and Science and participating institutions",
+      "providerType": "government",
+      "countryCode": "NL",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible full-time master's degrees",
+        "Computer science at participating institutions"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "First-year contribution",
+          "detail": "The published amount is EUR 5,000 for the first year."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Nationality and institution",
+          "detail": "Non-EEA applicants may apply for an eligible full-time degree. A Dutch higher education degree is excluded. Each participating institution sets its own requirements and deadlines.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": null,
+      "summary": "The published amount is EUR 5,000 for the first year.",
+      "officialUrl": "https://www.studyinnl.org/finances/nl-scholarship",
+      "applicationUrl": "https://www.studyinnl.org/finances/nl-scholarship",
+      "applicationProcedure": "Apply through the participating institution. Verify that both the institution and the exact programme are eligible in the intended cycle.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Autumn 2028 terms and household coverage are unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.studyinnl.org/finances/nl-scholarship",
+          "covers": "National terms, amount and participating institutions."
+        },
+        {
+          "url": "https://www.studyinnl.org/dutch-education/studies/computer-science-896-university-of-twente",
+          "covers": "Computer Science programme with the scholarship listed in the official study register."
+        }
+      ],
+      "verifiedOn": "2026-11-29"
+    },
+    {
+      "slug": "leiden-university-excellence",
+      "name": "Leiden University Excellence Scholarship (LExS)",
+      "provider": "Leiden University",
+      "providerType": "university",
+      "countryCode": "NL",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Computer science",
+        "Eligible full-time Leiden master's degrees"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Tuition contribution",
+          "detail": "Leiden lists five award levels from EUR 10,000 to EUR 19,000 against tuition. Students still need personal funds for the remaining costs."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Start and nationality",
+          "detail": "For eligible September starts, generally with a non-EEA and non-EFTA passport and no entitlement to Dutch student finance.",
+          "mandatory": true
+        },
+        {
+          "label": "Academic merit",
+          "detail": "Relevant excellent results are required. The provider gives top 10% as a competitiveness indicator and does not ask applicants to prove rank.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027/28",
+        "intake": "September 2027",
+        "academicYear": "2027/28",
+        "opens": null,
+        "closes": "2026-12-01",
+        "confirmedClosed": false,
+        "notes": "The provider has published the deadline for September 2027. September 2028 remains pending."
+      },
+      "summary": "Leiden lists five award levels from EUR 10,000 to EUR 19,000 against tuition. Students still need personal funds for the remaining costs.",
+      "officialUrl": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+      "applicationUrl": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+      "applicationProcedure": "Submit your admissions application first, then select LExS in the portal and upload the separate motivation letter before the scholarship deadline.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Autumn 2028 terms and household coverage are unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+          "covers": "Award bands, deadline, scope and scholarship application."
+        },
+        {
+          "url": "https://www.studyinnl.org/dutch-education/studies/computer-science-356-leiden-university",
+          "covers": "Official Computer Science listing names LExS."
+        }
+      ],
+      "verifiedOn": "2026-11-29"
+    },
+    {
+      "slug": "ens-psl-international-selection-sciences",
+      "name": "ENS-PSL International Selection Grant (Sciences)",
+      "provider": "École normale supérieure – PSL",
+      "providerType": "university",
+      "countryCode": "FR",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Computing science",
+        "Cognitive science",
+        "Mathematics"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Monthly grant",
+          "detail": "ENS lists EUR 1,000 per month for 36 months for students admitted through International Selection."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Age and eligibility",
+          "detail": "Candidates must be under 26 when applications open, satisfy foreign university study and prior time-in-France rules, and may apply only once.",
+          "mandatory": true
+        },
+        {
+          "label": "Dual pathway",
+          "detail": "The three-year study plan combines master's study with the ENS graduate diploma. Some admitted candidates start in the final undergraduate year.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": null,
+      "summary": "ENS lists EUR 1,000 per month for 36 months for students admitted through International Selection.",
+      "officialUrl": "https://www.ens.psl.eu/en/une-formation-d-exception/admissions/international/international-selection",
+      "applicationUrl": "https://www.ens.psl.eu/en/une-formation-d-exception/admissions/international/international-selection",
+      "applicationProcedure": "Apply directly through the Sciences International Selection route when the official dates are confirmed. Ask ENS to resolve the conflicting calendar years before scheduling.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Autumn 2028 terms and household coverage are unconfirmed.",
+        "The published timetable contains conflicting years. The confirmed 2028 application dates are unknown."
+      ],
+      "sources": [
+        {
+          "url": "https://www.ens.psl.eu/en/une-formation-d-exception/admissions/international/international-selection",
+          "covers": "Computing Sciences track, selection and eligibility; the online timetable gives inconsistent years."
+        },
+        {
+          "url": "https://www.ens.psl.eu/en/une-formation-d-exception/admissions/international/international-selection/faq-about-international",
+          "covers": "Grant amount, duration and parallel degree conditions."
+        }
+      ],
+      "verifiedOn": "2026-11-29"
     }
   ]
 }
