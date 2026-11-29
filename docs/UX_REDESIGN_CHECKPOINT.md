@@ -34,3 +34,9 @@ This inventory follows the filesystem routes, the catch-all page, and the naviga
 - Explorer: three headline figures, access chips, one-line restriction flags with full text under Details & sources, card or list view.
 - Award detail: overview tiles and tabbed sections. IELTS: pathway journey, daily goal from logged minutes, per-skill activity, tool tiles.
 - Theme: circular reveal from the toggle, 600 ms, matching the reference's timing; skipped for reduced motion and unsupported browsers.
+
+## Round 3: site-wide enrichment (awaiting owner review)
+
+- Page header art by route; country artwork on countries, award details, guides and the dashboard.
+- Spouse page answer grid; guides as step journeys; application pipeline, document progress, month view; planner cost/funding bars.
+- IELTS pathway as a stage path; collapsible test guidance. References: `DESIGN_REFERENCES.md`.
