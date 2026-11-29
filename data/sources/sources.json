@@ -857,6 +857,45 @@
       "crawlPermission": "allowed",
       "refreshDays": 14,
       "extraction": "html"
+    },
+    {
+      "id": "jasso-scholarship-search",
+      "name": "Study in Japan scholarship and tuition directory",
+      "owner": "Japan Student Services Organization",
+      "countryCode": "JP",
+      "type": "scholarship_database",
+      "baseUrl": "https://www.studyinjapan.go.jp/en/search-for-scholarships/tuition-reduction_search.php?lang=en",
+      "trust": "official_government",
+      "accessRestrictions": "Reviewed 2026-11-30. Site policy at https://www.studyinjapan.go.jp/en/about/sitepolicy.html permits attributed links and reserves site contents. Manual link-only discovery; confirm each award with its provider.",
+      "crawlPermission": "restricted",
+      "refreshDays": 30,
+      "extraction": "manual"
+    },
+    {
+      "id": "jst-jrec-in",
+      "name": "JREC-IN research career portal",
+      "owner": "Japan Science and Technology Agency",
+      "countryCode": "JP",
+      "type": "programme_portal",
+      "baseUrl": "https://jrecin.jst.go.jp/seek/?ln=1",
+      "trust": "official_government",
+      "accessRestrictions": "Reviewed 2026-11-30. Terms at https://jrecin.jst.go.jp/html/app/seek/dsc_TermsOfUse_e.html limit use and reserve third-party rights. Manual public discovery; confirm positions on employer pages.",
+      "crawlPermission": "restricted",
+      "refreshDays": 30,
+      "extraction": "manual"
+    },
+    {
+      "id": "euraxess-research-jobs",
+      "name": "EURAXESS research opportunities",
+      "owner": "European Commission",
+      "countryCode": "EU",
+      "type": "programme_portal",
+      "baseUrl": "https://euraxess.ec.europa.eu/jobs",
+      "trust": "official_government",
+      "accessRestrictions": "Reviewed 2026-11-30. Manual public discovery of employer-submitted opportunities. Third-party posting reuse and automated scope unverified. Confirm each position with the employer.",
+      "crawlPermission": "unknown",
+      "refreshDays": 30,
+      "extraction": "manual"
     }
   ]
 }
