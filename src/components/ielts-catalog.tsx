@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { ArrowRight, BookOpen, Timer } from "lucide-react";
+import { ArrowRight, AudioLines, Award, BookOpen, CalendarDays, ChartColumn, Library as Library_, Sparkles, SpellCheck, Timer, WholeWord } from "lucide-react";
+import { AcademyJourney, SkillProgress } from "@/features/ielts/journey";
 import { Facts, Heading, Row, Sources, TextList } from "@/components/editorial";
 import { format, formatDate, humanize, mocks, resources } from "@/lib/catalog";
 import { ObjectivePractice } from "@/features/ielts/objective";
@@ -88,9 +89,22 @@ export function IeltsLanguage({ section }: { section: keyof typeof languageTitle
   </>;
 }
 
+const studyTools = [
+  ["/ielts/mock-tests", "Mock tests", "Full length and official", Timer],
+  ["/ielts/pathway", "Open the learning pathway", "Courses by level", BookOpen],
+  ["/ielts/progress", "Progress", "Your logged practice", ChartColumn],
+  ["/ielts/study-plan", "Study plan", "Dates and target band", CalendarDays],
+  ["/ielts/vocabulary", "Vocabulary", "Words in use", WholeWord],
+  ["/ielts/grammar", "Grammar", "Accuracy drills", SpellCheck],
+  ["/ielts/pronunciation", "Pronunciation", "Sounds and stress", AudioLines],
+  ["/ielts/resources", "Resource library", "Publisher material", Library_],
+  ["/ielts/ai-tools", "AI tools", "External feedback", Sparkles],
+] as const;
+
 export function IeltsOverview() {
   return <div className="academy-home checkpoint">
     <Heading title="IELTS Academy" description="Practice for the IELTS Academic test." />
+    <AcademyJourney />
     <div className="academy-studio">
       <NextPractice />
       <section className="academy-selection" aria-labelledby="practice-skills">
@@ -98,28 +112,22 @@ export function IeltsOverview() {
         <div className="academy-skills">
           {skillNav.map(({ href, label, icon: Icon, id }) => {
             const skillFormat = format.modules.find((item) => item.module === id);
-            return <Link key={href} href={href}>
+            return <Link key={href} href={href} data-skill={id}>
               <span className="tile-icon"><Icon size={23} aria-hidden="true" /></span>
               <strong>{label}</strong>
               <small>{skillFormat?.structure[0]}</small>
+              <SkillProgress skill={id} />
               <ArrowRight className="skill-arrow" size={17} aria-hidden="true" />
             </Link>;
           })}
         </div>
       </section>
-      <nav className="academy-paths" aria-label="Courses and mocks">
-        <Link href="/ielts/pathway"><BookOpen size={20} aria-hidden="true" /><span>Open the learning pathway</span><ArrowRight size={16} aria-hidden="true" /></Link>
-        <Link href="/ielts/mock-tests?access=free&type=official"><Timer size={20} aria-hidden="true" /><span>Free official mock tests</span><ArrowRight size={16} aria-hidden="true" /></Link>
-      </nav>
     </div>
     <section className="academy-library"><h2>Study and practice</h2>
-      <nav className="library-links" aria-label="Study tools">
-        <Link href="/ielts/study-plan">Study plan</Link>
-        <Link href="/ielts/progress">Progress</Link>
-        <Link href="/ielts/resources">Resource library</Link>
-        <Link href="/ielts/mock-tests">Mock tests</Link>
-        <Link href="/ielts/ai-tools">AI tools</Link>
-        {Object.entries(languageTitles).map(([key, title]) => <Link href={`/ielts/${key}`} key={key}>{title}</Link>)}
+      <nav className="study-tiles" aria-label="Study tools">
+        {studyTools.map(([href, label, note, Icon]) => <Link href={href} key={href}>
+          <Icon size={20} aria-hidden="true" /><strong>{label}</strong><span>{note}</span></Link>)}
+        <Link href="/ielts/mock-tests?access=free&type=official"><Award size={20} aria-hidden="true" /><strong>Free official mock tests</strong><span>From test publishers</span></Link>
       </nav>
       <details className="checkpoint-disclosure">
         <summary>Exam guide and band scores</summary>
