@@ -8,7 +8,7 @@ from urllib.parse import urljoin
 from workers.extract import identity, normalize
 from workers.registry import https_url
 
-ADAPTERS = {"eacea-catalogue", "educanada-listing", "eea-programmes"}
+ADAPTERS = {"eacea-catalogue", "educanada-listing", "eea-programmes", "nuffic-call"}
 PROJECT = re.compile(r"https://erasmus-plus\.ec\.europa\.eu/projects/search/details/[0-9]{9}")
 MAX_IDENTITIES = 2000
 
@@ -29,6 +29,8 @@ class Listing(HTMLParser):
         classes = (attrs.get("class") or "").split()
         is_row = (tag == "article" and "ecl-card" in classes if self.adapter == "eacea-catalogue"
                   else tag == "section" and "col-md-4" in classes)
+        if self.adapter == "nuffic-call":
+            is_row = tag == "p"
         if is_row and self.row is None:
             self.stack = [tag]
             self.row = {"text": [], "links": []}
@@ -180,6 +182,19 @@ def extract_listing(approval, body):
     listing = Listing(approval.adapter)
     listing.feed(body.decode("utf-8"))
     listing.close()
+    if approval.adapter == "nuffic-call":
+        calls = [match[1] for row in listing.rows if (match := re.fullmatch(
+            r"The application period for the (20[0-9]{2}[-–]20[0-9]{2}) academic year is currently (?:open|closed)\.",
+            normalize(" ".join(row["text"])), re.I))]
+        cycle = dates("academic year " + calls[0])[0] if len(calls) == 1 else None
+        if cycle is None:
+            raise ValueError("unrecognized Nuffic call")
+        return [{"url": approval.target, "partner_url": None, "name": "NL Scholarship",
+                 "alias": None, "provider": "Nuffic (Study in NL)",
+                 "scope": "National application cycle. Verify the institution's dates and programme coverage.",
+                 "cycle": cycle, "opens": None, "deadline": None,
+                 "missing": ["institution eligibility", "opening date", "deadline"],
+                 "verification": "needs_verification", "evidence_url": approval.target}]
     candidates = []
     recognized = 0
     for row in listing.rows:

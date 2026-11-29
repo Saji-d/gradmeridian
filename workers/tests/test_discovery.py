@@ -100,6 +100,15 @@ class DiscoveryTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             extract_listing(approval, page.replace(b"Discover imfse", b"Explore the programme"))
 
+    def test_nuffic_extracts_only_the_explicit_year_from_the_call(self):
+        approval = APPROVALS["nuffic-nl-scholarship"]
+        page = b"<p>The application period for the 2028-2029 academic year is currently open.</p>"
+        item, = extract_listing(approval, page)
+        self.assertEqual(item["cycle"], "2028/2029")
+        self.assertIsNone(item["deadline"])
+        with self.assertRaises(ValueError):
+            extract_listing(approval, page + page.replace(b"2028-2029", b"2027-2028"))
+
     def test_robots_refusal_stops_before_terms_and_listing(self):
         approval = APPROVALS["eacea-catalogue"]
         probe = Probe(load_registry()["eacea-catalogue"], approval)

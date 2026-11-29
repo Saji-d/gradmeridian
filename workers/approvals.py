@@ -13,6 +13,12 @@ class Approval:
 
 
 APPROVALS = {
+    "nuffic-nl-scholarship": Approval(
+        "https://www.studyinnl.org/finances/nl-scholarship",
+        "https://www.studyinnl.org/copyright",
+        "71cd54b37d09f8c0e7b6187754bacd8297ab73479abb3dd2bb063006ee0eb1af",
+        "nuffic-call",
+    ),
     "eea-ai-programmes": Approval(
         "https://education.ec.europa.eu/study-in-europe/programmes-and-fields/programmes-by-theme/artificial-intelligence",
         "https://commission.europa.eu/legal-notice_en",
