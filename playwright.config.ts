@@ -9,7 +9,7 @@ export default defineConfig({
   workers: 1,
   forbidOnly: Boolean(process.env.CI),
   reporter: "list",
-  use: { baseURL, browserName: "chromium", channel: process.env.CI ? undefined : "chrome" },
+  use: { baseURL, browserName: "chromium", channel: "chrome" },
   webServer: {
     command: `pnpm start --port ${port}`,
     url: baseURL,

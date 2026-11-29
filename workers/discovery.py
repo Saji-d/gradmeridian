@@ -1,7 +1,7 @@
 """Extract review leads from approved public scholarship listings."""
 
 import re
-from datetime import date
+from datetime import datetime
 from html.parser import HTMLParser
 from urllib.parse import urljoin
 
@@ -66,23 +66,42 @@ def key_url(value):
 def dates(text):
     # Explicit labels only. Catalogue project dates are not application dates.
     cycles = set(re.findall(r"\b(?:application cycle|academic year|intake)\s*:?\s*"
-                           r"(20[0-9]{2}(?:\s*[-–/]\s*20[0-9]{2})?)\b", text, re.I))
-    cycles = {re.sub(r"\s*[-–/]\s*", "/", cycle) for cycle in cycles}
-    cycle = next(iter(cycles)) if len(cycles) == 1 else None
+                           r"(20[0-9]{2}(?:\s*(?:[-–/]|to)\s*(?:20)?[0-9]{2})?)"
+                           r"(?![0-9]|[-–/]\d)", text, re.I))
+    normalized = set()
+    for value in cycles:
+        first, *rest = re.split(r"\s*(?:[-–/]|to)\s*", value, flags=re.I)
+        if not rest:
+            normalized.add(first)
+        elif int(rest[0] if len(rest[0]) == 4 else first[:2] + rest[0]) == int(first) + 1:
+            normalized.add(f"{first}/{int(first) + 1}")
+    cycle = next(iter(normalized)) if len(normalized) == 1 else None
     opens = labeled_date(text, "applications open|application opening date")
     deadline = labeled_date(text, "application deadline|applications close")
+    if opens and deadline and opens > deadline:
+        return cycle, None, None
     return cycle, opens, deadline
 
 
 def labeled_date(text, labels):
-    candidates = set(re.findall(rf"\b(?:{labels})\s*:?\s*(20[0-9]{{2}}-[0-9]{{2}}-[0-9]{{2}})\b",
-                               text, re.I))
-    if len(candidates) != 1:
-        return None
-    try:
-        return date.fromisoformat(candidates.pop()).isoformat()
-    except ValueError:
-        return None
+    months = ("January|February|March|April|May|June|July|August|"
+              "September|October|November|December")
+    values = re.findall(
+        rf"\b(?:{labels})\s*(?::|on)?\s*"
+        rf"(20[0-9]{{2}}-[0-9]{{2}}-[0-9]{{2}}|[0-9]{{1,2}} (?:{months}) 20[0-9]{{2}}"
+        rf"|(?:{months}) [0-9]{{1,2}}, 20[0-9]{{2}})\b", text, re.I,
+    )
+    candidates = set()
+    for value in values:
+        for fmt in ("%Y-%m-%d", "%d %B %Y", "%B %d, %Y"):
+            try:
+                candidates.add(datetime.strptime(value, fmt).date().isoformat())
+                break
+            except ValueError:
+                continue
+        else:
+            return None
+    return next(iter(candidates)) if len(candidates) == 1 else None
 
 
 class ThemeListing(HTMLParser):
@@ -130,10 +149,11 @@ def extract_theme(approval, body):
     listing.feed(body.decode("utf-8"))
     listing.close()
     candidates = []
+    expected = set(approval.theme_aliases) or set(listing.headings)
     resolved = set()
     for url, label in listing.links:
         matches = set(identity(label).split()) & listing.headings.keys()
-        if not matches:
+        if not matches & expected:
             continue
         if len(matches) != 1:
             raise ValueError("ambiguous programme link")
@@ -149,7 +169,7 @@ def extract_theme(approval, body):
                            "missing": ["funding coverage", "Bangladesh eligibility", "application status",
                                        "application cycle", "opening date", "deadline"],
                            "verification": "needs_verification", "evidence_url": approval.target})
-    if not 1 <= len(candidates) <= 20 or resolved != listing.headings.keys():
+    if not 1 <= len(candidates) <= 20 or resolved != expected:
         raise ValueError("incomplete programme listing")
     return candidates
 
@@ -229,18 +249,33 @@ def changes(candidates, reviewed, seen):
         key = key_url(item["url"])
         if not key:
             continue
-        record = seen.get(key, {})
+        partner = key_url(item["partner_url"] or "")
+        # Keep the original identity and associate its known consortium landing page.
+        record_key = key
+        if key not in seen and partner:
+            record_key = next((known for known, record in seen.items()
+                               if known == partner or record.get("partner") == partner), key)
+        record = seen.get(record_key, {})
         previous = record.get("latest")
         history = record.get("cycles", {}).copy()
         catalogue = list(matches(item, reviewed))
         current = {field: item[field] for field in ("cycle", "opens", "deadline")}
-        if key not in seen and len(seen) >= MAX_IDENTITIES:
+        if record_key not in seen and len(seen) >= MAX_IDENTITIES:
             raise ValueError("discovery checkpoint capacity reached")
+        if previous and previous["cycle"] and item["cycle"] is None:
+            continue
         if item["cycle"]:
             recorded = history.get(item["cycle"], {})
-            history[item["cycle"]] = {field: value if value is not None else recorded.get(field)
-                                      for field, value in current.items()}
-        seen[key] = {"latest": current, "cycles": dict(sorted(history.items())[-12:])}
+            if history and item["cycle"] < max(history):
+                continue
+            current = {field: value if value is not None else recorded.get(field)
+                       for field, value in current.items()}
+            history[item["cycle"]] = current
+        elif previous:
+            current = {field: value if value is not None else previous[field]
+                       for field, value in current.items()}
+        seen[record_key] = {"latest": current, "cycles": dict(sorted(history.items())[-12:]),
+                            "partner": partner or record.get("partner")}
         if previous is None:
             event = "new_lead"
             if catalogue:

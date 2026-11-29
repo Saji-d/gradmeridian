@@ -9,6 +9,7 @@ class Approval:
     terms: str
     terms_hash: str
     adapter: str
+    theme_aliases: tuple[str, ...] = ()
 
 
 APPROVALS = {
@@ -53,5 +54,12 @@ APPROVALS = {
         "https://commission.europa.eu/legal-notice_en",
         "9c5ae21d7e00004d4f7ac0963194d795db1276642c0db64273ede8b48d5edbbc",
         "eea-programmes",
+    ),
+    "eea-smart-cities-programmes": Approval(
+        "https://education.ec.europa.eu/study-in-europe/programmes-and-fields/programmes-by-theme/designing-smart-and-safe-cities",
+        "https://commission.europa.eu/legal-notice_en",
+        "9c5ae21d7e00004d4f7ac0963194d795db1276642c0db64273ede8b48d5edbbc",
+        "eea-programmes",
+        ("smaccs", "norisk", "imfse"),
     ),
 }

@@ -3,7 +3,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from workers.approvals import APPROVALS
-from workers.discovery import changes, extract_listing
+from workers.discovery import changes, dates, extract_listing
 from workers.fetch import Response
 from workers.probe import Probe
 from workers.registry import load_registry
@@ -65,6 +65,40 @@ class DiscoveryTests(unittest.TestCase):
         self.assertIsNone(cycles["2028/2029"]["deadline"])
         self.assertEqual(changes([], reviewed, seen), [])
         self.assertEqual(cycles["2027/2028"]["deadline"], "2027-03-11")
+
+    def test_extracts_explicit_cycles_and_dates_without_inferring_timing(self):
+        self.assertEqual(dates("Intake 2028–29. Applications open on 1 October 2027. "
+                               "Application deadline: January 13, 2028"),
+                         ("2028/2029", "2027-10-01", "2028-01-13"))
+        self.assertEqual(dates("Academic year 2028 to 2029. Application deadline: 13 January 2028"),
+                         ("2028/2029", None, "2028-01-13"))
+        self.assertEqual(dates("Intake 2028-10-01. Start date January 13, 2028"), (None, None, None))
+        self.assertEqual(dates("Intake 2028. Intake 2029. Application deadline: 31 February 2028"),
+                         (None, None, None))
+
+    def test_cross_listing_deduplication_and_partial_dates(self):
+        award, _ = extract_listing(APPROVALS["eacea-catalogue"],
+                                   (FIXTURES / "eacea-catalogue.html").read_bytes())
+        seen = {}
+        self.assertEqual(len(changes([award], [], seen)), 1)
+        theme = dict(award, url=award["partner_url"], cycle=None, opens=None, deadline=None)
+        self.assertEqual(changes([theme, dict(award, deadline=None)], [], seen), [])
+        self.assertEqual(len(seen), 1)
+        revised, = changes([dict(award, deadline="2027-03-08")], [], seen)
+        self.assertEqual(revised["previous"]["deadline"], "2027-02-26")
+        self.assertEqual(changes([dict(award, cycle="2026/2027")], [], seen), [])
+
+    def test_smart_cities_requires_only_its_reviewed_labelled_programmes(self):
+        approval = APPROVALS["eea-smart-cities-programmes"]
+        page = b"".join(
+            f'<h3>{alias} - Programme name</h3><eac-card-cta url="https://{alias}.example/" '
+            f'url-text="Discover {alias}">'.encode()
+            for alias in approval.theme_aliases
+        )
+        page += b'<h3>OTHER - Another programme</h3><eac-card-cta url-text="Explore the programme">'
+        self.assertEqual(len(extract_listing(approval, page)), 3)
+        with self.assertRaises(ValueError):
+            extract_listing(approval, page.replace(b"Discover imfse", b"Explore the programme"))
 
     def test_robots_refusal_stops_before_terms_and_listing(self):
         approval = APPROVALS["eacea-catalogue"]

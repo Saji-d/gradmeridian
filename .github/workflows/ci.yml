@@ -35,5 +35,4 @@ jobs:
       - name: Check catalog and worker migrations and permissions
         run: ./scripts/check-migrations.sh
       - run: pnpm build
-      - run: pnpm exec playwright install --with-deps chromium
       - run: pnpm test:e2e
