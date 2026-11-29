@@ -2586,5 +2586,50 @@
       }
     ],
     "guidance": "Submit your admissions application first, then select LExS in the portal and upload the separate motivation letter before the scholarship deadline."
+  },
+  {
+    "slug": "waterloo-derick-wood-graduate-scholarship",
+    "guidance": "Eligible applicants are considered with their application. No named 2028 round or award terms have been published in the reviewed source.",
+    "cycles": []
+  },
+  {
+    "slug": "waterloo-jose-blakeley-data-systems",
+    "guidance": "The 2024 form and endowment describe a 15 June deadline. Check the department for the active deadline and form after enrolling. This is a post-enrolment award and should not be counted toward entry funding.",
+    "cycles": [
+      {
+        "id": "historical-cycle",
+        "intake": "2024 competition",
+        "opens": null,
+        "closes": "2024-06-15",
+        "source": "https://cs.uwaterloo.ca/sites/default/files/uploads/documents/jose_blakeley_graduate_scholarship_application_-2024.pdf",
+        "reviewedOn": "2026-11-30",
+        "notes": "The 2024 form and endowment describe a 15 June deadline. Check the department for the active deadline and form after enrolling. This is a post-enrolment award and should not be counted toward entry funding."
+      }
+    ]
+  },
+  {
+    "slug": "anu-hdr-fee-merit",
+    "guidance": "Planning date based on ANU’s published annual rule: 31 August in the previous year for first-round international consideration. Confirm the specific 2028 round before relying on it.",
+    "cycles": [],
+    "estimate": {
+      "window": "31 August 2027 for early 2028 commencement",
+      "basis": "Projected from ANU’s published annual international first-round rule. Verify the dated 2028 round before applying.",
+      "source": "https://study.anu.edu.au/scholarships/find-scholarship/anu-hdr-fee-merit-scholarship"
+    }
+  },
+  {
+    "slug": "utokyo-ist-mext-university-recommendation",
+    "guidance": "The graduate school advertised its nomination application in October 2025 for October 2026 entry. The prior intake has closed. A reachable 2028 call and its country eligibility have yet to be verified.",
+    "cycles": [
+      {
+        "id": "historical-cycle",
+        "intake": "October 2026",
+        "opens": null,
+        "closes": null,
+        "source": "https://www.i.u-tokyo.ac.jp/edu/entra/entra_e.shtml",
+        "reviewedOn": "2026-11-30",
+        "notes": "The graduate school advertised its nomination application in October 2025 for October 2026 entry. The prior intake has closed. A reachable 2028 call and its country eligibility have yet to be verified."
+      }
+    ]
   }
 ]
