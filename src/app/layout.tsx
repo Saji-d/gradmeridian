@@ -8,6 +8,7 @@ import "./globals.css";
 import "./workbench.css";
 import "./checkpoint.css";
 import "./experience.css";
+import "./pages.css";
 
 const body = localFont({ src: "./fonts/dm-sans.woff2", weight: "100 1000", variable: "--font-body" });
 

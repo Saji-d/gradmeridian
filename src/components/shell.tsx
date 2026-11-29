@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ChevronDown, Moon, Settings, Target, Sun, UserRound, LogIn, Menu, LayoutDashboard, Trophy, BookOpen, AudioLines } from "lucide-react";
 import type { ReactNode } from "react";
+import { PageArt } from "./page-art";
 import { JumpPalette } from "./jump-palette";
 import { ieltsNav, ieltsPractice, modules, studyNav, studyWorkspace } from "@/lib/navigation";
 
@@ -150,7 +151,7 @@ export function Shell({ children }: { children: ReactNode }) {
         </nav>
       </details>
     </nav>
-    <main id="main" tabIndex={-1} className={`content${isIelts ? " academy" : ""}`}>{children}</main>
+    <main id="main" tabIndex={-1} className={`content${isIelts ? " academy" : ""}`}><PageArt />{children}</main>
   </>;
 }
 
