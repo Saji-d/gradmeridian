@@ -34,7 +34,10 @@ test("browses verified data, filters, theme and IELTS from the production build"
   await expect(page).toHaveURL(/country=DE/);
   await page.getByRole("link", { name: /Development-Related Postgraduate Courses/ }).click();
   await expect(page.getByRole("heading", { name: "Verification gaps" })).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Sources" })).toBeVisible();
+  const sources = page.locator("details#verification");
+  await expect(sources.getByRole("heading", { name: "Sources" })).toBeHidden();
+  await sources.locator("summary").click();
+  await expect(sources.getByRole("heading", { name: "Sources" })).toBeVisible();
 
   await page.getByRole("navigation", { name: "Product modules" }).getByRole("link", { name: "IELTS Academy" }).click();
   await page.getByRole("navigation", { name: "IELTS navigation" }).getByRole("link", { name: "Listening" }).click();

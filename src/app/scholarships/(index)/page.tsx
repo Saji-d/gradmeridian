@@ -163,14 +163,21 @@ export default async function ScholarshipList({ searchParams }: {
       {page < pages && <Link href={pageLink(page + 1)} rel="next">Next page</Link>}
     </nav>}
   </section>;
-  return <div className="funding-search">
+  return <div className="funding-search checkpoint">
     <Heading title={preparing ? "2028 Intake Preparation" : "Scholarships"} description={preparing
       ? "Explore master’s funding, including closed calls. Check each award for reviewed dates and tentative windows."
-      : "Browse funding opportunities and check award terms, eligibility and official application sources."} date={catalog.verifiedOn ?? undefined} />
+      : undefined} date={catalog.verifiedOn ?? undefined} />
     <SnapshotNotice />
-    {preparing ? <IntakeTimeline /> : <p className="linked-action">
-      <Link href="/scholarships?prepare=2028">2028 Intake Preparation</Link>
-    </p>}
+    {preparing && <IntakeTimeline />}
+    <nav className="funding-shortcuts" aria-label="Popular scholarship filters">
+      <Link className="chip" href={withFilter("prepare", preparing ? null : "2028")} aria-current={preparing ? "page" : undefined}>2028 Intake Preparation</Link>
+      {quick.slice(0, 3).map(([name, value, label]) => {
+        const selected = params.get(name) === value;
+        return <Link key={name} className="chip" href={withFilter(name, selected ? null : value)}
+          aria-current={selected ? "true" : undefined}>{selected && <Check size={14} aria-hidden="true" />}{label}</Link>;
+      })}
+      <Link className="chip" href="/scholarships/family-shortlist">Spouse-friendly shortlist</Link>
+    </nav>
     {owner.state === "error" ? <>
       <p role="status">Your account profile is unavailable. Try again later, or <Link href="/owner" prefetch={false}>manage sign-in</Link>.</p>
       <div className="search-workbench"><ExplorerFilters path="/scholarships" query={Object.fromEntries(params)} sortable>{filterControls}</ExplorerFilters>{listing}</div>

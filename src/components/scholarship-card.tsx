@@ -54,20 +54,21 @@ export function ScholarshipCard({ item, now, universities, showCycle = false }: 
       <Fact label="Tuition covered" value={tuitionText(funding)} />
       <Fact label="Stipend" value={stipendText(funding)} />
       <Fact label="Bangladeshi applicants" value={item.bangladeshEligibility && eligibilityLabel(item.bangladeshEligibility)} />
-      <Fact label="University application fee" value={feeText(universityFee)} />
-      <Fact label="Scholarship application fee" value={feeText(funding.scholarshipApplicationFee)} />
+      <Fact label="University fee" value={feeText(universityFee)} />
+      <Fact label="Scholarship fee" value={feeText(funding.scholarshipApplicationFee)} />
     </dl>
     <div className="award-footer">
       {spouse ? <FamilySummary record={spouse} compact /> : <p className="award-status"><span className="pill">Spouse visa not researched</span></p>}
+      <p className="award-household muted">Costs for two are unverified.{item.status === "needs_review" && " Award needs review."}</p>
       <details className="award-evidence">
-        <summary>Details <span className="evidence-date">· <span>Sources checked</span> {formatDate(item.verifiedOn)}{item.status === "needs_review" ? ", needs review" : ""}</span><span className="sr-only"> for {item.name}</span></summary>
+        <summary>Sources &amp; Verification<span className="sr-only"> for {item.name}</span></summary>
+        <p><span>Sources checked</span> {formatDate(item.verifiedOn)}{item.status === "needs_review" ? ", needs review" : ""}</p>
         <p>{item.summary}</p>
         {money.map(({ label, detail }) => <p key={label + detail}><strong>{label}.</strong> {detail}</p>)}
         <ScholarshipFundingDetails record={funding}
           universityNames={Object.fromEntries(universities.map(({ slug, name }) => [slug, name]))} />
         {item.cycle?.notes && <p><strong>Dates.</strong> {item.cycle.notes}</p>}
         {spouse && <p><strong>Spouse.</strong> {spouse.spouseVisa.summary} <Link href={`/family#${item.countryCode}`} prefetch={false}>All spouse and visa details</Link></p>}
-        <p><strong>Costs for two.</strong> Not calculated yet.</p>
         <p><Link href={`/scholarships/${item.slug}`} prefetch={false}>Full requirements and sources</Link></p>
       </details>
     </div>

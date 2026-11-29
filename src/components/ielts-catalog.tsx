@@ -1,8 +1,8 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, BookOpen, Timer } from "lucide-react";
 import { Facts, Heading, Row, Sources, TextList } from "@/components/editorial";
-import { format, humanize, mocks, resources } from "@/lib/catalog";
+import { format, formatDate, humanize, mocks, resources } from "@/lib/catalog";
 import { ObjectivePractice } from "@/features/ielts/objective";
 import { PathwayCourse } from "@/features/ielts/pathway-course";
 import { TimedMocks } from "@/features/ielts/timed-mock";
@@ -89,51 +89,57 @@ export function IeltsLanguage({ section }: { section: keyof typeof languageTitle
 }
 
 export function IeltsOverview() {
-  return <>
-    <Heading title="IELTS Academy" description="Understand the Academic test format and prepare with practice material from IELTS providers and other publishers." date={format.verifiedOn} />
-    <NextPractice />
-    <div className="learning-board">
+  return <div className="academy-home checkpoint">
+    <Heading title="IELTS Academy" description="Practice for the IELTS Academic test." />
+    <div className="academy-studio">
+      <div className="academy-practice">
+        <NextPractice />
+        <nav className="academy-paths" aria-label="Courses and mocks">
+          <Link href="/ielts/pathway"><BookOpen size={20} aria-hidden="true" /><span>Learning pathway</span><ArrowRight size={16} aria-hidden="true" /></Link>
+          <Link href="/ielts/mock-tests?access=free&type=official"><Timer size={20} aria-hidden="true" /><span>Free official mock tests</span><ArrowRight size={16} aria-hidden="true" /></Link>
+        </nav>
+      </div>
       <section aria-labelledby="practice-skills">
         <h2 id="practice-skills">Choose a skill</h2>
-    <div className="directory skills">
-      {skillNav.map(({ href, label, icon: Icon, id }) => {
-        const skillFormat = format.modules.find((item) => item.module === id);
-        return <Link key={href} href={href} className="directory-item">
-          <span className="tile-icon"><Icon size={19} aria-hidden="true" /></span>
-          <span><strong>{label}</strong><small>{skillFormat?.structure[0]}</small></span>
-          <ArrowRight size={16} aria-hidden="true" />
-        </Link>;
-      })}
-    </div>
+        <div className="academy-skills">
+          {skillNav.map(({ href, label, icon: Icon, id }) => {
+            const skillFormat = format.modules.find((item) => item.module === id);
+            return <Link key={href} href={href}>
+              <span className="tile-icon"><Icon size={23} aria-hidden="true" /></span>
+              <strong>{label}</strong>
+              <small>{skillFormat?.structure[0]}</small>
+              <ArrowRight className="skill-arrow" size={17} aria-hidden="true" />
+            </Link>;
+          })}
+        </div>
       </section>
-    <section className="learning-routine"><h2>Start studying</h2>
-      <p>Set a baseline, work through the four skill courses and finish with a timed rehearsal.</p>
-      <div className="library-links">
-        <Link className="standalone" href="/ielts/pathway">Open the learning pathway</Link>
-        <Link className="standalone" href="/ielts/mock-tests?access=free&type=official">Free official mock tests</Link>
-      </div>
-    </section>
     </div>
-    <section className="detail-section"><h2>Study and practice</h2>
-      <div className="library-links">
+    <section className="academy-library"><h2>Study and practice</h2>
+      <nav className="library-links" aria-label="Study tools">
         <Link href="/ielts/study-plan">Study plan</Link>
         <Link href="/ielts/progress">Progress</Link>
         <Link href="/ielts/resources">Resource library</Link>
         <Link href="/ielts/mock-tests">Mock tests</Link>
         <Link href="/ielts/ai-tools">AI tools</Link>
         {Object.entries(languageTitles).map(([key, title]) => <Link href={`/ielts/${key}`} key={key}>{title}</Link>)}
-      </div>
-      <ResourceList nested items={resources.items.filter((item) =>
-        item.id === "academic-overview" || item.category === "exam_day"
-      )} />
-    </section>
-    <section className="detail-section"><h2>Test format and scoring</h2><TextList items={format.notes} />
-      <details className="band-scale"><summary>Official band labels</summary>
-        <Facts items={format.bandScale.map(({ band, label }) => [`Band ${band}`, label])} />
+      </nav>
+      <details className="checkpoint-disclosure">
+        <summary>Exam guide and band scores</summary>
+        <TextList items={format.notes} />
+        <details className="band-scale"><summary>Official band labels</summary>
+          <Facts items={format.bandScale.map(({ band, label }) => [`Band ${band}`, label])} />
+        </details>
+        <ResourceList nested items={resources.items.filter((item) =>
+          item.id === "academic-overview" || item.category === "exam_day"
+        )} />
+      </details>
+      <details className="checkpoint-disclosure">
+        <summary>Sources &amp; Verification</summary>
+        <p>Sources checked {formatDate(format.verifiedOn)}.</p>
+        <Sources items={format.sources} />
       </details>
     </section>
-    <Sources items={format.sources} />
-  </>;
+  </div>;
 }
 
 export function IeltsPathway() {

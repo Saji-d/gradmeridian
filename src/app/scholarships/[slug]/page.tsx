@@ -11,7 +11,7 @@ import { SnapshotNotice } from "@/components/snapshot-notice";
 import { FamilyDetails, FamilyRestrictions, FamilySummary } from "@/components/family-details";
 import { familyFor } from "@/lib/family";
 import { buttonVariants } from "@/components/ui/button";
-import { applicationWindow, countdown, describeDeadline, shortDeadline, windowLabels } from "@/lib/deadline";
+import { applicationWindow, countdown, describeDeadline, windowLabels } from "@/lib/deadline";
 import { fundingForDisplay, tuitionText } from "@/lib/scholarship-funding";
 import { ScholarshipFundingDetails, ScholarshipFundingSummary } from "@/components/scholarship-funding";
 
@@ -40,28 +40,35 @@ export default async function ScholarshipDetail({ params }: Props) {
 
   const preparation = preparationBySlug.get(slug);
   const sections = [...(preparation ? [["intake-preparation", "2028 preparation"]] : []), ["funding", "Funding"], ["eligibility", "Eligibility"], ["application", "Application and documents"],
-    ["family", "Spouse, visa and costs"], ["gaps", "Verification gaps"], ["verification", "Verification"]];
+    ["family", "Spouse, visa and costs"], ["gaps", "Verification gaps"], ["verification", "Sources & Verification"]];
 
-  return <div className="award-dossier"><div className="dossier-header">
+  return <div className="award-dossier checkpoint"><div className="dossier-header">
     <SnapshotNotice />
     <Crumbs items={[["/scholarships", "Scholarships"], [`/scholarships?country=${item.countryCode}`, destination(item.countryCode)]]} />
-    <Heading title={item.name} description={item.summary} date={item.verifiedOn} />
+    <Heading title={item.name} description={item.summary} />
     <div className="bookmark-controls">
       <BookmarkButton slug={item.slug} name={item.name} />
       <Link href="/compare">Compare saved scholarships</Link>
     </div>
   </div>
-  <aside className="dossier-deadline" aria-label="Application summary">
-    <div>
-      <p><strong>{windowLabels[applicationWindow(item, now)] ?? applicationWindow(item, now)}</strong></p>
-      {item.cycle && <p className="muted">Catalogue cycle: {item.cycle.label}</p>}
-      <p>{shortDeadline(item.cycle) ?? "No deadline recorded"}</p>
-      <p className="muted">{countdown(item.cycle, now)}</p>
-      <p><a className={buttonVariants()} href={item.applicationUrl ?? item.officialUrl}>
-        {item.applicationUrl ? "Apply on the official site" : "Read the official page"}</a></p>
+  <aside className="dossier-rail" aria-label="Award summary">
+    <div className="dossier-deadline">
+      <div>
+        <p><strong>{windowLabels[applicationWindow(item, now)] ?? applicationWindow(item, now)}</strong></p>
+        {item.cycle && <p className="muted">Catalogue cycle: {item.cycle.label}</p>}
+        <p>{describeDeadline(item.cycle) ?? "No deadline recorded"}</p>
+        {countdown(item.cycle, now) && <p className="muted">{countdown(item.cycle, now)}</p>}
+        <p><a className={buttonVariants()} href={item.applicationUrl ?? item.officialUrl}>
+          {item.applicationUrl ? "Apply on the official site" : "Read the official page"}</a></p>
+      </div>
+      <div className="dossier-household">
+        <h2>Planning for two</h2>
+        {spouse ? <FamilySummary record={spouse} compact /> : <p>Spouse visa rules have yet to be researched.</p>}
+        <p>Living costs for two and a budget in taka are unverified.</p>
+      </div>
     </div>
-    </aside>
     <nav className="dossier-index" aria-label="On this page">{sections.map(([id, label]) => <a key={id} href={`#${id}`}>{label}</a>)}</nav>
+  </aside>
   <div className="detail dossier-body">
     <Facts items={[
       ["Destination", country ? <Link href={`/countries/${country.slug}`}>{country.name}</Link> : destination(item.countryCode)], ["Provider", item.provider],
@@ -124,11 +131,11 @@ export default async function ScholarshipDetail({ params }: Props) {
         {relatedPrograms.map((entry) => <li key={entry.slug}><Link href={`/programs/${entry.slug}`}>
           {entry.name}, {relatedUniversities.find(({ slug }) => slug === entry.universitySlug)?.name}</Link></li>)}</ul>
     </section>}
-    <section className="detail-section" id="verification">
-      <h2>Verification</h2>
+    <details className="detail-section checkpoint-disclosure" id="verification">
+      <summary>Sources &amp; Verification</summary>
       <Facts items={[["Latest recorded review", formatDate(item.verifiedOn)], ["Status", humanize(item.status)]]} />
-    </section>
-    <Sources items={item.sources} />
+      <Sources items={item.sources} />
+    </details>
   </div>
   </div>;
 }
