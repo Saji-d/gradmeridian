@@ -95,6 +95,16 @@ test("opens the preparation guides and retains a new checklist item", async ({ p
   await expect(page.getByRole("heading", { name: "Country preparation guides" })).toBeVisible();
   await page.getByRole("navigation", { name: "Preparation destinations" }).getByRole("link", { name: "Finland" }).click();
   await expect(page).toHaveURL(/#FI$/);
+  for (const [country, code] of [
+    ["Canada", "CA"], ["Germany", "DE"], ["Sweden", "SE"], ["Italy", "IT"],
+    ["Japan", "JP"], ["South Korea", "KR"], ["Australia", "AU"], ["Netherlands", "NL"], ["France", "FR"],
+  ]) {
+    await page.getByRole("navigation", { name: "Preparation destinations" }).getByRole("link", { name: country }).click();
+    await expect(page).toHaveURL(new RegExp(`#${code}$`));
+    const guide = page.locator(`article#${code}`);
+    await expect(guide.getByRole("heading", { name: country, exact: true })).toBeVisible();
+    await expect(guide.getByRole("heading", { level: 3 })).toHaveCount(4);
+  }
   await expect(page.getByRole("link", { name: "Bangladesh document legalisation" })).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
   await page.getByRole("link", { name: "document checklist", exact: true }).click();
