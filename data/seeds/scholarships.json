@@ -10557,6 +10557,79 @@
         }
       ],
       "verifiedOn": "2026-11-28"
+    },
+    {
+      "slug": "quebec-pbeee-research-masters",
+      "name": "Québec Merit Scholarship for Foreign Students (PBEEE VM)",
+      "provider": "Fonds de recherche du Québec",
+      "providerType": "public_agency",
+      "countryCode": "CA",
+      "degreeLevels": [
+        "masters"
+      ],
+      "fields": [
+        "Eligible thesis-based master's programmes in Québec, including computer science and engineering"
+      ],
+      "fundingType": "partial",
+      "tuitionCoveragePct": null,
+      "benefits": [
+        {
+          "label": "Stipend",
+          "detail": "The 2027–28 call offered CAD 20,000 per year, up to CAD 40,000 over six terms, subject to eligible remaining terms."
+        },
+        {
+          "label": "Tuition and insurance",
+          "detail": "The award exempts recipients from the international tuition surcharge and provides Québec public health coverage during funding. Check remaining tuition and fees with the university."
+        }
+      ],
+      "bangladeshEligibility": "conditional",
+      "eligibility": [
+        {
+          "label": "Citizenship and status",
+          "detail": "The VM stream accepts all foreign nationalities. Canadian citizens, permanent residents, applicants for Canadian permanent residence and previous recipients of the Québec ministry foreign student merit award are excluded.",
+          "mandatory": true
+        },
+        {
+          "label": "Research programme",
+          "detail": "Requires a thesis master's at a Québec university. Professional programmes and joint supervision under a cotutelle agreement were excluded in the 2027–28 call.",
+          "mandatory": true
+        },
+        {
+          "label": "Institutional preselection",
+          "detail": "A Québec university must preselect master's candidates. The 2027–28 call limited applicants already studying to at most three full-time terms before 1 May 2027.",
+          "mandatory": true
+        }
+      ],
+      "english": null,
+      "documents": [],
+      "cycle": {
+        "label": "2027–28 competition",
+        "intake": "May 2027 to January 2028 starts",
+        "academicYear": "2027/28",
+        "opens": null,
+        "closes": "2026-12-02",
+        "closesTime": "16:00",
+        "timeZone": "America/Toronto",
+        "confirmedClosed": false,
+        "notes": "The FRQ deadline applies only to candidates already preselected. Institutional nominations were due 27 October 2026 at 16:00. Starts after 15 January 2028 were outside this call. A later call for autumn 2028 remains pending."
+      },
+      "summary": "Québec research master's funding for institution-nominated international thesis students. The published 2027–28 call covers starts through 15 January 2028. The autumn 2028 call is unconfirmed.",
+      "officialUrl": "https://frq.gouv.qc.ca/programme/bourses-dexcellence-pour-etudiantes-etrangeres-et-etudiants-etrangers-pbeee-2027-2028/",
+      "applicationUrl": "https://frq.gouv.qc.ca/programme/bourses-dexcellence-pour-etudiantes-etrangeres-et-etudiants-etrangers-pbeee-2027-2028/",
+      "applicationProcedure": "Confirm the intended university participates in the VM stream and obtain its internal nomination deadline. Only preselected candidates submit a VM funding application through FRQnet.",
+      "applicationFee": null,
+      "status": "officially_sourced",
+      "missing": [
+        "Autumn 2028 call, terms and deadlines are unconfirmed.",
+        "Institution-specific application fees, remaining tuition and spouse coverage are unconfirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://frq.gouv.qc.ca/programme/bourses-dexcellence-pour-etudiantes-etrangeres-et-etudiants-etrangers-pbeee-2027-2028/",
+          "covers": "VM stipend, tuition surcharge and insurance terms, thesis eligibility, dates and preselection."
+        }
+      ],
+      "verifiedOn": "2026-11-28"
     }
   ]
 }

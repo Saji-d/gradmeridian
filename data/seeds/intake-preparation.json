@@ -2524,5 +2524,20 @@
       "basis": "Planning estimate based on the published provider cycle.",
       "source": "https://www.jees.or.jp/en/foundation/jees-scholarship-ss-en/"
     }
+  },
+  {
+    "slug": "quebec-pbeee-research-masters",
+    "cycles": [
+      {
+        "id": "2027-28-vm",
+        "intake": "May 2027 to January 2028 starts",
+        "opens": null,
+        "closes": "2026-12-02",
+        "source": "https://frq.gouv.qc.ca/programme/bourses-dexcellence-pour-etudiantes-etrangeres-et-etudiants-etrangers-pbeee-2027-2028/",
+        "reviewedOn": "2026-11-28",
+        "notes": "The FRQ deadline applies only to candidates already preselected. Institutional nominations were due 27 October 2026 at 16:00. Starts after 15 January 2028 were outside this call. A later call for autumn 2028 remains pending."
+      }
+    ],
+    "guidance": "For autumn 2028, identify a thesis-based computing programme and contact the Québec university's funding office about VM participation and its internal nomination deadline. Keep spouse funding and the residual tuition pending until documented."
   }
 ]
