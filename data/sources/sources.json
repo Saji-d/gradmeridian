@@ -831,6 +831,19 @@
       "crawlPermission": "allowed",
       "refreshDays": 14,
       "extraction": "html"
+    },
+    {
+      "id": "eea-smart-cities-programmes",
+      "name": "European Education Area: Design of smart and safe cities",
+      "owner": "European Commission",
+      "countryCode": "EU",
+      "type": "scholarship_database",
+      "baseUrl": "https://education.ec.europa.eu/study-in-europe/programmes-and-fields/programmes-by-theme/designing-smart-and-safe-cities",
+      "trust": "official_government",
+      "accessRestrictions": "Reviewed 2026-11-29. Robots permits this exact English theme and the Commission legal notice. Reuse covers attributed Commission-owned content under CC BY 4.0. Only the explicitly labelled SMACCs, NORISK and IMFSE links enter review. No outbound fetches.",
+      "crawlPermission": "allowed",
+      "refreshDays": 14,
+      "extraction": "html"
     }
   ]
 }

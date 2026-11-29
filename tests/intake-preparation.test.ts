@@ -34,6 +34,10 @@ describe("intake preparation", () => {
     expect(unreadIntakeAnnouncements(announcements, [], [])).toEqual([]);
     expect(unreadIntakeAnnouncements(announcements, [entry.slug], [])).toEqual(announcements);
     expect(unreadIntakeAnnouncements(announcements, [entry.slug], [announcements[0].id])).toEqual([]);
+    const corrected = intakeAnnouncements([{ ...entry, cycles: [{ ...current, closes: "2027-11-01" }] }]);
+    expect(unreadIntakeAnnouncements(corrected, [entry.slug], [announcements[0].id])).toEqual([]);
+    const later = intakeAnnouncements([{ ...entry, cycles: [{ ...current, id: "spring-2028", intake: "Spring 2028" }] }]);
+    expect(unreadIntakeAnnouncements(later, [entry.slug], [announcements[0].id])).toEqual(later);
   });
 
   it("keeps legacy bookmark backups valid and retains separate reads on import and recovery", () => {

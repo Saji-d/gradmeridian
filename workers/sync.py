@@ -79,10 +79,6 @@ def add_review(state, item):
     if key not in queue and len(queue) >= QUEUE_LIMIT:
         evict = next((fingerprint for fingerprint, entry in queue.items()
                       if entry["state"] == "reviewed"), None)
-        if evict is None and item.get("reason") != "no_exact_approval":
-            # Unapproved sources are listed in every report; real findings take their place.
-            evict = next((fingerprint for fingerprint, entry in queue.items()
-                          if entry.get("reason") == "no_exact_approval"), None)
         if evict is None:
             return False
         del queue[evict]
@@ -92,6 +88,9 @@ def add_review(state, item):
 
 def run(state, args, save):
     registry = load_registry()
+    # Manual-only coverage is reported every run and does not need a queue entry.
+    state["queue"] = {key: item for key, item in state["queue"].items()
+                      if item.get("reason") != "no_exact_approval"}
     reviewed = seeds("scholarships")
     now = datetime.now(UTC)
     deadline = time.monotonic() + RUN_SECONDS
@@ -113,6 +112,7 @@ def run(state, args, save):
     for key, source, target, approved in targets:
         if args.source and key != args.source:
             continue
+        seen = None
         attempted = False
         checkpoint = state["sources"].setdefault(key, {})
         due = checkpoint.get("next_check")
@@ -124,8 +124,6 @@ def run(state, args, save):
             result = {"outcome": "deferred", "next_check": due}
         elif probes >= usage["max_probes"] or time.monotonic() >= deadline:
             result = {"outcome": "deferred", "reason": "quota_guard" if probes >= usage["max_probes"] < 2 else "run_budget"}
-            if not checkpoint.get("last_success") or now > datetime.fromisoformat(checkpoint["last_success"]) + timedelta(days=source.refresh_days + 7):
-                checkpoint["health"] = "stale_information"
         else:
             if probes:
                 time.sleep(1)
@@ -157,10 +155,10 @@ def run(state, args, save):
                         except ValueError as exc:
                             # Retry extraction on a later tick if the checkpoint cannot accept it.
                             checkpoint.pop("response", None)
+                            seen = None
                             checkpoint["health"] = "manual_review"
                             result.update(outcome="manual_review", reason=str(exc), candidates=[])
                         else:
-                            state["discovery"] = seen
                             result["observations"] = len(observations)
                     else:
                         result["candidates"] = deduplicate(result["candidates"], reviewed)
@@ -177,7 +175,7 @@ def run(state, args, save):
             checkpoint["health"] = "manual_review"
         is_listing = approved and APPROVALS[source.id].adapter in ADAPTERS
         needs_review = outcome == "fetched" and (not is_listing or result["candidates"])
-        if outcome in {"manual_review", "source_unavailable"} or needs_review:
+        if approved and (outcome in {"manual_review", "source_unavailable"} or needs_review):
             issue = {"source": key, "url": target, "reason": result.get("reason", result.get("change")),
                      "verification": "source_unavailable" if outcome == "source_unavailable" else "needs_verification"}
             if "hash" in result:
@@ -185,13 +183,27 @@ def run(state, args, save):
                 issue["candidates"] = result["candidates"]
             if not add_review(state, issue):
                 result["queue_full"] = True
+                if needs_review:
+                    checkpoint.pop("response", None)
+                    checkpoint.update(health="review_queue_full",
+                                      next_check=(now + timedelta(days=1)).isoformat())
+            elif seen is not None:
+                state["discovery"] = seen
+        elif seen is not None:
+            state["discovery"] = seen
+        if approved:
+            last_success = checkpoint.get("last_success")
+            stale = not last_success or now >= datetime.fromisoformat(last_success) + timedelta(days=source.refresh_days)
+            result["freshness"] = "overdue" if stale else "current"
+            result["last_success"] = last_success
+            result["health"] = checkpoint.get("health", "unchecked")
         if source:
             result["permission"] = source.permission
         run_info["results"].append({"source": key, "url": target, **result})
         if attempted:
             save()
-    outcomes = [item["outcome"] for item in run_info["results"]]
-    run_info.update(status="review_required" if {"manual_review", "source_unavailable", "fetched"} & set(outcomes)
+    run_info.update(status="review_required" if any(item["state"] == "open" for item in state["queue"].values())
+                    or any(result.get("queue_full") for result in run_info["results"])
                     else "completed", finished_at=datetime.now(UTC).isoformat())
     run_info["http_attempts_recorded"] = sum(item.get("attempts", 0) for item in run_info["results"])
     save()
@@ -235,7 +247,7 @@ def main():
             print(json.dumps({"reviewed": args.resolve}))
             return
         run_info = run(state, args, save)
-        manual = sum(item["outcome"] == "manual_review" for item in run_info["results"])
+        manual = sum(item.get("reason") == "no_exact_approval" for item in run_info["results"])
         coverage = {"automated": len(run_info["results"]) - manual, "manual_only": manual}
         atomic_json(args.report, {"coverage": coverage, "run": run_info, "sources": {
             key: {field: value for field, value in source.items() if field not in {"response", "approval"}}

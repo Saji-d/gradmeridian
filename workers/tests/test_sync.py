@@ -145,13 +145,15 @@ class ReviewTests(unittest.TestCase):
             subprocess.run([sys.executable, "-m", "workers.sync", "--source", "chevening", "--dry-run",
                             "--report", str(report), "--state-dir", str(state)],
                            check=True, capture_output=True)
-            self.assertEqual(json.loads(report.read_text())["run"]["status"], "review_required")
+            self.assertEqual(json.loads(report.read_text())["run"]["status"], "completed")
             checkpoint = state / "checkpoint.json"
             self.assertFalse(checkpoint.exists())
             subprocess.run([sys.executable, "-m", "workers.sync", "--source", "chevening",
                             "--state-dir", str(state), "--report", str(report)],
                            check=True, capture_output=True)
-            fingerprint = json.loads(report.read_text())["review_queue"][0]["fingerprint"]
+            self.assertEqual(json.loads(report.read_text())["review_queue"], [])
+            checkpoint.write_text(json.dumps({"queue": {"test-review": {"state": "open"}}}))
+            fingerprint = "test-review"
             subprocess.run([sys.executable, "-m", "workers.sync", "--resolve", fingerprint,
                             "--state-dir", str(state)], check=True, capture_output=True)
             self.assertEqual(json.loads(checkpoint.read_text())["queue"][fingerprint]["state"], "reviewed")
