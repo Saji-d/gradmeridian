@@ -1,0 +1,246 @@
+/* Surfaces and type shared by the checkpoint pages. */
+:root {
+  --paper: #f3f6f5;
+  --surface: #ffffff;
+  --ink: #182f30;
+  --subtle: #4d6262;
+  --line: #d6e1de;
+  --control: #6e8581;
+  --soft: #e6eeeb;
+  --study-action: #155c50;
+  --study-on-action: #ffffff;
+  --study-panel: #dceee7;
+  --academy-action: #684786;
+  --academy-on-action: #ffffff;
+  --academy-panel: #efe7f6;
+  --primary: var(--study-action);
+  --primary-foreground: var(--study-on-action);
+  --focus: var(--primary);
+  --panel: var(--study-panel);
+  --panel-radius: 1rem;
+  --panel-inset: clamp(1rem, 2.5vw, 2rem);
+}
+
+/* The shared theme utility is applied in globals.css before these values. */
+@utility checkpoint-dark {
+  --paper: #141e20;
+  --surface: #1c292b;
+  --ink: #e8f2ef;
+  --subtle: #b3c7c4;
+  --line: #354947;
+  --control: #8ea7a3;
+  --soft: #273938;
+  --study-action: #9bdbc7;
+  --study-on-action: #112d25;
+  --study-panel: #203e38;
+  --academy-action: #e3bdf8;
+  --academy-on-action: #31233f;
+  --academy-panel: #392f48;
+}
+:root[data-theme="dark"] { @apply checkpoint-dark; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { @apply checkpoint-dark; }
+}
+.academy, [data-module="ielts"] {
+  --primary: var(--academy-action);
+  --primary-foreground: var(--academy-on-action);
+  --focus: var(--primary);
+  --panel: var(--academy-panel);
+}
+
+.checkpoint h1 {
+  font: 570 clamp(2.2rem, 4.15vw, 4.1rem)/1.03 var(--font-editorial), Georgia, serif;
+  letter-spacing: -.045em;
+  text-wrap: pretty;
+}
+.checkpoint :is(h2, h3) { text-wrap: pretty; }
+.checkpoint .page-heading h1 { font-size: clamp(2.2rem, 4.15vw, 4.1rem); }
+.checkpoint-disclosure {
+  border-top: 1px solid var(--line);
+  padding: 0 .2rem;
+}
+.checkpoint-disclosure > summary {
+  min-height: 50px;
+  align-content: center;
+  color: var(--primary);
+  font-weight: 720;
+}
+.checkpoint-disclosure > ul:not([class]) { list-style: disc; padding-inline-start: 1.4rem; }
+.checkpoint-disclosure > .detail-section { padding-top: .55rem; }
+.app-masthead .switch a[aria-current] { background: var(--panel); color: var(--primary); }
+
+:root:active-view-transition-type(theme)::view-transition-group(root) { animation-duration: 420ms; }
+:root:active-view-transition-type(theme)::view-transition-old(root),
+:root:active-view-transition-type(theme)::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+/* Dashboard */
+.dashboard-grid, .academy-studio {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  gap: clamp(1rem, 2.8vw, 2.5rem);
+}
+.dashboard-main, .dashboard-rail { min-width: 0; }
+.dashboard-intro {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--panel-radius);
+  padding: var(--panel-inset);
+  margin-bottom: 1.4rem;
+}
+.dashboard-intro .command-title { margin-bottom: 1.25rem; }
+.dashboard-intro .dashboard-search { margin: 0; max-width: 38rem; }
+.dashboard-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.1rem;
+  margin-top: .65rem;
+}
+.dashboard-actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  min-height: 44px;
+  color: var(--primary);
+  font-weight: 700;
+  font-size: .88rem;
+}
+.dashboard-actions a:hover { text-decoration: underline; }
+.dashboard-rail > section { margin-bottom: 1rem; }
+.dashboard-rail .command-agenda { border-radius: var(--panel-radius); }
+.dashboard-rail .deadline-timeline .deadline {
+  grid-template-columns: 4.8rem minmax(0, 1fr);
+  gap: .15rem .5rem;
+}
+.dashboard-rail .deadline time { grid-row: span 2; }
+.dashboard-rail .surface-register { padding-inline: 1rem; }
+.dashboard-main .command-work .overview-start { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.dashboard-main .command-work .overview { border-radius: var(--panel-radius); }
+.dashboard-main .command-work .overview-block { border-bottom: 1px solid var(--line); }
+.dashboard-main .quick-entry { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.dashboard-main .quick-entry a:nth-child(odd) { border-left: 0; }
+.dashboard-main .quick-entry a:nth-child(n + 3) { border-top: 1px solid var(--line); }
+.command-centre.checkpoint .catalogue-summary { margin-top: 1.5rem; }
+
+/* Scholarship explorer and award brief */
+.funding-shortcuts { display: flex; flex-wrap: wrap; gap: .45rem; margin-bottom: 1.1rem; }
+.funding-shortcuts .chip:first-child { color: var(--primary); background: var(--panel); font-weight: 700; }
+.funding-search.checkpoint .award-results .awards {
+  gap: .9rem;
+  align-items: start;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+}
+.funding-search.checkpoint .awards > .award {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--panel-radius);
+  padding: .85rem 1rem;
+}
+.funding-search.checkpoint .award-head { grid-template-columns: minmax(0, 1fr) auto; }
+.funding-search.checkpoint .award-head > .bookmark-action { grid-column: 2; }
+.funding-search.checkpoint .application-window {
+  grid-area: 2 / 1 / auto / -1;
+  justify-content: start;
+  max-width: none;
+  text-align: left;
+}
+.funding-search.checkpoint .award-title { font-size: 1.13rem; }
+.funding-search.checkpoint .key-facts {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .65rem .7rem;
+  padding: .65rem;
+  margin-block: .65rem;
+}
+.award-household { order: 3; flex-basis: 100%; font-size: .78rem; }
+.award-footer .award-evidence { order: 4; margin-left: 0; }
+.award-footer .award-evidence summary { min-height: 44px; }
+@media (min-width: 1220px) {
+  .funding-search.checkpoint .awards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.dossier-header .page-heading > p { margin-top: .85rem; }
+.dossier-header .bookmark-controls { margin-top: .8rem; }
+.award-dossier.checkpoint .dossier-deadline {
+  background: var(--panel);
+  border-radius: var(--panel-radius);
+  margin-top: .2rem;
+}
+.dossier-deadline h2 { font-size: 1.05rem; margin-bottom: .55rem; }
+.dossier-deadline .award-restriction, .dossier-household > p { font-size: .86rem; }
+.dossier-deadline a:not([class]) { color: var(--primary); text-decoration: underline; }
+.dossier-household { border-top: 1px solid var(--control); margin-top: 1rem; padding-top: .85rem; }
+.dossier-rail .dossier-index { margin-top: 1rem; }
+#verification { scroll-margin-top: 8rem; }
+.award-dossier.checkpoint .dossier-body > .facts {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--panel-radius);
+}
+@media (min-width: 861px) {
+  .award-dossier.checkpoint { grid-template-columns: minmax(12rem, 18rem) minmax(0, 1fr); }
+  .award-dossier.checkpoint .dossier-header { grid-column: 1 / -1; }
+  .dossier-rail .dossier-index { flex-direction: column; align-items: stretch; gap: 0; }
+  .award-dossier.checkpoint .dossier-index a + a { border-top: 1px solid var(--line); }
+  .award-dossier.checkpoint .dossier-body { grid-column: 2; grid-row: 2; }
+}
+
+/* IELTS study entry points */
+.academy-home .page-heading { border-bottom: 0; margin-bottom: .6rem; }
+.academy-studio { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); }
+.academy-practice .learning-next {
+  min-width: 0;
+  padding: var(--panel-inset);
+  flex-direction: column;
+  background: var(--panel);
+  border-radius: var(--panel-radius);
+}
+.academy-practice .learning-actions { align-items: start; flex-wrap: wrap; }
+.academy-paths a {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 52px;
+  padding: .45rem .65rem;
+  border-bottom: 1px solid var(--line);
+  color: var(--primary);
+  font-weight: 700;
+}
+.academy-paths a:hover { background: var(--soft); }
+.academy-paths a svg:last-child { margin-left: auto; }
+.academy-skills {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .65rem;
+  margin-top: .75rem;
+}
+.academy-skills > a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-content: start;
+  gap: .25rem .5rem;
+  min-width: 0;
+  padding: clamp(.75rem, 1.7vw, 1.3rem);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--panel-radius);
+}
+.academy-skills > a:hover { border-color: var(--primary); }
+.academy-skills .tile-icon { background: var(--panel); color: var(--primary); }
+.academy-skills .skill-arrow { grid-column: 2; grid-row: 1; align-self: center; color: var(--primary); }
+.academy-skills strong { grid-row: 2; }
+.academy-skills small { grid-column: 1 / -1; color: var(--subtle); }
+.academy-library { margin-top: 2rem; }
+.academy-library .library-links { margin-bottom: .9rem; }
+
+@media (max-width: 860px) {
+  .dashboard-grid, .academy-studio, .award-dossier.checkpoint { grid-template-columns: minmax(0, 1fr); }
+  .dossier-rail .dossier-index { position: static; }
+}
+@media (max-width: 520px) {
+  .dashboard-main .command-work .overview-start { grid-template-columns: minmax(0, 1fr); }
+  .dashboard-main .quick-entry a { padding: .55rem; font-size: .85rem; }
+  .dashboard-main .quick-entry a svg:last-child { display: none; }
+}

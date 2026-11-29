@@ -7,18 +7,36 @@ import type { ReactNode } from "react";
 import { JumpPalette } from "./jump-palette";
 import { ieltsNav, ieltsPractice, modules, studyNav, studyWorkspace } from "@/lib/navigation";
 
-function toggleTheme() {
+function toggleTheme(event: React.MouseEvent<HTMLButtonElement>) {
   const root = document.documentElement;
   const dark = root.dataset.theme
     ? root.dataset.theme === "dark"
     : window.matchMedia("(prefers-color-scheme: dark)").matches;
   const theme = dark ? "light" : "dark";
-  root.dataset.theme = theme;
-  try {
-    localStorage.setItem("gradmeridian-theme", theme);
-  } catch {
-    // The theme remains usable when browser storage is unavailable.
+  const apply = () => {
+    root.dataset.theme = theme;
+    try {
+      localStorage.setItem("gradmeridian-theme", theme);
+    } catch {
+      // The theme remains usable when browser storage is unavailable.
+    }
+  };
+  if (!document.startViewTransition || root.dataset.motion === "reduced"
+    || window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    || window.matchMedia("(forced-colors: active)").matches) {
+    apply();
+    return;
   }
+  const { x, y, width, height } = event.currentTarget.getBoundingClientRect();
+  const centre = `${x + width / 2}px ${y + height / 2}px`;
+  const radius = Math.hypot(window.innerWidth, window.innerHeight);
+  const transition = document.startViewTransition({ update: apply, types: ["theme"] });
+  void transition.ready.then(() => {
+    root.animate({ clipPath: [`circle(0 at ${centre})`, `circle(${radius}px at ${centre})`] }, {
+      duration: 420, easing: "cubic-bezier(.22, .65, .26, 1)",
+      pseudoElement: "::view-transition-new(root)",
+    });
+  }).catch(() => { /* A superseded transition still applies the theme. */ });
 }
 
 type NavItem = (typeof studyNav)[number];
@@ -80,7 +98,7 @@ export function Shell({ children }: { children: ReactNode }) {
 
   return <>
     <a href="#main" className="skip">Skip to content</a>
-    <header className="app-header">
+    <header className="app-header" data-module={isIelts ? "ielts" : "study"}>
       <div className="app-masthead">
         <Link href="/" prefetch={false} className="wordmark">
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -112,7 +130,7 @@ export function Shell({ children }: { children: ReactNode }) {
         </details>)}
       </nav>
     </header>
-    <nav className="app-dock" aria-label="Quick navigation" onKeyDown={closeOnEscape}>
+    <nav className="app-dock" data-module={isIelts ? "ielts" : "study"} aria-label="Quick navigation" onKeyDown={closeOnEscape}>
       <Link href="/" prefetch={false} aria-current={path === "/" ? "page" : undefined}><LayoutDashboard size={18} aria-hidden="true" />Home</Link>
       <Link href="/scholarships" prefetch={false} aria-current={path.startsWith("/scholarships") ? "location" : undefined}><Trophy size={18} aria-hidden="true" />Funding</Link>
       <Link href="/ielts" prefetch={false} aria-current={isIelts ? "location" : undefined}><BookOpen size={18} aria-hidden="true" />IELTS</Link>
