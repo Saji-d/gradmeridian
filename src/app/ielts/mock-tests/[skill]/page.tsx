@@ -21,7 +21,7 @@ export default async function ObjectiveMockPage({ params }: Props) {
 
   return <>
     <Heading title={titles[skill]} description={`Original, unofficial IELTS Academic practice · ${mock.minutes} minutes · 40 questions`} />
-    <p><Link href="/ielts/mock-tests">All mock tests</Link></p>
+    <p><Link className="standalone" href="/ielts/mock-tests">All mock tests</Link></p>
     <FullMockAttempt mock={mock} />
   </>;
 }

@@ -175,7 +175,7 @@ export function FullMockAttempt({ mock }: { mock: FullMock }) {
         }] })));
       }}>Save result to progress</Button>
       <p role="status">{saved ? "Result added to progress." : status}</p>
-      {saved && <Link href="/ielts/progress">View IELTS progress</Link>}
+      {saved && <Link className="standalone" href="/ielts/progress">View IELTS progress</Link>}
       {mock.audio && <audio controls preload="none" src={mock.audio} aria-label="Replay the listening mock recording" />}
       {mock.sections.map(({ title, text, groups }, sectionIndex) => {
         const first = mock.sections.slice(0, sectionIndex).flatMap(({ groups }) => groups.flatMap(({ questions }) => questions)).length;
