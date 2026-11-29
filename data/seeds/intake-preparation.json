@@ -2560,6 +2560,8 @@
     "cycles": [
       {
         "id": "2028",
+        "intakeYear": 2028,
+        "announcement": true,
         "intake": "Research periods 1 and 2, 2028",
         "opens": null,
         "closes": "2027-09-10",
