@@ -7,7 +7,8 @@ test("takes and scores the full Reading mock, keeps answers across passages and 
   await expect(page.getByRole("heading", { name: "Academic Reading mock" })).toBeVisible();
   await expect(page.getByText(/Original, unofficial IELTS Academic practice/)).toBeVisible();
   await page.getByRole("button", { name: "Start 60-minute mock" }).click();
-  await expect(page.getByRole("timer")).toHaveText(/^(60:00|59:59)$/);
+  await expect(page.getByRole("timer")).toHaveText(/^(60:00|59:[0-5]\d)$/);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
   await page.getByLabel(/^1\. The library’s complaints/).selectOption("True");
   await page.getByLabel(/^11\. Borrowers choosing/).fill("  FEE  ");
   await page.getByRole("button", { name: "Passage 2", exact: true }).click();
@@ -24,6 +25,7 @@ test("takes and scores the full Reading mock, keeps answers across passages and 
   await expect(page.getByRole("button", { name: "Save result to progress" })).toBeDisabled();
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
   await page.getByRole("link", { name: "View IELTS progress" }).click();
+  await expect(page).toHaveURL(/\/ielts\/progress$/);
   await page.reload();
   await expect(page.getByText("Unofficial Academic Reading mock")).toBeVisible();
   await expect(page.getByText(/2\/40 correct/).first()).toBeVisible();

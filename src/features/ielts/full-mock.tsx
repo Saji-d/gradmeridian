@@ -98,7 +98,7 @@ export function FullMockAttempt({ mock }: { mock: FullMock }) {
       }} />}
     {!start && <div className="workspace-panel workspace-form">
       <p>{mock.audio
-        ? "The recording plays once and includes time to read questions and check answers. Use the part buttons to keep up. Check your volume before starting."
+        ? "The original synthetic recording plays once and includes time to read questions and check answers. Use the part buttons to keep up. Check your volume before starting."
         : "Use the passage buttons to move through the three passages. You can change answers until you submit or the timer expires."}</p>
       <Button type="button" onClick={begin} disabled={starting}>{starting ? "Loading recording…" : `Start ${mock.minutes}-minute mock`}</Button>
       {error && <p role="alert">{error}</p>}
