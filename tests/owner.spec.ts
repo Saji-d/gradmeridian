@@ -87,6 +87,49 @@ test.describe("with the local stack", () => {
     sql(`insert into owner_private.owner (user_id) values ('${owner.id}');`);
   });
 
+  test("syncs private supervisor outreach and follow-ups", async ({ page, browser, baseURL, request }) => {
+    await signIn(page, owner.email);
+    await expect(page).toHaveURL(/\/profile$/);
+    await page.goto("/applications");
+    const form = page.getByRole("form", { name: "Add supervisor" });
+    const name = `Supervisor-${secret}`;
+    await form.getByLabel("Supervisor name").fill(name);
+    await form.getByLabel("Institution").fill("Fictional University");
+    await form.getByLabel("Outreach status").selectOption("Contacted");
+    await form.getByLabel("Follow-up date").fill("2025-01-01");
+    await form.getByRole("button", { name: "Add supervisor" }).click();
+    await expect.poll(() => sql("select record from public.owner_record where key = 'applications'")).toContain(name);
+    expect(await page.evaluate(() => localStorage.getItem("gradmeridian-applications-v1"))).toBeNull();
+    const second = await browser.newContext({ baseURL });
+    try {
+      const otherDevice = await second.newPage();
+      await otherDevice.goto("/notifications");
+      await expect(otherDevice.getByRole("heading", { name: "Supervisor follow-ups" })).toHaveCount(0);
+      for (const path of ["/applications", "/notifications"]) {
+        for (const headers of [undefined, { RSC: "1" }]) {
+          const response = await request.get(path, { headers });
+          expect(response.ok()).toBe(true);
+          expect(await response.text()).not.toContain(name);
+        }
+      }
+      await signIn(otherDevice, owner.email);
+      await expect(otherDevice).toHaveURL(/\/profile$/);
+      await otherDevice.goto("/notifications");
+      await otherDevice.getByRole("link", { name, exact: true }).click();
+      await otherDevice.getByRole("button", { name: new RegExp(name) }).click();
+      const editor = otherDevice.getByRole("form", { name: "Edit supervisor" });
+      await editor.getByLabel("Outreach status").selectOption("Replied");
+      await editor.getByRole("button", { name: "Save supervisor" }).click();
+      await expect.poll(() => sql("select record from public.owner_record where key = 'applications'")).toContain("Replied");
+      await otherDevice.goto("/notifications");
+      await expect(otherDevice.getByRole("heading", { name: "Supervisor follow-ups" })).toBeVisible();
+      await expect(otherDevice.getByRole("link", { name, exact: true })).toHaveCount(0);
+    } finally {
+      await second.close();
+      sql("delete from public.owner_record where key = 'applications';");
+    }
+  });
+
   test("syncs a reviewed notification without exposing the read state to guests", async ({ page, browser, baseURL, request }) => {
     test.skip(process.env.OWNER_TEST_INTAKE !== "1", "Requires the disposable intake announcement fixture.");
     const slug = "chevening-bangladesh";

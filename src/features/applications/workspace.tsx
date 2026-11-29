@@ -8,14 +8,17 @@ import { Button } from "@/components/ui/button";
 import { LocalBackup, downloadFile, useLocalRecord } from "@/features/workspace/local-record";
 import { useStudyRecord } from "@/features/ielts/study";
 import { schedule } from "@/features/ielts/study-record";
+import { useAccountMode } from "@/features/sync/account";
+import { Outreach } from "./outreach";
 import { refocus } from "@/features/workspace/unsaved";
 import { addDays, daysBetween, dhakaDate, formatDate } from "@/lib/format-date";
 import { ApplicationDetail } from "./detail";
 import { applicationCsv, applicationIcs } from "./exports";
-import { applicationEvents, applicationsSchema, documentTypes, dueReminders, emptyApplications, statuses } from "./record";
+import { applicationEvents, applicationsSchema, browserApplicationsSchema, documentTypes, dueReminders, emptyApplications, statuses, type ApplicationsRecord } from "./record";
 
 function useApplications() {
-  return useLocalRecord("gradmeridian-applications-v1", applicationsSchema, emptyApplications);
+  const mode = useAccountMode();
+  return useLocalRecord<ApplicationsRecord>("gradmeridian-applications-v1", mode === "browser" ? browserApplicationsSchema : applicationsSchema, emptyApplications);
 }
 
 type Page = "applications" | "documents" | "calendar" | "notifications";
@@ -27,7 +30,7 @@ function subscribeHash(refresh: () => void) {
 
 export function ApplicationsWorkspace({ page, id: legacyId }: { page: Page; id?: string }) {
   const fragment = useSyncExternalStore(subscribeHash, () => window.location.hash.slice(1), () => "");
-  const id = legacyId || (page === "applications" ? fragment : "");
+  const id = legacyId || (page === "applications" && fragment !== "supervisor-outreach" ? fragment : "");
   const storage = useApplications();
   const { record, save } = storage;
   const [filter, setFilter] = useState("");
@@ -121,6 +124,19 @@ export function ApplicationsWorkspace({ page, id: legacyId }: { page: Page; id?:
       </section>
       <StudyReminders from={today} through={through} />
     </div>}
+    {storage.account && page === "applications" && !id && <Outreach contacts={record.outreach ?? []} save={save} />}
+    {storage.account && page === "notifications" && <section className="workspace-panel">
+      <h2>Supervisor follow-ups</h2>
+      <ul className="workspace-event-list agenda-events">{(record.outreach ?? [])
+        .filter(({ followUp, status }) => followUp && followUp <= through && (status === "Contacted" || status === "To contact"))
+        .sort((a, b) => a.followUp.localeCompare(b.followUp))
+        .map(({ id, name, followUp }) => <li key={id}>
+          <Link href="/applications#supervisor-outreach">{name}</Link>
+          <time dateTime={followUp}>{formatDate(followUp)}</time>
+          <small>{dueLabel(today, followUp)}</small>
+        </li>)}</ul>
+      <Link href="/applications#supervisor-outreach">Manage supervisor outreach</Link>
+    </section>}
     <LocalBackup storage={storage} name="gradmeridian-applications" />
     </div>
   </div>;

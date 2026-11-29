@@ -1,5 +1,5 @@
 {
-  "verifiedOn": "2026-11-28",
+  "verifiedOn": "2026-11-30",
   "items": {
     "daad-epos": {
       "sourceUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50076777",
@@ -6859,6 +6859,71 @@
         "sourceUrl": "https://www.ens.psl.eu/en/une-formation-d-exception/admissions/international/international-selection/faq-about-international",
         "verifiedOn": "2026-11-29"
       }
+    },
+    "waterloo-derick-wood-graduate-scholarship": {
+      "sourceUrl": "https://uwaterloo.ca/computer-science/current-graduate-students/funding-and-awards",
+      "checkedOn": "2026-11-30",
+      "stipend": {
+        "status": "provided",
+        "amount": 5000,
+        "currency": "CAD",
+        "period": "one-time",
+        "duration": "One year",
+        "detail": "Master’s entrance award amount.",
+        "sourceUrl": "https://uwaterloo.ca/computer-science/current-graduate-students/funding-and-awards",
+        "verifiedOn": "2026-11-30"
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "detail": "Eligible applicants are considered at admission.",
+        "sourceUrl": "https://uwaterloo.ca/computer-science/current-graduate-students/funding-and-awards",
+        "verifiedOn": "2026-11-30"
+      }
+    },
+    "waterloo-jose-blakeley-data-systems": {
+      "sourceUrl": "https://uwaterloo.ca/computer-science/current-graduate-students/funding-and-awards",
+      "checkedOn": "2026-11-30",
+      "stipend": {
+        "status": "provided",
+        "amount": 10000,
+        "currency": "CAD",
+        "period": "one-time",
+        "duration": "One year",
+        "detail": "Post-enrolment award amount. Do not count toward entry funding.",
+        "sourceUrl": "https://uwaterloo.ca/computer-science/current-graduate-students/funding-and-awards",
+        "verifiedOn": "2026-11-30"
+      }
+    },
+    "anu-hdr-fee-merit": {
+      "sourceUrl": "https://study.anu.edu.au/scholarships/find-scholarship/anu-hdr-fee-merit-scholarship",
+      "checkedOn": "2026-11-30",
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "The international student fee is covered for the standard MPhil duration. The award requires the separate ANU University Research Scholarship.",
+        "sourceUrl": "https://study.anu.edu.au/scholarships/find-scholarship/anu-hdr-fee-merit-scholarship",
+        "verifiedOn": "2026-11-30"
+      },
+      "insurance": {
+        "status": "provided",
+        "detail": "Overseas Student Health Cover for the scholar and immediate family.",
+        "sourceUrl": "https://study.anu.edu.au/scholarships/find-scholarship/anu-hdr-fee-merit-scholarship",
+        "verifiedOn": "2026-11-30"
+      },
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Family health cover is stated. A dependant living allowance is unconfirmed."
+      },
+      "scholarshipApplicationFee": {
+        "status": "not-required",
+        "detail": "Eligible candidates are considered from their admission application.",
+        "sourceUrl": "https://study.anu.edu.au/scholarships/find-scholarship/anu-hdr-fee-merit-scholarship",
+        "verifiedOn": "2026-11-30"
+      }
+    },
+    "utokyo-ist-mext-university-recommendation": {
+      "sourceUrl": "https://www.i.u-tokyo.ac.jp/edu/entra/entra_e.shtml",
+      "checkedOn": "2026-11-30"
     }
   }
 }

@@ -40,12 +40,25 @@ export const applicationSchema = applicationFields.extend({
   history: z.array(z.object({ at: z.iso.datetime(), status })).min(1).max(100),
 });
 
+export const outreachStatuses = ["To contact", "Contacted", "Replied", "Closed"] as const;
+export const outreachFields = z.object({
+  name: title,
+  institution: title,
+  status: z.enum(outreachStatuses),
+  followUp: date,
+  notes: z.string().max(1000),
+});
+const outreachContact = outreachFields.extend({ id: z.uuid() });
+export type OutreachContact = z.infer<typeof outreachContact>;
+
 export const applicationsSchema = z.object({
   version: z.literal(1),
   applications: z.array(applicationSchema).max(150).refine(unique),
   documents: z.array(documentType).max(documentTypes.length),
   reminderDays: z.number().int().min(0).max(90),
+  outreach: z.array(outreachContact).max(50).refine(unique).optional(),
 });
+export const browserApplicationsSchema = applicationsSchema.extend({ outreach: z.never().optional() });
 export type ApplicationsRecord = z.infer<typeof applicationsSchema>;
 export type Application = z.infer<typeof applicationSchema>;
 export const emptyApplications: ApplicationsRecord = { version: 1, applications: [], documents: [], reminderDays: 7 };
