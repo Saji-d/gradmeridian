@@ -138,6 +138,22 @@ class ReviewTests(unittest.TestCase):
         self.assertGreater(datetime.fromisoformat(checkpoint["next_check"]),
                            datetime.now(UTC) + timedelta(days=9))
 
+    def test_terms_throttle_defers_other_sources_with_the_same_policy(self):
+        registry = load_registry()
+        shared = ("eea-ai-programmes", "eacea-catalogue", "educanada-listing")
+        targets = [(key, registry[key], APPROVALS[key].target, True) for key in shared]
+        terms = APPROVALS[shared[0]].terms
+        denied = {"outcome": "manual_review", "reason": "terms_unavailable", "status": 429,
+                  "retry_seconds": 604800, "policy": {"terms": {"url": terms, "status": 429}}}
+        state = {"history": [], "sources": {}, "queue": {}}
+        args = SimpleNamespace(source=None, dry_run=False)
+        with patch("workers.sync.discover", return_value=targets), patch("workers.sync.time.sleep"), \
+                patch("workers.sync.probe", side_effect=[denied, {"outcome": "not_modified"}]) as probe:
+            output = run(state, args, lambda: None)
+        self.assertEqual([call.args[0] for call in probe.call_args_list], [shared[0], shared[2]])
+        self.assertEqual(output["results"][1]["reason"], "shared_terms_cooldown")
+        self.assertEqual(state["terms_cooldowns"][terms], output["results"][1]["next_check"])
+
     def test_dry_run_writes_report_only(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory)

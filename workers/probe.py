@@ -30,6 +30,7 @@ class Probe:
         self.attempts = 0
         self.next_request = 0
         self.policy = {}
+        self.robots_responses = {}
         self.stage = "robots"
 
     def request(self, url, types, validators=None):
@@ -53,7 +54,9 @@ class Probe:
 
     def robots(self, url):
         self.stage = "robots"
-        result = self.request(self.robots_urls[url.hostname], {"text/plain"})
+        if url.hostname not in self.robots_responses:
+            self.robots_responses[url.hostname] = self.request(self.robots_urls[url.hostname], {"text/plain"})
+        result = self.robots_responses[url.hostname]
         self.policy[url.hostname] = {"robots_status": result.status}
         if result.status != 200:
             return {"outcome": "manual_review", "reason": "robots_unavailable", "status": result.status,

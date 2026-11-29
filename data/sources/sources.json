@@ -844,6 +844,19 @@
       "crawlPermission": "allowed",
       "refreshDays": 14,
       "extraction": "html"
+    },
+    {
+      "id": "nuffic-nl-scholarship",
+      "name": "Study in NL: NL Scholarship",
+      "owner": "Nuffic",
+      "countryCode": "NL",
+      "type": "programme_portal",
+      "baseUrl": "https://www.studyinnl.org/finances/nl-scholarship",
+      "trust": "official_provider",
+      "accessRestrictions": "Checked 2026-11-29. The exact public call and https://www.studyinnl.org/copyright are permitted by robots. Nuffic permits attributed non-commercial reuse of page text under CC BY-NC 4.0. Collect the explicit academic year only, with attribution. No institution or application links are fetched.",
+      "crawlPermission": "allowed",
+      "refreshDays": 14,
+      "extraction": "html"
     }
   ]
 }

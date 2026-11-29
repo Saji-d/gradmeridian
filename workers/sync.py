@@ -96,6 +96,16 @@ def run(state, args, save):
     deadline = time.monotonic() + RUN_SECONDS
     usage = usage_status(os.environ.get("WORKER_USAGE_SNAPSHOT"), now.date())
     history = state["history"]
+    cooldowns = state.setdefault("terms_cooldowns", {})
+    for previous in history:
+        # Recover provider throttles from checkpoints created before cooldowns were shared.
+        for result in previous["results"]:
+            terms = result.get("policy", {}).get("terms", {})
+            if terms.get("status") == 429 and result.get("retry_seconds"):
+                retry = datetime.fromisoformat(previous["started_at"]) + timedelta(seconds=result["retry_seconds"])
+                cooldowns[terms["url"]] = max(cooldowns.get(terms["url"], ""), retry.isoformat())
+    state["terms_cooldowns"] = cooldowns = {url: until for url, until in cooldowns.items()
+                                               if now < datetime.fromisoformat(until)}
     for previous in history:
         if previous["status"] == "running":
             previous["status"] = "interrupted"
@@ -117,11 +127,15 @@ def run(state, args, save):
         checkpoint = state["sources"].setdefault(key, {})
         due = checkpoint.get("next_check")
         approved = approved and source.permission == "allowed" and source.extraction == "html"
-        cache_key = digest(repr(APPROVALS[source.id]).encode()) if approved else None
+        approval = APPROVALS[source.id] if approved else None
+        cache_key = digest(repr(approval).encode()) if approval else None
         if not approved:
             result = {"outcome": "manual_review", "reason": "no_exact_approval"}
         elif due and now < datetime.fromisoformat(due) and checkpoint.get("approval") == cache_key:
             result = {"outcome": "deferred", "next_check": due}
+        elif approval.terms in cooldowns:
+            result = {"outcome": "deferred", "reason": "shared_terms_cooldown",
+                      "next_check": cooldowns[approval.terms]}
         elif probes >= usage["max_probes"] or time.monotonic() >= deadline:
             result = {"outcome": "deferred", "reason": "quota_guard" if probes >= usage["max_probes"] < 2 else "run_budget"}
         else:
@@ -131,6 +145,9 @@ def run(state, args, save):
             probes += 1
             prior = checkpoint.get("response", {}) if checkpoint.get("approval") == cache_key else {}
             result = probe(source.id, prior, max(0, min(DEADLINE_SECONDS, deadline - time.monotonic())))
+            if result.get("policy", {}).get("terms", {}).get("status") == 429:
+                retry = timedelta(seconds=max(result.get("retry_seconds", 0), 7 * 86400))
+                cooldowns[approval.terms] = (now + retry).isoformat()
             checkpoint["approval"] = cache_key
             if not prior:
                 checkpoint.pop("response", None)
@@ -147,7 +164,7 @@ def run(state, args, save):
                 delay = timedelta(days=source.refresh_days)
                 if outcome == "fetched":
                     result["change"] = "content_changed" if changed else "baseline"
-                    if APPROVALS[source.id].adapter in ADAPTERS:
+                    if approval.adapter in ADAPTERS:
                         observations = result.pop("candidates")
                         seen = state.setdefault("discovery", {}).copy()
                         try:
@@ -173,7 +190,7 @@ def run(state, args, save):
         outcome = result["outcome"]
         if outcome == "manual_review":
             checkpoint["health"] = "manual_review"
-        is_listing = approved and APPROVALS[source.id].adapter in ADAPTERS
+        is_listing = approval and approval.adapter in ADAPTERS
         needs_review = outcome == "fetched" and (not is_listing or result["candidates"])
         if approved and (outcome in {"manual_review", "source_unavailable"} or needs_review):
             issue = {"source": key, "url": target, "reason": result.get("reason", result.get("change")),
