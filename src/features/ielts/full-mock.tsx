@@ -88,7 +88,7 @@ export function FullMockAttempt({ mock }: { mock: FullMock }) {
     setSaved(false);
   }
 
-  return <section className="detail-section workspace-narrow">
+  return <section className={mock.audio ? "detail-section workspace-narrow" : "detail-section"}>
     {mock.audio && <audio ref={audio} preload="none" src={mock.audio}
       onError={() => setError("The recording could not load. Check your connection and try again.")}
       onTimeUpdate={(event) => {
@@ -118,40 +118,48 @@ export function FullMockAttempt({ mock }: { mock: FullMock }) {
       </nav>
       <section className="workspace-panel workspace-form" aria-labelledby="mock-part">
         <h3 id="mock-part" tabIndex={-1} ref={partHeading}>{labels} {part + 1} · {current.title}</h3>
-        {!mock.audio && current.text.map((paragraph, index) => <p key={paragraph}>
-          <strong>{String.fromCharCode(65 + index)}. </strong>{paragraph}
-        </p>)}
-        {current.groups.map(({ instructions, questions, options }, groupIndex) => {
-          const first = offset + current.groups.slice(0, groupIndex).reduce((count, group) => count + group.questions.length, 0);
-          return <section key={first} className="workspace-form">
-            <h4>Questions {first + 1}–{first + questions.length}</h4>
-            <p>{instructions}</p>
-            {questions.map(({ prompt, options: separateOptions }, index) => {
-              const position = first + index;
-              const choices = separateOptions ?? options;
-              const value = responses[position] ?? "";
-              const change = (answer: string) => {
-                if (Date.now() >= deadline) { submit(); return; }
-                setResponses((previous) => {
-                  const next = [...previous];
-                  next[position] = answer;
-                  return next;
-                });
-              };
-              return <label key={position}>
-                {position + 1}. {prompt}
-                {choices
-                  ? <select value={value} onChange={(event) => change(event.target.value)}>
-                    <option value="">Choose an answer</option>
-                    {choices.map((choice) => <option key={choice}>{choice}</option>)}
-                  </select>
-                  : <input type="text" autoComplete="off" spellCheck={false} maxLength={120}
-                    value={value} onChange={(event) => change(event.target.value)} />}
-              </label>;
+        {!mock.audio && <p className="workspace-links"><a href="#mock-questions">Go to questions</a></p>}
+        <div className={mock.audio ? "workspace-form" : "practical-layout"}>
+          {!mock.audio && <div id="mock-passage" className="workspace-form">
+            {current.text.map((paragraph, index) => <p key={paragraph}>
+              <strong>{String.fromCharCode(65 + index)}. </strong>{paragraph}
+            </p>)}
+          </div>}
+          <div id="mock-questions" className="workspace-form">
+            {!mock.audio && <p className="workspace-links"><a href="#mock-passage">Back to passage</a></p>}
+            {current.groups.map(({ instructions, questions, options }, groupIndex) => {
+              const first = offset + current.groups.slice(0, groupIndex).reduce((count, group) => count + group.questions.length, 0);
+              return <section key={first} className="workspace-form">
+                <h4>Questions {first + 1}–{first + questions.length}</h4>
+                <p>{instructions}</p>
+                {questions.map(({ prompt, options: separateOptions }, index) => {
+                  const position = first + index;
+                  const choices = separateOptions ?? options;
+                  const value = responses[position] ?? "";
+                  const change = (answer: string) => {
+                    if (Date.now() >= deadline) { submit(); return; }
+                    setResponses((previous) => {
+                      const next = [...previous];
+                      next[position] = answer;
+                      return next;
+                    });
+                  };
+                  return <label key={position}>
+                    {position + 1}. {prompt}
+                    {choices
+                      ? <select value={value} onChange={(event) => change(event.target.value)}>
+                        <option value="">Choose an answer</option>
+                        {choices.map((choice) => <option key={choice}>{choice}</option>)}
+                      </select>
+                      : <input type="text" autoComplete="off" spellCheck={false} maxLength={120}
+                        value={value} onChange={(event) => change(event.target.value)} />}
+                  </label>;
+                })}
+              </section>;
             })}
-          </section>;
-        })}
-        <Button type="button" onClick={submit}>Submit answers</Button>
+            <Button type="button" onClick={submit}>Submit answers</Button>
+          </div>
+        </div>
       </section>
     </>}
     {finish > 0 && <section className="workspace-panel workspace-form">
