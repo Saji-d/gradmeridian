@@ -2539,5 +2539,52 @@
       }
     ],
     "guidance": "For autumn 2028, identify a thesis-based computing programme and contact the Québec university's funding office about VM participation and its internal nomination deadline. Keep spouse funding and the residual tuition pending until documented."
+  },
+  {
+    "slug": "invest-your-talent-italy",
+    "cycles": [
+      {
+        "id": "2026-27",
+        "intake": "October 2026",
+        "opens": "2026-04-20",
+        "closes": "2026-05-11",
+        "source": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/current-call",
+        "reviewedOn": "2026-11-29",
+        "notes": "This call is closed. Autumn 2028 dates, eligibility and funding are pending."
+      }
+    ],
+    "guidance": "Apply to a listed programme separately, then apply in the IYT portal when the call opens. Check the exact course and year before relying on funding."
+  },
+  {
+    "slug": "sydney-international-stipend-masters",
+    "cycles": [
+      {
+        "id": "2028",
+        "intakeYear": 2028,
+        "announcement": true,
+        "intake": "Research periods 1 and 2, 2028",
+        "opens": null,
+        "closes": "2027-09-10",
+        "source": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+        "reviewedOn": "2026-11-29",
+        "notes": "The first two 2028 research periods have a published submission deadline. The university gives only an estimated December 2027 window for periods 3 and 4."
+      }
+    ],
+    "guidance": "File the research degree and additional scholarship application by the round deadline. Recheck the stipend and funded length for 2028."
+  },
+  {
+    "slug": "leiden-university-excellence",
+    "cycles": [
+      {
+        "id": "2027-28",
+        "intake": "September 2027",
+        "opens": null,
+        "closes": "2026-12-01",
+        "source": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+        "reviewedOn": "2026-11-29",
+        "notes": "The provider has published the deadline for September 2027. September 2028 remains pending."
+      }
+    ],
+    "guidance": "Submit your admissions application first, then select LExS in the portal and upload the separate motivation letter before the scholarship deadline."
   }
 ]

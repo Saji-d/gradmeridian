@@ -6725,6 +6725,140 @@
         "status": "unknown",
         "detail": "Spouse and dependant support is unconfirmed."
       }
+    },
+    "invest-your-talent-italy": {
+      "sourceUrl": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/current-call",
+      "checkedOn": "2026-11-29",
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Spouse and dependant funding is unconfirmed."
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Participating institutions waived tuition contributions. Budget separately for regional taxes, insurance, housing and travel.",
+        "sourceUrl": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/current-call",
+        "verifiedOn": "2026-11-29"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": 10800,
+        "currency": "EUR",
+        "period": "program-total",
+        "duration": "Nine months in the 2026/27 call",
+        "sourceUrl": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/current-call",
+        "verifiedOn": "2026-11-29"
+      }
+    },
+    "brescia-dsu-right-to-study": {
+      "sourceUrl": "https://www.unibs.it/en/Call-applications-access-right-study-services-scholarships-and-servicesy-AY%202026-2027",
+      "checkedOn": "2026-11-29",
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Spouse and dependant funding is unconfirmed."
+      }
+    },
+    "sydney-international-stipend-masters": {
+      "sourceUrl": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+      "checkedOn": "2026-11-29",
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "The 2027 stipend terms exclude dependants from relocation reimbursement. Other household support is unconfirmed."
+      },
+      "tuitionCoverage": {
+        "status": "full",
+        "percentage": 100,
+        "detail": "Recipients automatically receive the University of Sydney Tuition Fee Scholarship. For a research master's, confirm the funded duration in the award terms.",
+        "sourceUrl": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+        "verifiedOn": "2026-11-29"
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": 44293,
+        "currency": "AUD",
+        "period": "year",
+        "detail": "2027 rate. The rate for 2028 is unconfirmed.",
+        "sourceUrl": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+        "verifiedOn": "2026-11-29"
+      }
+    },
+    "unsw-international-student-award": {
+      "sourceUrl": "https://www.scholarships.unsw.edu.au/international-student-award",
+      "checkedOn": "2026-11-29",
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Spouse and dependant funding is unconfirmed."
+      },
+      "tuitionCoverage": {
+        "status": "partial",
+        "percentage": 20,
+        "detail": "The published award contributes 20% of tuition fees for eligible 2026 and 2027 starts.",
+        "sourceUrl": "https://www.scholarships.unsw.edu.au/international-student-award",
+        "verifiedOn": "2026-11-29"
+      }
+    },
+    "adelaide-academic-excellence": {
+      "sourceUrl": "https://adelaideuni.edu.au/content/dam/adelaideuniversity/documents/study/pdfs/Adelaide%20University_2026%20Degree%20Charts_A4_July%202025_WEB.pdf",
+      "checkedOn": "2026-11-29",
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Spouse and dependant funding is unconfirmed."
+      },
+      "tuitionCoverage": {
+        "status": "partial",
+        "percentage": 50,
+        "detail": "Adelaide's 2026 international degree chart describes a competitive 50% tuition reduction for eligible postgraduate coursework students.",
+        "sourceUrl": "https://adelaideuni.edu.au/content/dam/adelaideuniversity/documents/study/pdfs/Adelaide%20University_2026%20Degree%20Charts_A4_July%202025_WEB.pdf",
+        "verifiedOn": "2026-11-29"
+      }
+    },
+    "nl-scholarship": {
+      "sourceUrl": "https://www.studyinnl.org/finances/nl-scholarship",
+      "checkedOn": "2026-11-29",
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Spouse and dependant funding is unconfirmed."
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": 5000,
+        "currency": "EUR",
+        "period": "one-time",
+        "duration": "First year",
+        "sourceUrl": "https://www.studyinnl.org/finances/nl-scholarship",
+        "verifiedOn": "2026-11-29"
+      }
+    },
+    "leiden-university-excellence": {
+      "sourceUrl": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+      "checkedOn": "2026-11-29",
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Spouse and dependant funding is unconfirmed."
+      },
+      "tuitionCoverage": {
+        "status": "partial",
+        "detail": "Leiden lists five award levels from EUR 10,000 to EUR 19,000 against tuition. Students still need personal funds for the remaining costs.",
+        "sourceUrl": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+        "verifiedOn": "2026-11-29"
+      }
+    },
+    "ens-psl-international-selection-sciences": {
+      "sourceUrl": "https://www.ens.psl.eu/en/une-formation-d-exception/admissions/international/international-selection",
+      "checkedOn": "2026-11-29",
+      "familyAllowance": {
+        "status": "unknown",
+        "detail": "Spouse and dependant funding is unconfirmed."
+      },
+      "stipend": {
+        "status": "provided",
+        "amount": 1000,
+        "currency": "EUR",
+        "period": "month",
+        "duration": "36 months",
+        "sourceUrl": "https://www.ens.psl.eu/en/une-formation-d-exception/admissions/international/international-selection/faq-about-international",
+        "verifiedOn": "2026-11-29"
+      }
     }
   }
 }
