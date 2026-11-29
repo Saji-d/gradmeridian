@@ -4858,7 +4858,7 @@
       "academicRequirement": "Honours bachelor’s or equivalent in computer science or engineering with minimum 78% standing. Waterloo’s Bangladesh equivalency table lists a four-year bachelor’s or bachelor’s plus master’s and First Class standing.",
       "applicationFeeNote": "CAD 150 non-refundable per programme.",
       "documentsNote": "Degree and transcript evidence, English proof and academic references, plus the programme’s supporting documents.",
-      "researchNote": "The programme offers research pathways leading to a thesis or a major research paper.",
+      "researchNote": "The programme offers research pathways leading to a thesis or a major research paper. The school provides funding packages to full-time MMath students. Amounts depend on programme and fee status. Check the offer for net tuition and support.",
       "applicationUrl": "https://uwaterloo.ca/future-graduate-students/admissions/how-to-apply",
       "scholarshipSlugs": [
         "waterloo-international-masters-award-excellence"
@@ -4879,9 +4879,13 @@
         {
           "url": "https://uwaterloo.ca/current-graduate-students/awards-and-funding/international-student-funding",
           "covers": "Award scope and applicable cycle"
+        },
+        {
+          "url": "https://cs.uwaterloo.ca/future-graduate-students/funding-graduate-studies",
+          "covers": "Full-time MMath funding policy"
         }
       ],
-      "verifiedOn": "2026-11-28"
+      "verifiedOn": "2026-11-29"
     },
     {
       "slug": "university-of-waterloo-data-science",
@@ -4934,7 +4938,7 @@
       "credits": null,
       "language": "English",
       "englishRequirement": "IELTS 7.5 overall, with 7.0 in writing and speaking.",
-      "tuitionNote": null,
+      "tuitionNote": "Fall 2026 international tuition was CAD 6,272 per course, plus CAD 1,014.11 in full-time incidental fees per term and a separately assessed CAD 836 co-op fee. Fall 2028 rates are pending.",
       "deadlineNote": "Published recurring September application deadline: 15 January. Autumn 2028 dates and requirements are pending.",
       "url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/math/data-science-and-artificial-intelligence-co-op-master-data",
       "academicRequirement": "Honours bachelor’s or equivalent in data science, computing, statistics, mathematics or a related field with minimum 78% standing. Waterloo’s Bangladesh equivalency table lists a four-year bachelor’s or bachelor’s plus master’s and First Class standing.",
@@ -4955,9 +4959,13 @@
         {
           "url": "https://uwaterloo.ca/future-graduate-students/admissions/information-international-students/international-admission-equivalencies",
           "covers": "Bangladesh academic equivalencies"
+        },
+        {
+          "url": "https://uwaterloo.ca/finance/masters-and-phd-program-tuition-fall-2026-international-0",
+          "covers": "International Fall 2026 MDSAI course, incidental and co-op fees"
         }
       ],
-      "verifiedOn": "2026-11-28"
+      "verifiedOn": "2026-11-29"
     },
     {
       "slug": "simon-fraser-university-computing-science-thesis",
@@ -5249,11 +5257,11 @@
       "credits": 45,
       "language": "English",
       "englishRequirement": "Academic IELTS 6.5 overall where proof is required.",
-      "tuitionNote": null,
-      "deadlineNote": "Published recurring fall deadline for international applicants: 1 January. Autumn 2028 dates and requirements are pending.",
+      "tuitionNote": "Fall/Winter 2026–27 international full-time thesis tuition was CAD 10,674.30 per residency term before other fees. Fall 2028 rates are pending.",
+      "deadlineNote": "McGill’s dedicated deadline page and central programme listing give 15 December for international Fall applicants. An older department admission page still says 1 January. Confirm the specific cycle in the portal and prepare for the earlier date. Fall 2028 is unconfirmed.",
       "url": "https://www.cs.mcgill.ca/graduate/masters/mscthesis/",
       "academicRequirement": "Recognised bachelor’s equivalent with sufficient computing and mathematics coursework. The school lists CGPA 3.2/4.0 as the minimum on the applicable scale.",
-      "applicationFeeNote": null,
+      "applicationFeeNote": "McGill listed a non-refundable CAD 139.63 application fee for Fall 2026. Confirm the charge for Fall 2028.",
       "documentsNote": "Provide academic records, statement, references and accepted English evidence, and follow the school’s programme-specific guidance.",
       "researchNote": "Supervised thesis research. The school gives a typical completion range of 18–24 months.",
       "applicationUrl": "https://www.mcgill.ca/gradapplicants/how-apply",
@@ -5276,9 +5284,25 @@
         {
           "url": "https://mccallmacbainscholars.org/apply/",
           "covers": "Award scope and applicable cycle"
+        },
+        {
+          "url": "https://www.mcgill.ca/student-accounts/tuition-fees/tuition-and-fees-tables-and-rates/tuition-rates-information/graduate-studies-tuition-rates-fallwinter-2026-27",
+          "covers": "Published international thesis residency tuition for Fall/Winter 2026–27"
+        },
+        {
+          "url": "https://www.mcgill.ca/gradapplicants/how-apply/you-apply-mcgill",
+          "covers": "Fall 2026 application fee reference"
+        },
+        {
+          "url": "https://www.cs.mcgill.ca/graduate/future/deadline/",
+          "covers": "Dedicated department page lists 15 December"
+        },
+        {
+          "url": "https://www.mcgill.ca/gradapplicants/program/computer-science-msc",
+          "covers": "Central programme listing also gives 15 December"
         }
       ],
-      "verifiedOn": "2026-11-28"
+      "verifiedOn": "2026-11-29"
     },
     {
       "slug": "mcgill-university-information-studies",
@@ -5287,14 +5311,14 @@
       "degree": "MISt",
       "discipline": "Information Systems",
       "durationMonths": 24,
-      "credits": null,
+      "credits": 48,
       "language": "English",
       "englishRequirement": "Where required, IELTS overall 7.5 and at least 7.5 in writing.",
-      "tuitionNote": null,
+      "tuitionNote": "The Fall/Winter 2026–27 table lists CAD 1,094.42 per credit in international non-thesis tuition for new Fall 2026 entrants before other fees. Fall 2028 rates are pending.",
       "deadlineNote": "Published recurring deadline for international applicants: 15 January. Autumn 2028 dates and requirements are pending.",
       "url": "https://www.mcgill.ca/sis/programs/mist",
-      "academicRequirement": "Recognised bachelor’s with at least a B standing and the programme’s other application requirements.",
-      "applicationFeeNote": null,
+      "academicRequirement": "Recognised bachelor’s with normally at least a B, upper-second-class standing or 3.0/4.0 where applicable. The School evaluates international degree equivalency and does not require GRE scores.",
+      "applicationFeeNote": "McGill listed a non-refundable CAD 139.63 application fee for Fall 2026. Confirm the charge for Fall 2028.",
       "documentsNote": "Submit academic records, required references and the statement and English evidence requested by the school.",
       "researchNote": "The professional programme includes pathways in information management, knowledge management and related fields.",
       "applicationUrl": "https://www.mcgill.ca/sis/programs/mist/admissions",
@@ -5317,9 +5341,25 @@
         {
           "url": "https://mccallmacbainscholars.org/apply/",
           "covers": "Award scope and applicable cycle"
+        },
+        {
+          "url": "https://www.mcgill.ca/sis/programs/mist/requirements",
+          "covers": "Both MISt options require 48 credits"
+        },
+        {
+          "url": "https://www.mcgill.ca/sis/programs/mist/tuition",
+          "covers": "Programme fee guidance and international fee status"
+        },
+        {
+          "url": "https://www.mcgill.ca/student-accounts/tuition-fees/tuition-and-fees-tables-and-rates/tuition-rates-information/graduate-studies-tuition-rates-fallwinter-2026-27",
+          "covers": "Published international non-thesis tuition for new Fall 2026 entrants"
+        },
+        {
+          "url": "https://www.mcgill.ca/gradapplicants/how-apply/you-apply-mcgill",
+          "covers": "Fall 2026 application fee reference"
         }
       ],
-      "verifiedOn": "2026-11-28"
+      "verifiedOn": "2026-11-29"
     },
     {
       "slug": "university-of-queensland-data-science",

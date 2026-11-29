@@ -823,7 +823,20 @@
       "admissionsUrl": "https://www.du.se/en/study-at-du/",
       "fundingUrl": "https://www.du.se/scholarships",
       "rorId": null,
-      "rankings": [],
+      "rankings": [
+        {
+          "license": "link-only",
+          "rank": null,
+          "provider": "QS",
+          "edition": "Sustainability 2026",
+          "year": 2026,
+          "category": "Sustainability",
+          "url": "https://www.topuniversities.com/universities/dalarna-university",
+          "verifiedOn": "2026-11-29",
+          "licenseUrl": "https://www.topuniversities.com/terms-conditions",
+          "basis": "Official publisher profile for the Sustainability edition."
+        }
+      ],
       "sources": [
         {
           "url": "https://www.du.se/en/study-at-du/",
@@ -834,7 +847,7 @@
           "covers": "Institution scholarship"
         }
       ],
-      "verifiedOn": "2026-11-28",
+      "verifiedOn": "2026-11-29",
       "scholarshipSlugs": [
         "dalarna-first-scholarship"
       ]
@@ -867,7 +880,20 @@
       "admissionsUrl": "https://www.hh.se/english/education/apply-to-halmstad-university.html",
       "fundingUrl": "https://www.hh.se/english/education/apply-to-halmstad-university/scholarships.html",
       "rorId": null,
-      "rankings": [],
+      "rankings": [
+        {
+          "license": "link-only",
+          "rank": null,
+          "provider": "QS",
+          "edition": "Sustainability 2026",
+          "year": 2026,
+          "category": "Sustainability",
+          "url": "https://www.topuniversities.com/universities/halmstad-university",
+          "verifiedOn": "2026-11-29",
+          "licenseUrl": "https://www.topuniversities.com/terms-conditions",
+          "basis": "Official publisher profile for the Sustainability edition."
+        }
+      ],
       "sources": [
         {
           "url": "https://www.hh.se/english/education/apply-to-halmstad-university.html",
@@ -878,7 +904,7 @@
           "covers": "Institution scholarship"
         }
       ],
-      "verifiedOn": "2026-11-28",
+      "verifiedOn": "2026-11-29",
       "scholarshipSlugs": [
         "halmstad-university-scholarship"
       ]
