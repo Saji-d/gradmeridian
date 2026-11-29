@@ -3365,21 +3365,21 @@
      "label": "Visa application (MRV) fee, F category",
      "amount": 185,
      "currency": "USD",
-     "sourceUrl": "https://www.ustraveldocs.com/bd/en/step-3"
+     "sourceUrl": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html"
     },
     {
      "applies": "spouse",
      "label": "Visa application (MRV) fee, F category (each applicant pays)",
      "amount": 185,
      "currency": "USD",
-     "sourceUrl": "https://www.ustraveldocs.com/bd/en/step-3"
+     "sourceUrl": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html"
     }
    ],
    "processing": [
     {
      "applies": "both",
-     "text": "Dhaka interview wait times are published through the appointment system and travel.state.gov; they could not be read. No figure recorded. Administrative processing can add time.",
-     "sourceUrl": "https://www.ustraveldocs.com/bd/en/step-4"
+     "text": "Check the U.S. Department of State table for current Dhaka interview wait times. Administrative processing can add time.",
+     "sourceUrl": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html"
     }
    ],
    "insurance": null,
