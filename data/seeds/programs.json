@@ -4053,7 +4053,7 @@
       "durationMonths": 24,
       "credits": 120,
       "language": "English",
-      "englishRequirement": "2025/26 Computing Science regulations: IELTS Academic 6.5 overall, at least 6.0 for each section and 6.5 in writing.",
+      "englishRequirement": "2026/27 Computing Science regulations: IELTS Academic 6.5 overall, at least 6.0 for each section and 6.5 in writing.",
       "tuitionNote": "2027/28 example for the Data Science and AI specialisation: EUR 19,555 institutional tuition for non-EEA students.",
       "deadlineNote": "Review the start date and international deadline for the chosen Computing Science specialisation. Autumn 2028 dates and requirements are pending.",
       "url": "https://www.ru.nl/en/education/masters/computing-science",
@@ -4083,8 +4083,8 @@
           "covers": "2027/28 tuition"
         },
         {
-          "url": "https://www.ru.nl/sites/default/files/2025-08/20250806-oer-25-26-ma-computing-science_eng-gb.pdf",
-          "covers": "2025/26 language regulations"
+          "url": "https://www.ru.nl/sites/default/files/2026-09/20260814-oer-26-27-ma-computing-science_eng-gb-juiste-tabellen.pdf",
+          "covers": "2026/27 language regulations"
         },
         {
           "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
@@ -4239,8 +4239,12 @@
           "covers": "Official degree, curriculum and programme scope"
         },
         {
-          "url": "https://www.uva.nl/en/masters/masters-programmes/information-studies/application-and-admission",
-          "covers": "Academic admission, language evidence and application process"
+          "url": "https://www.uva.nl/en/masters/masters-programmes/data-science/application-and-admission",
+          "covers": "Data Science track admission and application"
+        },
+        {
+          "url": "https://www.uva.nl/en/masters/masters-programmes/information-studies-human-computer-interaction/application-and-admission",
+          "covers": "Human-Computer Interaction track admission and application"
         },
         {
           "url": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees",
@@ -4280,7 +4284,7 @@
           "covers": "International admissions"
         },
         {
-          "url": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/non-dutch-qualification/language-requirements",
+          "url": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/non-dutch-qualification/language-requirement?lang=en",
           "covers": "Language testing"
         },
         {
@@ -4325,7 +4329,7 @@
           "covers": "International admissions"
         },
         {
-          "url": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/non-dutch-qualification/language-requirements",
+          "url": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/non-dutch-qualification/language-requirement?lang=en",
           "covers": "Language testing"
         },
         {
@@ -5739,7 +5743,7 @@
       "applicationFeeNote": null,
       "documentsNote": "Submit the research application with prior academic evidence and the school’s required proposal and supervision documentation.",
       "researchNote": "Two-year supervised computing research degree with a research thesis.",
-      "applicationUrl": "https://study.anu.edu.au/apply/research-applications",
+      "applicationUrl": "https://study.anu.edu.au/apply/postgraduate-research",
       "scholarshipSlugs": [
         "anu-university-research-scholarship"
       ],
