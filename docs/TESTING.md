@@ -10,7 +10,7 @@ With dependencies installed, use each development command from the repository ro
 | `pnpm test` | Application unit tests |
 | `pnpm audit` | Dependency audit |
 | `pnpm build` | Production build |
-| `pnpm test:e2e` | Browser smoke tests against the production build (uses installed Google Chrome locally; CI installs Playwright Chromium) |
+| `pnpm test:e2e` | Browser smoke tests against the production build (uses installed Google Chrome locally and in CI) |
 | `python3 -m workers --source erasmus-plus` | JSON structure, evidence references and offline fetch plan |
 | `python3 -m unittest discover -s workers/tests -v` | Offline fixtures for registry, seed validation and fetch restrictions |
 | `./scripts/check-migrations.sh` | Applies migrations in throwaway PostgreSQL 17 and checks RLS, privileges, repeat import and retained cycles |
@@ -61,7 +61,7 @@ OWNER_TEST_BEFORE_PLANNER_MIGRATION=1 pnpm test:e2e tests/owner.spec.ts -g 'prot
 
 ## Local browser suite
 
-Local browser tests run on installed Google Chrome (`channel: "chrome"` in `playwright.config.ts`); Firefox and WebKit checks are no longer run locally, and CI uses Playwright's bundled Chromium. Run the focused workspace suites against a production build in the isolated copy:
+Local browser tests run on installed Google Chrome (`channel: "chrome"` in `playwright.config.ts`); CI also uses the runner's installed Google Chrome. Run the focused workspace suites against a production build in the isolated copy:
 
 ```bash
 pnpm test:e2e tests/accessibility.spec.ts tests/academic.spec.ts tests/applications.spec.ts tests/ielts.spec.ts
