@@ -13,20 +13,26 @@ function counts(items: Scholarship[], category: (item: Scholarship) => string | 
   return [...grouped];
 }
 
-function Breakdown({ rows, facet, label, total }: {
+function Breakdown({ rows, facet, label, total, className }: {
+  className?: string;
   rows: [string, number][];
   facet: string;
   label: (value: string) => string;
   total?: number;
 }) {
   const scale = total ?? Math.max(...rows.map(([, count]) => count));
-  return <ul className="chart-breakdown">{rows.map(([value, count]) => <li key={value}>
+  return <ul className={`chart-breakdown ${className ?? ""}`}>{rows.map(([value, count]) => <li key={value}>
     <Link prefetch={false} href={`/scholarships?${new URLSearchParams({ [facet]: value })}`}>
       <span>{label(value)}</span><strong>{count}<span className="sr-only"> {count === 1 ? "award" : "awards"}</span></strong>
-      <svg viewBox={`0 0 ${scale} 1`} preserveAspectRatio="none" aria-hidden="true">
-        <rect className="chart-track" width={scale} height={1} />
-        <rect className="chart-fill" width={count} height={1} />
-      </svg>
+      {className === "chart-columns"
+        ? <svg viewBox={`0 0 1 ${scale}`} preserveAspectRatio="none" aria-hidden="true">
+          <rect className="chart-track" width={1} height={scale} />
+          <rect className="chart-fill" y={scale - count} width={1} height={count} />
+        </svg>
+        : <svg viewBox={`0 0 ${scale} 1`} preserveAspectRatio="none" aria-hidden="true">
+          <rect className="chart-track" width={scale} height={1} />
+          <rect className="chart-fill" width={count} height={1} />
+        </svg>}
     </Link>
   </li>)}</ul>;
 }
@@ -49,13 +55,13 @@ export function CatalogueSummary({ items, now }: { items: Scholarship[]; now: Da
         <h3>Upcoming deadlines by month</h3>
         <p>{undated ? `${undated} ${undated === 1 ? "award has" : "awards have"} no recorded closing date.`
           : "All published awards have a recorded closing date."}</p>
-        {months.length > 0 ? <Breakdown rows={months} facet="month" label={(value) => monthName(value, "short")} />
+        {months.length > 0 ? <Breakdown className="chart-columns" rows={months} facet="month" label={(value) => monthName(value, "short")} />
           : <p>No upcoming deadlines are recorded.</p>}
       </section>
       <section className="surface-register">
         <h3>Funding breakdown</h3>
         <p>Share of published awards by funding type.</p>
-        <Breakdown rows={funding} facet="funding" label={fundingLabel} total={items.length} />
+        <Breakdown className="chart-chips" rows={funding} facet="funding" label={fundingLabel} total={items.length} />
       </section>
       <section className="surface-register">
         <h3>Top destinations</h3>
