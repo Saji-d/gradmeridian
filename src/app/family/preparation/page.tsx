@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { Heading } from "@/components/editorial";
+import { CountryArt } from "@/components/art";
+import { OpenFromHash } from "@/components/open-from-hash";
 import { guides, reviewedOn } from "./guides";
 
 export const metadata = { title: "Country preparation guides" };
@@ -8,6 +10,7 @@ export default function PreparationPage() {
   return <>
     <Heading title="Country preparation guides" date={reviewedOn}
       description="Plan a 2028 computing master’s from Bangladesh with your spouse. Recheck the linked permit rules, fees and deadlines before applying. 2028 requirements remain pending where authorities have yet to publish them." />
+    <OpenFromHash />
     <nav className="chips" aria-label="Preparation destinations">
       {guides.map(({ country, code }) => <a className="chip" href={`#${code}`} key={code}>{country}</a>)}
     </nav>
@@ -21,8 +24,10 @@ export default function PreparationPage() {
       </ol>
     </section>
     <div className="awards family-ledger">
-      {guides.map(({ country, code, steps }) => <article className="award" id={code} key={code}>
-        <h2 className="award-title">{country}</h2>
+      {guides.map(({ country, code, steps }, index) => <article className="award guide" id={code} key={code}>
+        <header><CountryArt code={code} /><h2 className="award-title">{country}</h2></header>
+        <details open={index === 0}>
+        <summary>{steps.length} steps<span className="sr-only"> for {country}</span></summary>
         <p className="workspace-links">
           <Link href={`/programs?country=${code}`}>Programmes</Link>
           <Link href={`/family#${code}`}>Spouse evidence</Link>
@@ -34,6 +39,7 @@ export default function PreparationPage() {
             <ul className="sources">{sources.map(([label, url]) => <li key={url}><a href={url}>{label}</a></li>)}</ul>
           </li>)}
         </ol>
+        </details>
       </article>)}
     </div>
   </>;
