@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { dhakaDate } from "@/lib/format-date";
 import { useUnsavedWarning } from "@/features/workspace/unsaved";
@@ -11,17 +11,18 @@ import { useStudyRecord } from "./study";
 function MockClock({ deadline, expire }: { deadline: number; expire: () => void }) {
   const [remaining, setRemaining] = useState(() => Math.max(0, Math.ceil((deadline - Date.now()) / 1000)));
 
+  const onExpire = useEffectEvent(expire);
   useEffect(() => {
     const interval = window.setInterval(() => {
       const seconds = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
       setRemaining(seconds);
       if (!seconds) {
         window.clearInterval(interval);
-        expire();
+        onExpire();
       }
     }, 250);
     return () => window.clearInterval(interval);
-  }, [deadline, expire]);
+  }, [deadline]);
 
   return <p role="timer" aria-label="Time remaining">{Math.floor(remaining / 60)}:{String(remaining % 60).padStart(2, "0")}</p>;
 }
@@ -70,13 +71,13 @@ export function FullMockAttempt({ mock }: { mock: FullMock }) {
     requestAnimationFrame(() => submitHeading.current?.focus());
   }
 
-  const submit = useCallback(() => {
+  function submit() {
     audio.current?.pause();
     const now = Date.now();
     setFinish(Math.min(deadline, now));
     setTimedOut(now >= deadline);
     requestAnimationFrame(() => resultHeading.current?.focus());
-  }, [deadline]);
+  }
 
   function reset() {
     setStart(0);
