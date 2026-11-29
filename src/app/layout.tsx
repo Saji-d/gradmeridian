@@ -7,10 +7,9 @@ import { AccountData, AccountNotice } from "@/features/sync/account";
 import "./globals.css";
 import "./workbench.css";
 import "./checkpoint.css";
+import "./experience.css";
 
 const body = localFont({ src: "./fonts/dm-sans.woff2", weight: "100 1000", variable: "--font-body" });
-
-const display = localFont({ src: "./fonts/source-serif-4.woff2", weight: "200 900", variable: "--font-editorial" });
 
 export const metadata: Metadata = {
   title: { default: "GradMeridian", template: "%s | GradMeridian" },
@@ -25,7 +24,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
   // Only whether a session exists. Records are fetched after mounting and are never part of the page markup.
   const jar = await cookies();
   const signedIn = jar.has(accessCookie) || jar.has(refreshCookie);
-  return <html lang="en" className={`${body.variable} ${display.variable}`} suppressHydrationWarning>
+  return <html lang="en" className={body.variable} suppressHydrationWarning>
     <head><script nonce={nonce} dangerouslySetInnerHTML={{ __html: themeScript }} /></head>
     <body><AccountData signedIn={signedIn}><Shell><AccountNotice />{children}</Shell></AccountData></body>
   </html>;

@@ -31,10 +31,13 @@ function toggleTheme(event: React.MouseEvent<HTMLButtonElement>) {
   const { x, y, width, height } = event.currentTarget.getBoundingClientRect();
   const centre = `${x + width / 2}px ${y + height / 2}px`;
   const radius = Math.hypot(window.innerWidth, window.innerHeight);
+  // Clips the incoming snapshot before its first frame, so the new theme never flashes in full.
+  // Set through the CSSOM, which the content security policy allows.
+  root.style.setProperty("--theme-origin", `circle(0px at ${centre})`);
   const transition = document.startViewTransition({ update: apply, types: ["theme"] });
   void transition.ready.then(() => {
-    root.animate({ clipPath: [`circle(0 at ${centre})`, `circle(${radius}px at ${centre})`] }, {
-      duration: 420, easing: "cubic-bezier(.22, .65, .26, 1)",
+    root.animate({ clipPath: [`circle(0px at ${centre})`, `circle(${radius}px at ${centre})`] }, {
+      duration: 600, easing: "cubic-bezier(.65, 0, .35, 1)", fill: "forwards",
       pseudoElement: "::view-transition-new(root)",
     });
   }).catch(() => { /* A superseded transition still applies the theme. */ });
