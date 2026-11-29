@@ -155,6 +155,7 @@ export function IeltsSkill({ skill }: { skill: "listening" | "reading" | "writin
 
   return <>
     <Heading title={humanize(skill)} description="IELTS Academic test format and practice resources." date={format.verifiedOn} />
+    {(skill === "listening" || skill === "reading") && <p><Link className="standalone" href={`/ielts/mock-tests/${skill}`}>Take the full-length {skill} mock</Link></p>}
     <div className="practical-layout">
       {(skill === "listening" || skill === "reading") && <ObjectivePractice key={skill} skill={skill} />}
       {skill === "writing" && <WritingPractice />}
@@ -176,6 +177,11 @@ export const libraryTitles = { resources: "Resource library", "mock-tests": "Moc
 export function IeltsLibrary({ section, query = {} }: { section: keyof typeof libraryTitles; query?: Query }) {
   if (section === "mock-tests") return <>
     <Heading title={libraryTitles[section]} description="Use the provider links to find practice tests and see what each offers for timing, access and feedback." date={mocks.verifiedOn} />
+    <section className="workspace-panel" aria-label="Original full-length mocks">
+      <h2>Full-length unofficial practice</h2>
+      <p><Link className="standalone" href="/ielts/mock-tests/listening">Listening mock · 30 minutes</Link></p>
+      <p><Link className="standalone" href="/ielts/mock-tests/reading">Academic Reading mock · 60 minutes</Link></p>
+    </section>
     <p className="notice"><Link href="/ielts/progress">Log results from a practice test</Link></p>
     <Library path="/ielts/mock-tests" noun={["mock test", "mock tests"]} items={mocks.items} query={query}
       describe={(item) => ({ text: `${item.name} ${item.provider} ${item.scoring}`, skills: item.modules,

@@ -147,7 +147,7 @@ function SpeakingMock() {
 export function TimedMocks() {
   return <section className="detail-section workspace-narrow">
     <h2>GradMeridian timed practice</h2>
-    <p>Original, unofficial mock sections for Academic Writing and Speaking. Use the official provider links for full Listening and Reading practice.</p>
+    <p>Original, unofficial mock sections for Academic Writing and Speaking.</p>
     <details className="workspace-panel"><summary>Academic Writing mock · 60 minutes</summary><WritingMock /></details>
     <details className="workspace-panel"><summary>Speaking mock · 11–14 minutes</summary><SpeakingMock /></details>
   </section>;
