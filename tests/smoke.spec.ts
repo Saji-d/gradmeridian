@@ -17,7 +17,7 @@ test("browses verified data, filters, theme and IELTS from the production build"
   expect(nonce).toBeTruthy();
   expect(await page.locator("head script").first().evaluate((script: HTMLScriptElement) => script.nonce)).toBe(nonce);
   expect(response?.headers()["permissions-policy"]).toContain("microphone=(self)");
-  await expect(page.getByRole("heading", { name: "Study Abroad workspace" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Your 2028 journey" })).toBeVisible();
 
   await page.getByRole("button", { name: "Switch color theme" }).click();
   await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
@@ -33,6 +33,7 @@ test("browses verified data, filters, theme and IELTS from the production build"
   await page.getByRole("button", { name: "Apply filters" }).click();
   await expect(page).toHaveURL(/country=DE/);
   await page.getByRole("link", { name: /Development-Related Postgraduate Courses/ }).click();
+  await page.getByRole("tab", { name: "Verification" }).click();
   await expect(page.getByRole("heading", { name: "Verification gaps" })).toBeVisible();
   const sources = page.locator("details#verification");
   await expect(sources.getByRole("heading", { name: "Sources" })).toBeHidden();

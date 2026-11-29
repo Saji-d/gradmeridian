@@ -13,6 +13,7 @@ for (const width of [390, 1280]) {
     await expect(page.getByText("Catalogue cycle: 2027/28", { exact: true })).toBeVisible();
     await page.getByRole("link", { name: /Chevening Scholarships/ }).click();
     const preparation = page.locator("#intake-preparation");
+    await page.getByRole("tab", { name: "2028 prep" }).click();
     if (process.env.OWNER_TEST_INTAKE !== "1") await expect(preparation.getByText("Tentative 2028 window.")).toBeVisible();
     await expect(preparation.getByText("September or October 2027", { exact: true })).toBeVisible();
     const bookmark = page.getByRole("button", { name: /Bookmark Chevening/ });
@@ -31,6 +32,7 @@ test("keeps a reviewed cycle read only in the guest browser that dismissed it", 
   test.skip(process.env.OWNER_TEST_INTAKE !== "1", "Requires the disposable intake announcement fixture.");
   await page.goto("/scholarships/chevening-bangladesh");
   const preparation = page.locator("#intake-preparation");
+  await page.getByRole("tab", { name: "2028 prep" }).click();
   await expect(preparation.getByText("Official 2028 application window published.")).toBeVisible();
   await expect(preparation.getByText("Tentative 2028 window.")).toHaveCount(0);
   await page.getByRole("button", { name: /Bookmark Chevening/ }).click();

@@ -76,6 +76,7 @@ test("jumps to a record from the keyboard and never overflows a phone", async ({
   await input.press("Enter");
   await expect(page).toHaveURL(/\/scholarships\/daad/);
   await expect(page.getByRole("dialog")).toBeHidden();
+  await page.getByRole("tab", { name: "Spouse & visa" }).click();
   await expect(page.getByRole("heading", { name: "Spouse, visa and costs" })).toBeVisible();
   await expect(page.getByRole("navigation", { name: "Breadcrumb" })).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);

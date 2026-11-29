@@ -26,3 +26,11 @@ This inventory follows the filesystem routes, the catch-all page, and the naviga
 - The dashboard pairs search and personal work with an upcoming-deadline rail. The scholarship explorer keeps common filters one click away and groups each record around funding, access and cost. The award dossier uses a section rail and puts deadlines and household uncertainty in the summary.
 - IELTS puts genuine next practice beside four skill entry points. Format, band labels and sources remain available below. Keep this same hierarchy at narrow widths.
 - The reference uses a compact header and a localized theme reveal. Use the native View Transition API with a short reveal from the GradMeridian theme button, plus immediate changes for reduced motion and unsupported browsers.
+
+## Round 2 refinement (owner feedback, not yet approved)
+
+- One sans family (DM Sans); Source Serif removed. Neutral paper and charcoal surfaces; teal and purple only as accents.
+- Dashboard: 2028 planning timeline (a guide, not published dates), milestones from saved records, shortcut grid, deadline tiles, column chart.
+- Explorer: three headline figures, access chips, one-line restriction flags with full text under Details & sources, card or list view.
+- Award detail: overview tiles and tabbed sections. IELTS: pathway journey, daily goal from logged minutes, per-skill activity, tool tiles.
+- Theme: circular reveal from the toggle, 600 ms, matching the reference's timing; skipped for reduced motion and unsupported browsers.

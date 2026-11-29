@@ -36,6 +36,7 @@ test("compares spouse rules, filters strictly and links them from scholarships",
   await page.goto("/scholarships?country=DE");
   await expect(page.getByRole("article").first().getByText(/Spouse (can apply|allowed|visa)/)).toBeVisible();
   await page.getByRole("article").first().getByRole("link").first().click();
+  await page.getByRole("tab", { name: "Spouse & visa" }).click();
   await expect(page.getByRole("heading", { name: "Spouse, visa and costs" })).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
 });
