@@ -6,9 +6,15 @@ test("shows key facts on each scholarship and filters from chips and the deadlin
   const first = page.getByRole("article").first();
   await expect(first.getByRole("heading")).toBeInViewport();
   for (const label of ["Funding", "Tuition covered", "Bangladeshi applicants", "University application fee",
-    "Scholarship application fee", "Sources checked"]) {
+    "Scholarship application fee"]) {
     await expect(first.getByText(label, { exact: true })).toBeVisible();
   }
+  const evidence = first.locator(".award-evidence");
+  await expect(evidence.getByText("Sources checked", { exact: true })).toBeHidden();
+  await evidence.locator("summary").click();
+  await expect(evidence.getByText("Sources checked", { exact: true })).toBeVisible();
+  await evidence.locator("summary").click();
+
   // Unknown costs are never shown as free.
   await expect(first.getByText(/\bfree\b/i)).toHaveCount(0);
 

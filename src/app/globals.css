@@ -9,20 +9,26 @@
   --color-muted: var(--soft);
 }
 
-/* Neutral surfaces, indigo actions and distinct semantic status colours. */
+/* Neutral surfaces, module accents and distinct semantic status colours. */
 :root {
   color-scheme: light;
   --font-display: var(--font-body);
-  --paper: #f8f9fc;
+  --paper: #f3f6f5;
   --surface: #ffffff;
-  --ink: #202638;
-  --subtle: #515a6d;
-  --primary: #5546bd;
-  --primary-foreground: #ffffff;
-  --soft: #eef0f5;
-  --line: #e0e4ec;
-  --control: #798398;
-  --focus: #5546bd;
+  --ink: #182f30;
+  --subtle: #4d6262;
+  --line: #d6e1de;
+  --control: #6e8581;
+  --soft: #e6eeeb;
+  --study-action: #155c50;
+  --study-on-action: #ffffff;
+  --study-panel: #dceee7;
+  --academy-action: #684786;
+  --academy-on-action: #ffffff;
+  --academy-panel: #efe7f6;
+  --primary: var(--study-action);
+  --primary-foreground: var(--study-on-action);
+  --focus: var(--primary);
   --open: #0b6b49;
   --open-soft: #ddf3e9;
   --soon: #8a4b00;
@@ -41,16 +47,19 @@
 
 @utility theme-dark {
   color-scheme: dark;
-  --paper: #101218;
-  --surface: #191d27;
-  --ink: #f1f3f9;
-  --subtle: #b8c1d2;
-  --primary: #b2a7ff;
-  --primary-foreground: #18142d;
-  --soft: #232936;
-  --line: #353d4d;
-  --control: #8994aa;
-  --focus: #b2a7ff;
+  --paper: #141e20;
+  --surface: #1c292b;
+  --ink: #e8f2ef;
+  --subtle: #b3c7c4;
+  --line: #354947;
+  --control: #8ea7a3;
+  --soft: #273938;
+  --study-action: #9bdbc7;
+  --study-on-action: #112d25;
+  --study-panel: #203e38;
+  --academy-action: #e3bdf8;
+  --academy-on-action: #31233f;
+  --academy-panel: #392f48;
   --open: #74dcb0;
   --open-soft: #12352c;
   --soon: #ffc566;

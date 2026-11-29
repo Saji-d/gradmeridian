@@ -92,14 +92,8 @@ export function IeltsOverview() {
   return <div className="academy-home checkpoint">
     <Heading title="IELTS Academy" description="Practice for the IELTS Academic test." />
     <div className="academy-studio">
-      <div className="academy-practice">
-        <NextPractice />
-        <nav className="academy-paths" aria-label="Courses and mocks">
-          <Link href="/ielts/pathway"><BookOpen size={20} aria-hidden="true" /><span>Learning pathway</span><ArrowRight size={16} aria-hidden="true" /></Link>
-          <Link href="/ielts/mock-tests?access=free&type=official"><Timer size={20} aria-hidden="true" /><span>Free official mock tests</span><ArrowRight size={16} aria-hidden="true" /></Link>
-        </nav>
-      </div>
-      <section aria-labelledby="practice-skills">
+      <NextPractice />
+      <section className="academy-selection" aria-labelledby="practice-skills">
         <h2 id="practice-skills">Choose a skill</h2>
         <div className="academy-skills">
           {skillNav.map(({ href, label, icon: Icon, id }) => {
@@ -113,6 +107,10 @@ export function IeltsOverview() {
           })}
         </div>
       </section>
+      <nav className="academy-paths" aria-label="Courses and mocks">
+        <Link href="/ielts/pathway"><BookOpen size={20} aria-hidden="true" /><span>Open the learning pathway</span><ArrowRight size={16} aria-hidden="true" /></Link>
+        <Link href="/ielts/mock-tests?access=free&type=official"><Timer size={20} aria-hidden="true" /><span>Free official mock tests</span><ArrowRight size={16} aria-hidden="true" /></Link>
+      </nav>
     </div>
     <section className="academy-library"><h2>Study and practice</h2>
       <nav className="library-links" aria-label="Study tools">

@@ -21,7 +21,8 @@ function toggleTheme(event: React.MouseEvent<HTMLButtonElement>) {
       // The theme remains usable when browser storage is unavailable.
     }
   };
-  if (!document.startViewTransition || root.dataset.motion === "reduced"
+  if (!document.startViewTransition || !CSS.supports("selector(:active-view-transition-type(theme))")
+    || root.dataset.motion === "reduced"
     || window.matchMedia("(prefers-reduced-motion: reduce)").matches
     || window.matchMedia("(forced-colors: active)").matches) {
     apply();

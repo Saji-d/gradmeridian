@@ -54,8 +54,8 @@ export function ScholarshipCard({ item, now, universities, showCycle = false }: 
       <Fact label="Tuition covered" value={tuitionText(funding)} />
       <Fact label="Stipend" value={stipendText(funding)} />
       <Fact label="Bangladeshi applicants" value={item.bangladeshEligibility && eligibilityLabel(item.bangladeshEligibility)} />
-      <Fact label="University fee" value={feeText(universityFee)} />
-      <Fact label="Scholarship fee" value={feeText(funding.scholarshipApplicationFee)} />
+      <Fact label="University application fee" value={feeText(universityFee)} />
+      <Fact label="Scholarship application fee" value={feeText(funding.scholarshipApplicationFee)} />
     </dl>
     <div className="award-footer">
       {spouse ? <FamilySummary record={spouse} compact /> : <p className="award-status"><span className="pill">Spouse visa not researched</span></p>}

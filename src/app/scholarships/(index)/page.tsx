@@ -143,6 +143,15 @@ export default async function ScholarshipList({ searchParams }: {
   </>;
   const preparing = params.get("prepare") === "2028";
   const listing = <section className="award-results" key={pageLink(page)} aria-label="Scholarship search results">
+    <nav className="funding-shortcuts" aria-label="Popular scholarship filters">
+      <Link className="chip" href={withFilter("prepare", preparing ? null : "2028")} aria-current={preparing ? "page" : undefined}>2028 Intake Preparation</Link>
+      {quick.filter(([name]) => ["funding", "window", "bangladesh"].includes(name)).map(([name, value, label]) => {
+        const selected = params.get(name) === value;
+        return <Link key={name} className="chip" href={withFilter(name, selected ? null : value)}
+          aria-current={selected ? "true" : undefined}>{selected && <Check size={14} aria-hidden="true" />}{label}</Link>;
+      })}
+      <Link className="chip" href="/scholarships/family-shortlist">Spouse shortlist</Link>
+    </nav>
     <div className="section-heading results"><h2>{total} {total === 1 ? "scholarship" : "scholarships"}</h2>
       <p className="muted results-note">Closed cycles are listed last.</p>
       <Link href="/compare">Compare saved awards</Link>
@@ -169,15 +178,6 @@ export default async function ScholarshipList({ searchParams }: {
       : undefined} date={catalog.verifiedOn ?? undefined} />
     <SnapshotNotice />
     {preparing && <IntakeTimeline />}
-    <nav className="funding-shortcuts" aria-label="Popular scholarship filters">
-      <Link className="chip" href={withFilter("prepare", preparing ? null : "2028")} aria-current={preparing ? "page" : undefined}>2028 Intake Preparation</Link>
-      {quick.slice(0, 3).map(([name, value, label]) => {
-        const selected = params.get(name) === value;
-        return <Link key={name} className="chip" href={withFilter(name, selected ? null : value)}
-          aria-current={selected ? "true" : undefined}>{selected && <Check size={14} aria-hidden="true" />}{label}</Link>;
-      })}
-      <Link className="chip" href="/scholarships/family-shortlist">Spouse-friendly shortlist</Link>
-    </nav>
     {owner.state === "error" ? <>
       <p role="status">Your account profile is unavailable. Try again later, or <Link href="/owner" prefetch={false}>manage sign-in</Link>.</p>
       <div className="search-workbench"><ExplorerFilters path="/scholarships" query={Object.fromEntries(params)} sortable>{filterControls}</ExplorerFilters>{listing}</div>
