@@ -173,10 +173,10 @@ export function IeltsSkill({ skill }: { skill: "listening" | "reading" | "writin
       {skill === "writing" && <WritingPractice />}
       {skill === "speaking" && <SpeakingPractice />}
       <aside aria-label="Test guidance">
-        <section className="detail-section"><h2>Test structure</h2><TextList items={skillFormat.structure} /></section>
-        <section className="detail-section"><h2>Question types</h2><TextList items={skillFormat.questionTypes} /></section>
-        <section className="detail-section"><h2>Scoring</h2><p>{skillFormat.scoringNotes}</p></section>
-        <section className="detail-section"><h2>Practice routine</h2><TextList items={lessons[skill]} /></section>
+        <details className="guide-fold" open><summary><h2>Test structure</h2></summary><TextList items={skillFormat.structure} /></details>
+        <details className="guide-fold"><summary><h2>Question types</h2></summary><TextList items={skillFormat.questionTypes} /></details>
+        <details className="guide-fold"><summary><h2>Scoring</h2></summary><p>{skillFormat.scoringNotes}</p></details>
+        <details className="guide-fold"><summary><h2>Practice routine</h2></summary><TextList items={lessons[skill]} /></details>
       </aside>
     </div>
     <section className="detail-section"><h2>Practice resources</h2><ResourceList nested items={resources.items.filter((item) => item.module === skill)} /></section>
