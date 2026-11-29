@@ -4,7 +4,7 @@ import { ProfileStorage } from "@/features/profile/storage";
 import { ExplorerFilters } from "@/components/explorer-filters";
 import { CatalogueCheck } from "@/features/profile/catalogue-check";
 import Link from "next/link";
-import { ArrowRight, Check, X } from "lucide-react";
+import { ArrowRight, Check, LayoutGrid, Rows3, X } from "lucide-react";
 import { Heading } from "@/components/editorial";
 import { ScholarshipCard } from "@/components/scholarship-card";
 import { SnapshotNotice } from "@/components/snapshot-notice";
@@ -45,6 +45,8 @@ export default async function ScholarshipList({ searchParams }: {
     }
     return { name, label, display, options };
   });
+  const view = raw.view === "list" ? "list" : "cards";
+  if (view === "list") params.set("view", view);
   if (typeof raw.page === "string") params.set("page", raw.page);
   const { total, page, pages, items } = searchScholarships(catalog.items, params, now);
   function pageLink(number: number) {
@@ -138,6 +140,7 @@ export default async function ScholarshipList({ searchParams }: {
           </details>;
         })}
       </div>
+      {view === "list" && <input type="hidden" name="view" value="list" />}
       {params.has("region") && <input type="hidden" name="region" value={params.get("region")!} />}
     </form>
   </>;
@@ -155,13 +158,17 @@ export default async function ScholarshipList({ searchParams }: {
     <div className="section-heading results"><h2>{total} {total === 1 ? "scholarship" : "scholarships"}</h2>
       <p className="muted results-note">Closed cycles are listed last.</p>
       <Link href="/compare">Compare saved awards</Link>
+      <span className="view-switch" role="group" aria-label="Result layout">
+        <Link href={withFilter("view", null)} scroll={false} aria-current={view === "cards" ? "true" : undefined}><LayoutGrid size={16} aria-hidden="true" />Cards</Link>
+        <Link href={withFilter("view", "list")} scroll={false} aria-current={view === "list" ? "true" : undefined}><Rows3 size={16} aria-hidden="true" />List</Link>
+      </span>
     </div>
     {active.length > 0 && <ul className="chips" aria-label="Active filters">{active.map(({ name, text }) =>
       <li key={name}><Link className="chip" prefetch={false} href={withFilter(name, null)}>
         <span className="sr-only">Remove filter </span>{text} <X size={14} aria-hidden="true" /></Link></li>)}
       <li><Link className="chip" href="/scholarships">Clear all filters</Link></li>
     </ul>}
-    {items.length ? <div className="awards">{items.map((item) => <ScholarshipCard key={item.slug} item={item} now={now} showCycle={preparing}
+    {items.length ? <div className={view === "list" ? "awards awards-list" : "awards"}>{items.map((item) => <ScholarshipCard key={item.slug} item={item} now={now} showCycle={preparing}
       universities={universities.filter((entry) => entry.scholarshipSlugs.includes(item.slug)).map(({ slug, name }) => ({ slug, name }))} />)}</div>
       : <p className="empty">{catalog.items.length
         ? "No scholarships match these filters. Try a different search or clear the filters."
