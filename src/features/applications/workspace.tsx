@@ -52,6 +52,11 @@ export function ApplicationsWorkspace({ page, id: legacyId }: { page: Page; id?:
           : <Link key={route} className="chip" href={`/${route}`} aria-current={page === route ? "page" : undefined}>{label}</Link>)}
     </nav>
     <div className="workspace-body">
+    {page === "applications" && !id && <ol className="pipeline" aria-label="Application pipeline">{statuses.map((status) => {
+      const count = record.applications.filter((entry) => entry.status === status).length;
+      return <li key={status} className={count ? "filled" : undefined}><strong>{count}</strong><span aria-hidden="true">{status}</span>
+        <span className="sr-only">in stage {status.toLowerCase()}</span></li>;
+    })}</ol>}
     {page === "applications" && (id ? (item
       ? <ApplicationDetail key={item.id} item={item} documents={record.documents} save={save} />
       : <p className="empty">This application is unavailable. <a href="/applications">View applications</a></p>) : <div className="application-board">
@@ -88,6 +93,9 @@ export function ApplicationsWorkspace({ page, id: legacyId }: { page: Page; id?:
     </div>)}
     {page === "documents" && <section className="workspace-panel document-checklist">
       <h2>Reusable checklist</h2>
+      <p className="document-progress">
+        <progress value={record.documents.length} max={documentTypes.length} aria-label="Documents prepared" />
+        <strong>{record.documents.length}</strong> of {documentTypes.length} prepared</p>
       <p>Mark items you have prepared. Set each application’s requirements in its details. For permit and spouse documents, check the destination’s current instructions.</p>
       <p className="workspace-links"><Link href="/family/preparation">Country preparation guides</Link></p>
       <ul className="workspace-event-list">{documentTypes.map((document) => <li key={document}>
@@ -98,6 +106,7 @@ export function ApplicationsWorkspace({ page, id: legacyId }: { page: Page; id?:
         }} /> {document}</label>
       </li>)}</ul>
     </section>}
+    {page === "calendar" && <MonthStrip today={today} dates={events.map(({ date }) => date)} />}
     {page === "calendar" && <section className="workspace-panel workspace-form">
       <h2>Dated applications and tasks</h2>
       {events.length === 0 ? <p>Add a deadline, interview date or task due date to see it here.</p> : <>
@@ -140,6 +149,26 @@ export function ApplicationsWorkspace({ page, id: legacyId }: { page: Page; id?:
     <LocalBackup storage={storage} name="gradmeridian-applications" />
     </div>
   </div>;
+}
+
+/** The next six months with the days that carry a saved date. */
+function MonthStrip({ today, dates }: { today: string; dates: string[] }) {
+  const [year, month] = today.split("-").map(Number);
+  const marked = new Set(dates);
+  return <ol className="month-strip" aria-hidden="true">{Array.from({ length: 6 }, (_, offset) => {
+    const first = new Date(Date.UTC(year, month - 1 + offset, 1));
+    const key = first.toISOString().slice(0, 7);
+    const days = new Date(Date.UTC(year, month + offset, 0)).getUTCDate();
+    const lead = (first.getUTCDay() + 6) % 7;
+    return <li key={key}><strong>{first.toLocaleString("en", { month: "long", year: "numeric", timeZone: "UTC" })}</strong>
+      <svg viewBox="0 0 140 120">{Array.from({ length: days }, (_, index) => {
+        const day = `${key}-${String(index + 1).padStart(2, "0")}`;
+        const cell = index + lead;
+        const x = (cell % 7) * 20 + 10, y = Math.floor(cell / 7) * 20 + 10;
+        return <g key={day} className={marked.has(day) ? "marked" : day === today ? "today" : undefined}>
+          <circle cx={x} cy={y} r="8.5" /><text x={x} y={y + 3}>{index + 1}</text></g>;
+      })}</svg></li>;
+  })}</ol>;
 }
 
 function dueLabel(today: string, date: string) {
