@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, Banknote, CalendarDays, FilePlus2, HeartHandshake, Search, Target, Trophy } from "lucide-react";
 import { Verify } from "@/components/editorial";
+import { Art, CountryArt } from "@/components/art";
 import { SnapshotNotice } from "@/components/snapshot-notice";
 import { CatalogueSummary } from "@/features/dashboard/catalogue-summary";
 import { BrowserOverview, type RecordNames } from "@/features/dashboard/overview";
@@ -48,6 +49,7 @@ export default async function Dashboard() {
     <SnapshotNotice />
     <section className="mission" aria-labelledby="dashboard-title">
       <div className="mission-lead">
+        <Art name="journey" className="mission-art" />
         <h1 id="dashboard-title">Your 2028 journey</h1>
         <form action="/scholarships" className="dashboard-search" role="search" aria-label="Search scholarship opportunities">
           <label className="sr-only" htmlFor="dashboard-search">Search scholarships</label>
@@ -88,6 +90,15 @@ export default async function Dashboard() {
         </section>
       </aside>
     </div>
+    <section className="explore-strip" aria-labelledby="explore">
+      <div className="section-heading"><h2 id="explore">Where could you study?</h2>
+        <Link className="standalone" href="/countries" prefetch={false}>All countries</Link></div>
+      <ul>{["CA", "DE", "SE", "FI", "IT", "JP", "KR", "AU"].map((code) => {
+        const count = scholarships.items.filter((item) => item.countryCode === code).length;
+        return <li key={code}><Link href={`/scholarships?country=${code}`} prefetch={false}>
+          <CountryArt code={code} /><strong>{destination(code)}</strong><span>{count} {count === 1 ? "award" : "awards"}</span></Link></li>;
+      })}</ul>
+    </section>
     <section className="recent-strip" aria-labelledby="discover">
       <div className="section-heading"><h2 id="discover">Recently verified opportunities</h2>
         <Link className="standalone" href="/scholarships?sort=recent">Browse latest checks</Link></div>

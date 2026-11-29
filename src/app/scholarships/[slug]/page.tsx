@@ -10,6 +10,7 @@ import { getAcademics, getScholarships } from "@/lib/scholarship-data";
 import { SnapshotNotice } from "@/components/snapshot-notice";
 import { FamilyDetails, FamilyRestrictions, FamilySummary } from "@/components/family-details";
 import { familyFor, spouseLabels, tone, workLabels } from "@/lib/family";
+import { CountryArt } from "@/components/art";
 import { DossierTabs } from "@/components/dossier-tabs";
 import { eligibilityLabel } from "@/lib/scholarship-text";
 import { buttonVariants } from "@/components/ui/button";
@@ -51,6 +52,7 @@ export default async function ScholarshipDetail({ params }: Props) {
   <header className="dossier-header">
     <SnapshotNotice />
     <Crumbs items={[["/scholarships", "Scholarships"], [`/scholarships?country=${item.countryCode}`, destination(item.countryCode)]]} />
+    <div className="dossier-art"><CountryArt code={item.countryCode} /></div>
     <Heading title={item.name} />
     <p className="dossier-provider">{destination(item.countryCode)} · {item.provider}</p>
     <div className="bookmark-controls">

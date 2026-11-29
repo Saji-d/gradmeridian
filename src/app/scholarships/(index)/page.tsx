@@ -4,7 +4,7 @@ import { ProfileStorage } from "@/features/profile/storage";
 import { ExplorerFilters } from "@/components/explorer-filters";
 import { CatalogueCheck } from "@/features/profile/catalogue-check";
 import Link from "next/link";
-import { ArrowRight, Check, LayoutGrid, Rows3, X } from "lucide-react";
+import { ArrowRight, CalendarClock, Check, Globe2, HeartHandshake, Hourglass, LayoutGrid, Rows3, Ticket, Trophy, X } from "lucide-react";
 import { Heading } from "@/components/editorial";
 import { ScholarshipCard } from "@/components/scholarship-card";
 import { SnapshotNotice } from "@/components/snapshot-notice";
@@ -15,6 +15,10 @@ import { getAcademics, getScholarships } from "@/lib/scholarship-data";
 import { filters, searchScholarships, sorts } from "@/lib/scholarship-search";
 
 export const metadata = { title: "Scholarships" };
+
+const collectionLooks: Record<string, [typeof Check, string]> = {
+  funding: [Trophy, "amber"], window: [Hourglass, "blue"], bangladesh: [Globe2, "teal"], noappfee: [Ticket, "green"],
+};
 
 export default async function ScholarshipList({ searchParams }: {
   searchParams: Promise<Record<string, string | string[] | undefined>>;
@@ -146,14 +150,18 @@ export default async function ScholarshipList({ searchParams }: {
   </>;
   const preparing = params.get("prepare") === "2028";
   const listing = <section className="award-results" key={pageLink(page)} aria-label="Scholarship search results">
-    <nav className="funding-shortcuts" aria-label="Popular scholarship filters">
-      <Link className="chip" href={withFilter("prepare", preparing ? null : "2028")} aria-current={preparing ? "page" : undefined}>2028 Intake Preparation</Link>
-      {quick.filter(([name]) => ["funding", "window", "bangladesh"].includes(name)).map(([name, value, label]) => {
+    <nav className="funding-shortcuts collections" aria-label="Popular scholarship filters">
+      <Link className="chip" data-tone="violet" href={withFilter("prepare", preparing ? null : "2028")} aria-current={preparing ? "page" : undefined}>
+        <CalendarClock size={20} aria-hidden="true" />2028 Intake Preparation</Link>
+      {quick.filter(([name]) => ["funding", "window", "bangladesh", "noappfee"].includes(name)).map(([name, value, label]) => {
         const selected = params.get(name) === value;
-        return <Link key={name} className="chip" href={withFilter(name, selected ? null : value)}
-          aria-current={selected ? "true" : undefined}>{selected && <Check size={14} aria-hidden="true" />}{label}</Link>;
+        const [Icon, tone] = collectionLooks[name];
+        const matches = searchScholarships(catalog.items, new URLSearchParams({ [name]: value }), now).total;
+        return <Link key={name} className="chip" data-tone={tone} href={withFilter(name, selected ? null : value)}
+          aria-current={selected ? "true" : undefined}>{selected ? <Check size={20} aria-hidden="true" /> : <Icon size={20} aria-hidden="true" />}
+          {label}<small>{matches}</small></Link>;
       })}
-      <Link className="chip" href="/scholarships/family-shortlist">Spouse shortlist</Link>
+      <Link className="chip" data-tone="rose" href="/scholarships/family-shortlist"><HeartHandshake size={20} aria-hidden="true" />Spouse shortlist</Link>
     </nav>
     <div className="section-heading results"><h2>{total} {total === 1 ? "scholarship" : "scholarships"}</h2>
       <p className="muted results-note">Closed cycles are listed last.</p>
