@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
+import { playSound } from "@/lib/sound";
 
 /** Shows one server-rendered section at a time. Without scripting every section stays on the page. */
 export function DossierTabs({ tabs, children }: { tabs: [string, string][]; children: ReactNode }) {
@@ -35,6 +36,7 @@ export function DossierTabs({ tabs, children }: { tabs: [string, string][]; chil
     event.preventDefault();
     const next = tabs[(tabs.findIndex(([id]) => id === active) + step + tabs.length) % tabs.length][0];
     setActive(next);
+    playSound("tab");
     document.getElementById(`tab-${next}`)?.focus();
   }
 

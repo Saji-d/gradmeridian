@@ -6,6 +6,7 @@ import { ChevronDown, Moon, Settings, Target, Sun, UserRound, LogIn, Menu, Layou
 import type { ReactNode } from "react";
 import { PageArt } from "./page-art";
 import { JumpPalette } from "./jump-palette";
+import { SoundToggle } from "./sound-controls";
 import { ieltsNav, ieltsPractice, modules, studyNav, studyWorkspace } from "@/lib/navigation";
 
 function toggleTheme(event: React.MouseEvent<HTMLButtonElement>) {
@@ -118,6 +119,7 @@ export function Shell({ children }: { children: ReactNode }) {
         </nav>
         <div className="top-actions">
           <JumpPalette />
+          <SoundToggle />
           <button type="button" className="theme" aria-label="Switch color theme" onClick={toggleTheme}>
             <Moon size={18} className="moon" aria-hidden="true" />
             <Sun size={18} className="sun" aria-hidden="true" />
