@@ -36,6 +36,8 @@ export function AcademicList({ kind, items, savedOnly = false }: {
     <ShowMore noun={kind === "universities" ? "universities" : "programmes"} step={6} className="awards academic-rows">
       {visible.map((item) => <article className="award" key={item.slug}>
         <div className="award-head">
+          <span className="monogram" data-hue={[...item.slug].reduce((sum, letter) => sum + letter.charCodeAt(0), 0) % 6} aria-hidden="true">
+            {item.name.replace(/\b(University|of|the|The)\b/g, "").trim().split(/\s+/).slice(0, 2).map((word) => word[0]).join("")}</span>
           <div>
             <h3 className="award-title"><Link href={`/${kind}/${item.slug}`} prefetch={false}>{item.name}</Link></h3>
             <p className="award-where">{item.place}</p>

@@ -4,7 +4,7 @@ import { ProfileStorage } from "@/features/profile/storage";
 import { ExplorerFilters } from "@/components/explorer-filters";
 import { CatalogueCheck } from "@/features/profile/catalogue-check";
 import Link from "next/link";
-import { ArrowRight, Check, X } from "lucide-react";
+import { ArrowRight, CalendarClock, Check, Globe2, HeartHandshake, Hourglass, LayoutGrid, Rows3, Ticket, Trophy, X } from "lucide-react";
 import { Heading } from "@/components/editorial";
 import { ScholarshipCard } from "@/components/scholarship-card";
 import { SnapshotNotice } from "@/components/snapshot-notice";
@@ -15,6 +15,10 @@ import { getAcademics, getScholarships } from "@/lib/scholarship-data";
 import { filters, searchScholarships, sorts } from "@/lib/scholarship-search";
 
 export const metadata = { title: "Scholarships" };
+
+const collectionLooks: Record<string, [typeof Check, string]> = {
+  funding: [Trophy, "amber"], window: [Hourglass, "blue"], bangladesh: [Globe2, "teal"], noappfee: [Ticket, "green"],
+};
 
 export default async function ScholarshipList({ searchParams }: {
   searchParams: Promise<Record<string, string | string[] | undefined>>;
@@ -45,6 +49,8 @@ export default async function ScholarshipList({ searchParams }: {
     }
     return { name, label, display, options };
   });
+  const view = raw.view === "list" ? "list" : "cards";
+  if (view === "list") params.set("view", view);
   if (typeof raw.page === "string") params.set("page", raw.page);
   const { total, page, pages, items } = searchScholarships(catalog.items, params, now);
   function pageLink(number: number) {
@@ -138,21 +144,39 @@ export default async function ScholarshipList({ searchParams }: {
           </details>;
         })}
       </div>
+      {view === "list" && <input type="hidden" name="view" value="list" />}
       {params.has("region") && <input type="hidden" name="region" value={params.get("region")!} />}
     </form>
   </>;
   const preparing = params.get("prepare") === "2028";
   const listing = <section className="award-results" key={pageLink(page)} aria-label="Scholarship search results">
+    <nav className="funding-shortcuts collections" aria-label="Popular scholarship filters">
+      <Link className="chip" data-tone="violet" href={withFilter("prepare", preparing ? null : "2028")} aria-current={preparing ? "page" : undefined}>
+        <CalendarClock size={20} aria-hidden="true" />2028 Intake Preparation</Link>
+      {quick.filter(([name]) => ["funding", "window", "bangladesh", "noappfee"].includes(name)).map(([name, value, label]) => {
+        const selected = params.get(name) === value;
+        const [Icon, tone] = collectionLooks[name];
+        const matches = searchScholarships(catalog.items, new URLSearchParams({ [name]: value }), now).total;
+        return <Link key={name} className="chip" data-tone={tone} href={withFilter(name, selected ? null : value)}
+          aria-current={selected ? "true" : undefined}>{selected ? <Check size={20} aria-hidden="true" /> : <Icon size={20} aria-hidden="true" />}
+          {label}<small>{matches}</small></Link>;
+      })}
+      <Link className="chip" data-tone="rose" href="/scholarships/family-shortlist"><HeartHandshake size={20} aria-hidden="true" />Spouse shortlist</Link>
+    </nav>
     <div className="section-heading results"><h2>{total} {total === 1 ? "scholarship" : "scholarships"}</h2>
       <p className="muted results-note">Closed cycles are listed last.</p>
       <Link href="/compare">Compare saved awards</Link>
+      <span className="view-switch" role="group" aria-label="Result layout">
+        <Link href={withFilter("view", null)} scroll={false} aria-current={view === "cards" ? "true" : undefined}><LayoutGrid size={16} aria-hidden="true" />Cards</Link>
+        <Link href={withFilter("view", "list")} scroll={false} aria-current={view === "list" ? "true" : undefined}><Rows3 size={16} aria-hidden="true" />List</Link>
+      </span>
     </div>
     {active.length > 0 && <ul className="chips" aria-label="Active filters">{active.map(({ name, text }) =>
       <li key={name}><Link className="chip" prefetch={false} href={withFilter(name, null)}>
         <span className="sr-only">Remove filter </span>{text} <X size={14} aria-hidden="true" /></Link></li>)}
       <li><Link className="chip" href="/scholarships">Clear all filters</Link></li>
     </ul>}
-    {items.length ? <div className="awards">{items.map((item) => <ScholarshipCard key={item.slug} item={item} now={now} showCycle={preparing}
+    {items.length ? <div className={view === "list" ? "awards awards-list" : "awards"}>{items.map((item) => <ScholarshipCard key={item.slug} item={item} now={now} showCycle={preparing}
       universities={universities.filter((entry) => entry.scholarshipSlugs.includes(item.slug)).map(({ slug, name }) => ({ slug, name }))} />)}</div>
       : <p className="empty">{catalog.items.length
         ? "No scholarships match these filters. Try a different search or clear the filters."
@@ -163,14 +187,12 @@ export default async function ScholarshipList({ searchParams }: {
       {page < pages && <Link href={pageLink(page + 1)} rel="next">Next page</Link>}
     </nav>}
   </section>;
-  return <div className="funding-search">
+  return <div className="funding-search checkpoint">
     <Heading title={preparing ? "2028 Intake Preparation" : "Scholarships"} description={preparing
       ? "Explore master’s funding, including closed calls. Check each award for reviewed dates and tentative windows."
-      : "Browse funding opportunities and check award terms, eligibility and official application sources."} date={catalog.verifiedOn ?? undefined} />
+      : undefined} date={catalog.verifiedOn ?? undefined} />
     <SnapshotNotice />
-    {preparing ? <IntakeTimeline /> : <p className="linked-action">
-      <Link href="/scholarships?prepare=2028">2028 Intake Preparation</Link>
-    </p>}
+    {preparing && <IntakeTimeline />}
     {owner.state === "error" ? <>
       <p role="status">Your account profile is unavailable. Try again later, or <Link href="/owner" prefetch={false}>manage sign-in</Link>.</p>
       <div className="search-workbench"><ExplorerFilters path="/scholarships" query={Object.fromEntries(params)} sortable>{filterControls}</ExplorerFilters>{listing}</div>

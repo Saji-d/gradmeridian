@@ -1,0 +1,42 @@
+/* Surfaces and type shared by the checkpoint pages. */
+:root {
+  --panel: var(--study-panel);
+  --panel-radius: 1rem;
+  --panel-inset: clamp(1rem, 2.5vw, 2rem);
+}
+.academy, [data-module="ielts"] {
+  --primary: var(--academy-action);
+  --primary-foreground: var(--academy-on-action);
+  --focus: var(--primary);
+  --panel: var(--academy-panel);
+}
+
+.checkpoint h1 {
+  font: 680 clamp(1.9rem, 3.4vw, 2.9rem)/1.08 var(--font-body), system-ui, sans-serif;
+  letter-spacing: -.04em;
+  text-wrap: pretty;
+}
+.checkpoint :is(h2, h3) { text-wrap: pretty; }
+.checkpoint .page-heading h1 { font-size: clamp(1.9rem, 3.4vw, 2.9rem); }
+.checkpoint-disclosure {
+  border-top: 1px solid var(--line);
+  padding: 0 .2rem;
+}
+.checkpoint-disclosure > summary {
+  min-height: 50px;
+  align-content: center;
+  color: var(--primary);
+  font-weight: 720;
+}
+.checkpoint-disclosure > ul:not([class]) { list-style: disc; padding-inline-start: 1.4rem; }
+.checkpoint-disclosure > .detail-section { padding-top: .55rem; }
+.app-masthead .switch a[aria-current] { background: var(--panel); color: var(--primary); }
+
+:root:active-view-transition-type(theme)::view-transition-group(root) { animation-duration: 600ms; }
+:root:active-view-transition-type(theme)::view-transition-old(root),
+:root:active-view-transition-type(theme)::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+:root:active-view-transition-type(theme)::view-transition-new(root) { clip-path: var(--theme-origin); }
+

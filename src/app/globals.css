@@ -9,28 +9,34 @@
   --color-muted: var(--soft);
 }
 
-/* Neutral surfaces, indigo actions and distinct semantic status colours. */
+/* Neutral surfaces, restrained module accents and distinct semantic status colours. */
 :root {
   color-scheme: light;
   --font-display: var(--font-body);
-  --paper: #f8f9fc;
+  --paper: #f7f7f6;
   --surface: #ffffff;
-  --ink: #202638;
-  --subtle: #515a6d;
-  --primary: #5546bd;
-  --primary-foreground: #ffffff;
-  --soft: #eef0f5;
-  --line: #e0e4ec;
-  --control: #798398;
-  --focus: #5546bd;
+  --ink: #17181a;
+  --subtle: #5b5e65;
+  --line: #e5e5e3;
+  --control: #7d8087;
+  --soft: #efefed;
+  --study-action: #0f6a5c;
+  --study-on-action: #ffffff;
+  --study-panel: #e7f3ef;
+  --academy-action: #6537b0;
+  --academy-on-action: #ffffff;
+  --academy-panel: #f0eafb;
+  --primary: var(--study-action);
+  --primary-foreground: var(--study-on-action);
+  --focus: var(--primary);
   --open: #0b6b49;
-  --open-soft: #ddf3e9;
+  --open-soft: #e1f3ea;
   --soon: #8a4b00;
-  --soon-soft: #fdeccd;
-  --off: #525b73;
-  --off-soft: #e7e9f0;
+  --soon-soft: #fcefd6;
+  --off: #52555e;
+  --off-soft: #eeeef0;
   --danger: #b3261e;
-  --shade: 0 16px 36px rgb(19 39 29 / .15);
+  --shade: 0 12px 32px rgb(15 16 20 / .1);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -41,24 +47,27 @@
 
 @utility theme-dark {
   color-scheme: dark;
-  --paper: #101218;
-  --surface: #191d27;
-  --ink: #f1f3f9;
-  --subtle: #b8c1d2;
-  --primary: #b2a7ff;
-  --primary-foreground: #18142d;
-  --soft: #232936;
-  --line: #353d4d;
-  --control: #8994aa;
-  --focus: #b2a7ff;
+  --paper: #0e0f11;
+  --surface: #17181b;
+  --ink: #ededee;
+  --subtle: #a4a6ad;
+  --line: #292a2f;
+  --control: #73757e;
+  --soft: #212227;
+  --study-action: #6fd3bc;
+  --study-on-action: #06211b;
+  --study-panel: #14231f;
+  --academy-action: #c4a8fa;
+  --academy-on-action: #1f1236;
+  --academy-panel: #1e1a2a;
   --open: #74dcb0;
-  --open-soft: #12352c;
-  --soon: #ffc566;
-  --soon-soft: #3a2b10;
-  --off: #b4bbd0;
-  --off-soft: #252c42;
+  --open-soft: #14261f;
+  --soon: #f6c067;
+  --soon-soft: #2a2213;
+  --off: #b6b8c2;
+  --off-soft: #23242a;
   --danger: #ff8a80;
-  --shade: 0 16px 36px rgb(0 0 0 / .32);
+  --shade: 0 16px 36px rgb(0 0 0 / .45);
 }
 
 body { accent-color: var(--primary); background: var(--paper); color: var(--ink); font: 1rem/1.6 var(--font-body), system-ui, sans-serif; }

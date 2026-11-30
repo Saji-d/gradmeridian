@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Heading } from "@/components/editorial";
-import { FamilyDetails, FamilyRestrictions, FamilySummary } from "@/components/family-details";
+import { FamilyDetails, FamilySummary } from "@/components/family-details";
 import { destination } from "@/lib/catalog";
 import { family, rank, spouseCanJoin, spouseCanWork } from "@/lib/family";
 import { getScholarships } from "@/lib/scholarship-data";
@@ -41,6 +41,13 @@ export default async function FamilyPage({ searchParams }: { searchParams: Promi
       </details>}
     </div>
     <div className="section-heading results"><h2>{items.length} {items.length === 1 ? "destination" : "destinations"}</h2></div>
+    {items.length > 0 && <ul className="visa-matrix" aria-label="Answers at a glance">{items.map((item) => <li key={item.code}>
+      <a href={`#${item.code}`}><strong>{destination(item.code)}</strong>
+        {([["Come", item.spouseVisa.status], ["Together", item.together.status], ["Work", item.workRights.status]] as const).map(([label, status]) =>
+          <span key={label} data-state={status === "yes" ? "yes" : status === "no" ? "no" : status === "unknown" ? "unknown" : "limited"}>
+            {label}<span className="sr-only">: {status.replaceAll("_", " ")}</span></span>)}
+      </a></li>)}</ul>}
+    {items.length > 0 && <p className="visa-key"><span data-state="yes">Yes</span><span data-state="limited">With limits</span><span data-state="no">No</span><span data-state="unknown">Not confirmed</span></p>}
     {chosen.length > 0 && <p className="muted">Destinations where an answer is not confirmed are left out, not assumed to qualify.</p>}
     {items.length ? <div className="awards family-ledger">{items.map((item) => {
       const count = awards.filter(({ countryCode }) => countryCode === item.code).length;
@@ -51,7 +58,10 @@ export default async function FamilyPage({ searchParams }: { searchParams: Promi
         {count > 0 && <p><Link href={`/scholarships?country=${item.code}`} prefetch={false}>
           {count} {count === 1 ? "scholarship" : "scholarships"} in {destination(item.code)}</Link></p>}
         </div>
-        <FamilyRestrictions record={item} />
+        {item.restrictions.length > 0 && <details className="visa-conditions">
+          <summary>Conditions and restrictions <span className="muted">({item.restrictions.length})</span></summary>
+          <ul>{item.restrictions.map((entry) => <li key={entry.text}>{entry.text}{entry.sourceUrl && <> <a href={entry.sourceUrl}>Official source</a></>}</li>)}</ul>
+        </details>}
         <details><summary>Rules, money, statistics and sources<span className="sr-only"> for {destination(item.code)}</span></summary>
           <FamilyDetails record={item} /></details>
       </article>;

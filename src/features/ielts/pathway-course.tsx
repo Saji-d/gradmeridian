@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { Check } from "lucide-react";
 import { useStudyRecord } from "./study";
 import { skillStages, studyLevels } from "./study-levels";
 import { pathwaySteps } from "./pathway";
@@ -9,19 +10,26 @@ export function PathwayCourse() {
   const { record, save, status } = useStudyRecord();
   const count = pathwaySteps.filter(({ id }) => record?.pathway?.[id]).length;
   return <>
-    <p className="notice" role="status">{record ? `${count} of ${pathwaySteps.length} steps complete` : "Loading course progress…"}</p>
+    <div className="course-progress">
+      <progress value={count} max={pathwaySteps.length} aria-label="Pathway progress" />
+      <p role="status">{record ? `${count} of ${pathwaySteps.length} steps complete` : "Loading course progress…"}</p>
+    </div>
     {status && <p role="status">{status}</p>}
-    <div className="listing">
-      {pathwaySteps.map(({ id, title, href, action, lessons }) => <article key={id} className="row">
-        <h2 className="row-title">{title}</h2>
-        <ol className="learning-steps">{lessons.map((lesson) => <li key={lesson}>{lesson}</li>)}</ol>
+    <div className="course-path">
+      {pathwaySteps.map(({ id, title, href, action, lessons }, index) => <article key={id} className={`stage${record?.pathway?.[id] ? " done" : ""}`}>
+        <span className="node" aria-hidden="true">{record?.pathway?.[id] ? <Check size={20} /> : index + 1}</span>
+        <h2>{title}</h2>
+        <Link className="standalone" href={href}>{action}</Link>
+        <details>
+          <summary>Lessons<span className="sr-only"> for {title}</span></summary>
+          <ol className="learning-steps">{lessons.map((lesson) => <li key={lesson}>{lesson}</li>)}</ol>
+        </details>
         {id !== "baseline" && id !== "rehearsal" && <details>
           <summary>Beginner to advanced<span className="sr-only"> for {title}</span></summary>
-          <ol className="learning-steps">{studyLevels.map((level, index) =>
-            <li key={level}><strong>{level}</strong><p>{skillStages[id][index]}</p></li>
+          <ol className="learning-steps">{studyLevels.map((level, position) =>
+            <li key={level}><strong>{level}</strong><p>{skillStages[id][position]}</p></li>
           )}</ol>
         </details>}
-        <p><Link className="standalone" href={href}>{action}</Link></p>
         <label className="workspace-check">
           <input type="checkbox" checked={record?.pathway?.[id] ?? false} disabled={!record}
             onChange={(event) => {

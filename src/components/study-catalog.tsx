@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { Loading } from "./loading";
+import { CountryArt, PhotoCaption } from "./art";
 import { Crumbs, Facts, Heading, Row, Sources } from "@/components/editorial";
 import { countries, destination, humanize } from "@/lib/catalog";
 
@@ -53,17 +54,26 @@ export async function StudyCatalog({ section, slug, query }: { section: Section;
   if (!slug) return <>
     <SnapshotNotice />
     <Heading title={studyTitles[section]} description={descriptions[section]} date={verifiedOn} />
-    <div className="listing destination-index">{countryItems.map((item) =>
-      <Row key={item.slug} title={item.name} href={`/countries/${item.slug}`} meta={item.region ?? undefined}>
-        {item.overview && <p>{item.overview}</p>}
-        <p>{destinationAwards(item.code).length} {destinationAwards(item.code).length === 1 ? "scholarship" : "scholarships"} in the catalogue</p>
-      </Row>)}</div>
+    <ul className="posters">{countryItems.map((item) => {
+      const count = destinationAwards(item.code).length;
+      const schools = catalogue.universities.filter(({ countryCode }) => countryCode === item.code).length;
+      return <li key={item.slug}><Link href={`/countries/${item.slug}`} prefetch={false}>
+        <CountryArt code={item.code} />
+        <span className="poster-body">
+          <span className="poster-region">{item.region ?? "Study destination"}</span>
+          <strong>{item.name}</strong>
+          <span className="poster-counts">{count} {count === 1 ? "scholarship" : "scholarships"} · {schools} {schools === 1 ? "university" : "universities"}</span>
+        </span>
+      </Link></li>;
+    })}</ul>
+    <p className="photo-caption"><Link href="/photo-credits" prefetch={false}>Photo credits</Link></p>
     {additionalDestinations.length > 0 && <section className="detail-section">
       <h2>More scholarship destinations</h2>
-      <div className="listing">{additionalDestinations.map((code) => <Row nested key={code}
-        title={destination(code)} href={`/scholarships?country=${code}`} meta={scholarshipRegion(code, countries.items)}>
-        <p>{destinationAwards(code).length} in the scholarship catalogue</p>
-      </Row>)}</div>
+      <ul className="posters posters-small">{additionalDestinations.map((code) => <li key={code}>
+        <Link href={`/scholarships?country=${code}`} prefetch={false}><CountryArt code={code} />
+          <span className="poster-body"><span className="poster-region">{scholarshipRegion(code, countries.items)}</span>
+            <strong>{destination(code)}</strong><span className="poster-counts">{destinationAwards(code).length} in the scholarship catalogue</span></span>
+        </Link></li>)}</ul>
     </section>}
   </>;
 
@@ -84,6 +94,8 @@ export async function StudyCatalog({ section, slug, query }: { section: Section;
     <Heading title={item.name} date={"verifiedOn" in item ? item.verifiedOn : verifiedOn} />
     {section !== "countries" && <BookmarkButton kind={section} slug={item.slug} name={item.name} />}
     {"region" in item && <>
+      <div className="country-banner"><CountryArt code={item.code} alt={item.name} /></div>
+      <PhotoCaption code={item.code} />
       <p className="lede">{item.overview}</p>
       <Facts items={[["Region", item.region], ["Education", item.officialEducationUrl && <a key="education" href={item.officialEducationUrl}>Official education guidance</a>],
         ["Student immigration", item.immigrationUrl && <a key="immigration" href={item.immigrationUrl}>Official student visa guidance</a>]]} />

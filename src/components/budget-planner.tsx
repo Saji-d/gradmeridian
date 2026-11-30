@@ -151,6 +151,12 @@ function Scenario({
         : <><p className="planner-total">Incomplete estimate</p>
           <p>Missing or unconfirmed:</p>
           <ul>{estimate.missing.map((item) => <li key={item}>{item}</li>)}</ul></>}
+      {estimate.expensesBdt !== null && estimate.fundingBdt !== null && <div className="planner-bars" aria-hidden="true">
+        {([["Costs", estimate.expensesBdt, "cost"], ["Funding", estimate.fundingBdt, "fund"]] as const).map(([label, value, kind]) =>
+          <p key={kind}><span>{label}</span><svg viewBox="0 0 100 1" preserveAspectRatio="none">
+            <rect width={Math.max(1, value / Math.max(estimate.expensesBdt!, estimate.fundingBdt!, 1) * 100)} height="1" className={`bar-${kind}`} />
+          </svg></p>)}
+      </div>}
       <dl className="planner-metrics">
         <div><dt>Total estimated expenses</dt><dd>{metric(estimate.expensesBdt)}</dd></div>
         <div><dt>Confirmed scholarship funding</dt><dd>{metric(estimate.fundingBdt)}</dd></div>
