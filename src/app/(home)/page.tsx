@@ -92,7 +92,8 @@ export default async function Dashboard() {
     </div>
     <section className="explore-strip" aria-labelledby="explore">
       <div className="section-heading"><h2 id="explore">Where could you study?</h2>
-        <Link className="standalone" href="/countries" prefetch={false}>All countries</Link></div>
+        <span className="section-links"><Link className="standalone" href="/photo-credits" prefetch={false}>Photo credits</Link>
+        <Link className="standalone" href="/countries" prefetch={false}>All countries</Link></span></div>
       <ul>{["CA", "DE", "SE", "FI", "IT", "JP", "KR", "AU"].map((code) => {
         const count = scholarships.items.filter((item) => item.countryCode === code).length;
         return <li key={code}><Link href={`/scholarships?country=${code}`} prefetch={false}>

@@ -1,4 +1,6 @@
+import Link from "next/link";
 import type { ReactNode } from "react";
+import { countryPhotos } from "@/lib/country-photos";
 
 // Original flat illustrations. Colours come from the theme: .a-fill, .a-soft, .a-pop, .a-card, .a-line.
 const scenes: Record<string, ReactNode> = {
@@ -28,32 +30,23 @@ export function Art({ name, className = "art" }: { name: string; className?: str
   return <svg className={className} viewBox="0 0 220 140" aria-hidden="true" focusable="false">{scenes[name] ?? scenes.journey}</svg>;
 }
 
-// A small landscape per destination: one recognisable motif over layered hills.
-const motifs: Record<string, ReactNode> = {
-  CA: <path className="a-pop" d="m160 40 6 12 8-4-3 20 11-10 3 7 12-2-5 13 6 4-18 14 2 8-18-3v16h-6V99l-18 3 2-8-18-14 6-4-5-13 12 2 3-7 11 10-3-20 8 4Z" transform="translate(-6 -8) scale(.95)" />,
-  DE: <path className="a-card" d="M130 110V60h8V44l12-16 12 16v16h8v50Zm52 0V76h26v34Z" />,
-  GB: <path className="a-card" d="M146 110V38l10-18 10 18v72Zm-34 0V74h28v36Zm60 0V68h28v42Z" />,
-  SE: <path className="a-card" d="M122 110V70l18-20 18 20v40Zm40 0V62l18-20 18 20v48Z" />,
-  FI: <path className="a-fill" d="m134 110 16-48 16 48Zm28 0 20-64 20 64ZM112 110l12-34 12 34Z" />,
-  IT: <path className="a-card" d="M124 110c0-60 88-60 88 0h-14c0-18-16-18-16 0h-14c0-18-16-18-16 0h-14Zm36-58h16V34l-8-12-8 12Z" />,
-  JP: <><path className="a-card" d="M122 56h88v8h-88Zm10 16h68v7h-68Z" /><path className="a-pop" d="M138 64h9v46h-9Zm47 0h9v46h-9Z" /></>,
-  KR: <path className="a-card" d="M118 62c30 0 38-20 48-28 10 8 18 28 48 28-8 8-22 8-26 8v40h-12V82h-20v28h-12V70c-4 0-18 0-26-8Z" />,
-  AU: <path className="a-card" d="M120 110c4-44 24-52 34-52-4 12-2 34 0 52Zm34 0c4-58 26-68 38-68-6 18-4 46-2 68Zm36 0c2-30 14-38 24-38-4 10-3 24-2 38Z" />,
-  NL: <><path className="a-card" d="m156 110 8-52h16l8 52Z" /><path className="a-line a-thick" d="m148 34 48 48M196 34l-48 48" /></>,
-  FR: <path className="a-card" d="M148 110c14-22 18-46 20-84h8c2 38 6 62 20 84h-14c-4-16-16-16-20 0Z" />,
-  CH: <><path className="a-fill" d="m108 110 48-76 48 76Z" /><path className="a-card" d="m156 34-16 25 10-4 8 8 6-8 8 4Z" /></>,
-  AT: <><path className="a-fill" d="m112 110 40-66 40 66Zm54 0 28-44 28 44Z" /><path className="a-card" d="m152 44-12 20 12-6 12 6Z" /></>,
-  BE: <path className="a-card" d="M130 110V62h12V46h8V30h16v16h8v16h12v48Zm58 0V78h22v32Z" />,
-  AE: <path className="a-card" d="M158 110V54l8-40 8 40v56Zm-28 0V72h20v38Zm52 0V66h20v44Z" />,
-  SA: <><path className="a-card" d="M130 110V80c0-30 52-30 52 0v30Zm62 0V40l6-12 6 12v70Z" /><circle className="a-pop" cx="156" cy="48" r="6" /></>,
-};
-
-export function CountryArt({ code }: { code: string }) {
+export function CountryArt({ code, alt = "" }: { code: string; alt?: string }) {
+  const photo = countryPhotos[code];
+  // A local, pre-sized file: the image optimiser would add a service for no gain.
+  // eslint-disable-next-line @next/next/no-img-element
+  if (photo) return <img className="country-art" src={`/photos/${code.toLowerCase()}.webp`} alt={alt && `${photo.place}, ${alt}`}
+    width={960} height={600} loading="lazy" decoding="async" />;
   const tone = (code.charCodeAt(0) * 7 + code.charCodeAt(1)) % 6;
   return <svg className="country-art" data-hue={tone} viewBox="0 0 240 130" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
     <path className="a-sky" d="M0 0h240v130H0z" /><circle className="a-sun" cx="52" cy="42" r="18" />
     <path className="a-soft" d="M0 96c40-34 78-30 118-8s84 8 122-24v66H0Z" />
-    {motifs[code] ?? <path className="a-card" d="M128 110V76h20v34Zm24 0V54h24v56Zm28 0V70h22v40Z" />}
+    <path className="a-card" d="M128 110V76h20v34Zm24 0V54h24v56Zm28 0V70h22v40Z" />
     <path className="a-fill" d="M0 116c50-20 96-8 130-2s74 2 110-12v28H0Z" />
   </svg>;
+}
+
+/** Names the pictured place and links to the licence details. */
+export function PhotoCaption({ code }: { code: string }) {
+  const photo = countryPhotos[code];
+  return photo ? <p className="photo-caption">{photo.place} · <Link href={`/photo-credits#${code}`} prefetch={false}>Photo credit</Link></p> : null;
 }

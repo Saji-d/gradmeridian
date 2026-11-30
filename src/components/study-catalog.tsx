@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { Loading } from "./loading";
-import { CountryArt } from "./art";
+import { CountryArt, PhotoCaption } from "./art";
 import { Crumbs, Facts, Heading, Row, Sources } from "@/components/editorial";
 import { countries, destination, humanize } from "@/lib/catalog";
 
@@ -66,6 +66,7 @@ export async function StudyCatalog({ section, slug, query }: { section: Section;
         </span>
       </Link></li>;
     })}</ul>
+    <p className="photo-caption"><Link href="/photo-credits" prefetch={false}>Photo credits</Link></p>
     {additionalDestinations.length > 0 && <section className="detail-section">
       <h2>More scholarship destinations</h2>
       <ul className="posters posters-small">{additionalDestinations.map((code) => <li key={code}>
@@ -93,7 +94,8 @@ export async function StudyCatalog({ section, slug, query }: { section: Section;
     <Heading title={item.name} date={"verifiedOn" in item ? item.verifiedOn : verifiedOn} />
     {section !== "countries" && <BookmarkButton kind={section} slug={item.slug} name={item.name} />}
     {"region" in item && <>
-      <div className="country-banner"><CountryArt code={item.code} /></div>
+      <div className="country-banner"><CountryArt code={item.code} alt={item.name} /></div>
+      <PhotoCaption code={item.code} />
       <p className="lede">{item.overview}</p>
       <Facts items={[["Region", item.region], ["Education", item.officialEducationUrl && <a key="education" href={item.officialEducationUrl}>Official education guidance</a>],
         ["Student immigration", item.immigrationUrl && <a key="immigration" href={item.immigrationUrl}>Official student visa guidance</a>]]} />
