@@ -36,7 +36,7 @@ export function DossierTabs({ tabs, children }: { tabs: [string, string][]; chil
     event.preventDefault();
     const next = tabs[(tabs.findIndex(([id]) => id === active) + step + tabs.length) % tabs.length][0];
     setActive(next);
-    playSound("tab");
+    playSound({ tab: tabs.findIndex(([id]) => id === next) });
     document.getElementById(`tab-${next}`)?.focus();
   }
 
