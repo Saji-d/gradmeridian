@@ -40,3 +40,9 @@ This inventory follows the filesystem routes, the catch-all page, and the naviga
 - Page header art by route; country artwork on countries, award details, guides and the dashboard.
 - Spouse page answer grid; guides as step journeys; application pipeline, document progress, month view; planner cost/funding bars.
 - IELTS pathway as a stage path; collapsible test guidance. References: `DESIGN_REFERENCES.md`.
+
+## Round 4
+
+- Destination cards and banners use Wikimedia Commons photographs. The photo credits page records the source, author and licence for each image.
+- The wider desktop layout keeps rows in view. Pill-shaped tabs and buttons use Plus Jakarta Sans.
+- Tabs and buttons play short synthesized sounds. The header mute control remembers the preference.
