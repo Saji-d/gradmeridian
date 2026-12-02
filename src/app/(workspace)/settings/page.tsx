@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { Heading } from "@/components/editorial";
 import { ProfileSettings } from "@/features/profile/settings";
 import { ProfilePrivacy } from "@/features/profile/storage";
@@ -9,7 +8,6 @@ export default function SettingsPage() {
   return <div className="settings-page">
     <Heading title="Settings" />
     <ProfilePrivacy />
-    <p className="workspace-links"><Link href="/owner" prefetch={false}>Owner sign-in</Link></p>
     <ProfileSettings />
   </div>;
 }

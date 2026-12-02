@@ -9,10 +9,13 @@ import { pathwaySteps } from "./pathway";
 export function PathwayCourse() {
   const { record, save, status } = useStudyRecord();
   const count = pathwaySteps.filter(({ id }) => record?.pathway?.[id]).length;
+  const next = record && pathwaySteps.find(({ id }) => !record.pathway?.[id]);
   return <>
     <div className="course-progress">
       <progress value={count} max={pathwaySteps.length} aria-label="Pathway progress" />
       <p role="status">{record ? `${count} of ${pathwaySteps.length} steps complete` : "Loading course progress…"}</p>
+      {next && <Link className="standalone" href={next.href}>Next: {next.title}</Link>}
+      {record && !next && <Link className="standalone" href="/ielts/progress">Review practice history</Link>}
     </div>
     {status && <p role="status">{status}</p>}
     <div className="course-path">

@@ -52,7 +52,10 @@ export function ApplicationsWorkspace({ page, id: legacyId }: { page: Page; id?:
           : <Link key={route} className="chip" href={`/${route}`} aria-current={page === route ? "page" : undefined}>{label}</Link>)}
     </nav>
     <div className="workspace-body">
-    {page === "applications" && !id && <ol className="pipeline" aria-label="Application pipeline">{statuses.map((status) => {
+    {storage.account && page === "applications" && !id && <p className="workspace-links">
+      <a href="#supervisor-outreach">Supervisor outreach and follow-ups</a>
+    </p>}
+    {page === "applications" && !id && record.applications.length > 0 && <ol className="pipeline" aria-label="Application pipeline">{statuses.map((status) => {
       const count = record.applications.filter((entry) => entry.status === status).length;
       return <li key={status} className={count ? "filled" : undefined}><strong>{count}</strong><span aria-hidden="true">{status}</span>
         <span className="sr-only">in stage {status.toLowerCase()}</span></li>;

@@ -180,7 +180,10 @@ export function IeltsSkill({ skill }: { skill: "listening" | "reading" | "writin
       </aside>
     </div>
     <section className="detail-section"><h2>Practice resources</h2><ResourceList nested items={resources.items.filter((item) => item.module === skill)} /></section>
-    <Sources items={format.sources} />
+    <details className="detail-section checkpoint-disclosure">
+      <summary>Sources &amp; Verification</summary>
+      <Sources items={format.sources} />
+    </details>
   </>;
 }
 

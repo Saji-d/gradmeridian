@@ -22,7 +22,9 @@ for (const device of ["Desktop Chrome", "Pixel 7"] as const) {
       const policy = (await response!.allHeaders())["content-security-policy"];
       expect(policy).toContain("'strict-dynamic'");
       expect(policy).not.toMatch(/unsafe-inline|unsafe-eval/);
-      await expect(page.getByText(/visible to anyone using this browser profile/)).toBeVisible();
+      await expect(page.getByText(/visible to anyone who shares this browser/)).toBeVisible();
+      const completeness = page.getByRole("progressbar", { name: "Profile completeness" });
+      await expect(completeness).toHaveAttribute("value", "0");
       await expect(page.getByLabel("Nationality")).toHaveValue("BD");
       await expect(page.getByLabel("Country of residence")).toHaveValue("BD");
       expect(await page.evaluate((key) => localStorage.getItem(key), profileKey)).toBeNull();
@@ -34,6 +36,7 @@ for (const device of ["Desktop Chrome", "Pixel 7"] as const) {
       await page.getByLabel("University", { exact: true }).fill(university);
       await page.getByRole("button", { name: "Save profile" }).click();
       await expect(page.getByText("Profile saved.")).toBeVisible();
+      await expect(completeness).toHaveAttribute("value", "3");
       await page.reload();
       await expect(page.getByLabel("University", { exact: true })).toHaveValue(university);
 

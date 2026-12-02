@@ -36,7 +36,7 @@ export default async function Dashboard() {
     <h2 id="recommendations">Matches to review</h2>
     {ranked.length ? <ul>{ranked.map(match => <li key={match.award.slug}>
       <Link href={`/scholarships/${match.award.slug}`}><strong>{match.award.name}</strong><span>{personalStatus(match)}</span></Link>
-    </li>)}</ul> : <p>{accountProfile ? "No open possibilities are available in the current ranking." : "Add your profile to review requirements against your plans."}</p>}
+    </li>)}</ul> : <p>{hasProfile(accountProfile?.profile) ? "No open possibilities are available in the current ranking." : "Add your profile to review requirements against your plans."}</p>}
     <Link className="standalone" href="/my-matches">Open My Matches <ArrowRight size={16} aria-hidden="true" /></Link>
   </section>;
   const today = dhakaDate(now);

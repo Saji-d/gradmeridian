@@ -60,7 +60,14 @@ export function BrowserOverview({ names }: { names: RecordNames }) {
   const untouched = !warning && !record.applications.length && !record.documents.length && !saved.length
     && !study.record.plan && !study.record.sessions.length && !planned.length;
 
-  if (untouched && mode === "browser") return null;
+  if (untouched && mode === "browser") return <section className="surface-register" aria-labelledby="explore-next">
+    <h2 id="explore-next">Start exploring</h2>
+    <ul>
+      <li><Link href="/scholarships?prepare=2028"><strong>Build an award shortlist</strong><span>Compare funding and 2028 application windows</span></Link></li>
+      <li><Link href="/family"><strong>Check spouse and visa rules</strong><span>Compare entry, timing and work rights by destination</span></Link></li>
+      <li><Link href="/programs"><strong>Find a master’s programme</strong><span>Filter by subject, language and destination</span></Link></li>
+    </ul>
+  </section>;
   if (untouched && !plans) return <section aria-labelledby="yours"><h2 id="yours">{mode === "browser" ? "Your saved work" : "Your next actions"}</h2><div className="overview">
     <p className="muted">Nothing is saved yet. Start with any of these.</p>
     <ul className="overview-start">{starts.map(([href, title, text]) =>

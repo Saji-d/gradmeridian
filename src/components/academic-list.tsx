@@ -32,7 +32,7 @@ export function AcademicList({ kind, items, savedOnly = false }: {
   ];
 
   return <>
-    {visible.length > 1 && <p className="muted compare-hint">Tick two or three to compare them side by side.</p>}
+
     <ShowMore noun={kind === "universities" ? "universities" : "programmes"} step={6} className="awards academic-rows">
       {visible.map((item) => <article className="award" key={item.slug}>
         <div className="award-head">
@@ -52,9 +52,14 @@ export function AcademicList({ kind, items, savedOnly = false }: {
           {item.notes.filter(([name]) => name !== "English requirement")
             .map(([name, value]) => <Fact key={name} label={name} value={value} />)}
         </dl>}
-        {item.rankings.length > 0 && <p className="record-rankings">Ranking profiles: {item.rankings.join("; ")}</p>}
+
         <div className="record-foot">
-          <p>Sources checked {item.verifiedOn}</p>
+          <details className="academic-evidence">
+            <summary>Sources &amp; Verification</summary>
+            <p>Sources checked {item.verifiedOn}</p>
+            {item.rankings.length > 0 && <p>Ranking profiles: {item.rankings.join("; ")}</p>}
+            <Link href={`/${kind}/${item.slug}`} prefetch={false}>View full record</Link>
+          </details>
           {visible.length > 1 && <label>
             <input type="checkbox" checked={selected.includes(item.slug)}
               disabled={compared.length >= 3 && !selected.includes(item.slug)}
