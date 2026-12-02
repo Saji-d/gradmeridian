@@ -10,6 +10,7 @@ import "./workbench.css";
 import "./checkpoint.css";
 import "./experience.css";
 import "./pages.css";
+import "./charm.css";
 
 const body = localFont({ src: "./fonts/dm-sans.woff2", weight: "100 1000", variable: "--font-body" });
 // Tabs, buttons and headings. Downloaded at build time and served from this site.

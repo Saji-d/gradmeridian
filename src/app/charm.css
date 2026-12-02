@@ -1,0 +1,135 @@
+/* Charm layer: atmosphere, warmth and motion on top of the neutral system. Presentation only. */
+:root {
+  --warm: light-dark(#c4661a, #f6b26b);
+  --rose: light-dark(#b8326f, #f3a1ca);
+  --sky: light-dark(#1d5fb4, #8ebcff);
+  --gold: light-dark(#a8730a, #f6d27a);
+  --glow-a: color-mix(in srgb, var(--study-action) 34%, transparent);
+  --glow-b: color-mix(in srgb, var(--warm) 24%, transparent);
+  --glow-c: color-mix(in srgb, var(--sky) 20%, transparent);
+  --lift: 0 1px 0 rgb(255 255 255 / .05) inset, 0 14px 34px -14px color-mix(in srgb, var(--primary) 38%, transparent);
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+}
+:root[data-theme="light"] { color-scheme: light; }
+.academy, [data-module="ielts"] {
+  --glow-a: color-mix(in srgb, var(--academy-action) 36%, transparent);
+  --glow-b: color-mix(in srgb, var(--rose) 24%, transparent);
+  --glow-c: color-mix(in srgb, var(--sky) 18%, transparent);
+}
+
+/* Soft aurora behind every page, tinted by module. It never takes pointer events. */
+body { position: relative; background-image:
+    radial-gradient(60rem 28rem at 8% -6%, var(--glow-a), transparent 70%),
+    radial-gradient(48rem 26rem at 96% 2%, var(--glow-b), transparent 70%),
+    radial-gradient(40rem 30rem at 60% 105%, var(--glow-c), transparent 70%);
+  background-attachment: fixed; }
+body:has(.academy) { --glow-a: color-mix(in srgb, var(--academy-action) 36%, transparent); --glow-b: color-mix(in srgb, var(--rose) 24%, transparent); }
+
+/* Headlines: a quiet tint that still reads at full contrast. */
+.checkpoint h1, .page-heading h1, .mission h1 {
+  background: linear-gradient(100deg, var(--ink) 35%, color-mix(in srgb, var(--primary) 70%, var(--ink)) 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent; padding-bottom: .06em; }
+.section-heading h2, .checkpoint h2 { position: relative; }
+.section-heading h2::before { content: ""; display: inline-block; width: .5rem; height: .5rem; margin-right: .55rem; border-radius: 50%; vertical-align: .12em;
+  background: linear-gradient(135deg, var(--primary), var(--warm)); box-shadow: 0 0 0 4px color-mix(in srgb, var(--primary) 16%, transparent); }
+
+/* Hero */
+.mission { position: relative; overflow: hidden; isolation: isolate; border-color: color-mix(in srgb, var(--primary) 28%, var(--line));
+  background:
+    radial-gradient(34rem 18rem at 0% 0%, color-mix(in srgb, var(--primary) 22%, transparent), transparent 70%),
+    radial-gradient(28rem 16rem at 100% 100%, color-mix(in srgb, var(--warm) 18%, transparent), transparent 70%),
+    var(--surface); box-shadow: var(--lift); }
+.mission::before, .mission::after { content: ""; position: absolute; z-index: -1; border-radius: 50%; filter: blur(38px); pointer-events: none; }
+.mission::before { width: 14rem; height: 14rem; right: -3rem; top: -5rem; background: color-mix(in srgb, var(--warm) 20%, transparent); filter: blur(60px); }
+.mission::after { width: 12rem; height: 12rem; left: 28%; bottom: -7rem; background: color-mix(in srgb, var(--sky) 24%, transparent); }
+.mission-art { filter: drop-shadow(0 10px 18px color-mix(in srgb, var(--primary) 35%, transparent)); }
+.mission .dashboard-search input { background: color-mix(in srgb, var(--surface) 80%, transparent); backdrop-filter: blur(8px); }
+
+/* Surfaces: depth, a luminous edge on hover. */
+:is(.widget, .milestones, .daily-goal, .journey-path, .shortcut-grid a, .recent-strip a, .academy-skills > a, .study-tiles a, .posters a, .guide, .funding-search.checkpoint .awards > .award, .overview-tile, .dashboard-main :is(.overview-block, .surface-register)) {
+  box-shadow: 0 1px 0 rgb(255 255 255 / .04) inset, 0 1px 2px rgb(0 0 0 / .06); }
+:is(.shortcut-grid a, .recent-strip a, .academy-skills > a, .study-tiles a, .posters a, .funding-search.checkpoint .awards > .award):hover {
+  border-color: color-mix(in srgb, var(--skill, var(--primary)) 55%, var(--line)); box-shadow: var(--lift); }
+
+/* Shortcut tiles become coloured chips, one hue each. */
+.shortcut-grid a svg { box-sizing: content-box; padding: 9px; border-radius: 13px; color: var(--chip, var(--primary));
+  background: color-mix(in srgb, var(--chip, var(--primary)) 15%, transparent); transition: transform .35s var(--ease-out), background .2s; }
+.shortcut-grid a:nth-child(1) { --chip: var(--gold); } .shortcut-grid a:nth-child(2) { --chip: var(--sky); }
+.shortcut-grid a:nth-child(3) { --chip: var(--rose); } .shortcut-grid a:nth-child(4) { --chip: var(--warm); }
+.shortcut-grid a:nth-child(5) { --chip: var(--study-action); } .shortcut-grid a:nth-child(6) { --chip: var(--academy-action); }
+.shortcut-grid a:hover svg { background: color-mix(in srgb, var(--chip) 26%, transparent); }
+
+/* Primary buttons: gradient with a slow sheen. */
+:is(.mission .dashboard-search button, .milestone-next, button.border-primary.bg-primary, a.border-primary.bg-primary) {
+  background-image: linear-gradient(135deg, color-mix(in srgb, var(--primary) 100%, #fff 14%), color-mix(in srgb, var(--primary) 82%, var(--warm) 18%));
+  box-shadow: 0 8px 20px -10px var(--primary); position: relative; overflow: hidden; }
+
+/* Milestones, progress and deadlines */
+.milestones li.done a { background: linear-gradient(160deg, var(--study-panel), transparent); border-color: color-mix(in srgb, var(--primary) 45%, var(--line)); }
+.done .step-icon { box-shadow: 0 0 0 5px color-mix(in srgb, var(--primary) 18%, transparent); }
+:is(.journey, .dossier-overview, .academy-home) progress::-webkit-progress-value { background: linear-gradient(90deg, var(--primary), var(--warm)); }
+:is(.journey, .dossier-overview, .academy-home) progress::-moz-progress-bar { background: linear-gradient(90deg, var(--primary), var(--warm)); }
+.deadline-tiles time { background: linear-gradient(160deg, color-mix(in srgb, var(--warm) 20%, transparent), color-mix(in srgb, var(--primary) 14%, transparent)); color: var(--ink); }
+.deadline-tiles time strong { color: var(--warm); }
+.award-code { background: linear-gradient(135deg, var(--study-panel), color-mix(in srgb, var(--warm) 16%, var(--study-panel))); }
+
+/* Countries: full-bleed photographs with the name set over a soft scrim. */
+.posters:not(.posters-small) a { position: relative; display: grid; align-items: end; min-height: 17rem; color: #fff; border: 0; isolation: isolate; }
+.posters:not(.posters-small) .country-art { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; transition: transform .9s var(--ease-out), filter .4s; }
+.posters:not(.posters-small) a::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: linear-gradient(to top, rgb(6 8 12 / .88) 0%, rgb(6 8 12 / .5) 38%, transparent 68%); transition: opacity .3s; }
+.posters:not(.posters-small) .poster-body { padding: 1.1rem 1.15rem 1.2rem; }
+.posters:not(.posters-small) .poster-body strong { font-size: 1.4rem; text-shadow: 0 2px 14px rgb(0 0 0 / .5); }
+.posters:not(.posters-small) .poster-region { width: max-content; padding: .12rem .55rem; border-radius: 99px; color: #fff; background: rgb(255 255 255 / .18); backdrop-filter: blur(8px); font-size: .7rem; letter-spacing: .04em; text-transform: uppercase; }
+.posters:not(.posters-small) .poster-counts { color: rgb(255 255 255 / .86); }
+.posters:not(.posters-small) a:hover .country-art { transform: scale(1.08); filter: saturate(1.15); }
+.posters-small a { overflow: hidden; }
+.posters-small a:hover .country-art { transform: scale(1.06); }
+.posters .country-art, .explore-strip .country-art { transition: transform .8s var(--ease-out); }
+.explore-strip li a { overflow: hidden; }
+.explore-strip li a:hover .country-art { transform: scale(1.06); }
+.explore-strip .country-art { border-radius: 12px; }
+
+/* IELTS: each skill is its own colour world. */
+.academy-skills > a { background: linear-gradient(155deg, color-mix(in srgb, var(--skill) 13%, var(--surface)), var(--surface) 62%); }
+.academy-skills .tile-icon { box-shadow: 0 6px 16px -8px var(--skill); }
+.academy .journey-path li .node, .academy .daily-goal { border-color: color-mix(in srgb, var(--primary) 35%, var(--line)); }
+.academy .daily-goal { background: linear-gradient(160deg, var(--academy-panel), var(--surface)); }
+
+/* Navigation polish */
+.app-header { backdrop-filter: saturate(1.4) blur(14px); }
+.switch a[aria-current] { box-shadow: inset 0 -2px var(--primary), 0 6px 16px -10px var(--primary); }
+.wordmark svg, .wordmark > span:first-child { filter: drop-shadow(0 4px 10px color-mix(in srgb, var(--primary) 45%, transparent)); }
+
+/* Motion: entrance stagger, a drifting hero, a button sheen. All gated. */
+@keyframes drift { 0%, 100% { translate: 0 0; } 50% { translate: 0 -7px; } }
+@keyframes orb { 0%, 100% { transform: translate(0, 0) scale(1); } 50% { transform: translate(-18px, 12px) scale(1.12); } }
+@keyframes sheen { to { transform: translateX(240%) skewX(-18deg); } }
+@keyframes fade-up { from { opacity: 0; transform: translateY(14px); } }
+@media (prefers-reduced-motion: no-preference) {
+  :root:not([data-motion="reduced"]) .mission-art { animation: drift 5s ease-in-out infinite; }
+  :root:not([data-motion="reduced"]) .mission::before { animation: orb 14s ease-in-out infinite; }
+  :root:not([data-motion="reduced"]) .mission::after { animation: orb 18s ease-in-out infinite reverse; }
+  :root:not([data-motion="reduced"]) :is(.mission .dashboard-search button, .milestone-next)::after { content: ""; position: absolute; inset: 0 auto 0 -60%; width: 40%;
+    background: linear-gradient(90deg, transparent, rgb(255 255 255 / .35), transparent); transform: skewX(-18deg); animation: sheen 4.5s 1.5s ease-in-out infinite; }
+  :root:not([data-motion="reduced"]) :is(.shortcut-grid, .posters, .academy-skills, .study-tiles, .recent-strip ul, .milestones ol, .deadline-tiles, .awards) > * { animation: fade-up .55s var(--ease-out) backwards; }
+  :root:not([data-motion="reduced"]) :is(.shortcut-grid, .posters, .academy-skills, .study-tiles, .recent-strip ul, .milestones ol, .deadline-tiles, .awards) > :nth-child(2) { animation-delay: .05s; }
+  :root:not([data-motion="reduced"]) :is(.shortcut-grid, .posters, .academy-skills, .study-tiles, .recent-strip ul, .milestones ol, .deadline-tiles, .awards) > :nth-child(3) { animation-delay: .1s; }
+  :root:not([data-motion="reduced"]) :is(.shortcut-grid, .posters, .academy-skills, .study-tiles, .recent-strip ul, .milestones ol, .deadline-tiles, .awards) > :nth-child(4) { animation-delay: .15s; }
+  :root:not([data-motion="reduced"]) :is(.shortcut-grid, .posters, .academy-skills, .study-tiles, .recent-strip ul, .milestones ol, .deadline-tiles, .awards) > :nth-child(n+5) { animation-delay: .2s; }
+  :root:not([data-motion="reduced"]) :is(.shortcut-grid a, .recent-strip a, .academy-skills > a, .study-tiles a):hover svg { transform: rotate(-6deg) scale(1.1); }
+}
+@supports not (background: color-mix(in srgb, red, blue)) { .mission { background: var(--surface); } }
+
+/* Dashboard richness */
+.mission-art { width: 76px; height: 76px; }
+.mission h1 { font-size: clamp(2.1rem, 4vw, 3.3rem); }
+.journey-count strong { background: linear-gradient(135deg, var(--primary), var(--warm)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.milestones ol li:nth-child(1) { --m: var(--sky); } .milestones ol li:nth-child(2) { --m: var(--academy-action); }
+.milestones ol li:nth-child(3) { --m: var(--gold); } .milestones ol li:nth-child(4) { --m: var(--rose); } .milestones ol li:nth-child(5) { --m: var(--warm); }
+.milestones li:not(.done) .step-icon { color: var(--m, var(--subtle)); background: color-mix(in srgb, var(--m, var(--subtle)) 16%, transparent); }
+.milestones li a { border-style: solid; border-color: color-mix(in srgb, var(--m, var(--line)) 22%, var(--line)); background: linear-gradient(170deg, color-mix(in srgb, var(--m, transparent) 9%, transparent), transparent 70%); }
+.milestones li a:hover { border-color: color-mix(in srgb, var(--m, var(--primary)) 60%, var(--line)); }
+.gauge { stroke: color-mix(in srgb, var(--primary) 20%, var(--soft)); }
+.explore-strip ul { gap: .75rem; }
+.explore-strip li a { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: .55rem .55rem .8rem; }
