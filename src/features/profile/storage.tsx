@@ -180,7 +180,7 @@ export function ProfilePrivacy() {
       <strong>{account ? "Owner account" : "Guest · browser only"}</strong>
       <p>{account
         ? "Your profile and destination preferences are saved privately to your account and sync across signed-in devices."
-        : "Saved profile details and destination preferences stay in this browser and are visible to anyone who shares it. A temporary eligibility check keeps answers only while the page is open."}</p>
+        : "Saved details and destinations stay here and are visible to anyone who shares this browser. A temporary eligibility check lasts only until you leave its page."}</p>
     </div>
     <Link href="/owner" prefetch={false}>{account ? "Manage account" : "Owner sign-in"}</Link>
   </section>;

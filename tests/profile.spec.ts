@@ -22,7 +22,7 @@ for (const device of ["Desktop Chrome", "Pixel 7"] as const) {
       const policy = (await response!.allHeaders())["content-security-policy"];
       expect(policy).toContain("'strict-dynamic'");
       expect(policy).not.toMatch(/unsafe-inline|unsafe-eval/);
-      await expect(page.getByText(/visible to anyone who shares it/)).toBeVisible();
+      await expect(page.getByText(/visible to anyone who shares this browser/)).toBeVisible();
       const completeness = page.getByRole("progressbar", { name: "Profile completeness" });
       await expect(completeness).toHaveAttribute("value", "0");
       await expect(page.getByLabel("Nationality")).toHaveValue("BD");

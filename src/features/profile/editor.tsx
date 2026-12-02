@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { BookOpen, BriefcaseBusiness, ChevronDown, FlaskConical, GraduationCap, MapPin, ShieldCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { feeAwards } from "./eligibility-rules";
@@ -85,6 +85,7 @@ export function ProfileForm({ profile: saved, defaults, onSave, temporary = fals
   const [status, setStatus] = useState("");
   const [dirty, setDirty] = useState(false);
   const [saving, setSaving] = useState(false);
+  const edits = useRef(0);
   const sections = fieldGroups.filter(({ title, country }) =>
     (!country || country === nationality) && (!temporary || title !== "Research and activities"),
   ).map(({ title, fields }) => {
@@ -114,7 +115,7 @@ export function ProfileForm({ profile: saved, defaults, onSave, temporary = fals
   const totalCount = sections.reduce((sum, section) => sum + section.total, 0);
   useUnsavedWarning(dirty && !temporary);
   // A client action keeps native form submission disabled. onSubmit preserves invalid drafts.
-  return <form action={() => {}} noValidate onChange={() => { setDirty(true); setStatus(""); }} onSubmit={async (event) => {
+  return <form action={() => {}} noValidate onChange={() => { edits.current += 1; setDirty(true); setStatus(""); }} onSubmit={async (event) => {
     event.preventDefault();
     if (saving) return;
     const form = event.currentTarget;
@@ -137,17 +138,17 @@ export function ProfileForm({ profile: saved, defaults, onSave, temporary = fals
       return;
     }
     setError("");
+    const submitted = edits.current;
     setSaving(true);
     try {
       const message = await onSave(result.data);
-      setStatus(message);
-      setDirty(!temporary && message !== "Profile saved.");
+      const editedDuringSave = edits.current !== submitted;
+      setStatus(editedDuringSave && message === "Profile saved." ? "" : message);
+      setDirty(!temporary && (editedDuringSave || message !== "Profile saved."));
     } finally {
       setSaving(false);
     }
   }} className="workspace-form" autoComplete="off" spellCheck={false}>
-    {prefilled && !temporary && <p className="workspace-notice">Nationality and residence are pre-filled for Bangladesh. Change them if needed;
-      nothing is saved until you press Save profile.</p>}
     {!temporary && <section className="workspace-panel profile-overview" aria-labelledby="profile-completeness">
       <div>
         <h2 id="profile-completeness">Profile completeness</h2>
@@ -163,6 +164,7 @@ export function ProfileForm({ profile: saved, defaults, onSave, temporary = fals
         {!temporary && <span>{filled} of {total} saved</span>}
         <ChevronDown className="profile-chevron" size={18} aria-hidden="true" />
       </summary>
+      {index === 0 && prefilled && !temporary && <p className="profile-defaults muted">Bangladesh defaults are editable and saved when you submit.</p>}
       <div className="workspace-grid" role="group" aria-labelledby={`section-${index}`}>
         {fields.map(({ name, label, kind }) => {
           const value = profile[name];

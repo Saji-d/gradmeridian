@@ -584,7 +584,19 @@ a.month[aria-current] { background: var(--primary); border-color: var(--primary)
 .profile-storage p, .profile-overview p { color: var(--subtle); margin: .2rem 0 0; }
 .profile-storage a { color: var(--primary); font-weight: 650; text-decoration: underline; text-underline-offset: .2em; }
 .profile-overview { justify-content: space-between; }
-.profile-overview progress { width: min(100%, 19rem); accent-color: var(--primary); }
+.profile-overview progress {
+  width: min(100%, 19rem);
+  height: .45rem;
+  appearance: none;
+  border: 0;
+  border-radius: 99px;
+  overflow: hidden;
+  background: var(--line);
+}
+.profile-overview progress::-webkit-progress-bar { background: var(--line); }
+.profile-overview progress::-webkit-progress-value { background: var(--primary); }
+.profile-overview progress::-moz-progress-bar { background: var(--primary); }
+.profile-defaults { font-size: .87rem; margin-top: .25rem; }
 .profile-section > summary h2 { display: flex; align-items: center; gap: .65rem; }
 .profile-section > summary .profile-group-icon { grid-area: auto; transform: none; flex-shrink: 0; }
 .profile-save { margin-bottom: .75rem; }
