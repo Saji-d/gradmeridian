@@ -7,6 +7,7 @@ test("academic discovery, rank profiles and scholarship links", async ({ page })
   await page.getByLabel("Ranking provider").selectOption("QS");
   await page.getByRole("button", { name: "Apply filters" }).click();
   await page.getByRole("link", { name: "KTH Royal Institute of Technology" }).click();
+  await page.getByText("Rankings and research profiles", { exact: true }).click();
   await expect(page.getByRole("link", { name: "QS · World University Rankings" })).toBeVisible();
   await page.goto("/universities/university-of-oxford");
   await expect(page.getByRole("link", { name: "Clarendon Scholarships" })).toBeVisible();
@@ -52,14 +53,17 @@ test("filters verified Leiden profiles and keeps missing coverage explicit", asy
   await page.goto("/universities?country=CA&provider=CWTS%20Leiden%20Ranking");
   await expect(page.getByLabel("Ranking provider")).toHaveValue("CWTS Leiden Ranking");
   await page.getByRole("link", { name: "University of Toronto", exact: true }).click();
+  await page.getByText("Rankings and research profiles", { exact: true }).click();
   await expect(page.getByRole("link", { name: "CWTS Leiden Ranking · Open Edition", exact: true }))
     .toHaveAttribute("href", "https://open.leidenranking.com/ranking/2026/university/1083");
   await expect(page.getByRole("link", { name: "ROR record", exact: true }))
     .toHaveAttribute("href", "https://ror.org/03dbr7087");
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
   await page.goto("/universities/dalarna-university");
+  await page.getByText("Rankings and research profiles", { exact: true }).click();
   await expect(page.getByRole("link", { name: "QS · Sustainability 2026" })).toHaveAttribute("href", "https://www.topuniversities.com/universities/dalarna-university");
   await page.goto("/universities/university-of-skovde");
+  await page.getByText("Rankings and research profiles", { exact: true }).click();
   await expect(page.getByText("No reviewed ranking profiles are listed.")).toBeVisible();
 });
 
@@ -67,13 +71,20 @@ test("shows permitted THE world positions with the publisher credit and full-lis
   await page.goto("/universities?country=CA&provider=Times%20Higher%20Education");
   await expect(page.getByRole("heading", { name: "3 universities", exact: true })).toBeVisible();
   const toronto = page.getByRole("link", { name: "University of Toronto", exact: true });
-  await expect(page.getByRole("article").filter({ has: toronto }).getByText("Times Higher Education World University Rankings 2027", { exact: false })).toBeVisible();
+  const row = page.getByRole("article").filter({ has: toronto });
+  const credit = row.getByText("Times Higher Education World University Rankings 2027", { exact: false });
+  await expect(credit).toBeHidden();
+  await row.getByText("Sources & Verification", { exact: true }).click();
+  await expect(credit).toBeVisible();
   await toronto.click();
+  await page.getByText("Rankings and research profiles", { exact: true }).click();
   await expect(page.getByText("#22 worldwide", { exact: true })).toBeVisible();
   await expect(page.getByRole("link", { name: "Times Higher Education World University Rankings 2027", exact: true }))
     .toHaveAttribute("href", "https://www.timeshighereducation.com/world-university-rankings/latest/world-ranking");
   await page.goto("/universities/university-of-melbourne");
+  await page.getByText("Rankings and research profiles", { exact: true }).click();
   await expect(page.getByText("Joint #34 worldwide", { exact: true })).toBeVisible();
   await page.goto("/universities/dalarna-university");
+  await page.getByText("Rankings and research profiles", { exact: true }).click();
   await expect(page.getByRole("link", { name: "Times Higher Education World University Rankings 2027", exact: true })).toHaveCount(0);
 });

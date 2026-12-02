@@ -9,6 +9,8 @@ import { countries, destination, humanize } from "@/lib/catalog";
 import { getAcademics, getScholarships } from "@/lib/scholarship-data";
 import { AcademicDiscovery } from "./academic-discovery";
 import { SnapshotNotice } from "./snapshot-notice";
+import { FamilySummary } from "./family-details";
+import { family } from "@/lib/family";
 import { BookmarkButton } from "./scholarship-bookmarks";
 import type { DiscoveryQuery } from "@/lib/academic-discovery";
 import { scholarshipRegion } from "@/lib/scholarship-text";
@@ -83,6 +85,7 @@ export async function StudyCatalog({ section, slug, query }: { section: Section;
     ? catalogue.universities.find((entry) => entry.slug === item.universitySlug) : undefined;
   const country = "countryCode" in item ? countryItems.find((entry) => entry.code === item.countryCode) : undefined;
 
+  const household = "region" in item ? family.items.find(({ code }) => code === item.code) : undefined;
   const worldRank = "rankings" in item ? theWorldRanking(item.slug) : undefined;
   const programmeAwards = "degree" in item ? item.scholarshipSlugs : undefined;
   const associated = "city" in item ? item.scholarshipSlugs : programmeAwards ?? university?.scholarshipSlugs ?? [];
@@ -96,7 +99,23 @@ export async function StudyCatalog({ section, slug, query }: { section: Section;
     {"region" in item && <>
       <div className="country-banner"><CountryArt code={item.code} alt={item.name} /></div>
       <PhotoCaption code={item.code} />
-      <p className="lede">{item.overview}</p>
+      <div className="destination-brief">
+        <div><p className="lede">{item.overview}</p>
+          <p className="workspace-links">
+            <Link href={`/scholarships?country=${item.code}`}>{destinationAwards(item.code).length} scholarships</Link>
+            <Link href={`/programs?country=${item.code}`}>Explore programmes</Link>
+          </p>
+        </div>
+        <section className="workspace-panel">
+          <h2>Planning for two</h2>
+          {household ? <>
+            <FamilySummary record={household} compact />
+            {household.workRights.status !== "yes" && <p>{household.workRights.summary}</p>}
+            <Link className="standalone" href={`/family#${item.code}`}>Spouse and visa guidance</Link>
+          </> : <p>Spouse rules are not yet reviewed for this destination.</p>}
+          <Link className="standalone" href="/planner">Compare study budgets</Link>
+        </section>
+      </div>
       <Facts items={[["Region", item.region], ["Education", item.officialEducationUrl && <a key="education" href={item.officialEducationUrl}>Official education guidance</a>],
         ["Student immigration", item.immigrationUrl && <a key="immigration" href={item.immigrationUrl}>Official student visa guidance</a>]]} />
       <section className="detail-section">
@@ -140,8 +159,8 @@ export async function StudyCatalog({ section, slug, query }: { section: Section;
       ["Program page", <a key="program" href={item.url}>Official program page</a>],
     ]} />}
     {"rankings" in item && <>
-      <section className="detail-section">
-        <h2>Rankings and profiles</h2>
+      <details className="detail-section checkpoint-disclosure">
+        <summary>Rankings and research profiles</summary>
         {worldRank && <p>
           <strong>{worldRank.position} worldwide</strong> · <a href={the2027.fullList}>{the2027.credit}</a>
           <br /><a href={worldRank.source}>Publisher’s source table</a> · Reviewed {the2027.verifiedOn}
@@ -151,7 +170,7 @@ export async function StudyCatalog({ section, slug, query }: { section: Section;
             {ranking.year && ` · ${ranking.year}`}{ranking.category && ` · ${ranking.category}`}
             <p>{ranking.basis} <a href={ranking.licenseUrl}>Reuse terms</a> · Reviewed {ranking.verifiedOn}</p>
           </li>)}</ul> : !worldRank && <p>No reviewed ranking profiles are listed.</p>}
-      </section>
+      </details>
       <section className="detail-section">
         <h2>Master’s programmes</h2>
         <div className="listing">{catalogue.programs.filter((program) => program.universitySlug === item.slug).map((program) =>
@@ -169,6 +188,9 @@ export async function StudyCatalog({ section, slug, query }: { section: Section;
         : <p>No linked awards in the catalogue.</p>}
       {"universitySlug" in item && university?.fundingUrl && <p><a href={university.fundingUrl}>Official university funding guidance</a></p>}
     </section>}
-    {item.sources.length > 0 && <Sources items={item.sources} />}
+    {item.sources.length > 0 && <details className="detail-section checkpoint-disclosure">
+      <summary>Sources &amp; Verification</summary>
+      <Sources items={item.sources} />
+    </details>}
   </div>;
 }

@@ -566,3 +566,36 @@ a.month[aria-current] { background: var(--primary); border-color: var(--primary)
   .progress-board, .settings-layout, .destination-index, .planner-rates { grid-template-columns: minmax(0, 1fr); }
   .destination-index .row:nth-child(odd) { border-right: 0; }
 }
+
+.profile-storage, .profile-overview, .profile-save {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .75rem 1.5rem;
+}
+.profile-storage {
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--soft);
+}
+.profile-storage p, .profile-overview p { color: var(--subtle); margin: .2rem 0 0; }
+.profile-storage a { color: var(--primary); font-weight: 650; text-decoration: underline; text-underline-offset: .2em; }
+.profile-overview { justify-content: space-between; }
+.profile-overview progress { width: min(100%, 19rem); accent-color: var(--primary); }
+.profile-section > summary h2 { display: flex; align-items: center; gap: .65rem; }
+.profile-section > summary .profile-group-icon { grid-area: auto; transform: none; flex-shrink: 0; }
+.profile-save { margin-bottom: .75rem; }
+.profile-save .workspace-notice { margin: 0; }
+
+.destination-brief { display: grid; gap: 1rem; margin-block: 1rem; }
+.destination-brief .workspace-panel > * + * { margin-top: .6rem; }
+.destination-brief .workspace-panel > a { display: block; }
+.academic-evidence { min-width: 0; }
+.academic-evidence summary { color: var(--subtle); cursor: pointer; }
+.academic-evidence a { text-decoration: underline; text-underline-offset: .2em; }
+@media (min-width: 768px) {
+  .destination-brief { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
+}

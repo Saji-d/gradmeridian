@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { ChevronDown } from "lucide-react";
+import { BookOpen, BriefcaseBusiness, ChevronDown, FlaskConical, GraduationCap, MapPin, ShieldCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { feeAwards } from "./eligibility-rules";
 import { fieldGroups, profileFromForm } from "./fields";
@@ -12,7 +12,7 @@ import { useProfileStorage } from "./storage";
 export function ProfileEditor() {
   const storage = useProfileStorage();
   const [message, setMessage] = useState("");
-  if (!storage) return <p>Loading profile…</p>;
+  if (!storage) return <p className="workspace-panel" role="status">Loading profile…</p>;
 
   const { save, failure, account, browserCopy } = storage;
 
@@ -42,6 +42,9 @@ export function ProfileEditor() {
       <p>This browser also holds a profile saved without signing in. It is not part of your account.</p>
       <Button type="button" variant="outline" onClick={importBrowserCopy}>Import this browser’s profile</Button>
     </div>}
+    {message && <p className="workspace-notice" role="status">{message}</p>}
+    <ProfileForm key={storage.revision} profile={storage.record.profile} defaults={account ? ownerDefaults : bangladeshProfile}
+      onSave={async (profile) => await save({ profile }) ? "Profile saved." : `Could not save. ${failure}`} />
     <details className="workspace-panel workspace-narrow">
       <summary>Import profile JSON</summary>
       <div className="workspace-form workspace-inset">
@@ -53,11 +56,17 @@ export function ProfileEditor() {
         }} /></label>
       </div>
     </details>
-    {message && <p className="workspace-notice" role="status">{message}</p>}
-    <ProfileForm key={storage.revision} profile={storage.record.profile} defaults={account ? ownerDefaults : bangladeshProfile}
-      onSave={async (profile) => await save({ profile }) ? "Profile saved." : `Could not save. ${failure}`} />
   </>;
 }
+
+const sectionIcons = {
+  "Identity and education": GraduationCap,
+  "Work and skills": BriefcaseBusiness,
+  "Research and activities": FlaskConical,
+  "English proficiency": BookOpen,
+  "Study goals": MapPin,
+  "Australia Awards Bangladesh": ShieldCheck,
+} as const;
 
 const temporaryFields = new Set<keyof Profile>([
   "nationality", "residenceCountry", "birthDate", "cgpa", "gradingScale", "plannedApplicationCountry",
@@ -75,10 +84,39 @@ export function ProfileForm({ profile: saved, defaults, onSave, temporary = fals
   const [error, setError] = useState("");
   const [status, setStatus] = useState("");
   const [dirty, setDirty] = useState(false);
+  const [saving, setSaving] = useState(false);
+  const sections = fieldGroups.filter(({ title, country }) =>
+    (!country || country === nationality) && (!temporary || title !== "Research and activities"),
+  ).map(({ title, fields }) => {
+    const visible = fields.filter(({ name }) => !temporary || temporaryFields.has(name));
+    let filled = visible.filter(({ name }) => {
+      const value = saved[name];
+      return Array.isArray(value) ? value.length > 0 : value != null && value !== "";
+    }).length;
+    let total = visible.length;
+    if (title === "Work and skills") {
+      total += 1;
+      if (saved.relevantWorkPeriods?.length) filled += 1;
+    }
+    if (title === "Research and activities") {
+      total += 1;
+      if (saved.publications?.length) filled += 1;
+    }
+    if (title === "Study goals") {
+      total += Object.keys(feeAwards).length + Number(!temporary);
+      filled += Object.keys(feeAwards).filter((slug) =>
+        Boolean(saved.feePayingAwards?.includes(slug)) !== Boolean(saved.feeExemptAwards?.includes(slug))).length;
+      if (!temporary && saved.tuitionBudget?.amount != null) filled += 1;
+    }
+    return { title, fields: visible, filled, total };
+  });
+  const savedCount = sections.reduce((sum, section) => sum + section.filled, 0);
+  const totalCount = sections.reduce((sum, section) => sum + section.total, 0);
   useUnsavedWarning(dirty && !temporary);
   // A client action keeps native form submission disabled. onSubmit preserves invalid drafts.
   return <form action={() => {}} noValidate onChange={() => { setDirty(true); setStatus(""); }} onSubmit={async (event) => {
     event.preventDefault();
+    if (saving) return;
     const form = event.currentTarget;
     form.querySelectorAll("[aria-invalid]").forEach((field) => field.removeAttribute("aria-invalid"));
     const result = profileSchema.safeParse(profileFromForm(new FormData(form)));
@@ -99,25 +137,34 @@ export function ProfileForm({ profile: saved, defaults, onSave, temporary = fals
       return;
     }
     setError("");
-    const message = await onSave(result.data);
-    setStatus(message);
-    setDirty(!temporary && message !== "Profile saved.");
+    setSaving(true);
+    try {
+      const message = await onSave(result.data);
+      setStatus(message);
+      setDirty(!temporary && message !== "Profile saved.");
+    } finally {
+      setSaving(false);
+    }
   }} className="workspace-form" autoComplete="off" spellCheck={false}>
     {prefilled && !temporary && <p className="workspace-notice">Nationality and residence are pre-filled for Bangladesh. Change them if needed;
       nothing is saved until you press Save profile.</p>}
-    <p className="muted">Open a section to edit it. Saving keeps every section, open or closed.</p>
-    {fieldGroups.filter(({ title, country }) =>
-      (!country || country === nationality) && (!temporary || title !== "Research and activities"),
-    ).map(({ title, fields }, index) => {
-      const filled = fields.filter(({ name }) => saved[name] != null).length;
+    {!temporary && <section className="workspace-panel profile-overview" aria-labelledby="profile-completeness">
+      <div>
+        <h2 id="profile-completeness">Profile completeness</h2>
+        <p>{savedCount} of {totalCount} details saved. Fill in the fields that apply to you.</p>
+      </div>
+      <progress aria-labelledby="profile-completeness" max={totalCount} value={savedCount} />
+    </section>}
+    {sections.map(({ title, fields, filled, total }, index) => {
+      const Icon = sectionIcons[title as keyof typeof sectionIcons];
       return <details key={title} className="workspace-panel profile-section" open={index === 0 || undefined}>
       <summary>
-        <h2 id={`section-${index}`}>{title}</h2>
-        <span>{filled ? `${filled} of ${fields.length} saved` : "Nothing saved"}</span>
-        <ChevronDown size={18} aria-hidden="true" />
+        <h2 id={`section-${index}`}>{Icon && <Icon className="profile-group-icon" size={18} aria-hidden="true" />}{title}</h2>
+        {!temporary && <span>{filled} of {total} saved</span>}
+        <ChevronDown className="profile-chevron" size={18} aria-hidden="true" />
       </summary>
       <div className="workspace-grid" role="group" aria-labelledby={`section-${index}`}>
-        {fields.filter(({ name }) => !temporary || temporaryFields.has(name)).map(({ name, label, kind }) => {
+        {fields.map(({ name, label, kind }) => {
           const value = profile[name];
           return <label key={name}>{label}
             {kind === "list" ? <textarea name={name} rows={2} placeholder="One entry per line" defaultValue={Array.isArray(value) ? value.join("\n") : ""} />
@@ -156,8 +203,11 @@ export function ProfileForm({ profile: saved, defaults, onSave, temporary = fals
       </div>
     </details>;
     })}
-    <Button type="submit">{temporary ? "Check eligibility" : "Save profile"}</Button>
-    {error && <p className="workspace-notice field-error" role="alert">{error}</p>}
-    {status && <p className="workspace-notice" role="status">{status}</p>}
+    <div className="profile-save">
+      <Button type="submit" disabled={saving}>{saving ? "Saving…" : temporary ? "Check eligibility" : "Save profile"}</Button>
+      {!temporary && dirty && !saving && !status && <span className="muted">Unsaved changes</span>}
+      {error && <p className="workspace-notice field-error" role="alert">{error}</p>}
+      {status && <p className="workspace-notice" role="status">{status}</p>}
+    </div>
   </form>;
 }

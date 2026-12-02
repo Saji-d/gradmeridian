@@ -34,7 +34,7 @@ export function SignInForm() {
   return <form action={() => {}} onSubmit={onSubmit} className="workspace-form workspace-panel">
     <label>Email <input name="email" type="email" autoComplete="username" required /></label>
     <label>Password <input name="password" type="password" autoComplete="current-password" required /></label>
-    <Button type="submit" disabled={busy}>Sign in</Button>
+    <Button type="submit" disabled={busy}>{busy ? "Signing in…" : "Sign in"}</Button>
     {message && <p className="workspace-notice" role="alert">{message}</p>}
   </form>;
 }
@@ -93,7 +93,7 @@ export function Account() {
         Anything this browser saved before you signed in stays here unless you remove it.</p>
       <label className="workspace-check"><input name="remove" type="checkbox" />
         Download a backup, then remove this data from this browser</label>
-      <Button type="submit" disabled={leave.busy}>Sign out</Button>
+      <Button type="submit" disabled={leave.busy}>{leave.busy ? "Signing out…" : "Sign out"}</Button>
       {leave.message && <p className="workspace-notice" role="alert">{leave.message}</p>}
     </form>
     <form action={() => {}} onSubmit={password.onSubmit} className="workspace-form workspace-panel">

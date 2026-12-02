@@ -45,9 +45,10 @@ export default async function FamilyPage({ searchParams }: { searchParams: Promi
       <a href={`#${item.code}`}><strong>{destination(item.code)}</strong>
         {([["Come", item.spouseVisa.status], ["Together", item.together.status], ["Work", item.workRights.status]] as const).map(([label, status]) =>
           <span key={label} data-state={status === "yes" ? "yes" : status === "no" ? "no" : status === "unknown" ? "unknown" : "limited"}>
-            {label}<span className="sr-only">: {status.replaceAll("_", " ")}</span></span>)}
+            {label}<span className="sr-only">: </span>
+            <strong>{status === "yes" ? "Yes" : status === "no" ? "No" : status === "unknown" ? "Unconfirmed" : "Limited"}</strong>
+          </span>)}
       </a></li>)}</ul>}
-    {items.length > 0 && <p className="visa-key"><span data-state="yes">Yes</span><span data-state="limited">With limits</span><span data-state="no">No</span><span data-state="unknown">Not confirmed</span></p>}
     {chosen.length > 0 && <p className="muted">Destinations where an answer is not confirmed are left out, not assumed to qualify.</p>}
     {items.length ? <div className="awards family-ledger">{items.map((item) => {
       const count = awards.filter(({ countryCode }) => countryCode === item.code).length;

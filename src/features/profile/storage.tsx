@@ -174,10 +174,14 @@ export function ProfileStorage({ account, children }: { account?: { record: unkn
 export const useProfileStorage = () => useContext(Storage);
 
 export function ProfilePrivacy() {
-  if (useContext(AccountMode)) {
-    return <p className="workspace-notice">Signed in. This profile and these destination preferences are saved privately
-      to your account. <Link href="/owner" prefetch={false}>Account and sign out</Link></p>;
-  }
-  return <p className="workspace-notice">Your profile and destination preferences stay in this browser.
-    They are never synced and are visible to anyone using this browser profile.</p>;
+  const account = useContext(AccountMode);
+  return <section className="profile-storage" aria-label="Profile storage">
+    <div>
+      <strong>{account ? "Owner account" : "Guest · browser only"}</strong>
+      <p>{account
+        ? "Your profile and destination preferences are saved privately to your account and sync across signed-in devices."
+        : "Saved profile details and destination preferences stay in this browser and are visible to anyone who shares it. A temporary eligibility check keeps answers only while the page is open."}</p>
+    </div>
+    <Link href="/owner" prefetch={false}>{account ? "Manage account" : "Owner sign-in"}</Link>
+  </section>;
 }

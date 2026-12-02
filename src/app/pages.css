@@ -57,14 +57,15 @@
 /* Spouse and visa */
 .visa-matrix { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); gap: .6rem; margin-block: .5rem; }
 .visa-matrix a { display: grid; grid-template-columns: repeat(3, 1fr); gap: .25rem; height: 100%; padding: .75rem; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; }
-.visa-matrix strong { grid-column: 1 / -1; font-size: .92rem; }
+.visa-matrix a > strong { grid-column: 1 / -1; font-size: .92rem; }
 [data-state] { display: flex; align-items: center; justify-content: center; gap: .3rem; padding: .3rem .2rem; border-radius: 8px; font-size: .72rem; font-weight: 700; background: var(--off-soft); color: var(--off); }
 [data-state]::before { content: "?"; }
 [data-state="yes"] { background: var(--open-soft); color: var(--open); } [data-state="yes"]::before { content: "✓"; }
 [data-state="limited"] { background: var(--soon-soft); color: var(--soon); } [data-state="limited"]::before { content: "!"; }
 [data-state="no"] { background: color-mix(in srgb, var(--danger) 14%, var(--surface)); color: var(--danger); } [data-state="no"]::before { content: "✕"; }
-.visa-key { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .75rem; }
-.visa-key [data-state] { padding-inline: .6rem; }
+.visa-matrix [data-state] { flex-wrap: wrap; column-gap: .25rem; row-gap: 0; }
+.visa-matrix [data-state]::before { content: none; }
+.visa-matrix [data-state] strong { width: 100%; text-align: center; }
 .visa-conditions ul { list-style: disc; padding-inline-start: 1.2rem; font-size: .9rem; }
 
 /* Country preparation guides */
