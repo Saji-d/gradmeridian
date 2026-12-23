@@ -1,42 +1,194 @@
-# GradMeridian
+<div align="center">
 
-**Your world of academic opportunities.**
+<img src="assets/banner.svg" alt="GradMeridian banner" width="100%">
 
-GradMeridian is a local-first catalogue for graduate study discovery and IELTS preparation. Funding requirements, deadlines and test resources are scattered across providers and institutions. The project brings reviewed references into one place, preserves the scope of each fact and makes missing information visible.
+<p><code>A local-first catalogue of graduate scholarships, programmes and IELTS practice, where every record links back to its official source</code></p>
 
-## What it covers
+<p>
+<a href="https://gradmeridian.vercel.app"><img src="https://img.shields.io/badge/LIVE-gradmeridian.vercel.app-2f7a66?style=for-the-badge&labelColor=0f2f2a" alt="Live demo"></a>
+<a href="https://github.com/Saji-d/gradmeridian/actions/workflows/ci.yml"><img src="https://github.com/Saji-d/gradmeridian/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/LICENSE-MIT-2f7a66?style=flat-square&labelColor=0f2f2a" alt="MIT licence"></a>
+</p>
 
-- **Study Abroad** covers scholarships, their documented application cycles, and country, university and programme references. Search the scholarship catalogue with shareable filters and sorting, cross-check official sources and compare awards saved in your browser.
-- **IELTS Academy** includes reviewed test guides, original drills, a writing workspace, browser-local recording, study plans and progress, and external mock references.
-- **Application workspace** tracks application status, notes, tasks, document preparation, deadlines and reminders in the browser. It includes JSON backups, CSV and calendar downloads.
+<p>
+<img src="https://img.shields.io/badge/Next.js-0F2F2A?style=flat-square&logo=nextdotjs&logoColor=A8D8C3" alt="Next.js">
+<img src="https://img.shields.io/badge/React-0F2F2A?style=flat-square&logo=react&logoColor=A8D8C3" alt="React">
+<img src="https://img.shields.io/badge/TypeScript-0F2F2A?style=flat-square&logo=typescript&logoColor=A8D8C3" alt="TypeScript">
+<img src="https://img.shields.io/badge/Tailwind%20CSS-0F2F2A?style=flat-square&logo=tailwindcss&logoColor=A8D8C3" alt="Tailwind CSS">
+<img src="https://img.shields.io/badge/Supabase-0F2F2A?style=flat-square&logo=supabase&logoColor=A8D8C3" alt="Supabase">
+<img src="https://img.shields.io/badge/Vitest-0F2F2A?style=flat-square&logo=vitest&logoColor=A8D8C3" alt="Vitest">
+<img src="https://img.shields.io/badge/Playwright-0F2F2A?style=flat-square&logo=playwright&logoColor=A8D8C3" alt="Playwright">
+</p>
 
-GradMeridian runs from curated JSON without accounts or environment variables. With a database configured, the site owner alone can sign in to keep a private profile; there is no visitor sign-up. Profile, destination preferences and My Matches work in the browser. Import or download versioned profile JSON to move your data between browsers. Explore 25 universities and 39 master’s programmes by destination and discipline, check official ranking profiles, or compare and bookmark records. A configured Supabase instance can serve the same academic and scholarship catalogues. See the [database setup and import](docs/DEPLOYMENT.md). See [implementation status](docs/IMPLEMENTATION_STATUS.md) and [screenshots](docs/screenshots/).
+<p>
+<a href="#-overview">Overview</a> · <a href="#-highlights">Highlights</a> · <a href="#-preview">Preview</a> · <a href="#-architecture">Architecture</a> · <a href="#-tech-stack">Tech Stack</a> · <a href="#-getting-started">Getting Started</a> · <a href="#-contributing">Contributing</a>
+</p>
 
-## Local development
+</div>
 
-Use the Node and pnpm versions in `package.json`. The default app requires no environment configuration. See [.env.example](.env.example).
+<img src="assets/divider.svg" width="100%" alt="">
+
+## ◈ Overview
+
+Funding rules, deadlines and test resources for graduate study are spread across provider sites. GradMeridian brings them into one searchable app and keeps a link to the official page beside every record, so you can check the source before you rely on it.
+
+It has two modules that share one shell. **Study Abroad** covers scholarships, countries, universities and programmes, with eligibility checks, a planner and an application workspace. **IELTS Academy** covers the four skills, a writing workspace, browser-local speaking recordings, study plans and progress.
+
+The default app runs from reviewed JSON in the repository. It needs no account, no database and no environment variables. Visitor data such as shortlists, profiles, application records, drafts and recordings stays in the browser. With a Supabase project configured, a single owner can sign in and keep a private profile and saved work, protected by row-level security. There is no visitor sign-up.
+
+> **Honest scope.** This is a reference catalogue, not an advisor. Deadlines and rules change, and each record shows when its sources were last checked. Confirm every detail on the official provider page before you apply. It is not affiliated with or endorsed by the IELTS test owners.
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## ◈ Highlights
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top">
+
+**Scholarships**<br/>
+163 records with funding, eligibility, cycle dates and official links. Filter, sort, share the filters as a URL and compare saved awards side by side.
+
+</td>
+<td width="33%" valign="top">
+
+**Programmes and universities**<br/>
+150 programmes and 75 university profiles with teaching language, tuition and entry requirements, plus country guides for 16 destinations.
+
+</td>
+<td width="33%" valign="top">
+
+**Eligibility and matching**<br/>
+Cycle-bound rules check a profile against awards. Results sort open possibilities ahead of closed or ineligible ones. The profile works in the browser.
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**Planner**<br/>
+Compare two awards with a cost and funding plan, using daily reference exchange rates with a dated fallback.
+
+</td>
+<td width="33%" valign="top">
+
+**Application workspace**<br/>
+Track status, notes, tasks, documents and deadlines. Export JSON backups, CSV and calendar files. Reminders follow the Asia/Dhaka time zone.
+
+</td>
+<td width="33%" valign="top">
+
+**IELTS Academy**<br/>
+Listening, reading, writing and speaking practice, original drills with audio, study plans, progress and a reviewed list of external mock tests.
+
+</td>
+</tr>
+</table>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## ◈ Preview
+
+<div align="center">
+<img src="docs/preview.webp" alt="GradMeridian overview, scholarship explorer and IELTS Academy" width="100%">
+</div>
+
+Captured from the production build running locally, with no personal data. More screens are in [docs/screenshots](docs/screenshots): [programmes](docs/screenshots/programmes.webp), [applications](docs/screenshots/applications.webp) and the mobile layout ([overview](docs/screenshots/mobile-overview.webp), [scholarships](docs/screenshots/mobile-scholarships.webp)).
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## ◈ Architecture
+
+The app is built from reviewed data, so it works without a backend. Supabase is optional and only adds the owner's private records.
+
+```mermaid
+flowchart LR
+  U["Browser"] --> N["Next.js app<br/>App Router, React, TypeScript"]
+  N --> J[("Reviewed JSON<br/>data/seeds")]
+  N -. "owner sign-in only" .-> S[("Supabase PostgreSQL<br/>row-level security")]
+  W["Python workers<br/>source checks and review report"] --> R["Review queue"]
+  R -->|"reviewed, transactional import"| S
+  U --> L[("Browser storage<br/>profile, shortlist, drafts")]
+```
+
+- Records keep their source links and a last-verified date. Python workers check sources and produce a review report. Nothing is published until a person reviews it.
+- Database access goes through versioned migrations in `supabase/migrations/`, with owner-only tables behind row-level security. See the [database schema](docs/DATABASE_SCHEMA.md) and [system architecture](docs/SYSTEM_ARCHITECTURE.md).
+- Hosting is designed to fit free tiers. See the [deployment notes](docs/DEPLOYMENT.md).
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## ◈ Tech Stack
+
+| Layer | Tools |
+| --- | --- |
+| App | Next.js 16 (App Router), React 19, TypeScript |
+| Styling | Tailwind CSS 4, local UI primitives, Lucide icons |
+| Data | Reviewed JSON seeds, optional Supabase PostgreSQL with row-level security |
+| Workers | Python 3 standard library: source checks, review report, migration checks |
+| Testing | Vitest (unit), Playwright (browser), `unittest` (workers) |
+| CI and hosting | GitHub Actions, Vercel |
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## ◈ Getting Started
+
+You need Node 24 and pnpm 12.23.0. Python 3 is only needed for the worker checks.
 
 ```sh
+git clone https://github.com/Saji-d/gradmeridian.git
+cd gradmeridian
 pnpm install --frozen-lockfile
 pnpm dev
 ```
 
-Open the local URL printed by Next.js. Run `pnpm lint`, `pnpm typecheck`, `pnpm test`, `pnpm build` and `pnpm test:e2e` for application verification. Use `python3 -m workers --source erasmus-plus` for an offline registry and seed check, and `./scripts/check-migrations.sh` to apply the schema and test RLS in disposable Postgres. See [testing](docs/TESTING.md).
+Open the local URL that Next.js prints. No environment variables are required. To use owner sign-in, copy [.env.example](.env.example) to `.env.local` and fill in your own Supabase project values.
 
-## Architecture and repository
+### Run the checks
 
-Next.js App Router, React and TypeScript share one shell across the two product modules. Tailwind, local UI primitives and Lucide provide interface styling. PostgreSQL retains scholarship cycles and private source evidence. A transactional import publishes the validated catalogue, with PostgreSQL full-text search in database mode and equivalent prefix matching over the local seed. Python validates checked-in data. Manual GitHub Actions workers run without application secrets.
+```sh
+pnpm lint
+pnpm typecheck
+pnpm test            # Vitest, 118 tests
+pnpm build
+pnpm test:e2e        # Playwright; first run: pnpm exec playwright install chromium
+python3 -m workers --source erasmus-plus
+python3 -m unittest discover -s workers/tests -v
+```
 
-| Path | Purpose |
-| --- | --- |
-| `src/app/`, `src/components/`, `src/lib/` | Routes, shared UI and app utilities |
-| `data/` | Reviewed [seeds and source registry](data/README.md) |
-| `supabase/migrations/` | Versioned [database schema](docs/DATABASE_SCHEMA.md) |
-| `workers/`, `scripts/`, `tests/` | [Worker checks](docs/WORKER_ARCHITECTURE.md), local verification and app tests |
-| `docs/` | Product, architecture, research and decisions |
+CI runs these on every pull request. `./scripts/check-migrations.sh` applies the migrations to a throwaway PostgreSQL container and needs Docker.
 
-Explore the [system architecture](docs/SYSTEM_ARCHITECTURE.md) or open [architecture.html](docs/architecture.html) directly in a local browser.
+<img src="assets/divider.svg" width="100%" alt="">
 
-## Hosting, cost and privacy
+## ◈ Project Structure
 
-The local app uses $0 infrastructure. The [deployment design](docs/DEPLOYMENT.md) provides an optional hosted path using Vercel Hobby, Supabase Free and bounded GitHub Actions usage, subject to the [free-tier budget](docs/FREE_TIER_BUDGET.md). The [live app](https://gradmeridian.vercel.app) serves reviewed public data. Visitors’ profiles, matching, shortlists, application records, IELTS drafts and recordings stay in their browser. The owner’s profile is stored privately under row level security ([setup](docs/DEPLOYMENT.md#owner-sign-in)). Each workspace offers local backup and clear controls. See [security and privacy](docs/SECURITY_AND_PRIVACY.md), [security reporting](SECURITY.md), [contributing](CONTRIBUTING.md) and [license](LICENSE).
+```text
+src/app/, src/components/, src/lib/   routes, shared UI and app logic
+data/seeds/                           reviewed catalogue and IELTS data
+supabase/migrations/                  versioned database schema and policies
+workers/                              Python source checks and review report
+scripts/                              owner import and migration checks
+tests/                                unit and browser tests
+docs/                                 architecture, data sources, reviews, decisions
+```
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## ◈ Contributing
+
+Bug reports, data corrections and small fixes are welcome. For a data correction, link the official provider page. Read [CONTRIBUTING.md](CONTRIBUTING.md) first, and report security issues privately as described in [SECURITY.md](SECURITY.md).
+
+The code is released under the [MIT licence](LICENSE). Photographs and source-provider material keep their own terms, listed in [NOTICE.md](NOTICE.md).
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## ◈ Author
+
+**Sajidur Rahman Sajid**: Full-Stack Developer and AI engineer from Dhaka.<br>
+BSc in CSE at American International University-Bangladesh (AIUB).
+
+<p>
+  <a href="https://www.sajidur.me"><img src="https://img.shields.io/badge/Portfolio-0B0E1A?style=flat-square&logo=googlechrome&logoColor=9B8CFA" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/sajidur-rahman-sajid/"><img src="https://img.shields.io/badge/LinkedIn-0B0E1A?style=flat-square&logo=linkedin&logoColor=8B7CF6" alt="LinkedIn"></a>
+  <a href="https://github.com/Saji-d"><img src="https://img.shields.io/badge/GitHub-0B0E1A?style=flat-square&logo=github&logoColor=EEF0FA" alt="GitHub"></a>
+  <a href="mailto:sajid.stem@gmail.com"><img src="https://img.shields.io/badge/Email-0B0E1A?style=flat-square&logo=gmail&logoColor=9B8CFA" alt="Email"></a>
+</p>

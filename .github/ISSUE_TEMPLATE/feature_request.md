@@ -5,6 +5,6 @@ about: Describe a product or engineering change
 
 ## User need
 
-## Proposed behavior
+## Proposed behaviour
 
 ## Roadmap phase and acceptance criteria
