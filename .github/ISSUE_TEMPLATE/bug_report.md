@@ -5,10 +5,14 @@ about: Report an application, data or validation defect
 
 ## What happened
 
-## Expected behavior
+## Expected behaviour
 
-## Reproduction and environment
+## Steps to reproduce
 
-## Relevant source evidence
+Include the page URL, browser and device.
 
-Use private reporting for security issues and sensitive details.
+## Source evidence
+
+For a data problem, link the official provider page.
+
+Please report security issues privately. See SECURITY.md.

@@ -1,5 +1,5 @@
-# ADR 0001 — Keep rights reserved
+# ADR 0001: Licence
 
-**Status** Accepted for Phase 1 pending owner decision.
+**Status** Superseded on 2026-12-23. The repository is now released under the MIT licence.
 
-The repository is private and the owner has not selected an open-source license. Keep all rights reserved. A permissive or copyleft license would grant redistribution rights whose scope needs explicit owner approval. Any later license choice must account for third-party code, assets and source material independently. See [LICENSE](../../LICENSE).
+Earlier phases kept all rights reserved while the project was private. The owner chose to release the code as open source. The [LICENSE](../../LICENSE) covers the code and original text. Photographs, source-provider material and dependencies keep their own terms, as listed in [NOTICE.md](../../NOTICE.md).

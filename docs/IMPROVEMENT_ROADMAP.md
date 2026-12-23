@@ -1,6 +1,6 @@
 # Improvement roadmap
 
-Phases A to F come from the improvement specification. The owner added requirements on 2026-11-26 (see [AGENTS.md](../AGENTS.md#owner-requirements)); they are placed below. Sizes are relative, not time or cost commitments. $0 constraint throughout. One owner account only; no other accounts.
+Phases A to F come from the improvement specification. The owner added requirements on 2026-11-26 (recorded in the project notes); they are placed below. Sizes are relative, not time or cost commitments. $0 constraint throughout. One owner account only; no other accounts.
 
 | Phase | State | Size | Scope and exit focus |
 |---|---|---:|---|

@@ -24,7 +24,6 @@ __pycache__/
 /worker-review.json
 /scholarship-discovery.txt
 
-# Impeccable per-developer state
-.impeccable/config.local.json
-.impeccable/hook.cache.json
-.claude/settings.local.json
+.claude/
+.impeccable/
+docs/screenshots/phase*.png
