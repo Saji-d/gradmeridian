@@ -129,7 +129,7 @@ flowchart LR
   N -. "optional published catalogue reads" .-> S[("Supabase PostgreSQL<br/>row-level security")]
   N -. "owner-only private sync" .-> S
   W["Python workers<br/>source checks and review report"] --> R["Review queue"]
-  R -->|"reviewed, transactional import"| S
+  R -->|"human review and transactional import"| S
   U --> L[("Browser storage<br/>profile, shortlist, drafts")]
 ```
 
