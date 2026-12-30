@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { dhakaDate } from "@/lib/format-date";
+import { playSound } from "@/lib/sound";
 import { useUnsavedWarning } from "@/features/workspace/unsaved";
 import { acceptsAnswer, type FullMock } from "./full-mock-data";
 import { useStudyRecord } from "./study";
@@ -79,6 +80,7 @@ export function FullMockAttempt({ mock }: { mock: FullMock }) {
     const now = Date.now();
     setFinish(Math.min(deadline, now));
     setTimedOut(now >= deadline);
+    playSound("complete");
     requestAnimationFrame(() => resultHeading.current?.focus());
   }
 
