@@ -171,7 +171,7 @@ Open the local URL that Next.js prints. No environment variables are required. T
 ```sh
 pnpm lint
 pnpm typecheck
-pnpm test            # Vitest, 118 tests
+pnpm test            # Vitest
 pnpm build
 pnpm test:e2e        # Playwright; first run: pnpm exec playwright install chromium
 python3 -m workers --source erasmus-plus
