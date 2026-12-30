@@ -41,6 +41,7 @@ export function FullMockAttempt({ mock }: { mock: FullMock }) {
   const [error, setError] = useState("");
   const [starting, setStarting] = useState(false);
   const audio = useRef<HTMLAudioElement>(null);
+  const submitted = useRef(false);
   const partHeading = useRef<HTMLHeadingElement>(null);
   const resultHeading = useRef<HTMLHeadingElement>(null);
   const submitHeading = useRef<HTMLHeadingElement>(null);
@@ -72,6 +73,8 @@ export function FullMockAttempt({ mock }: { mock: FullMock }) {
   }
 
   function submit() {
+    if (submitted.current) return;
+    submitted.current = true;
     audio.current?.pause();
     const now = Date.now();
     setFinish(Math.min(deadline, now));
@@ -80,6 +83,7 @@ export function FullMockAttempt({ mock }: { mock: FullMock }) {
   }
 
   function reset() {
+    submitted.current = false;
     setStart(0);
     setFinish(0);
     setPart(0);
