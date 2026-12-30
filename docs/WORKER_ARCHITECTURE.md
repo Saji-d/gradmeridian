@@ -26,7 +26,7 @@ The worker runs serially with up to two probes and a 60-second network work budg
 
 A lock prevents overlapping local state writes. Each source update is atomically checkpointed. The state retains twelve runs and up to 150 review entries. Manual-only inventory is reported separately. If the queue is full, the retry preserves discovery state and re-fetches the evidence after a slot is available. Repeated evidence uses the same fingerprint, and a full queue surfaces new items in the current report. The scheduled workflow restores the previous checkpoint through the Actions cache. Cache eviction resets cadence and history until the next run builds a fresh baseline. Review artifacts contain structured evidence and hashes. The workflow never stores page bodies.
 
-Programme and IELTS workers compare the known links against exact permissions. They use GET status and body hash when a link-only approval exists. The current registry clears none of those links, so those items go directly to manual review. Rankings remain link-only in the catalog. The private database migration supplies review and run tables for a later owner-approved integration. The admin route remains unavailable.
+Programme and IELTS workers compare the known links against exact permissions. They use GET status and body hash when a link-only approval exists. The current registry clears none of those links, so those items go directly to manual review. Ranking information is curated separately from the worker. The private database migration supplies review and run tables for a later owner-approved integration. The admin route remains unavailable.
 
 See [Phase 4 review](PHASE4_REVIEW.md), [pipeline](DATA_COLLECTION_PIPELINE.md) and [free-tier budget](FREE_TIER_BUDGET.md).
 
