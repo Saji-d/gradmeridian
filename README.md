@@ -133,7 +133,8 @@ flowchart LR
   U --> L[("Browser storage<br/>profile, shortlist, drafts")]
 ```
 
-- Records keep their source links and a last-verified date. Python workers check sources and produce a review report. Nothing is published until a person reviews it.
+- Deterministic eligibility rules match profiles against award criteria without a model or external service.
+- Records keep their source links and a last-verified date. Discovery workers check approved sources against robots and terms policies, then produce a review report. A person reviews changes before import.
 - Database access goes through versioned migrations in `supabase/migrations/`, with owner-only tables behind row-level security. See the [database schema](docs/DATABASE_SCHEMA.md) and [system architecture](docs/SYSTEM_ARCHITECTURE.md).
 - Hosting is designed to fit free tiers. See the [deployment notes](docs/DEPLOYMENT.md).
 
