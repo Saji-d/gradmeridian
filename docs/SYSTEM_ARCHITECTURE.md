@@ -43,6 +43,8 @@ flowchart LR
     L --> M
     M --> R[My Matches]
     J[Local JSON file] <-->|Import and download| F
+    O[Signed-in owner workspace] <-->|Private sync| S
+    S <-->|Owner session and RLS| P[Supabase Auth and owner records]
 ```
 
 The public catalogue can come from the Phase 1–4 database or the checked-in seeds. Profile, preferences, imported data and computed matches stay in the visitor’s browser. The browser can export them to a local file or clear them after confirmation. See [security and privacy](SECURITY_AND_PRIVACY.md), [deployment](DEPLOYMENT.md) and the [offline architecture walkthrough](architecture.html).
