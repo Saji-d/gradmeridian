@@ -1,16 +1,10 @@
 # Roadmap
 
-| Phase | Scope |
-| --- | --- |
-| 1 | Local project and product foundation, reviewed seeds, database and worker skeletons, tooling and documentation |
-| 2 | Scholarship explorer, verified evidence, optional database reads, country profiles and browser bookmarks with comparison |
-| 3 | University and programme intelligence, expanded country coverage and country comparisons |
-| 4 | Reviewed automated collection, verification, monitoring and publishing |
-| 5 | Browser-only profile, deterministic eligibility and explainable alignment |
-| 6 | IELTS practice, mock workflows and study progress |
-| 7 | Browser-local saved opportunities, applications, tasks, checklists and reminders |
-| 8 | Automation, quota optimization and quality assurance |
-| 9 | Owner-approved production deployment on eligible free plans |
+## Completed
+
+Phases 1–9 are implemented in the repository. This includes local foundations and reviewed seeds; scholarship, country, university and programme discovery; bounded review automation; browser profile and matching; IELTS study; application tracking; and owner-only production account sync.
+
+The shipped app has 163 scholarship records, 75 universities, 150 master's programmes, 16 country records, 46 IELTS resources and 18 mock tests in its bundled JSON datasets. These counts describe files in `data/seeds/`, not the independently published hosted catalogue.
 
 ## Opportunity monitoring design
 
