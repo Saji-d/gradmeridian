@@ -163,7 +163,7 @@ export function FullMockAttempt({ mock }: { mock: FullMock }) {
                 })}
               </section>;
             })}
-            <Button type="button" onClick={submit}>Submit answers</Button>
+            <Button type="button" data-silent onClick={submit}>Submit answers</Button>
           </div>
         </div>
       </section>
