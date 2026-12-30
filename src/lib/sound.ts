@@ -24,8 +24,8 @@ export function watchSound(change: () => void) {
   return () => { window.removeEventListener(key, change); window.removeEventListener("storage", change); };
 }
 
-// A pentatonic scale, so tabs clicked in any order stay in tune with each other.
-const scale = [1046.5, 1174.66, 1318.51, 1567.98, 1760, 2093, 2349.32];
+// Pentatonic pitches keep neighboring tabs and country cues in the same register.
+const scale = [523.25, 587.33, 659.25, 783.99, 880, 1046.5, 1174.66];
 
 export type Sound = { tab: number } | { module: number } | { country: string; soft?: boolean }
   | "tap" | "link" | "chip" | "action" | "save" | "unsave" | "open" | "close" | "whoosh";
