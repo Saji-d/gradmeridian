@@ -2,6 +2,8 @@
 
 Phase 4 adds a bounded collection and review pipeline. The curated registry supplies 27 source records. The link workers also inspect the registry for permissions covering 39 programme links, 46 IELTS resource records and 15 IELTS mock references. One exact scholarship URL is cleared for live collection. Every other source or link is routed to manual review.
 
+The weekly workflow described here is the Phase 4 baseline. See the [current trial configuration](WORKER_ARCHITECTURE.md#scholarship-discovery-and-recurring-intakes).
+
 ## Live result
 
 ```sh
