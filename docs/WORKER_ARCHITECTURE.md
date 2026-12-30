@@ -32,7 +32,7 @@ See [Phase 4 review](PHASE4_REVIEW.md), [pipeline](DATA_COLLECTION_PIPELINE.md) 
 
 ## Scholarship discovery and recurring intakes
 
-The existing weekly sync checks approved listings when due and rotates the oldest attempted targets first under the shared two-probe limit. Open **Actions → Worker review sync → worker-review** and read `scholarship-discovery.txt` for leads, timing changes, and source status. `worker-review.json` includes HTTP and policy evidence. Use the review fingerprint with the existing resolve input after reviewing a batch. Fetch errors and policy refusals appear in the report and the job summary. A source error still lets the job upload evidence.
+The trial schedules review sync at 10:57 UTC on Monday, Wednesday and Friday, with manual dispatch available. Both use the default branch of `Saji-d/gradmeridian`. The sync checks approved listings when due and rotates the oldest attempted targets first under the shared two-probe limit. `WORKER_SCHEDULE_PAUSED=true` pauses scheduled runs. Open **Actions → Worker review sync → worker-review** and read `scholarship-discovery.txt` for leads, timing changes, and source status. `worker-review.json` includes HTTP and policy evidence. Use the review fingerprint with the existing resolve input after reviewing a batch. Fetch errors and policy refusals appear in the report and the job summary. A source error still lets the job upload evidence.
 
 | Source | Scope and permissions |
 |---|---|
