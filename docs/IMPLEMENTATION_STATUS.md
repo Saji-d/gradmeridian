@@ -33,7 +33,7 @@ Coverage is partial for every destination. The estimates include specific city, 
 | Explorer | Accent-insensitive prefix matching across award content, shareable filters and sorting, eight results per page, and empty states |
 | Scholarship details | Recorded cycle scope and dates, documented funding, requirements, procedures, official sources and latest review |
 | Countries | Reviewed country profiles with education and immigration links, scholarship results and available institution and programme profiles. Other destinations link to filtered awards |
-| Academic explorer | 25 universities, 39 master’s programmes, 24 discipline categories, provider profile links and explicit institution-level scholarship links |
+| Academic explorer | 75 universities, 150 master’s programmes and 24 discipline categories, with provider profile links and explicit institution-level scholarship links |
 | Bookmarks and compare | Save awards, universities and programmes in this browser. Compare two or three records of the same type |
 | PostgreSQL | Versioned schema, retained cycles and private evidence. An operator-only transactional RPC imports the scholarship seed. The app reads through the public role |
 | IELTS | Academic study routines, reviewed resources, original practice, local writing and recording, study plans and practice history |
