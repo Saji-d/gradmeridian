@@ -1,8 +1,9 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { dhakaDate } from "@/lib/format-date";
+import { playSound } from "@/lib/sound";
 import { useStudyRecord } from "./study";
 import { drills } from "./objective-drills";
 
@@ -24,6 +25,8 @@ function ObjectiveAttempt({ skill, drill }: { skill: keyof typeof drills; drill:
   const [answers, setAnswers] = useState<string[]>();
   const [saved, setSaved] = useState(false);
   const [start, setStart] = useState(0);
+  const audio = useRef<HTMLAudioElement>(null);
+  const checked = useRef(false);
   const { save, status, record } = useStudyRecord();
   const correct = answers?.filter((answer, index) => answer === drill.questions[index].correct).length ?? 0;
 
@@ -32,10 +35,15 @@ function ObjectiveAttempt({ skill, drill }: { skill: keyof typeof drills; drill:
       const fields = new FormData(event.currentTarget);
       setAnswers(drill.questions.map((_, index) => String(fields.get(`answer-${index}`))));
       setSaved(false);
+      if (!checked.current) {
+        checked.current = true;
+        audio.current?.pause();
+        playSound("complete");
+      }
     }}>
       {skill === "listening" ? <>
         <p>Listen to the original script read by a synthetic voice.</p>
-        <audio controls preload="none" src={`/ielts/audio/${drill.id}.mp3`} aria-label={`Audio for ${drill.title}`} />
+        <audio ref={audio} controls preload="none" src={`/ielts/audio/${drill.id}.mp3`} aria-label={`Audio for ${drill.title}`} />
         <details className="speaking-prompt"><summary>Transcript</summary><p>{drill.text}</p></details>
       </> : <div className="speaking-prompt"><h3>Reading passage</h3><p>{drill.text}</p></div>}
       {drill.questions.map(({ prompt, options }, index) => <label key={prompt}>
