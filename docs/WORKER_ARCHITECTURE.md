@@ -59,6 +59,8 @@ The best-effort cache holds up to 2,000 identities and the last 12 labeled intak
 | 14 days | EEA AI, cybersecurity/data/cloud, engineering, economics and smart cities themes, plus Nuffic NL Scholarship |
 | 30 days | Erasmus Mundus Joint Masters overview |
 
+The [registry](../data/sources/sources.json) and [exact approvals](../workers/approvals.py) define the nine targets. At those intervals, nominal demand is about 5.57 checks per week (2 × 7/6 + 6 × 7/14 + 7/30). With all three ticks and two probes each, six slots can sustain the average in favorable conditions. If all nine are due together, only six can be attempted in a full scheduled week. The other three need at least two more ticks.
+
 ### Publish a reviewed intake
 
 1. Start with a timing lead in the artifact or a manually opened official notice. Match the exact award, consortium, track, applicant country and stable catalogue slug. Look up the official call yourself. The listing feed and its fingerprint are review pointers. Keep manual sources manual.
