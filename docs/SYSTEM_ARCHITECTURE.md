@@ -1,16 +1,18 @@
 # System architecture
 
-Next.js App Router and React provide a shared shell and route groups for Study Abroad and IELTS. TypeScript and Zod support typed boundaries. Tailwind CSS, shadcn-style primitives and Lucide support the interface. PostgreSQL holds normalized scholarship cycles and source evidence and publishes an anonymous read snapshot. The Next.js server validates both sources. PostgreSQL matches search terms in database mode, and the app applies shared filters, sorting and pagination. The local app can render directly from versioned JSON without a database or account.
+Next.js App Router and React provide a shared shell and route groups for Study Abroad and IELTS. TypeScript and Zod support typed boundaries. Tailwind CSS, shadcn-style primitives and Lucide support the interface. Supabase Postgres holds normalized scholarship cycles and reviewed evidence. The Next.js server validates optional reads of the published catalogue and falls back to checked-in seeds. A separate authenticated server path uses Supabase Auth and owner-only row-level security to sync the site owner’s profile and saved work. PostgreSQL matches search terms in database mode, and the app applies shared filters, sorting and pagination. The local app can render directly from versioned JSON without a database or account.
 
 ```mermaid
 flowchart LR
     B[Browser] --> N[Next.js App Router]
     S[Reviewed JSON seeds] --> N
     N -. Optional catalogue reads .-> P[Supabase Data API and Postgres]
-    S -. Operator import .-> P
-    R[Source registry] --> W[Python validation worker]
-    W --> V[Offline validation report]
-    W -. Phase 4 review and publish .-> P
+    N -. Owner sign-in and private sync .-> A[Supabase Auth and owner records]
+    R[Source registry] --> W[Bounded Python worker]
+    W --> V[Review evidence]
+    V --> H[Operator verifies official sources]
+    H --> S
+    S -. Operator imports reviewed seeds .-> P
 ```
 
 ## Application module boundaries
@@ -23,7 +25,7 @@ flowchart TD
     B --> E[Browser My Matches]
     C --> F[Format skills resources and external mocks]
     C -. Later .-> G[Practice planning and progress]
-    A --> H[Browser profile and settings]
+    A --> H[Profile and settings]
 ```
 
 ## Repository layout
@@ -41,6 +43,8 @@ flowchart LR
     L --> M
     M --> R[My Matches]
     J[Local JSON file] <-->|Import and download| F
+    O[Signed-in owner workspace] <-->|Private sync| S
+    S <-->|Owner session and RLS| P[Supabase Auth and owner records]
 ```
 
-The public catalogue can come from the Phase 1–4 database or the checked-in seeds. Profile, preferences, imported data and computed matches stay in the visitor’s browser. The browser can export them to a local file or clear them after confirmation. See [security and privacy](SECURITY_AND_PRIVACY.md), [deployment](DEPLOYMENT.md) and the [offline architecture walkthrough](architecture.html).
+The public catalogue comes from the published Supabase snapshot when configured and available, or from checked-in seeds. Visitor profiles, preferences, imported data and computed matches stay in the browser. The browser can export them to a local file or clear them after confirmation. See [security and privacy](SECURITY_AND_PRIVACY.md), [deployment](DEPLOYMENT.md) and the [offline architecture walkthrough](architecture.html).

@@ -21,14 +21,19 @@ Verified 2026-11-25. Versions are stable npm registry `latest` results from `npm
 ```mermaid
 flowchart LR
   O[Approved official sources] --> F[GitHub Actions Python fetch and validate]
-  F --> S[(Supabase Free staging and catalog)]
-  S --> V[Vercel Hobby Next.js]
+  F --> R[Review evidence]
+  R --> H[Operator verifies sources and curates seeds]
+  H --> J[Reviewed JSON seeds]
+  J --> V[Vercel Hobby Next.js]
+  J -. Operator import .-> S[(Supabase published catalogue)]
+  S -. Optional reads .-> V
+  V <-->|Owner sign-in and private sync| P[Supabase Auth and owner records]
   V --> B[Browser]
-  B --> L[Local profile and matching]
+  B --> L[Visitor profile and matching]
 ```
 
 - Pin Node 24.x across local tooling, CI, Vercel builds and functions. Use matching Node type definitions. Verify frozen install, typecheck, lint, unit tests, production build, Chromium E2E and one test migration before adopting the full package set. Compatibility of the resolved transitive tree and browser binaries is unverified. Keep Playwright Chromium only in routine CI and enable browser extraction only after source approval and egress controls pass. [Vercel Node versions](https://vercel.com/docs/functions/runtimes/node-js/node-js-versions)
-- Use PostgreSQL full-text search with a GIN index, add pg_trgm for measured query needs and avoid a search service. Keep visitor profile data in the browser and use the public Data API for catalogue reads. For workers use scoped role credentials, short transactions, bounded pools and shared session/transaction pooler as appropriate. For a serverless SQL path, start at one client per instance with shared transaction pooling and disable prepared statements. Use direct IPv6 for migrations and dumps when available and test shared session mode as the IPv4 path. Effective connection capacity is project configuration dependent. Confirm actual pool and client limits in the Dashboard before launch. [Supabase connections](https://supabase.com/docs/guides/database/connecting-to-postgres), [Pooling limits](https://supabase.com/docs/guides/database/connecting-to-postgres/pooling-and-limits)
+- Use PostgreSQL full-text search with a GIN index, add pg_trgm for measured query needs and avoid a search service. Keep visitor profile data in the browser, use the public Data API for optional catalogue reads and use authenticated owner-only policies for private sync. Keep worker output in review reports and catalogue import credentials in the operator’s local process. For a serverless SQL path, start at one client per instance with shared transaction pooling and disable prepared statements. Use direct IPv6 for migrations and dumps when available and test shared session mode as the IPv4 path. Effective connection capacity is project configuration dependent. Confirm actual pool and client limits in the Dashboard before launch. [Supabase connections](https://supabase.com/docs/guides/database/connecting-to-postgres), [Pooling limits](https://supabase.com/docs/guides/database/connecting-to-postgres/pooling-and-limits)
 - Keep GitHub source private and personally owned if using Vercel Hobby Git integration. Run Python workers in Actions only. No production LLM, separate cron, SMTP, analytics or upload dependency is needed for launch. Keep encrypted offline backups of operator-managed public catalogue and review data. Keep Lucide, Recharts and Python parsing libraries as ordinary package dependencies when used. Start with a small HTML parser and avoid a browser pipeline for sources that expose usable public HTML or feeds. [Vercel Git limits](https://vercel.com/docs/limits), [Vercel acceptable use](https://vercel.com/legal/acceptable-use-policy)
 - Treat Vercel Hobby's content terms as a deployment gate. Verify Model Training opt-out before deploying personal features. Keep a local deployment and sanitized public snapshot available for quota, hosting or privacy fallback. [Vercel Terms](https://vercel.com/legal/terms)
 

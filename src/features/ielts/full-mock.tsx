@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { dhakaDate } from "@/lib/format-date";
+import { playSound } from "@/lib/sound";
 import { useUnsavedWarning } from "@/features/workspace/unsaved";
 import { acceptsAnswer, type FullMock } from "./full-mock-data";
 import { useStudyRecord } from "./study";
@@ -41,6 +42,7 @@ export function FullMockAttempt({ mock }: { mock: FullMock }) {
   const [error, setError] = useState("");
   const [starting, setStarting] = useState(false);
   const audio = useRef<HTMLAudioElement>(null);
+  const submitted = useRef(false);
   const partHeading = useRef<HTMLHeadingElement>(null);
   const resultHeading = useRef<HTMLHeadingElement>(null);
   const submitHeading = useRef<HTMLHeadingElement>(null);
@@ -72,14 +74,18 @@ export function FullMockAttempt({ mock }: { mock: FullMock }) {
   }
 
   function submit() {
+    if (submitted.current) return;
+    submitted.current = true;
     audio.current?.pause();
     const now = Date.now();
     setFinish(Math.min(deadline, now));
     setTimedOut(now >= deadline);
+    playSound("complete");
     requestAnimationFrame(() => resultHeading.current?.focus());
   }
 
   function reset() {
+    submitted.current = false;
     setStart(0);
     setFinish(0);
     setPart(0);
@@ -157,7 +163,7 @@ export function FullMockAttempt({ mock }: { mock: FullMock }) {
                 })}
               </section>;
             })}
-            <Button type="button" onClick={submit}>Submit answers</Button>
+            <Button type="button" data-silent onClick={submit}>Submit answers</Button>
           </div>
         </div>
       </section>

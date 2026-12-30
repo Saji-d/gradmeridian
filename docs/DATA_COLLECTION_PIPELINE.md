@@ -10,10 +10,12 @@ flowchart LR
     F --> E[Extract and normalize candidate facts]
     M --> E
     E --> D[Deduplicate provider scholarship and cycle identities]
-    D --> R[Review evidence and conflicts]
-    R --> P[Publish approved changes]
+    D --> R[Operator verifies evidence and resolves conflicts]
+    R --> P[Operator curates seeds and imports reviewed changes]
     P --> H[Record provenance and monitor freshness]
 ```
+
+The discovery trial makes up to two probes per run at 10:57 UTC on Monday, Wednesday and Friday. The job, including manual dispatch, is restricted to the canonical repository’s default branch. [Source cadence and trial capacity](WORKER_ARCHITECTURE.md#trial-capacity)
 
 ## Scholarship verification lifecycle
 

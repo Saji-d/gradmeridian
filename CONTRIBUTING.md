@@ -28,7 +28,8 @@ pnpm lint
 pnpm typecheck
 pnpm test
 pnpm build
-pnpm test:e2e        # needs Playwright browsers: pnpm exec playwright install chromium
+pnpm exec playwright install chrome  # install the Google Chrome channel used by playwright.config.ts
+pnpm test:e2e
 python3 -m workers --source erasmus-plus
 python3 -m unittest discover -s workers/tests -v
 ```

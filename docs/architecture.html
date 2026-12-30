@@ -33,7 +33,7 @@
   <header>
     <p>GradMeridian · Phase 5</p>
     <h1>Architecture walkthrough</h1>
-    <p>Follow a public page, a scholarship update and a browser-local eligibility check. GradMeridian runs from reviewed JSON or a configured public catalogue API.</p>
+    <p>Follow a public page, a scholarship update and a browser-local eligibility check. GradMeridian reads reviewed JSON or a configured published catalogue. The site owner can sign in to sync private saved work.</p>
   </header>
   <nav aria-label="Contents">
     <a href="#paths">Request paths</a>
@@ -52,7 +52,7 @@
       </article>
       <article class="path">
         <h3>Reviewed catalog update</h3>
-        <ol><li>Worker checks a reviewed source.</li><li>Operator verifies evidence.</li><li>Approved changes preserve prior cycles.</li></ol>
+        <ol><li>Worker checks a reviewed source.</li><li>Operator verifies evidence.</li><li>The operator imports reviewed seed changes when the public catalogue changes.</li></ol>
       </article>
       <article class="path">
         <h3>Browser-local matching</h3>
@@ -69,7 +69,7 @@
     </details>
     <details>
       <summary>How the frontend and server communicate</summary>
-      <p>Next.js App Router hosts React pages and shared layouts. TypeScript and Zod help check data boundaries. Tailwind and local component primitives keep styling consistent. The local server reads committed JSON. Profile editing, JSON transfer and matching all run in the browser.</p>
+      <p>Next.js App Router hosts React pages and shared layouts. TypeScript and Zod help check data boundaries. Tailwind and local component primitives keep styling consistent. The server reads the published Supabase catalogue when configured, with committed JSON as a fallback. Visitor profile editing, JSON transfer and matching run in the browser.</p>
     </details>
   </section>
 
@@ -81,7 +81,7 @@
     </details>
     <details>
       <summary>How worker data enters the catalog</summary>
-      <p>Python currently validates the registry and seed references and reports dry-run plans. The bounded fetch skeleton checks HTTPS scope, pins a validated IP, and follows robots and redirect rules. Later jobs will extract and normalize candidates, then submit them for review before publication.</p>
+      <p>Python validates the registry and checks approved sources within request and time limits. It checks robots and the reviewed terms before fetching a listing and returns evidence for review. An operator verifies official sources, edits the curated seeds and imports reviewed catalogue changes.</p>
     </details>
     <details>
       <summary>How an award is verified</summary>
@@ -93,7 +93,7 @@
     <h2>Browser privacy</h2>
     <details>
       <summary>Personal data boundaries</summary>
-      <p>Public visitors read approved catalog records. Personal details and preferences stay in versioned browser storage. Anyone using the same browser profile can access them. Workers process public-source data and operator review stays behind a database boundary.</p>
+      <p>Public visitors read approved catalog records. Visitor details and preferences stay in versioned browser storage. Anyone using the same browser profile can access them. The site owner’s authenticated workspace syncs profile and saved work through the server under owner-only row-level security. Workers handle public-source review evidence.</p>
     </details>
     <details>
       <summary>Mandatory eligibility and alignment</summary>
@@ -105,7 +105,7 @@
     <h2>Hosted operation at $0</h2>
     <details>
       <summary>Vercel, Supabase and GitHub Actions</summary>
-      <p>Vercel Hobby is the proposed host for the Next.js app. Supabase Free provides Postgres and scoped public catalogue reads. GitHub Actions can run bounded validation and, later, approved refresh jobs. Local browsing requires only app dependencies and checked-in seeds.</p>
+      <p>Vercel Hobby hosts the Next.js app. Supabase provides optional published-catalogue reads, Auth and owner-only private sync. GitHub Actions runs bounded validation and refresh checks for approved sources. Local browsing requires only app dependencies and checked-in seeds.</p>
     </details>
     <details>
       <summary>Quota controls and local fallback</summary>

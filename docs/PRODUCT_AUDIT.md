@@ -18,7 +18,7 @@ The product is designed without accounts or sign-ups. Hosted sign-ups were found
 | Data | 20 scholarships, 25 universities, 39 programmes, 13 countries, 46 IELTS resources, 15 mock tests and 29 registered sources. |
 | Visitor state | Browser `localStorage`: profile, applications, bookmarks and IELTS study record, including one audio recording. No user accounts by product decision. |
 | Database | Four migrations; RLS on every table; normalized catalogue tables plus publication tables; operator tables in `catalog_private`. The importer uses a service-role key and two RPC calls. |
-| Workers and CI | Standard-library Python workers are review-only and do not write to the database. State is held in the Actions cache and reports are artifacts. CI runs on pushes to `main` and pull requests; worker review is scheduled weekly and manually triggerable; another worker workflow is manual. |
+| Workers and CI | Standard-library Python workers are review-only and do not write to the database. State is held in the Actions cache and reports are artifacts. CI runs on pushes to `main` and pull requests; the local worker review trial schedules Monday, Wednesday and Friday at 10:57 UTC, with manual dispatch on the canonical default branch; another worker workflow is manual. |
 
 ## Confirmed feature inventory
 
@@ -161,7 +161,7 @@ The code audit also proposes consistent fallback indicators and cache behavior, 
 - [Code, security, data-integrity, worker and free-tier audit](audit/code-audit.md)
 - [Nordic scholarship research and seed data audit](audit/data-audit.md)
 - [Nordic candidate records](audit/nordic-candidates.json)
-- [Improvement specification](../.private/IMPROVEMENT_SPEC.md)
+- The historical improvement specification was private and is not included in this public repository.
 
 ## Verification of Phase A fixes
 
