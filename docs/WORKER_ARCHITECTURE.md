@@ -51,6 +51,14 @@ The artifact includes the 2028 recurring award watchlist from reviewed preparati
 
 The best-effort cache holds up to 2,000 identities and the last 12 labeled intakes per identity. Eviction causes a fresh baseline, and the review artifact lasts eight days.
 
+### Trial capacity
+
+| Refresh interval after success | Approved targets |
+|---|---|
+| 6 days | EACEA catalogue, EduCanada listing |
+| 14 days | EEA AI, cybersecurity/data/cloud, engineering, economics and smart cities themes, plus Nuffic NL Scholarship |
+| 30 days | Erasmus Mundus Joint Masters overview |
+
 ### Publish a reviewed intake
 
 1. Start with a timing lead in the artifact or a manually opened official notice. Match the exact award, consortium, track, applicant country and stable catalogue slug. Look up the official call yourself. The listing feed and its fingerprint are review pointers. Keep manual sources manual.
