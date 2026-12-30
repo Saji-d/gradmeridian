@@ -23,7 +23,7 @@ The app is public. Visitors use it without signup or sign-in; their profile, app
 
 ## Catalogue access
 
-The app uses a publishable key for optional server-side catalogue reads. RLS and least-privilege grants limit the public role to published data and allowed RPCs. Drafts, evidence and worker review records stay in the operator schema. Apart from the owner profile, the browser workspaces have no server persistence, and the app has no path into the legacy owner-scoped tables. Keep public and anonymous Supabase signups disabled. Keep migration and import credentials separate from the runtime. [Database schema](DATABASE_SCHEMA.md)
+The app uses a publishable key for optional server-side catalogue reads. RLS and least-privilege grants limit the public role to published data and allowed RPCs. Drafts, evidence and worker review records stay in the operator schema. Visitor browser workspaces have no server persistence; owner profile and saved work use `public.owner_profile` and `public.owner_record`. The app has no path into the legacy owner-scoped tables. Keep public and anonymous Supabase signups disabled. Keep migration and import credentials separate from the runtime. [Database schema](DATABASE_SCHEMA.md)
 
 ## Fetching and rendering source material
 
