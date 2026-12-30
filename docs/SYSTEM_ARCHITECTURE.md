@@ -25,7 +25,7 @@ flowchart TD
     B --> E[Browser My Matches]
     C --> F[Format skills resources and external mocks]
     C -. Later .-> G[Practice planning and progress]
-    A --> H[Browser profile and settings]
+    A --> H[Profile and settings]
 ```
 
 ## Repository layout
