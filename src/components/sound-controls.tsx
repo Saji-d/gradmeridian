@@ -48,6 +48,7 @@ export function SoundToggle() {
       const sound = clickSound(target);
       if (sound) playSound(sound);
     };
+    const soundedCards = new WeakSet<Element>();
     // Mouse only: touch screens report a hover on every tap.
     const hover = (event: PointerEvent) => {
       if (event.pointerType !== "mouse") return;
@@ -55,7 +56,7 @@ export function SoundToggle() {
       // Moving between the children of one control is not a new hover.
       if (!control || control.contains(event.relatedTarget as Node | null)) return;
       const code = country(control);
-      if (code) playSound({ country: code, soft: true });
+      if (code && playSound({ country: code, soft: true })) soundedCards.add(control);
     };
     // Capture phase, so the sound still plays when a handler stops the event.
     document.addEventListener("click", click, true);
