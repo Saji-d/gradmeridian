@@ -56,7 +56,7 @@ The default app runs from reviewed JSON in the repository. It needs no account, 
 <td width="33%" valign="top">
 
 **Programmes and universities**<br/>
-150 programmes and 75 university profiles with teaching language, tuition and entry requirements, plus country guides for 16 destinations.
+150 bundled programmes and 75 university profiles with teaching language, tuition and entry requirements, plus guides for 16 countries.
 
 </td>
 <td width="33%" valign="top">
