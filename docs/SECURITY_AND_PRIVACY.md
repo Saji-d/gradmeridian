@@ -1,6 +1,6 @@
 # GradMeridian security and privacy
 
-The app is public. Visitors use the app without signup or sign-in. The server serves approved catalogue records. The browser owns profile, application, checklist, shortlist and IELTS records and computes matches locally. The site owner alone can sign in to keep a private profile on the server ([decision 0005](decisions/0005-owner-sign-in.md)).
+The app is public. Visitors use it without signup or sign-in; their profile, applications, checklists, shortlists, IELTS progress and derived matches stay in that browser. The site owner alone can sign in. The owner's profile and saved work sync privately to server records under owner-only row level security ([decision 0005](decisions/0005-owner-sign-in.md), [decision 0006](decisions/0006-owner-saved-work.md)).
 
 ## Owner sign-in and private profile
 
