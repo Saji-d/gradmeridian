@@ -5,6 +5,7 @@
 ### Completed work since v0.1.0
 
 - Completed the Phase 2–9 product slices: scholarship and academic discovery, reviewed destination guidance, browser-local profile and matching, IELTS practice, application workspaces, bounded review automation and owner-only production sync.
+- Expanded the bundled catalogues to 163 scholarships, 75 universities and 150 master's programmes, with 16 country records, 46 IELTS resources and 18 mock tests.
 - Turned the overview into next deadlines and saved progress, added key facts and filter chips to universities and programmes, search and filters to IELTS resources and mock tests, much shorter long pages, and undo for removed tasks, sessions and recordings.
 
 - Added sign-in for the site owner only, with a private server-side profile, password change and approved import of a browser profile. Profile version 2 adds time zone, comparison currency and preferred specialisation.
