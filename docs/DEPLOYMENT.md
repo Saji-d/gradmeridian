@@ -124,7 +124,7 @@ node scripts/smoke-production.mjs
 
 The check sends read-only requests to the live origin. It verifies catalogue search, public and browser-workspace pages, per-response script nonces, privacy headers and three expected 404s. Pass a loopback origin to check a local production build. Use a temporary browser context to verify interactive controls and storage.
 
-The review worker has a weekly schedule and manual dispatch on the default branch. It publishes bounded review evidence and uses the dated operator reading described in the [free-tier budget](FREE_TIER_BUDGET.md). The app serves the published or reviewed local catalogue when the worker is paused. An owner reviews evidence and publishes curated records through the protected import path.
+The review worker trial schedules Monday, Wednesday and Friday at 10:57 UTC, with manual dispatch available. Both run only on the default branch of `Saji-d/gradmeridian`. It publishes bounded review evidence and uses the dated operator reading described in the [free-tier budget](FREE_TIER_BUDGET.md). The app serves the published or reviewed local catalogue when the worker is paused. An owner reviews evidence and publishes curated records through the protected import path.
 
 ## Owner saved work
 
