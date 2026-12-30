@@ -1,6 +1,6 @@
 # Implementation status
 
-**Frontend v2 (preview).** The [Index and Agenda redesign](REDESIGN_V2.md) updates navigation, the catalogue, the application workspace and IELTS Academy. The third revision adds the compact award ledger, mobile filter sheets, guest discovery, owner suggestions and a neutral DM Sans system. The production layout remains the Phase B release until the owner approves the preview and the redesign is merged.
+**Current repository status.** Phases 1–9 and the documented Improvement Phase A fixes are present in this repository. The separate [Index and Agenda redesign](REDESIGN_V2.md) remains a proposal/preview document and is not the current production-layout status. Bundled JSON currently contains 163 scholarships, 75 universities, 150 master's programmes, 16 countries, 46 IELTS resources and 18 mock tests. Counts refer to the files under `data/seeds/`; the hosted catalogue is independently published and may differ.
 
 **Personal eligibility (PR #19).** The bundled rulebook covers selected criteria for 25 of 29 awards. The [official-source audit](ELIGIBILITY_MATCHING.md) records cycle scope, evidence expiry and unresolved conditions. Visitors can check their own answers in browser memory. Signed-in owners use their saved profile. Academic eligibility, funding suitability and spouse immigration are assessed separately.
 
