@@ -10,8 +10,8 @@ flowchart LR
     F --> E[Extract and normalize candidate facts]
     M --> E
     E --> D[Deduplicate provider scholarship and cycle identities]
-    D --> R[Review evidence and conflicts]
-    R --> P[Publish approved changes]
+    D --> R[Operator verifies evidence and resolves conflicts]
+    R --> P[Operator curates seeds and imports reviewed changes]
     P --> H[Record provenance and monitor freshness]
 ```
 
