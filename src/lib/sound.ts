@@ -37,7 +37,7 @@ export function watchSound(change: () => void) {
 const scale = [523.25, 587.33, 659.25, 783.99, 880, 1046.5, 1174.66];
 
 export type Sound = { tab: number } | { module: number } | { country: string; soft?: boolean }
-  | "tap" | "link" | "chip" | "action" | "save" | "unsave" | "open" | "close" | "whoosh";
+  | "tap" | "link" | "chip" | "action" | "save" | "unsave" | "open" | "close" | "whoosh" | "complete";
 
 function envelope(gain: AudioParam, start: number, length: number, attack: number, level: number) {
   gain.setValueAtTime(floor, start);
@@ -115,7 +115,9 @@ function render(audio: AudioContext, output: GainNode, start: number, sound: Sou
     tick(1650, .035);
     chime([523.25, 783.99], .05, .108, .035);
   } else if (sound === "save" || sound === "unsave") {
-    chime(sound === "save" ? [1318.51, 1760, 2637.02] : [1174.66, 783.99], .022, .14, .055);
+    chime(sound === "save" ? [587.33, 880] : [659.25, 440], .05, .118, .044);
+  } else if (sound === "complete") {
+    chime([440, 659.25], .044, .125, .052);
   } else if (sound === "open" || sound === "close") {
     tick(1700, .035);
     tone(sound === "open" ? 475 : 700, sound === "open" ? 1.35 : .69, .05, .068);
