@@ -1,6 +1,6 @@
 # Deployment
 
-GradMeridian runs with checked-in data by default. Scholarship and academic catalogue reads can use the Supabase Data API. Hosting requires an approved Supabase Free and Vercel Hobby project. Review the [free-tier budget](FREE_TIER_BUDGET.md) and [security requirements](SECURITY_AND_PRIVACY.md) first.
+GradMeridian runs with checked-in data by default. Scholarship and academic catalogue reads can use the Supabase Data API. Supabase Auth and owner-only row-level policies also support the configured owner’s private workspace sync. Hosting requires an approved Supabase Free and Vercel Hobby project. Review the [free-tier budget](FREE_TIER_BUDGET.md) and [security requirements](SECURITY_AND_PRIVACY.md) first.
 
 ## Local catalogue database
 
