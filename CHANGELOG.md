@@ -9,6 +9,11 @@
 - Added original IELTS audio and practice, family planning and preparation guides, evidence-backed funding and ranking profiles, and private owner account sync while keeping visitor records in browser storage.
 - Added owner-only sign-in and a private server profile; visitors still need no account.
 - Refined the Study Abroad and IELTS entry points and corrected source links.
+
+- Added a Monday/Wednesday/Friday discovery trial on the canonical repository’s default branch, with human review before publication.
+
+### Earlier completed slices
+
 - Turned the overview into next deadlines and saved progress, added key facts and filter chips to universities and programmes, search and filters to IELTS resources and mock tests, much shorter long pages, and undo for removed tasks, sessions and recordings.
 
 - Added sign-in for the site owner only, with a private server-side profile, password change and approved import of a browser profile. Profile version 2 adds time zone, comparison currency and preferred specialisation.
