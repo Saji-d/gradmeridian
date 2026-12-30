@@ -173,7 +173,7 @@ pnpm lint
 pnpm typecheck
 pnpm test            # Vitest
 pnpm build
-pnpm test:e2e        # Playwright; first run: pnpm exec playwright install chromium
+pnpm test:e2e        # Playwright; first run: pnpm exec playwright install chrome
 python3 -m workers --source erasmus-plus
 python3 -m unittest discover -s workers/tests -v
 ```
