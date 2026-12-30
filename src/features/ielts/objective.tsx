@@ -52,7 +52,7 @@ function ObjectiveAttempt({ skill, drill }: { skill: keyof typeof drills; drill:
           {options.map((answer) => <option key={answer}>{answer}</option>)}
         </select>
       </label>)}
-      <Button>Check answers</Button>
+      <Button data-silent>Check answers</Button>
       {answers && <>
         <div className="exercise-feedback">
           <p role="status">{correct} out of {drill.questions.length} correct</p>
