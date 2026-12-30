@@ -21,8 +21,13 @@ Verified 2026-11-25. Versions are stable npm registry `latest` results from `npm
 ```mermaid
 flowchart LR
   O[Approved official sources] --> F[GitHub Actions Python fetch and validate]
-  F --> S[(Supabase Free staging and catalog)]
-  S --> V[Vercel Hobby Next.js]
+  F --> R[Review evidence]
+  R --> H[Operator verifies sources and curates seeds]
+  H --> J[Reviewed JSON seeds]
+  J --> V[Vercel Hobby Next.js]
+  J -. Operator import .-> S[(Supabase published catalogue)]
+  S -. Optional reads .-> V
+  V <-->|Owner sign-in and private sync| P[Supabase Auth and owner records]
   V --> B[Browser]
   B --> L[Local profile and matching]
 ```
