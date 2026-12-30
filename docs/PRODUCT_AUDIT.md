@@ -161,7 +161,7 @@ The code audit also proposes consistent fallback indicators and cache behavior, 
 - [Code, security, data-integrity, worker and free-tier audit](audit/code-audit.md)
 - [Nordic scholarship research and seed data audit](audit/data-audit.md)
 - [Nordic candidate records](audit/nordic-candidates.json)
-- [Improvement specification](../.private/IMPROVEMENT_SPEC.md)
+- The historical improvement specification was private and is not included in this public repository.
 
 ## Verification of Phase A fixes
 
