@@ -120,7 +120,7 @@ Captured locally in guest mode with empty browser storage.
 
 ## ◈ Architecture
 
-The app is built from reviewed data, so it works without a backend. Supabase is optional and only adds the owner's private records.
+The app is built from reviewed data, so it works without a backend. Supabase is optional: it can serve published catalogue reads and provides private sync for the owner.
 
 ```mermaid
 flowchart LR
