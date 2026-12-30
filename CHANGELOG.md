@@ -1,6 +1,10 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 (Unreleased)
+
+### Completed work since v0.1.0
+
+- Completed the Phase 2–9 product slices: scholarship and academic discovery, reviewed destination guidance, browser-local profile and matching, IELTS practice, application workspaces, bounded review automation and owner-only production sync.
 - Turned the overview into next deadlines and saved progress, added key facts and filter chips to universities and programmes, search and filters to IELTS resources and mock tests, much shorter long pages, and undo for removed tasks, sessions and recordings.
 
 - Added sign-in for the site owner only, with a private server-side profile, password change and approved import of a browser profile. Profile version 2 adds time zone, comparison currency and preferred specialisation.
