@@ -14,6 +14,8 @@ flowchart TD
     F --> G[Validate scope and flag possible duplicates]
     G --> H[Checkpoint, health and review report]
     Q --> H
+    H --> I[Operator verifies evidence and prepares reviewed seeds]
+    I -. Operator import when catalogue changes .-> J[Published catalogue]
 ```
 
 The approval list names the exact target, terms URL, reviewed terms SHA-256 and adapter. Each due probe fetches robots policies on both hosts, checks rules and requested pacing, then confirms the policy fingerprint before fetching content. Reported evidence includes HTTP status, allow decision and policy hashes when available. A terms fingerprint change requires a human re-review, including when only page markup changed. Approval changes invalidate cached validators.
