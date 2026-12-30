@@ -2,7 +2,7 @@
 
 **Current repository status.** Phases 1–9 and the documented Improvement Phase A fixes are present in this repository. The separate [Index and Agenda redesign](REDESIGN_V2.md) remains a proposal/preview document and is not the current production-layout status. Bundled JSON currently contains 163 scholarships, 75 universities, 150 master's programmes, 16 countries, 46 IELTS resources and 18 mock tests. Counts refer to the files under `data/seeds/`; the hosted catalogue is independently published and may differ.
 
-**Personal eligibility (PR #19).** The bundled rulebook covers selected criteria for 25 of 29 awards. The [official-source audit](ELIGIBILITY_MATCHING.md) records cycle scope, evidence expiry and unresolved conditions. Visitors can check their own answers in browser memory. Signed-in owners use their saved profile. Academic eligibility, funding suitability and spouse immigration are assessed separately.
+**Personal eligibility.** Source-backed rules cover a subset of the current scholarship catalogue. The [official-source audit](ELIGIBILITY_MATCHING.md) records cycle scope, evidence expiry and unresolved conditions. Visitors can check answers locally; the signed-in owner uses the private saved profile. Academic eligibility, funding suitability and spouse immigration are assessed separately. Do not use historical 25-of-29 figures below as current catalogue coverage.
 
 The bundled seed marks the UBC Mastercard Foundation Scholars Winter 2027 cycle closed. The hosted catalogue is published separately. Use the [owner-only catalogue import](DEPLOYMENT.md#hosted-database-setup) to publish the corrected cycle to production.
 
