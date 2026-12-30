@@ -19,7 +19,11 @@ export function setSoundEnabled(on: boolean) {
   enabledInMemory = on;
   preferenceVersion++;
   try { localStorage.setItem(key, on ? "on" : "off"); } catch {}
-  if (!on) voice?.disconnect();
+  if (!on) {
+    voice?.disconnect();
+    voice = undefined;
+    playingUntil = 0;
+  }
   window.dispatchEvent(new Event(key));
 }
 
