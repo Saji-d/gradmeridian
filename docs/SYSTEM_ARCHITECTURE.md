@@ -1,6 +1,6 @@
 # System architecture
 
-Next.js App Router and React provide a shared shell and route groups for Study Abroad and IELTS. TypeScript and Zod support typed boundaries. Tailwind CSS, shadcn-style primitives and Lucide support the interface. PostgreSQL holds normalized scholarship cycles and source evidence and publishes an anonymous read snapshot. The Next.js server validates both sources. PostgreSQL matches search terms in database mode, and the app applies shared filters, sorting and pagination. The local app can render directly from versioned JSON without a database or account.
+Next.js App Router and React provide a shared shell and route groups for Study Abroad and IELTS. TypeScript and Zod support typed boundaries. Tailwind CSS, shadcn-style primitives and Lucide support the interface. Supabase Postgres holds normalized scholarship cycles and reviewed evidence. The Next.js server validates optional reads of the published catalogue and falls back to checked-in seeds. A separate authenticated server path uses Supabase Auth and owner-only row-level security to sync the site owner’s profile and saved work. PostgreSQL matches search terms in database mode, and the app applies shared filters, sorting and pagination. The local app can render directly from versioned JSON without a database or account.
 
 ```mermaid
 flowchart LR
