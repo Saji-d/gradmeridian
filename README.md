@@ -50,7 +50,7 @@ The default app runs from reviewed JSON in the repository. It needs no account, 
 <td width="33%" valign="top">
 
 **Scholarships**<br/>
-163 records with funding, eligibility, cycle dates and official links. Filter, sort, share the filters as a URL and compare saved awards side by side.
+163 bundled scholarship records with funding, eligibility, cycle dates and official links. Filter, sort, share the filters as a URL and compare saved awards side by side.
 
 </td>
 <td width="33%" valign="top">
