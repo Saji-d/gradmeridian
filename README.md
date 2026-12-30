@@ -82,7 +82,7 @@ Track status, notes, tasks, documents and deadlines. Export JSON backups, CSV an
 <td width="33%" valign="top">
 
 **IELTS Academy**<br/>
-Listening, reading, writing and speaking practice, original drills with audio, study plans, progress and a reviewed list of external mock tests.
+Listening, reading, writing and speaking practice, including six original listening and reading drills, study plans and progress. The bundled dataset also lists 18 external mock tests.
 
 </td>
 </tr>
