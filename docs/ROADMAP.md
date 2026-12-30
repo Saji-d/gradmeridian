@@ -11,6 +11,7 @@ The shipped app has 163 scholarship records, 75 universities, 150 master's progr
 - Resolve the policy block identified in the December 7 discovery investigation. EACEA and the EEA cybersecurity listing passed robots checks during the December 6 run, but the Commission legal-notice fingerprint differed from the reviewed approval, so neither listing was fetched. Review the current notice against the approved terms, record the decision and resolve the two policy alerts. Review the overdue EACEA, EduCanada and Smart Cities checks and track scheduled dispatch delays during the trial. [Worker review process](WORKER_ARCHITECTURE.md#scholarship-discovery-and-recurring-intakes)
 - Continue source verification and data expansion only where reuse is permitted. Keep unknown eligibility, funding and deadline facts explicit.
 - Complete broader eligibility coverage, comparable programme requirements, household affordability and post-study work guidance as supported evidence becomes available.
+- Review operations and quota readings against provider dashboards; repository data does not reveal current account usage or hosted database state.
 
 ## Opportunity monitoring design
 
