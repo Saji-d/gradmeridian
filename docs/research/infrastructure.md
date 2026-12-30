@@ -29,7 +29,7 @@ flowchart LR
   S -. Optional reads .-> V
   V <-->|Owner sign-in and private sync| P[Supabase Auth and owner records]
   V --> B[Browser]
-  B --> L[Local profile and matching]
+  B --> L[Visitor profile and matching]
 ```
 
 - Pin Node 24.x across local tooling, CI, Vercel builds and functions. Use matching Node type definitions. Verify frozen install, typecheck, lint, unit tests, production build, Chromium E2E and one test migration before adopting the full package set. Compatibility of the resolved transitive tree and browser binaries is unverified. Keep Playwright Chromium only in routine CI and enable browser extraction only after source approval and egress controls pass. [Vercel Node versions](https://vercel.com/docs/functions/runtimes/node-js/node-js-versions)
