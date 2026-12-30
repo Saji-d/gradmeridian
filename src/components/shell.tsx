@@ -107,8 +107,15 @@ export function Shell({ children }: { children: ReactNode }) {
     <header className="app-header" data-module={isIelts ? "ielts" : "study"}>
       <div className="app-masthead">
         <Link href="/" prefetch={false} className="wordmark">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/meridian.svg" alt="" width={32} height={32} />
+          <svg className="brand-mark" viewBox="0 0 40 40" width={32} height={32} fill="none" aria-hidden="true">
+            <rect className="brand-tile" width="40" height="40" rx="8" />
+            <g className="brand-lines" strokeWidth="1.5">
+              <circle cx="20" cy="20" r="12" />
+              <ellipse cx="20" cy="20" rx="5" ry="12" />
+              <path d="M8 20h24" />
+            </g>
+            <path className="brand-meridian" d="M20 5v5m0 20v5" strokeWidth="1.5" />
+          </svg>
           GradMeridian
         </Link>
         <nav aria-label="Product modules" className="switch">

@@ -5,23 +5,26 @@
 <p><code>A local-first catalogue of graduate scholarships, programmes and IELTS practice, where every record links back to its official source</code></p>
 
 <p>
-<a href="https://gradmeridian.vercel.app"><img src="https://img.shields.io/badge/LIVE-gradmeridian.vercel.app-2f7a66?style=for-the-badge&labelColor=0f2f2a" alt="Live demo"></a>
-<a href="https://github.com/Saji-d/gradmeridian/actions/workflows/ci.yml"><img src="https://github.com/Saji-d/gradmeridian/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-<a href="LICENSE"><img src="https://img.shields.io/badge/LICENSE-MIT-2f7a66?style=flat-square&labelColor=0f2f2a" alt="MIT licence"></a>
+<a href="https://gradmeridian.vercel.app"><img src="https://img.shields.io/badge/LIVE-gradmeridian.vercel.app-fbbf24?style=for-the-badge&labelColor=0B0E1A" alt="Live: gradmeridian.vercel.app"></a>
+<a href="https://github.com/Saji-d/gradmeridian"><img src="https://img.shields.io/badge/SOURCE-GitHub-8B7CF6?style=for-the-badge&logo=github&logoColor=C084FC&labelColor=0B0E1A" alt="Source"></a>
+<a href="https://github.com/Saji-d/gradmeridian/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Saji-d/gradmeridian/ci.yml?branch=main&style=for-the-badge&label=CI&labelColor=0B0E1A" alt="CI status"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/LICENSE-MIT-6366F1?style=for-the-badge&labelColor=0B0E1A" alt="MIT licence"></a>
 </p>
 
 <p>
-<img src="https://img.shields.io/badge/Next.js-0F2F2A?style=flat-square&logo=nextdotjs&logoColor=A8D8C3" alt="Next.js">
-<img src="https://img.shields.io/badge/React-0F2F2A?style=flat-square&logo=react&logoColor=A8D8C3" alt="React">
-<img src="https://img.shields.io/badge/TypeScript-0F2F2A?style=flat-square&logo=typescript&logoColor=A8D8C3" alt="TypeScript">
-<img src="https://img.shields.io/badge/Tailwind%20CSS-0F2F2A?style=flat-square&logo=tailwindcss&logoColor=A8D8C3" alt="Tailwind CSS">
-<img src="https://img.shields.io/badge/Supabase-0F2F2A?style=flat-square&logo=supabase&logoColor=A8D8C3" alt="Supabase">
-<img src="https://img.shields.io/badge/Vitest-0F2F2A?style=flat-square&logo=vitest&logoColor=A8D8C3" alt="Vitest">
-<img src="https://img.shields.io/badge/Playwright-0F2F2A?style=flat-square&logo=playwright&logoColor=A8D8C3" alt="Playwright">
+<img src="https://img.shields.io/badge/Next.js%2016-0B0E1A?style=flat-square&logo=nextdotjs&logoColor=8B7CF6" alt="Next.js 16">
+<img src="https://img.shields.io/badge/React%2019-0B0E1A?style=flat-square&logo=react&logoColor=8B7CF6" alt="React 19">
+<img src="https://img.shields.io/badge/TypeScript-0B0E1A?style=flat-square&logo=typescript&logoColor=8B7CF6" alt="TypeScript">
+<img src="https://img.shields.io/badge/Tailwind%20CSS%204-0B0E1A?style=flat-square&logo=tailwindcss&logoColor=8B7CF6" alt="Tailwind CSS 4">
+<img src="https://img.shields.io/badge/Supabase-0B0E1A?style=flat-square&logo=supabase&logoColor=8B7CF6" alt="Supabase">
+<img src="https://img.shields.io/badge/Python-0B0E1A?style=flat-square&logo=python&logoColor=8B7CF6" alt="Python">
+<img src="https://img.shields.io/badge/Vitest-0B0E1A?style=flat-square&logo=vitest&logoColor=8B7CF6" alt="Vitest">
+<img src="https://img.shields.io/badge/Playwright-0B0E1A?style=flat-square&logo=playwright&logoColor=8B7CF6" alt="Playwright">
+<img src="https://img.shields.io/badge/Vercel-0B0E1A?style=flat-square&logo=vercel&logoColor=8B7CF6" alt="Vercel">
 </p>
 
 <p>
-<a href="#-overview">Overview</a> · <a href="#-highlights">Highlights</a> · <a href="#-preview">Preview</a> · <a href="#-architecture">Architecture</a> · <a href="#-tech-stack">Tech Stack</a> · <a href="#-getting-started">Getting Started</a> · <a href="#-contributing">Contributing</a>
+<a href="#-overview">Overview</a> · <a href="#-highlights">Highlights</a> · <a href="#-preview">Preview</a> · <a href="#-architecture">Architecture</a> · <a href="#-tech-stack">Tech Stack</a> · <a href="#-getting-started">Getting Started</a> · <a href="#-project-structure">Structure</a> · <a href="#-contributing">Contributing</a> · <a href="#-author">Author</a>
 </p>
 
 </div>
@@ -119,14 +122,14 @@ flowchart LR
 
 ## ◈ Tech Stack
 
-| Layer | Tools |
-| --- | --- |
-| App | Next.js 16 (App Router), React 19, TypeScript |
-| Styling | Tailwind CSS 4, local UI primitives, Lucide icons |
-| Data | Reviewed JSON seeds, optional Supabase PostgreSQL with row-level security |
-| Workers | Python 3 standard library: source checks, review report, migration checks |
-| Testing | Vitest (unit), Playwright (browser), `unittest` (workers) |
-| CI and hosting | GitHub Actions, Vercel |
+| Layer | Technologies | Purpose |
+|---|---|---|
+| App | Next.js 16 (App Router), React 19, TypeScript | Two modules, Study Abroad and IELTS Academy, in one shell |
+| Styling | Tailwind CSS 4, local UI primitives, Lucide icons | One design system with a colour per module |
+| Data | Reviewed JSON seeds, optional Supabase PostgreSQL with row-level security | Works with no backend; owner-only records when configured |
+| Workers | Python 3 standard library | Source checks, the review report and migration checks |
+| Testing | Vitest, Playwright, `unittest` | Unit, browser and worker tests |
+| CI and hosting | GitHub Actions, Vercel | Checks on every pull request, free-tier hosting |
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -161,6 +164,9 @@ CI runs these on every pull request. `./scripts/check-migrations.sh` applies the
 
 ## ◈ Project Structure
 
+<details>
+<summary>Open the folder map</summary>
+
 ```text
 src/app/, src/components/, src/lib/   routes, shared UI and app logic
 data/seeds/                           reviewed catalogue and IELTS data
@@ -170,6 +176,8 @@ scripts/                              owner import and migration checks
 tests/                                unit and browser tests
 docs/                                 architecture, data sources, reviews, decisions
 ```
+
+</details>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
