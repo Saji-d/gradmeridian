@@ -47,4 +47,4 @@ flowchart LR
     S <-->|Owner session and RLS| P[Supabase Auth and owner records]
 ```
 
-The public catalogue can come from the Phase 1–4 database or the checked-in seeds. Profile, preferences, imported data and computed matches stay in the visitor’s browser. The browser can export them to a local file or clear them after confirmation. See [security and privacy](SECURITY_AND_PRIVACY.md), [deployment](DEPLOYMENT.md) and the [offline architecture walkthrough](architecture.html).
+The public catalogue comes from the published Supabase snapshot when configured and available, or from checked-in seeds. Visitor profiles, preferences, imported data and computed matches stay in the browser. The browser can export them to a local file or clear them after confirmation. See [security and privacy](SECURITY_AND_PRIVACY.md), [deployment](DEPLOYMENT.md) and the [offline architecture walkthrough](architecture.html).
