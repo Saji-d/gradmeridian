@@ -7,10 +7,12 @@ flowchart LR
     B[Browser] --> N[Next.js App Router]
     S[Reviewed JSON seeds] --> N
     N -. Optional catalogue reads .-> P[Supabase Data API and Postgres]
-    S -. Operator import .-> P
-    R[Source registry] --> W[Python validation worker]
-    W --> V[Offline validation report]
-    W -. Phase 4 review and publish .-> P
+    N -. Owner sign-in and private sync .-> A[Supabase Auth and owner records]
+    R[Source registry] --> W[Bounded Python worker]
+    W --> V[Review evidence]
+    V --> H[Operator verifies official sources]
+    H --> S
+    S -. Operator imports reviewed seeds .-> P
 ```
 
 ## Application module boundaries
