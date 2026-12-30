@@ -93,7 +93,7 @@ Listening, reading, writing and speaking practice, including six original listen
 ## ◈ Preview
 
 <div align="center">
-<img src="docs/preview.webp" alt="GradMeridian overview, scholarship explorer and IELTS Academy" width="100%">
+<img src="docs/assets/readme/study-abroad.webp" alt="Study Abroad home" width="100%">
 </div>
 
 Captured from the production build running locally, with no personal data. More screens are in [docs/screenshots](docs/screenshots): [programmes](docs/screenshots/programmes.webp), [applications](docs/screenshots/applications.webp) and the mobile layout ([overview](docs/screenshots/mobile-overview.webp), [scholarships](docs/screenshots/mobile-scholarships.webp)).
