@@ -33,9 +33,9 @@ export type Sound = { tab: number } | { module: number } | { country: string; so
 /** A few milliseconds of band-passed noise: the bright edge that makes a click sound crisp. */
 function snap(audio: AudioContext, output: GainNode, pitch: number, level: number) {
   if (!noise) {
-    noise = audio.createBuffer(1, Math.ceil(audio.sampleRate * .006), audio.sampleRate);
+    noise = audio.createBuffer(1, Math.ceil(audio.sampleRate * .014), audio.sampleRate);
     const data = noise.getChannelData(0);
-    for (let i = 0; i < data.length; i++) data[i] = (Math.random() * 2 - 1) * Math.exp(-i / 40);
+    for (let i = 0; i < data.length; i++) data[i] = Math.random() * 2 - 1;
   }
   const source = audio.createBufferSource();
   const filter = audio.createBiquadFilter();
