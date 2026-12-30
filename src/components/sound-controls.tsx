@@ -54,7 +54,8 @@ export function SoundToggle() {
       if (event.pointerType !== "mouse") return;
       const control = (event.target as Element).closest(controls);
       // Moving between the children of one control is not a new hover.
-      if (!control || control.contains(event.relatedTarget as Node | null)) return;
+      if (!control || soundedCards.has(control) || control.closest("[data-silent]") ||
+        control.contains(event.relatedTarget as Node | null)) return;
       const code = country(control);
       if (code && playSound({ country: code, soft: true })) soundedCards.add(control);
     };
