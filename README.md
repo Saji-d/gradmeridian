@@ -146,7 +146,7 @@ flowchart LR
 |---|---|---|
 | App | Next.js 16 (App Router), React 19, TypeScript | Two modules, Study Abroad and IELTS Academy, in one shell |
 | Styling | Tailwind CSS 4, local UI primitives, Lucide icons | One design system with a colour per module |
-| Data | Reviewed JSON seeds, optional Supabase PostgreSQL with row-level security | Works with no backend; owner-only records when configured |
+| Data | Reviewed JSON seeds, optional Supabase PostgreSQL with row-level security | Works with no backend; optional published catalogue reads and owner-only private sync |
 | Workers | Python 3 standard library | Source checks, the review report and migration checks |
 | Testing | Vitest, Playwright, `unittest` | Unit, browser and worker tests |
 | CI and hosting | GitHub Actions, Vercel | Checks on every pull request, free-tier hosting |
