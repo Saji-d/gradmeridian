@@ -12,10 +12,12 @@ let enabledInMemory = true;
 let preferenceVersion = 0;
 
 export function soundEnabled() {
-  try { return localStorage.getItem(key) !== "off"; } catch { return true; }
+  try { return localStorage.getItem(key) !== "off"; } catch { return enabledInMemory; }
 }
 
 export function setSoundEnabled(on: boolean) {
+  enabledInMemory = on;
+  preferenceVersion++;
   try { localStorage.setItem(key, on ? "on" : "off"); } catch {}
   if (!on) voice?.disconnect();
   window.dispatchEvent(new Event(key));
