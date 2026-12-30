@@ -96,7 +96,25 @@ Listening, reading, writing and speaking practice, including six original listen
 <img src="docs/assets/readme/study-abroad.webp" alt="Study Abroad home" width="100%">
 </div>
 
-Captured from the production build running locally, with no personal data. More screens are in [docs/screenshots](docs/screenshots): [programmes](docs/screenshots/programmes.webp), [applications](docs/screenshots/applications.webp) and the mobile layout ([overview](docs/screenshots/mobile-overview.webp), [scholarships](docs/screenshots/mobile-scholarships.webp)).
+<table width="100%">
+<tr>
+<td width="50%" valign="top"><b>Scholarship explorer</b><br><img src="docs/assets/readme/scholarships.webp" alt="Scholarship explorer" width="100%"></td>
+<td width="50%" valign="top"><b>Country discovery</b><br><img src="docs/assets/readme/countries.webp" alt="Country discovery" width="100%"></td>
+</tr>
+</table>
+
+<div align="center">
+<img src="docs/assets/readme/ielts.webp" alt="IELTS Academy" width="100%">
+</div>
+
+<table width="100%">
+<tr>
+<td width="78%" valign="top"><b>Dark mode</b><br><img src="docs/assets/readme/dark.webp" alt="Study Abroad in dark mode" width="100%"></td>
+<td width="22%" valign="top"><b>On a phone</b><br><img src="docs/assets/readme/mobile.webp" alt="Scholarship explorer on mobile" width="100%"></td>
+</tr>
+</table>
+
+Captured locally in guest mode with empty browser storage.
 
 <img src="assets/divider.svg" width="100%" alt="">
 
