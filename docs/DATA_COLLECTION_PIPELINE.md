@@ -15,6 +15,8 @@ flowchart LR
     P --> H[Record provenance and monitor freshness]
 ```
 
+The discovery trial makes up to two probes per run at 10:57 UTC on Monday, Wednesday and Friday. The job, including manual dispatch, is restricted to the canonical repository’s default branch. [Source cadence and trial capacity](WORKER_ARCHITECTURE.md#trial-capacity)
+
 ## Scholarship verification lifecycle
 
 ```mermaid
