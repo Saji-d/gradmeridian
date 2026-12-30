@@ -126,7 +126,8 @@ The app is built from reviewed data, so it works without a backend. Supabase is 
 flowchart LR
   U["Browser"] --> N["Next.js app<br/>App Router, React, TypeScript"]
   N --> J[("Reviewed JSON<br/>data/seeds")]
-  N -. "owner sign-in only" .-> S[("Supabase PostgreSQL<br/>row-level security")]
+  N -. "optional published catalogue reads" .-> S[("Supabase PostgreSQL<br/>row-level security")]
+  N -. "owner-only private sync" .-> S
   W["Python workers<br/>source checks and review report"] --> R["Review queue"]
   R -->|"reviewed, transactional import"| S
   U --> L[("Browser storage<br/>profile, shortlist, drafts")]
